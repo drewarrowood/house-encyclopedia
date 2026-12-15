@@ -1,0 +1,259 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: Pierre Curie
+Author: (not recorded)
+Figure: Marie Curie
+Card: 3 of Disks · Work
+Date: (not recorded)
+Edition: (not recorded)
+Source URL: https://fr.wikisource.org/wiki/Œuvres_de_Pierre_Curie/24
+Refetch URL: https://fr.wikisource.org/wiki/Œuvres_de_Pierre_Curie/24
+Rights: public-domain
+Rights basis: Wikisource transcription of a public-domain work
+Catalog SHA-256: 59e640cf8edeb65c741baea7963c0ffa1e267f021750ba053ffe25fbe23a6aa4
+Fetched SHA-256: 00f9859ede514c29add6911233ec3b97c83544b07a0eaa4a023cc2123587400c
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: UTF-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+Aller au contenu
+
+Menu principal
+
+Menu principal
+
+	déplacer vers la barre latérale
+	masquer
+
+		Lire
+
+Accueil
+
+Index des auteurs
+
+Portails thématiques
+
+Aide au lecteur
+
+Contacter Wikisource
+
+Texte au hasard
+
+Auteur au hasard
+
+		Contribuer
+
+Scriptorium
+
+Forum des nouveaux
+
+Aide
+
+Communauté
+
+Livre au hasard
+
+Modifications récentes
+
+Pages spéciales
+
+		Imprimer / exporter
+
+Télécharger en EPUB
+
+Télécharger en MOBI
+
+Télécharger en PDF
+
+Autres formats
+
+Rechercher
+
+				Rechercher
+
+Apparence
+
+Faire un don
+
+Créer un compte
+
+Se connecter
+
+Outils personnels
+
+Faire un don
+
+Créer un compte
+
+Se connecter
+
+Œuvres de Pierre Curie/24
+
+Ajouter des langues
+
+Ajouter des liens
+
+Texte
+
+Source
+
+Discussion
+
+	français
+
+Lire
+
+Modifier
+
+Voir l’historique
+
+Outils
+
+Outils
+
+	déplacer vers la barre latérale
+	masquer
+
+		Actions
+
+Lire
+
+Modifier
+
+Voir l’historique
+
+		Général
+
+Pages liées
+
+Suivi des pages liées
+
+Lien permanent
+
+Informations sur la page
+
+Citer cet article
+
+Obtenir l’URL raccourcie
+
+		Imprimer / exporter
+
+Télécharger en PDF
+
+Version imprimable
+
+		Dans d’autres projets
+
+Apparence
+
+	déplacer vers la barre latérale
+	masquer
+
+Télécharger
+
+La bibliothèque libre.
+
+< Œuvres de Pierre Curie
+
+Pierre Curie
+
+Œuvres de Pierre Curie
+
+Texte établi par la Société Française de Physique, Gauthier-Villars, 1908 (p. 339-342).
+
+◄  Sur une substance nouvelle radioactive contenue dans la pechblende
+
+Sur la radioactivité provoquée par les rayons de Becquerel  ►
+
+Sur une nouvelle substance fortement radioactive contenue dans la pechblende
+
+bookŒuvres de Pierre CuriePierre CurieGauthier-Villars1908ParisCSur une nouvelle substance fortement radioactive contenue dans la pechblendeCurie - Œuvres de Pierre Curie, 1908.djvuCurie - Œuvres de Pierre Curie, 1908.djvu/11339-342 
+
+ SUR UNE NOUVELLE SUBSTANCE FORTEMENT RADIOACTIVE, CONTENUE DANS LA PECHBLENDE[1].
+
+En commun avec Mme CURIE et G. BÉMONT.
+
+Comptes rendus de l’Académie des Sciences, t. CXXVII, p. 1215,
+séance du 26 décembre 1898.
+
+Deux d’entre nous ont montré que, par des procédés purement chimiques, on pouvait extraire de la pechblende une substance fortement radioactive. Cette substance est voisine du bismuth par ses propriétés analytiques. Nous avons émis l’opinion que la pechblende contenait peut-être un élément nouveau, pour lequel nous avons proposé le nom de polonium[2].
+
+Les recherches que nous poursuivons actuellement sont en accord avec les premiers résultats obtenus ; mais, au courant de ces recherches, nous avons rencontré une deuxième substance fortement radioactive et entièrement différente de la première par ses propriétés chimiques. En effet, le polonium est précipité en solution acide par l’hydrogène sulfuré ; ses sels sont solubles dans les acides, et l’eau les précipite de ces dissolutions ; le polonium est complètement précipité par l’ammoniaque.
+
+La nouvelle substance radioactive que nous venons de trouver a toutes les apparences chimiques du baryum presque pur : elle n’est précipitée ni par l’hydrogène sulfuré, ni par le sulfure  d’ammonium, ni par l’ammoniaque ; le sulfate est insoluble dans l’eau et dans les acides ; le carbonate est insoluble dans l’eau ; le chlorure, très soluble dans l’eau, est insoluble dans l’acide chlorhydrique concentré et dans l’alcool. Enfin cette substance donne le spectre du baryum, facile à reconnaître.
+
+Nous croyons néanmoins que cette substance, quoique constituée en majeure partie par le baryum, contient en plus un élément nouveau qui lui communique la radioactivité et qui, d’ailleurs, est très voisin du baryum par ses propriétés chimiques.
+
+Voici les raisons qui plaident en faveur de cette manière de voir :
+
+1° Le baryum et ses composés ne sont pas d’ordinaire radioactifs ; or, l’un de nous a montré que la radioactivité semblait être une propriété atomique, persistant dans tous les états chimiques et physiques de la matière[3]. Dans cette manière de voir, la radioactivité de notre substance n’étant pas due au baryum doit être attribuée à un autre élément.
+
+2° Les premières substances que nous avons obtenues avaient, à l’état de chlorure hydraté, une radioactivité 60 fois plus forte que celle de l’uranium métallique (l’intensité radioactive étant évaluée par la grandeur de la conductibilité de l’air dans notre appareil à plateaux). En dissolvant ces chlorures dans l’eau et en en précipitant une partie par l’alcool, la partie précipitée est bien plus active que la partie restée dissoute. On peut, en se basant sur ce fait, opérer une série de fractionnements permettant d’obtenir des chlorures de plus en plus actifs. Nous avons obtenu ainsi des chlorures ayant une activité 900 fois plus grande que celle de l’uranium. Nous avons été arrêtés par le manque de substance, et, d’après la marche des opérations, il est à prévoir que l’activité aurait encore beaucoup augmenté, si nous avions pu continuer. Ces faits peuvent s’expliquer par la présence d’un élément radioactif, dont le chlorure serait moins soluble dans l’eau alcoolisée que celui de baryum.
+
+3° M. Demarçay a bien voulu examiner le spectre de notre substance, avec une obligeance dont nous ne saurions trop le remercier. Les résultats de son examen sont exposés dans une Note spéciale à la suite de la nôtre. M. Demarçay a trouvé dans le spectre
+une raie qui ne semble due à aucun élément connu. Cette raie, à peine visible avec le chlorure 60 fois plus actif que l’uranium, est devenue notable avec le chlorure enrichi par fractionnement jusqu’à l’activité de 900 fois l’uranium. L’intensité de cette raie augmente donc en même temps que la radioactivité, et c’est là, pensons-nous, une raison très sérieuse pour l’attribuer à la partie radioactive de notre substance.
+
+Les diverses raisons que nous venons d’énumérer nous portent à croire que la nouvelle substance radioactive renferme un élément nouveau, auquel nous proposons de donner le nom de radium.
+
+Nous avons déterminé le poids atomique de notre baryum actif, en dosant le chlore dans le chlorure anhydre. Nous avons trouvé des nombres qui diffèrent fort peu de ceux obtenus parallèlement avec le chlorure de baryum inactif ; cependant les nombres pour le baryum actif sont toujours un peu plus forts, mais la différence est de l’ordre de grandeur des erreurs d’expérience.
+
+La nouvelle substance radioactive renferme certainement une très forte proportion de baryum ; malgré cela, la radioactivité est considérable. La radioactivité du radium doit donc être énorme.
+
+L’uranium, le thorium, le polonium, le radium et leurs composés rendent l’air conducteur de l’électricité et agissent photographiquement sur les plaques sensibles. À ces deux points de vue, le polonium et le radium sont considérablement plus actifs que l’uranium et le thorium. Sur les plaques photographiques on obtient de bonnes impressions avec le radium et le polonium en une demi-minute de pose ; il faut plusieurs heures pour obtenir le même résultat avec l’uranium et le thorium.
+
+Les rayons émis par les composés du polonium et du radium rendent fluorescent le platinocyanure de baryum ; leur action, à ce point de vue, est analogue à celle des rayons de Röntgen, mais
+considérablement plus faible. Pour faire l’expérience, on pose sur la substance active une feuille très mince d’aluminium, sur laquelle est étalée une couche mince de platinocyanure de baryum ; dans l’obscurité, le platinocyanure apparaît faiblement lumineux en face de la substance active.
+
+On réalise ainsi une source de lumière, à vrai dire très faible, mais qui fonctionne sans source d’énergie. Il y a là une contradiction,
+tout au moins apparente, avec le principe de Carnot.
+
+L’uranium et le thorium ne donnent aucune lumière dans ces conditions, leur action étant probablement trop faible[4].
+
+↑ Ce travail a été fait à l’École municipale de Physique et Chimie industrielles.
+
+↑ M. P. Curie et Mme P. Curie, Comptes rendus, t. CXXVII, p. 175.
+
+↑ Mme P. Curie, Comptes rendus, t. CXXVI, p. 1101.
+
+↑ Qu’il nous soit permis de remercier ici M. Suess, correspondant de l’Institut,
+Professeur à l’Université de Vienne. Grâce à sa bienveillante intervention, nous avons obtenu du gouvernement autrichien l’envoi, à titre gracieux, de 100 kg d’un résidu de traitement de pechblende de Joachimsthal, ne contenant plus d’urane, mais contenant du polonium et du radium. Cet envoi facilitera beaucoup nos recherches.
+
+Récupérée de "https://fr.wikisource.org/w/index.php?title=Œuvres_de_Pierre_Curie/24&oldid=6023782"
+
+Catégorie :
+100%
+
+ La dernière modification de cette page a été faite le 10 juillet 2016 à 13:30.
+
+Les textes sont disponibles sous licence Creative Commons Attribution-partage dans les mêmes conditions ;
+d’autres conditions peuvent s’appliquer.
+Voyez les Conditions d’utilisation pour plus de détails.
+
+Politique de confidentialité
+
+À propos de Wikisource
+
+Avertissements
+
+Contacts juridiques & sécurité
+
+Code de conduite
+
+Développement
+
+Statistiques
+
+Déclaration sur les témoins (cookies)
+
+Version mobile
+
+Rechercher
+
+						Rechercher
+
+Œuvres de Pierre Curie/24
+
+Ajouter des langues
+
+Ajouter un sujet

@@ -1,0 +1,566 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: sap me10
+Author: (not recorded)
+Figure: Sappho
+Card: Queen of Cups
+Date: (not recorded)
+Edition: LP/Voigt-type compilation; see README.txt
+Source URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me10.html
+Refetch URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me10.html
+Rights: public-domain
+Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+Catalog SHA-256: df780affd33f821d2b89021d467010163564fcabf3299a8ea80672094f1ec846
+Fetched SHA-256: 9a75c14d8667e8b032466fd53dbfcd0ba62adbffda98dcb5a27e42dc05bb6323
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+<<< operis index   <<< retro   porro >>>
+
+BIBLIOTHECA AUGUSTANA
+
+ 
+
+Sappho
+
+ca. 630 - post 590
+
+	 
+
+Ἐξ ἀδήλων βιβλίων
+
+ 
+
+D. 137 - D. 156b
+
+D. fr. mel. adesp. 1a
+
+Voigt 213b
+
+ 
+
+___________________________________________________
+
+ 
+
+ 
+
+	 
+
+D. 137  L.-P. 131/132
+
+(Snell)
+
+Hephaest. Ench. 7, 7 (p. 23 Consbruch)
+
+ 
+
+⊗
+
+Ἔρος δηὖτέ μ᾽ ὀ λυσιμέλης δόνει
+
+γλυκύπικρον ἀμάχανον ὄρπετον,
+
+. . . . . . . . . . 
+
+Ἄτθι, σοὶ δ᾽ ἔμεθεν μὲν ἀπήχθετο
+
+φροντίσδην, ἐπὶ δ᾽ Ἀνδρομέδαν πότηι.
+
+ 
+
+_____
+
+ 
+
+D. 138  L.-P. 156
+
+(Snell)
+
+Demetr. peri erm. 162 et 127 (p. 37 et p. 30 Rademacher)
+
+ 
+
+πόλυ πάκτιδος ἀδυμελεστέρα,
+
+. . . . . . . . . . . . . . . .
+
+χρύσω χρυσοτέρα
+
+ 
+
+_____
+
+ 
+
+D. 139  L.-P. 167
+
+(Snell)
+
+Athen. II 57 d (I, 134 Kaibel)
+
+ 
+
+ὠίω πόλυ λευκότερον
+
+ 
+
+_____
+
+ 
+
+D. 140  L.-P. i.a. 5,3
+
+(Snell)
+
+Herodian. peri moner. lex. II 932, 34 Lentz
+
+ 
+
+ἄβρα δηὖτε †πάχης πάλαι ἀλλόμαν.
+
+ 
+
+_____
+
+ 
+
+D. 141  L.-P. i.a. 5,2
+
+(Snell)
+
+Herodian. peri moner. lex. II 932, 32 Lentz
+
+ 
+
+ἄλλαν, μή τι κατ᾽ ἀμμετέραν φρένα
+
+ 
+
+_____
+
+ 
+
+D. 142  L.-P. 152
+
+(Treu)
+
+Schol. Apoll. Phod. 1, 727 (p. 61 Wendel)
+
+ 
+
+. . . παντοδάπαισ<ι> μεμει<χ>μένα
+
+χροίαισιν
+
+ 
+
+_____
+
+ 
+
+D. 143  L.-P. 144
+
+(Snell)
+
+Anon. ap. Ald. Manutium, thes. cornuc. 268b
+
+ 
+
+^ ^ – μάλα δὴ κεκορημένας 
+
+Γόργως
+
+ 
+
+_____
+
+ 
+
+D. 144a,b  L.-P. 133
+
+(Snell)
+
+Hephaest. Ench. 14, 7 (p. 46 Consbruch)
+
+ 
+
+⊗
+
+Ἔχει μὲν Ἀνδρομέδα κάλαν ἀμοίβαν,
+
+. . . . . . . . . . . . . . .
+
+Ψάπφοι, τί τὰν πολύολβον Ἀφροδίταν . . . ;
+
+ 
+
+ 
+
+_____
+
+ 
+
+D. 145  L.-P. i.a. 23
+
+ (Snell)
+
+Philodem. peri euseb. 42 Gomperz
+
+ 
+
+χρυσοφάην θεράπαιναν Ἀφροδίτας
+
+ 
+
+_____
+
+ 
+
+D. 146  L.-P. 129,1
+
+(Snell)
+
+Apollon. Dysc. de pron. 66, 4 Schneider
+
+ 
+
+ἔμεθεν δ᾽ ἔχηισθα λάθαν.
+
+ 
+
+_____
+
+ 
+
+D. 147  L.-P. 163
+
+(Treu)
+
+Ps.-Iulian. epist. 18 (ep. 193 Bidez-Cumont)
+
+ 
+
+τὸ μέλημα τὦμον
+
+ 
+
+_____
+
+ 
+
+D. 148  L.-P. i.a. 21
+
+(Treu)
+
+Hephaest. Ench. 14, 5 (p. 45 Consbruch)
+
+ 
+
+τέουτος ἐς Θήβαισ πάϊς ἀρμάτεσσ᾽ ὀχήμενος
+
+. . . . . . . . . . .
+
+Μᾶλις μὲν ἔννη λέπτον ἔχοισ᾽ ἐπ᾽ ἀτράκτωι λίνον
+
+ 
+
+_____
+
+ 
+
+D. 149  L.-P. 137
+
+(Snell)
+
+Arist. Rhet. I 9 p. 1367a
+
+ 
+
+Α·
+
+θέλω τί τ᾽ εἴπην, ἀλλά με κωλύει 
+
+αἴδως. 
+
+Β·
+
+αἰ δ᾽ ἦχες ἔσλων ἴμερον ἢ κάλων,
+
+καὶ μή τί τ᾽ εἴπην γλῶσσ᾽ ἐκύκα κάκον,
+
+αἴδως κε ν<ῦν> σ᾽ οὐκ ἦχεν ὄππατ᾽,
+
+ἀλλ᾽ ἔλεγες περὶ τῶ δικαίω.
+
+ 
+
+_____
+
+ 
+
+D. 149a,b  L.-P. (-)
+
+(Treu)
+
+P. Mediol. ed. Vogliano, PRIMI I (1937) nr. 7
+
+ 
+
+(a)
+
+. . . . . . . . . . . .
+
+ 
+
+σμικρ[
+
+τὰν σφ[
+
+πολλα[
+
+πρὶγ γα[
+
+ 
+
+πόλλαισ[
+
+τῶν σφω[
+
+ὠδαμελ[
+
+χει[
+
+⊗
+
+ 
+
+(b)
+
+ 
+
+Γοργ[
+
+ 
+
+_____
+
+ 
+
+D. 150  L.-P. 155
+
+(Treu)
+
+Maxim. Tyr. 18, 9 (p. 231 Hobein)
+
+ 
+
+. . . . . . . . . . . . . . . . . πόλλα μοι τὰν
+
+Πωλυανάκτιδα παῖδα χαίρην
+
+ 
+
+_____
+
+ 
+
+D. 151  L.-P. 138
+
+(Treu)
+
+Athen. XIII 564 d (III 244 Kaibel)
+
+ 
+
+. . . . . . . . . . . . στᾶθι †κἄντα†, φίλος,
+
+καὶ τὰν ἐπ᾽ ὄσσοισ᾽ ὀμπέτασον χάριν.
+
+ 
+
+_____
+
+ 
+
+D. 152  L.-P. 132
+
+(Voigt)
+
+Hephaest. Ench. 15, 18 (p. 53 Consbruch)
+
+ 
+
+⊗
+
+Ἔστι μοι κάλα πάις χρυσίοισιν ἀνθέμοισιν
+
+ἐμφέρη<ν> ἔχοισα μόρφαν, Κλέις <^> ἀγαπάτα,
+
+ἀντὶ τᾶς ἔγωὐδὲ Λυδίαν παῖσαν οὐδ᾽ ἔρανναν
+
+[. . . . . . . . . . . .]
+
+ 
+
+_____
+
+ 
+
+D. 153  L.-P. 119
+
+(Treu)
+
+Schol. Aristoph. Plut. 729
+
+ 
+
+αἰμιτύβιον στάλασσον
+
+ 
+
+_____
+
+ 
+
+D. 154  L.-P. 127
+
+(Snell)
+
+Hephaest. Ench. 15, 25 (p. 55 Consbruch)
+
+ 
+
+⊗
+
+Δεῦρο δηὖτε Μοῖσαι χρύσιον λίποισαι
+
+ 
+
+_____
+
+ 
+
+D. 155  L.-P. 124
+
+(Treu)
+
+Hephaest. Ench. 15, 4 (p. 48 Consbruch)
+
+ 
+
+αὔτα δὲ σύ, Καλλιόπα
+
+ 
+
+_____
+
+ 
+
+D. 156  L.-P. (-)
+
+(Snell)
+
+Demetr. peri erm. 164 (p. 37 Rademacher)
+
+ 
+
+ποικίλλεται μὲν γαῖα πολυστέφανος
+
+. . . . . . . . . . . . . . . . . . . . .
+
+δολοπλόκω γὰρ Κυπρογένεος πρόπολον
+
+ 
+
+_____
+
+ 
+
+D. 156a  L.-P. 162
+
+(Treu)
+
+Choerob. in Theod. can. nom. (I, 193 s. Hilgard)
+
+Etym. Magn. 729, 53
+
+ 
+
+τίοισιν ὀφθάλμοισι;
+
+ 
+
+_____
+
+ 
+
+D. 156b  L.-P. 139
+
+(Treu)
+
+Philo in P. Oxy. XI (1915) nr. 1356 fol. 4a, 16
+
+ 
+
+θέοι δ᾽ [ἐπαι]νέσ<σ>ω[σιν αὔ]τικ᾽ ἀδακ[ρυτον]
+
+θε[. . .]ηλ[. . . . . . . . . . . . . . . . . . . . . . . ]ηλα[
+
+ 
+
+_____
+
+ 
+
+D. fr. mel. adesp. 1a  L.-P. i.a. 27
+
+(Treu)
+
+P. Rainer 29777a (Oellacher, PER N.S. I, 1932, 88)
+
+ 
+
+[ – ^ – ^ κ]αδδέκεται μέλαινα[
+
+[ – ^ – πόλλ]ων ἀχέων ἐπαυσθη[
+
+[ – ^ – ^ ] Ἀτρεϊδαι τελέσθη[ν
+
+[ – ^ ^ – ^ ]
+
+ 
+
+_____
+
+ 
+
+Voigt 213b
+
+(Campbell)
+
+P.S.I. (omaggio all' XI congr. int. di papirologia, Firenze 1965, 16s.)
+
+ 
+
+με ὁ βονβος ὁ ἰλ[
+
+ὤτων καὶ ὁ τρόμ[ος
+
+τοῦ σώματος κα[
+
+καὶ μετὰ ταῦτα τ[
+
+φησίν·
+
+. . . . . . . . χλωροτ[έρα δὲ
+
+π]οίας ἔμμι, τεθ[νάκην
+
+δ᾽ ὀ]λίγω [[δ]] ἐπιδε[ύης
+
+φα]ίνομ᾽ ἔμ᾽ αὔτ[αι
+
+<<< operis index   <<< retro   porro >>>

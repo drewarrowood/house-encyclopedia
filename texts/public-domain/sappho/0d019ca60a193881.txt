@@ -1,0 +1,106 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: sap me00
+Author: (not recorded)
+Figure: Sappho
+Card: Queen of Cups
+Date: (not recorded)
+Edition: LP/Voigt-type compilation; see README.txt
+Source URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me00.html
+Refetch URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me00.html
+Rights: public-domain
+Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+Catalog SHA-256: 0d019ca60a1938817e1ec7591d3f5ac7de62a80baf2420c0e48d20f85fcb0f89
+Fetched SHA-256: 4550aee28cd8602ad752842e1986044acfdf33d83ffd09d3cdf9153ffad091f5
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+<<< introductio
+
+BIBLIOTHECA AUGUSTANA
+
+ 
+
+Sappho
+
+ca. 630 - post 590
+
+	 
+
+Μέλη
+
+ 
+
+Textus:
+
+(Treu):
+
+Sappho, Lieder
+
+ed.: Max Treu, München 1954
+
+(Lobel-Page):
+
+Poetarum Lesbiorum fragmenta
+
+ed. E. Lobel/D. Page, Oxford 1955
+
+(Voigt)
+
+Sappho et Alcaeus, Fragmenta
+
+ed. Eva-Maria Voigt, Amsterdam 1971
+
+(Snell):
+
+Frühgriechische Lyriker III:
+
+Sappho, Alkaios, Anakreon
+
+ed.: Bruno Snell, Berlin/DDR 1976
+
+(Campbell):
+
+Greek Lyric I: Sappho, Alcaeus
+
+ed.: David A. Campbell,
+
+Cambridge/London 1982
+
+ 
+
+___________________________________________________
+
+ 
+
+ 
+
+	 
+
+Μελῶν α´
+
+Μελῶν β´
+
+Μελῶν γ´
+
+Μελῶν δ´
+
+Μελῶν ε´
+
+Μελῶν ς´
+
+Μελῶν ζ´
+
+Μελῶν η´
+
+Μελῶν θ´ (Ἐπιθαλάμια)
+
+Ἐξ ἀδήλων βιβλίων
+
+ 
+
+Indices
+
+<<< introductio

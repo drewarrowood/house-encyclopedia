@@ -1,0 +1,150 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: sap me08
+Author: (not recorded)
+Figure: Sappho
+Card: Queen of Cups
+Date: (not recorded)
+Edition: LP/Voigt-type compilation; see README.txt
+Source URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me08.html
+Refetch URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me08.html
+Rights: public-domain
+Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+Catalog SHA-256: efb10a1665192a0ee1ab9376f15685e4f01fd948934f0933c3c0dbb83a5173e4
+Fetched SHA-256: 0c33ad0dd90b994c871ac843a3d15999937c9d009ace38bf9be6d8a9979d5b72
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+<<< operis index   <<< retro   porro >>>
+
+BIBLIOTHECA AUGUSTANA
+
+ 
+
+Sappho
+
+ca. 630 - post 590
+
+	 
+
+Μελῶν η´
+
+ 
+
+L.-P. 103,
+
+Voigt 103b, Voigt 103c
+
+ 
+
+___________________________________________________
+
+ 
+
+ 
+
+	 
+
+L.-P. 103
+
+(Campbell)
+
+P. Oxy. 2294
+
+ 
+
+                                              ] . ω[
+
+                    ]σαν ἐν τῶι . [
+
+               ] . δὲ ιʹ κ(αὶ) ἑκάστης ὁ αʹ[
+
+] . εν τὸ γὰρ ἐννεπε[.]η προβ[
+
+5
+] . ατε τὰν εὔποδα νύμφαν [
+
+   ]τα παῖδα Κρονίδα τὰν ἰόκ[ολπ]ον[
+
+] . ς ὄργαν θεμένα τὰν ἰόκ[ολ]πος α[
+
+   ] . . ἄγναι Χάριτες Πιέριδέ[ς τε] Μοῖ[σαι
+
+  ] . [ . ὄ]πποτ᾽ ἀοιδαι φρέν[ . . .]αν . [
+
+10
+                    ]σαιοισα λιγύραν [ἀοί]δαν
+
+             γα]μβρον, ἄσαροι γὰρ ὐμαλικ[
+
+                 ]σε φόβαισι θεμένα λύρα . [
+
+                 ] . . η χρυσοπέδιλ<λ>[ο]ς Αὔως
+
+                          ] ʹ  στίχ(οι) ρλ[ ]ʹ
+
+15
+                            ] μετὰ τὴν πρώτην [
+
+                    ]φέρονται ἐπιγεγρα[
+
+            ἐπιθα]λάμια
+
+                        ]βυβλίου καὶ βέλτιο[ν
+
+ 
+
+_____
+
+ 
+
+Voigt 103b  L.-P. i.a. 26
+
+(Campbell)
+
+P. Oxy. 2308
+
+ 
+
+       ]ρηον θαλάμω τωδεσ[
+
+         ]ις εὔποδα νύμφαν ἀβ[
+
+ 
+
+_____
+
+ 
+
+Voigt 103c  L.-P. 214
+
+(Campbell)
+
+P. Oxy. 2357
+
+ 
+
+fr. 1
+
+4
+Ἀρ]χεάνασσα[
+
+7
+ἐπηρατ[
+
+ 
+
+fr. 4
+
+2
+ἔ]κλυον ε[
+
+3
+Κ]ραννίαδες δ[
+
+4
+πα]ρθενικαις. [
+
+<<< operis index   <<< retro   porro >>>

@@ -1,0 +1,322 @@
+# Ronald Ross
+
+**Card:** [8 of Cups · Indolence](<../indexes/by-card.md#8-of-cups-indolence>)
+
+Ronald Ross (1857–1932), Indian Medical Service surgeon who established the mosquito transmission of malaria, Nobel laureate in 1902, poet and novelist.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:01698 --> **LSHTM** — 1911. [Source](<https://archive.org/details/b21351508>) [Refetch](<https://archive.org/download/b21351508/b21351508_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/33ca909f269d0191.txt>).
+    - Shelf file: ross-1911-prevention-of-malaria\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:01699 --> **Zl 1 JJ** — 1917.
+    - Shelf file: ross-hudson-1917-pathometry-part-ii\_ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1917 in file name (before 1931): public domain in the US
+- <!-- record:01700 --> **LSHTM** — 1911. [Source](<https://archive.org/details/b21351508>) [Refetch](<https://archive.org/download/b21351508/b21351508_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/e6191e6dc5084f76.txt>).
+    - Shelf file: ross-1911-prevention-of-malaria-text.pdf.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:01701 --> **An Application of the Theory of Probabilities to the Study of** — 1916.
+    - Shelf file: ross-1916-pathometry-part-i\_ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1916 in file name (before 1931): public domain in the US
+- <!-- record:01702 --> **Study of do priori Pathometry. 225** — 1917.
+    - Shelf file: ross-hudson-1917-pathometry-part-iii\_ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1917 in file name (before 1931): public domain in the US
+- <!-- record:01704 --> **Resoconto degli studi fatti sulla malaria durante il mese di gennaio** — 1899, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 8, 1° semestre, 1899. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1899\_8\_1-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/96915ccb04c49798.txt>).
+    - Shelf file: grassi-bignami-bastianelli-1899-01-resoconto-gennaio-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01705 --> **La malaria propagata per mezzo di peculiari insetti. II Nota preliminare** — 1898, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 7, 2° semestre, 1898. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1898\_7\_2-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/b3d7623305ad0a01.txt>).
+    - Shelf file: grassi-1898-malaria-propagata-peculiari-insetti-II-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01706 --> **On the Nature and Significance of the Crescentic and Flagellated Bodies in Malarial Blood** — Patrick Manson, M.D., LL.D., Physician to the Seamen’s Hospital, Greenwich., 1894, edition British Medical Journal, 8 December 1894, volume 2, issue 1771, pp. 1306–1308. [Source](<https://archive.org/details/sim_british-medical-journal_july-7-december-29-1894_2>) [Refetch](<https://archive.org/download/sim_british-medical-journal_july-7-december-29-1894_2/sim_british-medical-journal_july-7-december-29-1894_2_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/5889adbaff002e72.txt>).
+    - Shelf file: manson-1894-12-08-crescentic-flagellated-bodies-bmj.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1894 in file name (before 1931): public domain in the US
+- <!-- record:01707 --> **Ulteriori ricerche sul ciclo dei parassiti malarici umani nel corpo del zanzarone. Nota preliminare** — 1898, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 8, 1° semestre, 1899. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1899\_8\_1-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/652f233e2fe60001.txt>).
+    - Shelf file: grassi-bignami-bastianelli-1898-12-22-ulteriori-ricerche-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01708 --> **Ancora sulla malaria. Nota preliminare** — 1899, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 8, 1° semestre, 1899. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1899\_8\_1-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/3080b3a224fcd1e6.txt>).
+    - Shelf file: grassi-1899-06-18-ancora-sulla-malaria-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01709 --> **The Inoculation Theory of Malarial Infection. Account of a Successful Experiment with Mosquitoes \[part I\]** — Dr. Amico Bignami, Physician to the Hospital of Santo Spirito, Rome; University Lecturer on Pathological Anatomy., 1898, edition The Lancet, 3 December 1898, volume 2, issue 3927, pages beginning 1461. [Source](<https://archive.org/details/sim_the-lancet_1898-12-03_2_3927>) [Refetch](<https://archive.org/download/sim_the-lancet_1898-12-03_2_3927/sim_the-lancet_1898-12-03_2_3927_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/6e803fb9936cd488.txt>).
+    - Shelf file: bignami-1898-12-03-inoculation-theory-lancet.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01710 --> **Infection of Birds with Proteosoma by the Bites of Mosquitoes** — Major Ronald Ross, I.M.S., on special duty., 1899, edition Reprinted from The Indian Medical Gazette, Vol. XXXIV, No. 1, January 1899.. [Source](<https://archive.org/details/b21363651>) [Refetch](<https://archive.org/download/b21363651/b21363651.pdf>) [Read text](<../../texts/public-domain/ronald-ross/4315a0dd4011b1f7.txt>).
+    - Shelf file: ross-1899-infection-birds-proteosoma-bites.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01711 --> **Surgeon-Major Ronald Ross’s Recent Investigations on the Mosquito-Malaria Theory** — Patrick Manson, M.D., LL.D., F.R.C.P., 1898, edition British Medical Journal, 18 June 1898, volume 1, issue 1955, pp. 1575 ff.. [Source](<https://archive.org/details/sim_british-medical-journal_january-1-june-25-1898>) [Refetch](<https://archive.org/download/sim_british-medical-journal_january-1-june-25-1898/sim_british-medical-journal_january-1-june-25-1898_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/067d7144c4e4e094.txt>).
+    - Shelf file: manson-1898-06-18-ross-investigations-bmj.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01712 --> **Report on the Cultivation of Proteosoma, Labbé, in Grey Mosquitos** — Surgeon-Major Ronald Ross, Indian Medical Service., 1898, edition Calcutta: Office of the Superintendent of Government Printing, India, 1898.. [Source](<https://archive.org/details/b30556983>) [Refetch](<https://archive.org/download/b30556983/b30556983.pdf>) [Read text](<../../texts/public-domain/ronald-ross/07e6aea18cb448d1.txt>).
+    - Shelf file: ross-1898-cultivation-proteosoma-grey-mosquitos.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01713 --> **Il ciclo evolutivo degli emosporidi. Nota preliminare** — 1898, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 7, 2° semestre, 1898. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1898\_7\_2-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/6ff9b90b402e9512.txt>).
+    - Shelf file: grassi-dionisi-1898-ciclo-emosporidi-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01714 --> **Ulteriori ricerche sulla malaria. 4ª Nota preliminare** — 1899, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 8, 1° semestre, 1899. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1899\_8\_1-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/599cd43c5ba8fe12.txt>).
+    - Shelf file: grassi-bignami-bastianelli-1899-ulteriori-ricerche-4-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01715 --> **Rapporti tra la malaria e gli artropodi** — 1898, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 7, 2° semestre, 1898. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1898\_7\_2-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/61425025195c3d25.txt>).
+    - Shelf file: grassi-1898-rapporti-malaria-artropodi-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01716 --> **Le recenti scoperte sulla malaria esposte in forma popolare** — B. Grassi., 1899, edition Milano, Tipografia Galli e Raimondi del Dott. Guido Martinelli, 1899.. [Source](<https://archive.org/details/b24399905>) [Refetch](<https://archive.org/download/b24399905/b24399905_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/6d2103e462aeec27.txt>).
+    - Shelf file: grassi-1899-le-recenti-scoperte-sulla-malaria.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01717 --> **The Inoculation Theory of Malarial Infection. Account of a Successful Experiment with Mosquitoes \[continued\]** — Dr. Amico Bignami., 1898, edition The Lancet, 10 December 1898, volume 2, issue 3928, beginning at p. 1541 of this edition. [Source](<https://archive.org/details/sim_the-lancet_1898-12-10_2_3928>) [Refetch](<https://archive.org/download/sim_the-lancet_1898-12-10_2_3928/sim_the-lancet_1898-12-10_2_3928_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/bc2edef6e26f91b7.txt>).
+    - Shelf file: bignami-1898-12-10-inoculation-theory-lancet-continued.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01718 --> **Coltivazione delle semilune malariche dell’uomo nell’Anopheles claviger Fabr. (sinonimo: Anopheles maculipennis Meig.)** — 1898, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 7, 2° semestre, 1898. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1898\_7\_2-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/0b2a137efacc898a.txt>).
+    - Shelf file: bastianelli-bignami-grassi-1898-coltivazione-semilune-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01719 --> **Rapporti tra la malaria e peculiari insetti (zanzaroni e zanzare palustri)** — 1898, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 7, 2° semestre, 1898. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1898\_7\_2-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/9b92f8bfd122ee4e.txt>).
+    - Shelf file: grassi-1898-rapporti-malaria-zanzaroni-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01720 --> **Further Researches upon the Cycle of Human Malaria in the Body of the Mosquito** — 1898, edition The Indian Medical Gazette, volume 34, March 1899, pp. 104–107. [Source](<https://archive.org/details/in.ernet.dli.2015.65028>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.65028/2015.65028.Indian-Medical-Gazette34_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/99e82aeb03f7e968.txt>).
+    - Shelf file: grassi-bignami-bastianelli-1898-12-22-further-researches-img-1899-en.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01721 --> **RO N A L D R o s s** — 1902.
+    - Shelf file: nobel-1902-ross-lecture.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1902 in file name (before 1931): public domain in the US
+- <!-- record:01722 --> **ross 1897 bmj offprint alt b30473883** — 1897.
+    - Shelf file: ross-1897-bmj-offprint-alt\_b30473883.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01723 --> **Reprinted from the British Medical Journal, July 1st, 1899,** — 1899. [Refetch](<https://archive.org/download/b30473895/b30473895_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/178a1d51de77b2fa.txt>).
+    - Shelf file: ross-1899-bmj-extirpating-malaria\_b30473895\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01724 --> **Keprlnted from the British Medical Journal, December 18th, 1897.** — 1897.
+    - Shelf file: ross-1897-bmj-offprint\_b21363614.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01725 --> **EXTRACT from Indian Medical Gazette vol. 32 (1897), pp. 357–358.** — 1897. [Source](<https://archive.org/details/in.ernet.dli.2015.65027>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.65027/in.ernet.dli.2015.65027_djvu.txt>).
+    - Shelf file: ross-1897-img-pigmented-cells-letter\_IMG32\_extract.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01726 --> **idlesex.** — 1897. [Refetch](<https://archive.org/download/sim_djvu/sim_djvu_djvu.txt>).
+    - Shelf file: bmj-1897-vol2-jul-dec\_sim\_djvu.txt.
+    - HTTP 503
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01727 --> **Reprint«d from The Indian Medical OaxetU, Vol. XXXIV** — 1899. [Refetch](<https://archive.org/download/b21363651/b21363651_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/bec17f9ef9143266.txt>).
+    - Shelf file: ross-1899-img-infection-of-birds\_b21363651\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01728 --> **Philosophies** — Sir Ronald Ross, 1923. [Source](<https://www.gutenberg.org/ebooks/54870>) [Refetch](<https://www.gutenberg.org/cache/epub/54870/pg54870.txt>) [Read text](<../../texts/public-domain/ronald-ross/1ca5fb5f734ca0ae.txt>).
+    - Shelf file: philosophies-1923\_gutenberg-54870.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #54870); Gutenberg distributes public-domain texts in the US
+- <!-- record:01729 --> **Reprinted from the Indian Medical Gazette, Vol. XXXIII** — 1898. [Refetch](<https://archive.org/download/b21363638/b21363638_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/ddaa5eebf819bff2.txt>).
+    - Shelf file: ross-1898-img-sigur-ghat\_b21363638\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01730 --> **Reprinted from the luliuu h\\mU», VjL XXXIII** — 1898. [Refetch](<https://archive.org/download/b21363626/b21363626_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/9b3b30118a8bd3ed.txt>).
+    - Shelf file: ross-1898-img-further-crescents\_b21363626\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01731 --> **REPORT** — 1898. [Refetch](<https://archive.org/download/b30556983/b30556983_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/17a65d941adfc008.txt>).
+    - Shelf file: ross-1898-img-proteosoma\_b30556983\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01732 --> **MEMOIRS** — 1923. [Refetch](<https://archive.org/download/memoirswithfulla00rossuoft/memoirswithfulla00rossuoft_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/fa53826b17e87f73.txt>).
+    - Shelf file: memoirs-1923\_memoirswithfulla00rossuoft\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1923 in file name (before 1931): public domain in the US
+- <!-- record:01733 --> **liilBRARylg!** — 1908. [Refetch](<https://archive.org/download/b21356087/b21356087_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/bd901ad5ebc34848.txt>).
+    - Shelf file: ross-1908-mauritius\_b21356087\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1908 in file name (before 1931): public domain in the US
+- <!-- record:01734 --> **ross-1908-mauritius\_reportonprevent00rossgoog\_djvu.txt** — 1908. [Refetch](<https://archive.org/download/reportonprevent00rossgoog/reportonprevent00rossgoog_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/5764bf5fc4a7fe08.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1908 in file name (before 1931): public domain in the US
+- <!-- record:01735 --> **MEMOIRS** — 1923. [Refetch](<https://archive.org/download/pli.kerala.rare.23436_djvu/pli.kerala.rare.23436_djvu_djvu.txt>).
+    - Shelf file: memoirs-1923\_pli.kerala.rare.23436\_djvu.txt.
+    - HTTP 503
+    - Rights basis: publication year 1923 in file name (before 1931): public domain in the US
+- <!-- record:01736 --> **LIVERPOOL SCHOOL OF TROPICAL DISEASES. MEMOIR I.** — 1899. [Refetch](<https://archive.org/download/b20387180/b20387180_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/4d8e3e6ded06179d.txt>).
+    - Shelf file: ross-1899-instructions-prevention\_b20387180\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01737 --> **nobel 1902 lecture 1904 printing researchesonmala00ross** — 1902. [Source](<http://www.archive.org/details/researchesonmalaOOross>) [Refetch](<https://archive.org/download/researchesonmalaOOross/researchesonmalaOOross_djvu.txt>).
+    - Shelf file: nobel-1902-lecture-1904-printing\_researchesonmala00ross\_djvu.txt.
+    - HTTP 503
+    - Rights basis: publication year 1904 in file name (before 1931): public domain in the US
+- <!-- record:01738 --> **grassi-1900-studi-di-uno-zoologo\_b21354170\_djvu.txt** — 1900. [Refetch](<https://archive.org/download/b21354170/b21354170_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/c9bcfb5517c1cac5.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1900 in file name (before 1931): public domain in the US
+- <!-- record:01739 --> **Jan. 1897.\] ELLIOT O^T THE TREA.TMBNT OP gRANULAR OPHTHALMIA.** — 1897. [Refetch](<https://archive.org/download/in.ernet.dli.2015.65027/in.ernet.dli.2015.65027_djvu.txt>).
+    - Shelf file: img-1897-vol32\_in.ernet.dli.2015.65027\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1897 (before 1931): public domain in the US; Digital Library of India scan on Internet Archive
+- <!-- record:01740 --> **EXTRACT from British Medical Journal, 26 Feb 1898, 1(1939):550–551.** — 1898. [Refetch](<https://archive.org/download/not/not_djvu.txt>).
+    - Shelf file: ross-1898-bmj-pigmented-cells\_vol1\_extract.txt.
+    - HTTP 503
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01741 --> **===== BMJ 18 Dec 1897, printed page 1786 (IA leaf 1791; OCR of sim\_british-medical-journal\_july-3-december-25-1897) =====** — 1897. [Source](<https://archive.org/details/sim_british-medical-journal_july-3-december-25-1897>) [Refetch](<https://archive.org/download/sim_british-medical-journal_july-3-december-25-1897/sim_british-medical-journal_july-3-december-25-1897_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/6802328fe9e51e4e.txt>).
+    - Shelf file: ross-1897-bmj\_pp1786-1788\_SIM-ocr-excerpt.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01742 --> **fwEHCOME INSTITUTE 1** — 1897. [Refetch](<https://archive.org/download/b3047663x/b3047663x_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/6f15bdb034f3383c.txt>).
+    - Shelf file: ross-1897-bmj-crescent-transformation\_b3047663x\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01743 --> **REPORT** — 1899. [Refetch](<https://archive.org/download/b21365404/b21365404_djvu.txt>) [Read text](<../../texts/public-domain/ronald-ross/8bbf58a5859b10f2.txt>).
+    - Shelf file: ross-1899-kala-azar-report\_b21365404\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01744 --> **tfOTES ON SOME CASES OF MALARIA** — 1897. [Refetch](<https://creativecommons.org/licenses/by-nc/4.0/>).
+    - Shelf file: ross-1897-img-amoeba-coli-cercomonas\_PMC5148262\_epmc.txt.
+    - Refetch URL did not return the cataloged file (creativecommons.org is a site page, not the text).
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01745 --> **EXTRACT from Indian Medical Gazette vol. 32 (1897).** — 1897. [Source](<https://archive.org/details/in.ernet.dli.2015.65027>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.65027/in.ernet.dli.2015.65027_djvu.txt>).
+    - Shelf file: ross-1897-img-amoeba-coli-cercomonas\_IMG32\_extract.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+
+### Copyrighted
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01688 --> **World malaria** — 2025.
+    - Shelf file: wmr-2025.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2025 in file name; modern publication, presumed copyrighted
+- <!-- record:01690 --> **National Center for Vector Borne Disease Control** — 2025.
+    - Shelf file: ncvbdc-statewise-annual-2025.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2025 in file name; modern publication, presumed copyrighted
+- <!-- record:01691 --> **India** — 2024.
+    - Shelf file: who-india-profile-2024.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2024 in file name; modern publication, presumed copyrighted
+- <!-- record:01692 --> **DIRECTORATE OF NATIONAL VECTOR BORNE DISEASES CONTROL PROGRAMME, 22 SHAM NATH MARG, DELHI-110054** — 2024.
+    - Shelf file: ncvbdc-malaria-annual-report-2024.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2024 in file name; modern publication, presumed copyrighted
+- <!-- record:01694 --> **World** — 2024.
+    - Shelf file: wmr-2024.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2024 in file name; modern publication, presumed copyrighted
+- <!-- record:01695 --> **Republic of India** — 2025.
+    - Shelf file: who-india-profile-2025.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2025 in file name; modern publication, presumed copyrighted
+- <!-- record:01697 --> **Malaria Journal** — 2004.
+    - Shelf file: smith-mckenzie-2004-malaria-journal.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2004 in file name; modern publication, presumed copyrighted
+- <!-- record:01703 --> **Review** — 2012. [Source](<https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1002588>).
+    - Shelf file: smith-et-al-2012-plos-pathogens.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2012 in file name; modern publication, presumed copyrighted
+- <!-- record:01746 --> **DHRUBAJYOTI CHTTOPADHYAY** — 2015.
+    - Shelf file: 2015-chattopadhyay-kishori-mohan-bandyopadhyay.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2015 in file name; modern publication, presumed copyrighted
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01687 --> **theorem**.
+    - Shelf file: lean4.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01689 --> **CS-TSR**.
+    - Shelf file: ncvbdc-malaria-situation.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01693 --> **3. Country case studies**.
+    - Shelf file: who-stephensi-india-chapter-extract.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01696 --> **Surveillance and control**.
+    - Shelf file: who-stephensi-country-experiences.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02778 --> <!-- house:02778 --> **A contribution to the mathematical theory of epidemics** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/math-epi/kermack-mckendrick-1927.md>).
+    - Shelf file: kermack-mckendrick-1927.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02779 --> <!-- house:02779 --> **An application of the theory of probabilities to the study of a priori pathometry. — Part I** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/math-epi/ross-1916-pathometry-part-i.md>).
+    - Shelf file: ross-1916-pathometry-part-i.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02783 --> <!-- house:02783 --> **An application of the theory of probabilities to the study of a priori pathometry. — Part II** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/math-epi/ross-hudson-1917-pathometry-part-ii.md>).
+    - Shelf file: ross-hudson-1917-pathometry-part-ii.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02781 --> <!-- house:02781 --> **An application of the theory of probabilities to the study of a priori pathometry. — Part III** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/math-epi/ross-hudson-1917-pathometry-part-iii.md>).
+    - Shelf file: ross-hudson-1917-pathometry-part-iii.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02769 --> <!-- house:02769 --> **Current Indian vectors and insecticide / drug resistance (WHO and open-access papers)** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/india-now/vectors-and-resistance.md>).
+    - Shelf file: vectors-and-resistance.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02784 --> <!-- house:02784 --> **Macdonald's R₀ — a short open-access account (the 1950s sources themselves are still owed)** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/math-epi/macdonald-r0-oa-account.md>).
+    - Shelf file: macdonald-r0-oa-account.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02774 --> <!-- house:02774 --> **National Framework for Malaria Elimination in India (2016–2030)** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/india-now/nfme-2016-2030.md>).
+    - Shelf file: nfme-2016-2030.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02775 --> <!-- house:02775 --> **National Strategic Plan for Malaria Elimination 2023–2027** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/india-now/nsp-2023-2027.md>).
+    - Shelf file: nsp-2023-2027.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02772 --> <!-- house:02772 --> **NCVBDC official statistics: Magnitude Table 1 and the state-wise situation table** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/india-now/ncvbdc-statewise-and-magnitude.md>).
+    - Shelf file: ncvbdc-statewise-and-magnitude.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02776 --> <!-- house:02776 --> **Official and recent items on India’s malaria elimination progress (2024–2026)** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/india-now/news-official-2024-2026.md>).
+    - Shelf file: news-official-2024-2026.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02780 --> <!-- house:02780 --> **Ross, Macdonald, and a Theory for the Dynamics and Control of Mosquito-Transmitted Pathogens** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/math-epi/smith-et-al-2012-ross-macdonald.md>).
+    - Shelf file: smith-et-al-2012-ross-macdonald.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02782 --> <!-- house:02782 --> **Statics and dynamics of malaria infection in Anopheles mosquitoes** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/math-epi/smith-mckenzie-2004-statics-dynamics.md>).
+    - Shelf file: smith-mckenzie-2004-statics-dynamics.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02777 --> <!-- house:02777 --> **The Prevention of Malaria (second edition, 1911), with the mathematical addendum** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/math-epi/ross-1911-prevention-of-malaria.md>).
+    - Shelf file: ross-1911-prevention-of-malaria.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02771 --> <!-- house:02771 --> **Verified India figures, and the 227,000 vs 255,500 discrepancy** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/india-now/00-figures-and-the-hindu-discrepancy.md>).
+    - Shelf file: 00-figures-and-the-hindu-discrepancy.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02773 --> <!-- house:02773 --> **World Malaria Report 2024 — India figures (kept for the 2023 year and for the clean HBHI sentence)** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/india-now/wmr-2024-india-excerpts.md>).
+    - Shelf file: wmr-2024-india-excerpts.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02770 --> <!-- house:02770 --> **World Malaria Report 2025 — India-relevant excerpts** — Ronald Ross (working likeness), 2026-12-07. [Read writing](<../house-writings/ronald-ross/ross-seed/reading/india-now/wmr-2025-india-excerpts.md>).
+    - Shelf file: wmr-2025-india-excerpts.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Works the shelf notes as not yet fetched.
+
+- <!-- missing:00112 --> 1910 first edition of The Prevention of Malaria (no addendum) — available at https://archive.org/details/preventionofmala1910ross; not fetched, because the 1911 second edition is the one with the mathematics.
+- <!-- missing:00129 --> Bynum & Overy, eds., The Beast in the Mosquito: The Correspondence of Ronald Ross and Patrick Manson (Rodopi/Wellcome, 1998) — 1998 ed. as cited in ross-seed/SHELF.md
+- <!-- missing:00130 --> Ross, 'Extermination of Malaria', IMG 34 (1899) — IMG 1899 as listed on PMC
+- <!-- missing:00131 --> Ross, 'Infectiousness of Malarial Fever and Kala-Azar', IMG 34(7), July 1899, pp. 233–241 — as cited in SHELF.md
+- <!-- missing:00132 --> Ross, 'An Outbreak of Fever Attributed to Mosquitos', IMG 1899 — as cited in SHELF.md
+- <!-- missing:00133 --> Beisel & Boëte, 'The Flying Public Health Tool', Science as Culture 22(1): 38–60 (2013) — 2013 journal article, in copyright (read-only)

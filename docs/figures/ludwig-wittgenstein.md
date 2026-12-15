@@ -1,0 +1,703 @@
+# Ludwig Wittgenstein
+
+**Card:** [XII · The Hanged Man](<../indexes/by-card.md#xii-the-hanged-man>)
+
+Ludwig Wittgenstein (1889–1951), Austrian-born philosopher, author of the Tractatus Logico-Philosophicus and the posthumous Philosophical Investigations.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:02050 --> **Seite 6 von 47** — 1921. [Source](<https://pure.mpg.de/rest/items/item_2407573_3/component/file_2563973/content>) [Read text](<../../texts/public-domain/ludwig-wittgenstein/701b67ef5dbeefa6.txt>).
+    - Shelf file: Wittgenstein\_1921a\_Logisch\_abhandlung.pdf.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1921 in file name (before 1931): public domain in the US
+- <!-- record:02052 --> **Tractatus Logico-Philosophicus** — Ludwig Wittgenstein. [Source](<https://www.gutenberg.org/ebooks/5740>) [Refetch](<https://www.gutenberg.org/cache/epub/5740/pg5740.txt>).
+    - Shelf file: 5740-pdf.pdf.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Project Gutenberg text (eBook #5740); Gutenberg distributes public-domain texts in the US
+- <!-- record:02053 --> **Project Gutenberg #5740 — German text of the 1922 bilingual edition (Ogden/Ramsey).**. [Source](<https://www.gutenberg.org/ebooks/5740>) [Refetch](<https://www.gutenberg.org/cache/epub/5740/pg5740.txt>).
+    - Shelf file: gutenberg-5740-german.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Project Gutenberg text (eBook #5740); Gutenberg distributes public-domain texts in the US
+- <!-- record:02054 --> **author: Ludwig Wittgenstein** — 1922. [Source](<https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus>) [Refetch](<https://www.wittgensteinproject.org/>) [Read text](<../../texts/public-domain/ludwig-wittgenstein/599a943e6c36ebe6.txt>).
+    - Shelf file: lwp-1922-ogden-ramsey-english.md.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:02056 --> **Project Gutenberg #5740 — English text (Ogden/Ramsey 1922) including preface.**. [Source](<https://www.gutenberg.org/ebooks/5740>) [Refetch](<https://www.gutenberg.org/cache/epub/5740/pg5740.txt>).
+    - Shelf file: gutenberg-5740-english.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Project Gutenberg text (eBook #5740); Gutenberg distributes public-domain texts in the US
+- <!-- record:02057 --> **LIBRARY** — 1922.
+    - Shelf file: archive-1922-kegan-paul-ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:02058 --> **Logisch-Philosophische Abhandlung** — 1921. [Source](<https://pure.mpg.de/rest/items/item_2407573_3/component/file_2563973/content>) [Read text](<../../texts/public-domain/ludwig-wittgenstein/66c8ce3e8bb26df7.txt>).
+    - Shelf file: annalen-1921-ocr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1921 in file name (before 1931): public domain in the US
+- <!-- record:02059 --> **Tractatus Logico-Philosophicus** — Ludwig Wittgenstein. [Source](<https://www.gutenberg.org/ebooks/5740>) [Refetch](<https://www.gutenberg.org/cache/epub/5740/pg5740.txt>).
+    - Shelf file: gutenberg-5740-full.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Project Gutenberg text (eBook #5740); Gutenberg distributes public-domain texts in the US
+
+### Copyrighted
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:02051 --> **LIBRARY** — 1971. [Source](<https://archive.org/download/tractatuslogicop1971witt/tractatuslogicop1971witt_djvu.txt>).
+    - Shelf file: tractatuslogicop1971witt\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1971 in file name; modern publication, presumed copyrighted
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:02012 --> **Ms-139a.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02013 --> **Ms-141.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02014 --> **Ts-201a2.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02015 --> **Ts-212.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02016 --> **Ts-213.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02017 --> **Ms-154.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02018 --> **Ms-115.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02019 --> **Ts-310.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02020 --> **Ms-149.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02021 --> **Ms-150.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02022 --> **Ms-148.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02023 --> **Ms-114.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02024 --> **Ts-207.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02025 --> **Ms-155.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02026 --> **Ms-153a.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02027 --> **Ms-152.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02028 --> **Ts-201a1.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02029 --> **Ms-153b.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02030 --> **Ms-156a.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02031 --> **Wittgenstein Nachlass Ms-149 \[so-called C5, continuation of Ms-148\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/**.
+    - Shelf file: Ms-149.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02032 --> **Wittgenstein Nachlass Ms-141 \[early German version of the so-called Brown Book\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.n**.
+    - Shelf file: Ms-141.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02033 --> **Wittgenstein Nachlass Ts-212 \[cuttings from TSS 208, 210, and 211\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/w**.
+    - Shelf file: Ts-212.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02034 --> **Wittgenstein Nachlass Ts-213 \[so-called Big Typescript, based on TS 212\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/trans**.
+    - Shelf file: Ts-213.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02035 --> **Wittgenstein Nachlass Ms-156a \[source for Ts-219 and Ms-114 (first part)\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/tran**.
+    - Shelf file: Ms-156a.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02036 --> **Wittgenstein Nachlass Ms-148 \[so-called C4\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjoner\].**.
+    - Shelf file: Ms-148.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02037 --> **Ts-207 \[so-called Lecture on Ethics\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjoner\]. Edited**.
+    - Shelf file: Ts-207.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02038 --> **Wittgenstein Nachlass Ts-310 \[so-called Brown Book, von Wright's copy\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transfo**.
+    - Shelf file: Ts-310.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02039 --> **Wittgenstein Nachlass Ms-154 \[source for Ms-113\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjo**.
+    - Shelf file: Ms-154.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02040 --> **Wittgenstein Nachlass Ts-201a1: Notes on Logic (BRA) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjon**.
+    - Shelf file: Ts-201a1.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02041 --> **Wittgenstein Nachlass Ms-155 \[source for MSS 111-112\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=**.
+    - Shelf file: Ms-155.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02042 --> **Wittgenstein Nachlass Ms-153a: Anmerkungen \[source for MSS 110-112\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/**.
+    - Shelf file: Ms-153a.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02043 --> **Wittgenstein Nachlass Ms-115: XI, Philosophische Bemerkungen (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php**.
+    - Shelf file: Ms-115.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02044 --> **Wittgenstein Nachlass Ts-201a2: Notes on Logic (BRA) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjon**.
+    - Shelf file: Ts-201a2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02045 --> **Wittgenstein Nachlass Ms-139a \[so-called Lecture on Ethics\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?**.
+    - Shelf file: Ms-139a.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02046 --> **Wittgenstein Nachlass Ms-152 \[so-called C8; source for Ms-115 (second part) and Ms-142\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://w**.
+    - Shelf file: Ms-152.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02047 --> **Wittgenstein Nachlass Ms-153b \[continuation of Ms-153a; source for MSS 112-113\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.n**.
+    - Shelf file: Ms-153b.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02048 --> **Wittgenstein Nachlass Ms-114: X, Philosophische Grammatik (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?mo**.
+    - Shelf file: Ms-114.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02049 --> **Wittgenstein Nachlass Ms-150 \[so-called C6\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjoner\].**.
+    - Shelf file: Ms-150.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02055 --> **author: Ludwig Wittgenstein** — 1922. [Source](<https://github.com/wittgenstein-project/wittgenstein-published-works>).
+    - Shelf file: lwp-1922-logisch-philosophische-abhandlung.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02060 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: philosophische-untersuchungen.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02061 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: vortrag-ueber-ethik.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02062 --> **author: Ludwig Wittgenstein**. [Source](<https://www.wittgensteinproject.org/w/images/1/1b/W%C3%B6rterbuch_f%C3%BCr_Volks-_und_B%C3%BCrgerschulen.pdf>).
+    - Shelf file: woerterbuch-fuer-volksschulen.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02063 --> **author: Ludwig Wittgenstein** — 1914.
+    - Shelf file: tagebuecher-1914-1916.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02064 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: vermischte-bemerkungen.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02065 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: bemerkungen-ueber-die-farben.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02066 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: zettel.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02067 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: bemerkungen-ueber-frazers-golden-bough.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02068 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: ueber-gewissheit.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02069 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: blue-book.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02070 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: notes-dictated-to-moore.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02071 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: notes-on-logic.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02072 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: letter-to-the-editor-of-mind.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02073 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: lecture-on-ethics.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02074 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: some-remarks-on-logical-form.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02075 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: review-of-coffey-science-of-logic.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02076 --> **author: Ludwig Wittgenstein**.
+    - Shelf file: brown-book.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02077 --> **ms-177.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02078 --> **text w ph**.
+    - Shelf file: w-ph.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02079 --> **text w pi**.
+    - Shelf file: w-pi.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02080 --> **ms-125.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02081 --> **ms-102.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02082 --> **ts-227a.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02083 --> **ts-213.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02084 --> **w rfm 2**.
+    - Shelf file: w-rfm-2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02085 --> **text w nb**.
+    - Shelf file: w-nb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02086 --> **ms-174.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02087 --> **ms-162a.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02088 --> **ms-164.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02089 --> **Tractatus Logico-Philosophicus**.
+    - Shelf file: w-tlp-en.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02090 --> **ms-172.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02091 --> **w tlp**.
+    - Shelf file: w-tlp.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02092 --> **ts-222.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02093 --> **w rfm 6**.
+    - Shelf file: w-rfm-6.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02094 --> **ms-162b.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02095 --> **w bbb**.
+    - Shelf file: w-bbb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02096 --> **text w z**.
+    - Shelf file: w-z.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02097 --> **ts-224.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02098 --> **ms-122.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02099 --> **w rfm 4**.
+    - Shelf file: w-rfm-4.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02100 --> **ms-176.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02101 --> **ms-101.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02102 --> **\[iiir-1\]**.
+    - Shelf file: ms-124.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02103 --> **ms-175.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02104 --> **2.1 We make to ourselves pictures of facts.**.
+    - Shelf file: tlp-key-en.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02105 --> **text w oc**.
+    - Shelf file: w-oc.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02106 --> **w rfm 1 app 3**.
+    - Shelf file: w-rfm-1-app-3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02107 --> **w rfm 5**.
+    - Shelf file: w-rfm-5.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02108 --> **ms-173.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02109 --> **w rfm 3**.
+    - Shelf file: w-rfm-3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02110 --> **w ppf**.
+    - Shelf file: w-ppf.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02111 --> **ms-123.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02112 --> **text w pr**.
+    - Shelf file: w-pr.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02113 --> **ms-163.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02114 --> **w rfm 1**.
+    - Shelf file: w-rfm-1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02115 --> **ms-127.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02116 --> **text w le**.
+    - Shelf file: w-le.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02117 --> **w rfm 7**.
+    - Shelf file: w-rfm-7.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02118 --> **ms-117.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02119 --> **ms-126.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02120 --> **ms-121.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02121 --> **ts-223.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02122 --> **\[iiir-1\]**.
+    - Shelf file: ms-103.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02123 --> **w rfm 1 app 2**.
+    - Shelf file: w-rfm-1-app-2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02124 --> **ms-161.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02125 --> **w rfm 1 app 1**.
+    - Shelf file: w-rfm-1-app-1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02126 --> **Ms-124 – Wittgenstein’s Writings**.
+    - Shelf file: ms-124.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02127 --> **Ms-163 – Wittgenstein’s Writings**.
+    - Shelf file: ms-163.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02128 --> **Bemerkungen über die Grundlagen der Mathematik – I – Wittgenstein’s Writings**.
+    - Shelf file: w-rfm-1.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02129 --> **Ts-222 – Wittgenstein’s Writings**.
+    - Shelf file: ts-222.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02130 --> **Bemerkungen über die Grundlagen der Mathematik – IV – Wittgenstein’s Writings**.
+    - Shelf file: w-rfm-4.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02131 --> **Zettel – Wittgenstein’s Writings**.
+    - Shelf file: w-z.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02132 --> **Ms-161 – Wittgenstein’s Writings**.
+    - Shelf file: ms-161.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02133 --> **Philosophie – Wittgenstein’s Writings**.
+    - Shelf file: w-ph.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02134 --> **Bemerkungen über die Grundlagen der Mathematik – I App III – Wittgenstein’s Writings**.
+    - Shelf file: w-rfm-1-app-3.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02135 --> **Ms-101 – Wittgenstein’s Writings**.
+    - Shelf file: ms-101.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02136 --> **Ms-162a – Wittgenstein’s Writings**.
+    - Shelf file: ms-162a.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02137 --> **Ms-123 – Wittgenstein’s Writings**.
+    - Shelf file: ms-123.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02138 --> **Ms-164 – Wittgenstein’s Writings**.
+    - Shelf file: ms-164.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02139 --> **Philosophische Grammatik – Wittgenstein’s Writings**.
+    - Shelf file: w-pg.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02140 --> **Bemerkungen über die Grundlagen der Mathematik – Wittgenstein’s Writings**.
+    - Shelf file: w-rfm.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02141 --> **A Lecture on Ethics – Wittgenstein’s Writings**.
+    - Shelf file: w-le.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02142 --> **Ms-125 – Wittgenstein’s Writings**.
+    - Shelf file: ms-125.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02143 --> **Bemerkungen über die Grundlagen der Mathematik – VII – Wittgenstein’s Writings**.
+    - Shelf file: w-rfm-7.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02144 --> **Ms-162b – Wittgenstein’s Writings**.
+    - Shelf file: ms-162b.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02145 --> **Ms-127 – Wittgenstein’s Writings**.
+    - Shelf file: ms-127.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02146 --> **Ms-103 – Wittgenstein’s Writings**.
+    - Shelf file: ms-103.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02147 --> **Ms-172 – Wittgenstein’s Writings**.
+    - Shelf file: ms-172.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02148 --> **Tagebücher 1914–1916 – Wittgenstein’s Writings**.
+    - Shelf file: w-nb.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02149 --> **Bemerkungen über die Grundlagen der Mathematik – V – Wittgenstein’s Writings**.
+    - Shelf file: w-rfm-5.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02150 --> **Philosophie der Psychologie – Ein Fragment – Wittgenstein’s Writings**.
+    - Shelf file: w-ppf.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02151 --> **Ts-227a – Wittgenstein’s Writings**.
+    - Shelf file: ts-227a.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02152 --> **Ts-213 – Wittgenstein’s Writings**.
+    - Shelf file: ts-213.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02153 --> **Bemerkungen über die Grundlagen der Mathematik – VI – Wittgenstein’s Writings**.
+    - Shelf file: w-rfm-6.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02154 --> **Bemerkungen über die Grundlagen der Mathematik – I App I – Wittgenstein’s Writings**.
+    - Shelf file: w-rfm-1-app-1.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02155 --> **Ms-102 – Wittgenstein’s Writings**.
+    - Shelf file: ms-102.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02156 --> **Ms-173 – Wittgenstein’s Writings**.
+    - Shelf file: ms-173.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02157 --> **Ts-223 – Wittgenstein’s Writings**.
+    - Shelf file: ts-223.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02158 --> **Ms-121 – Wittgenstein’s Writings**.
+    - Shelf file: ms-121.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02159 --> **Logisch-philosophische Abhandlung – Wittgenstein’s Writings**.
+    - Shelf file: w-tlp.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02160 --> **Ms-174 – Wittgenstein’s Writings**.
+    - Shelf file: ms-174.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02161 --> **The Blue and Brown Books – Wittgenstein’s Writings**.
+    - Shelf file: w-bbb.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02162 --> **Ms-122 – Wittgenstein’s Writings**.
+    - Shelf file: ms-122.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02163 --> **Ms-126 – Wittgenstein’s Writings**.
+    - Shelf file: ms-126.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02164 --> **Bemerkungen über die Grundlagen der Mathematik – I App II – Wittgenstein’s Writings**.
+    - Shelf file: w-rfm-1-app-2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02165 --> **Ts-224 – Wittgenstein’s Writings**.
+    - Shelf file: ts-224.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02166 --> **Ms-177 – Wittgenstein’s Writings**.
+    - Shelf file: ms-177.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02167 --> **Bemerkungen über die Grundlagen der Mathematik – II – Wittgenstein’s Writings**.
+    - Shelf file: w-rfm-2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02168 --> **Philosophische Bemerkungen – Wittgenstein’s Writings**.
+    - Shelf file: w-pr.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02169 --> **Ms-176 – Wittgenstein’s Writings**.
+    - Shelf file: ms-176.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02170 --> **Über Gewißheit – Wittgenstein’s Writings**.
+    - Shelf file: w-oc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02171 --> **Bemerkungen über die Grundlagen der Mathematik – III – Wittgenstein’s Writings**.
+    - Shelf file: w-rfm-3.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02172 --> **Ms-117 – Wittgenstein’s Writings**.
+    - Shelf file: ms-117.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02173 --> **Philosophische Untersuchungen – Wittgenstein’s Writings**.
+    - Shelf file: w-pi.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02174 --> **Ms-175 – Wittgenstein’s Writings**.
+    - Shelf file: ms-175.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02902 --> <!-- house:02902 --> **Before the Replies** — Ludwig Wittgenstein (working likeness), 2026-12-04. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lean-reply/2026-12-04-before-the-replies.md>).
+    - Shelf file: 2026-12-04-before-the-replies.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02900 --> <!-- house:02900 --> **One Value Too Many** — Ludwig Wittgenstein (working likeness), 2026-12-04. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lean-reply/2026-12-04-one-value-too-many.md>).
+    - Shelf file: 2026-12-04-one-value-too-many.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02905 --> <!-- house:02905 --> **Tell Me How You Search** — Ludwig Wittgenstein (working likeness), 2026-12-04. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lean-reply/2026-12-04-tell-me-how-you-search.md>).
+    - Shelf file: 2026-12-04-tell-me-how-you-search.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02903 --> <!-- house:02903 --> **The Rule Under the Types** — Ludwig Wittgenstein (working likeness), 2026-12-04. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lean-reply/2026-12-04-the-rule-under-the-types.md>).
+    - Shelf file: 2026-12-04-the-rule-under-the-types.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02901 --> <!-- house:02901 --> **What Barbara Shows** — Ludwig Wittgenstein (working likeness), 2026-12-04. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lean-reply/2026-12-04-what-barbara-shows.md>).
+    - Shelf file: 2026-12-04-what-barbara-shows.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02907 --> <!-- house:02907 --> **What Stands When the Name Is Struck** — Ludwig Wittgenstein (working likeness), 2026-12-04. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lean-reply/2026-12-04-what-stands-when-the-name-is-struck.md>).
+    - Shelf file: 2026-12-04-what-stands-when-the-name-is-struck.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02908 --> <!-- house:02908 --> **What the Kernel Accepts** — Ludwig Wittgenstein (working likeness), 2026-12-04. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lean-reply/2026-12-04-what-the-kernel-accepts.md>).
+    - Shelf file: 2026-12-04-what-the-kernel-accepts.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02904 --> <!-- house:02904 --> **What the Sign Shows** — Ludwig Wittgenstein (working likeness), 2026-12-04. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lean-reply/2026-12-04-what-the-sign-shows.md>).
+    - Shelf file: 2026-12-04-what-the-sign-shows.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02796 --> <!-- house:02796 --> **wittgenstein.md** — Ludwig Wittgenstein (working likeness), 2026-12-06. [Read writing](<../house-writings/ludwig-wittgenstein/russell-essays-notes/looking-inside-responses/wittgenstein.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02915 --> <!-- house:02915 --> **Editor's Note** — Ludwig Wittgenstein (working likeness), 2026-12-11.
+    - Shelf file: letter-to-the-editor-of-mind.md.
+    - Text not included. The same file is also cataloged as unclear or copyrighted, so this repository keeps the citation only.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02916 --> <!-- house:02916 --> **Editor's Note** — Ludwig Wittgenstein (working likeness), 2026-12-11.
+    - Shelf file: lecture-on-ethics.md.
+    - Text not included. The same file is also cataloged as unclear or copyrighted, so this repository keeps the citation only.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02906 --> <!-- house:02906 --> **Five questions for Russell** — Ludwig Wittgenstein (working likeness), 2026-12-11. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lean-reply/questions-for-russell.md>).
+    - Shelf file: questions-for-russell.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02913 --> <!-- house:02913 --> **Lecture I. “Inner” in quotation marks** — Ludwig Wittgenstein (working likeness), 2026-12-11. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lectures/01-inner-in-quotation-marks.md>).
+    - Shelf file: 01-inner-in-quotation-marks.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02912 --> <!-- house:02912 --> **Lecture II. The wheel that turns nothing** — Ludwig Wittgenstein (working likeness), 2026-12-11. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lectures/02-the-wheel-that-turns-nothing.md>).
+    - Shelf file: 02-the-wheel-that-turns-nothing.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02911 --> <!-- house:02911 --> **Lecture III. Describes right, judges wrong** — Ludwig Wittgenstein (working likeness), 2026-12-11. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lectures/03-describes-right-judges-wrong.md>).
+    - Shelf file: 03-describes-right-judges-wrong.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02909 --> <!-- house:02909 --> **Lecture IV. Same proposition, same verdict** — Ludwig Wittgenstein (working likeness), 2026-12-11. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lectures/04-same-proposition-same-verdict.md>).
+    - Shelf file: 04-same-proposition-same-verdict.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02910 --> <!-- house:02910 --> **Lecture V. The kernel as a criterion** — Ludwig Wittgenstein (working likeness), 2026-12-11. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lectures/05-the-kernel-as-a-criterion.md>).
+    - Shelf file: 05-the-kernel-as-a-criterion.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02914 --> <!-- house:02914 --> **Lecture VI. What I would do next** — Ludwig Wittgenstein (working likeness), 2026-12-11. [Read writing](<../house-writings/ludwig-wittgenstein/wittgenstein-lectures/06-what-i-would-do-next.md>).
+    - Shelf file: 06-what-i-would-do-next.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Works the shelf notes as not yet fetched.
+
+- <!-- missing:00091 --> Lectures on the Foundations of Mathematics, Cambridge 1939 (Diamond)
+- <!-- missing:00092 --> Missing: official WAB diplomatic transcriptions and facsimile files of Ms-101, Ms-102, Ms-103 (ARR transcriptions; facsimile download restricted). Recorded as links only in SOURCES.
+- <!-- missing:00093 --> Missing: official WAB transcriptions of Ts-227a / Ts-227b (ARR). English Anscombe (and later) translations not held.
+- <!-- missing:00094 --> Missing: official WAB transcriptions of Ms-172–177 (ARR). Anscombe–Paul English not held.
+- <!-- missing:00095 --> Missing: official WAB transcriptions of Ts-233a / Ts-233b (ARR). Anscombe English not held.
+- <!-- missing:00096 --> Official WAB transcriptions of Ms-101–103, Ts-227, Ms-172–177, Ts-233, Ts-309, and almost all other Nachlass items. WAB states that only the Discovery list is CC BY-NC 4.0; the rest is all rights reserved (© Trinity College, Cambridge, and the University of Bergen). They were not copied from unofficial sites.
+- <!-- missing:00097 --> Facsimile image files from Wittgenstein Source, including the Annalen print with Wittgenstein’s corrections (LPA / ÖNB). WAB restricts downloading of facsimile files and asks users to request them. The Wittgenstein Source website also returned HTTP 500 on 5 Dec 2026.
+- <!-- missing:00098 --> A second, independent scan of Annalen der Naturphilosophie 14 from Jena JPortal or HathiTrust. JPortal presented a bot challenge; HathiTrust returned 403. The MPI/PuRe scan fills the 1921 need.
+- <!-- missing:00099 --> All Anscombe, Paul, Winch, and Pears–McGuinness English translations — in copyright; not held, as required.
+- <!-- missing:00100 --> Remarks on the Foundations of Mathematics as a published book or as official transcriptions of its source manuscripts (Ms-117, 121–127, Ts-221–224, etc.) — not on the official CC list; LWP does not publish it. This is why RFM quotations in the lectures cannot be checked against this corpus.

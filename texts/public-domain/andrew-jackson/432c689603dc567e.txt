@@ -1,0 +1,59 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: loc witherspoon
+Author: (not recorded)
+Figure: Andrew Jackson
+Card: Knight of Wands
+Date: (not recorded)
+Edition: (not recorded)
+Source URL: https://tile.loc.gov/storage-services/service/mss/maj/01065//01065_0057_0059.xml
+Refetch URL: https://tile.loc.gov/storage-services/service/mss/maj/01065//01065_0057_0059.xml
+Rights: public-domain
+Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+Catalog SHA-256: 432c689603dc567e1f455394cc1d933f24751d1e1c3fdf8a08121c70067f0b35
+Fetched SHA-256: 0452011d250bee122ee5586b6bdbf034a0065fb23d073b9fc5c4f9b9bfe7003b
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8-sig
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+maj-01065_0057_0059
+            Andrew Jackson to James H. Witherspoon, August 11, 1824, from Correspondence of Andrew Jackson. Edited by John Spencer Bassett.
+
+               The Andrew Jackson Papers at the Library of Congress
+
+               Selected and converted.
+               American Memory, Library of Congress.
+
+Washington, DC, 1999.
+
+Preceding element provides place and date of transcription only.
+
+For more information about this text and this American Memory collection, refer to accompanying matter.
+
+            Manuscript Division, Library of Congress.
+            Copyright status not determined; refer to accompanying matter.
+
+The National Digital Library Program at the Library of Congress makes digitized historical materials available for education and scholarship.
+
+This transcription is intended to have an accuracy rate of 99.95 percent or greater and is not intended to reproduce the appearance of the original work. The accompanying images provide a facsimile of this work and represent the appearance of the original.
+
+         1999/05/20
+
+        0001
+
+1 Copy.
+
+Nashville,
+ August 11, 1824.
+
+D'r Sir,
+ your letter of the 24th ult. is Just recd; and altho an entire stranger to you feel a lively interest in your prosperity and that of your family your lady being the decendant of a distant relation by mariage, I mean your Ladies mother.
+
+I have had a great wish to revisit my native State, and once more mingle with those friends of my Juvenile days who may still be living; but I have been hitherto prevented by circumstances over which I had no controle; and I am now prevented from accepting the opportunity that the friendly invitation of my fellow Citizens through you would now afford—for many reasons unnessary now to enumerate; next Spring may afford me an opportunity with my family of Vissitting the country that gave me birth, when it will afford me much pleasure, and when I shall avail myself of the pleasure of seeing you and your family at your own house; and offering up a prayer for that son of yours, that you have honoured me with his name, that he may long live and be a blessing to his parents in their old age.
+
+As to the question asked, I with pleasure answer, I was born in So Carolina, as I have been told at the plantation whereon James Crawford lived about one mile from the Carolina road of the Waxhaw Creek, left that State in 1784, was born on the 15 of march in the year 1767. I am truly happy to learn, at what house my Mother died, I knew she died near charleston, having vissitted that City with several matrons to afford relief to our prisoners with the British—not her son as you suppose, for at that time my two Elder brothers were no more; but two of her Nephews, William and Joseph Crawford Sons of James Crawford then deceased. I well recollect one of the matrons that went with her was Mrs. Boyd. It is possible Mrs. Barton can inform me where she was buried that I can find her grave, This to me would be great satisfaction, that I might collect her bones and inter them with that of my father and brothers.
+
+I offer you my thanks for the Political information your letter has afforded. present me affectionately to your Lady, kiss my namesake for me; and accept assurances of my high respect and regard
+
+yr mo obdt Servt.

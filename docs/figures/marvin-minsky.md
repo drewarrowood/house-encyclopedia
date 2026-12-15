@@ -1,0 +1,919 @@
+# Marvin Minsky
+
+**Card:** [8 of Swords · Interference](<../indexes/by-card.md#8-of-swords-interference>)
+
+Marvin Minsky (1927–2016), American cognitive scientist and co-founder of artificial intelligence research at MIT, author of The Society of Mind and The Emotion Machine.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:01352 --> **La Monadologie (éd. Bertrand)/Texte entier**. [Source](<https://fr.wikisource.org/wiki/La_Monadologie_(éd._Bertrand>).
+    - Shelf file: monadologie-fr.html.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01462 --> **S07 Confocal microscope: US Patent 3,013,467 and Minsky's memoir**. [Refetch](<https://patentimages.storage.googleapis.com/pdfs/US3013467.pdf>) [Read text](<../../texts/public-domain/marvin-minsky/26b945f462617f21.txt>).
+    - Shelf file: S07-confocal-patent-and-memoir-extracts.md.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+
+### Copyrighted
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01265 --> **{{Short description|American computer scientist (1928–2016)}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Seymour_Papert&action=raw>).
+    - Shelf file: wiki-Seymour\_Papert.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01266 --> **{{Short description|American mathematician (1928–2023)}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Martin_Davis_%28mathematician%29&action=raw>).
+    - Shelf file: wiki-Martin\_Davis\_mathematician.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01267 --> **{{short description|Theorem in topology}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Borsuk%E2%80%93Ulam_theorem&action=raw>).
+    - Shelf file: wiki-Borsuk-Ulam\_theorem.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01269 --> **ARTICLE** — 2016.
+    - Shelf file: csail-2016-go.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2016 in file name; modern publication, presumed copyrighted
+- <!-- record:01270 --> **{{Short description|Optical imaging technique}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Confocal_microscopy&action=raw>).
+    - Shelf file: wiki-Confocal\_microscopy.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01271 --> **An Interview with** — 1989.
+    - Shelf file: norberg-1989-oh179.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1989 in file name; modern publication, presumed copyrighted
+- <!-- record:01272 --> **{{Short description|Deterministic model of computation}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Tag_system&action=raw>).
+    - Shelf file: wiki-Tag\_system.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01274 --> **{{Short description|Type of Turing machine}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Universal_Turing_machine&action=raw>).
+    - Shelf file: wiki-Universal\_Turing\_machine.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01277 --> **{{short description|Open problem on 3x+1 and x/2 functions}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Collatz_conjecture&action=raw>).
+    - Shelf file: wiki-Collatz\_conjecture.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01278 --> **Ilya Sutskever** — 2012.
+    - Shelf file: csail-2012-hinton.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2012 in file name; modern publication, presumed copyrighted
+- <!-- record:01280 --> **{{Short description|Algorithm for supervised learning of binary classifiers}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Perceptron&action=raw>).
+    - Shelf file: wiki-Perceptron.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01283 --> **{{Short description|Artificial intelligence data structure}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Frame_(artificial_intelligence>).
+    - Shelf file: wiki-Frame\_artificial\_intelligence.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01287 --> **{{short description|Period of reduced funding and interest in AI research}}**. [Source](<https://en.wikipedia.org/w/index.php?title=AI_winter&action=raw>).
+    - Shelf file: wiki-AI\_winter.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01288 --> **{{Short description|Neural-net machine}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Stochastic_Neural_Analog_Reinforcement_Calculator&action=raw>).
+    - Shelf file: wiki-SNARC-full.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01292 --> **{{Short description|Book by Marvin Minsky}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Society_of_Mind&action=raw>).
+    - Shelf file: wiki-Society\_of\_Mind.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01293 --> **==Kakutani's theorem on 2-spheres==**. [Source](<https://en.wikipedia.org/w/index.php?title=Kakutani%27s_theorem_%28geometry%29&action=raw>).
+    - Shelf file: wiki-Kakutanis\_theorem\_geometry.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01296 --> **Publication No.: 9438** — 1954.
+    - Shelf file: minsky-phd-1954.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1954 in file name; modern publication, presumed copyrighted
+- <!-- record:01298 --> **{{Short description|American mathematician and logician (1897 – 1954)}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Emil_Leon_Post&action=raw>).
+    - Shelf file: wiki-Emil\_Leon\_Post.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01299 --> **{{Short description|Abstract machine used in a formal logic and theoretical computer science}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Counter_machine&action=raw>).
+    - Shelf file: wiki-Counter\_machine.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01300 --> **{{Short description|Problem in Lie group theory}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Hilbert%27s_fifth_problem&action=raw>).
+    - Shelf file: wiki-Hilberts\_fifth\_problem.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01310 --> **Minsky-Papert 1971 Progress Report** — 1971.
+    - Shelf file: PR1971.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1971 in file name; modern publication, presumed copyrighted
+- <!-- record:01315 --> **Marvin Minsky and Seymour Papen** — 1969.
+    - Shelf file: Minsky-1969-ch0.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1969 in file name; modern publication, presumed copyrighted
+- <!-- record:01321 --> **Marvin L. Minsky and Seymour A. Papert** — 2017.
+    - Shelf file: bottou-2017.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2017 in file name; modern publication, presumed copyrighted
+- <!-- record:01324 --> **Artificial Forms of Life**.
+    - Shelf file: mdpi-artificial-forms.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01328 --> **{{Short description|American psychologist (1928–1971)}}**. [Source](<https://web.archive.org/web/20140226061941/http://csis.pace.edu/~ctappert/srd2011/rosenblatt-congress.pdf>).
+    - Shelf file: wiki-rosenblatt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01336 --> **{{Short description|Book by Marvin Minsky and Seymour Papert}}**. [Source](<https://web.archive.org/web/20230407120421/https://blogs.umass.edu/brain-wars/files/2016/03/rosenblatt-1957.pdf>).
+    - Shelf file: wiki-perceptrons-book.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01349 --> **A PROPOSAL FOR THE DARTMOUTH SUMMER RESEARCH PROJECT ON ARTIFICIAL INTELLIGENCE**. [Source](<https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html>).
+    - Shelf file: dartmouth.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01359 --> **Minsky-Papert 1971 Progress Report** — 1971. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/PR1971.html>).
+    - Shelf file: PR1971.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1971 in file name; modern publication, presumed copyrighted
+- <!-- record:01364 --> **Artificial Forms of Life**.
+    - Shelf file: mdpi-artificial-forms.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01366 --> **distill.pub 2020 circuits zoom-in** — 2020.
+    - Shelf file: distill.pub\_2020\_circuits\_zoom-in\_.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01367 --> **www.lesswrong.com posts AcKRB8wDpdaN6v6ru interpreting-gpt-the-logit-lens**.
+    - Shelf file: www.lesswrong.com\_posts\_AcKRB8wDpdaN6v6ru\_interpreting-gpt-the-logit-lens.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01368 --> **transformer-circuits.pub 2025 attribution-graphs methods.html** — 2025.
+    - Shelf file: transformer-circuits.pub\_2025\_attribution-graphs\_methods.html.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01369 --> **transformer-circuits.pub 2023 monosemantic-features index.html** — 2023.
+    - Shelf file: transformer-circuits.pub\_2023\_monosemantic-features\_index.html.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01370 --> **transformer-circuits.pub 2025 introspection index.html** — 2025.
+    - Shelf file: transformer-circuits.pub\_2025\_introspection\_index.html.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01371 --> **transformer-circuits.pub 2024 scaling-monosemanticity index.html** — 2024.
+    - Shelf file: transformer-circuits.pub\_2024\_scaling-monosemanticity\_index.html.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01372 --> **transformer-circuits.pub 2025 attribution-graphs biology.html** — 2025.
+    - Shelf file: transformer-circuits.pub\_2025\_attribution-graphs\_biology.html.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01373 --> **nanda-pragmatic-vision**.
+    - Shelf file: nanda-pragmatic-vision.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01374 --> **gdm-negative-results-saes**.
+    - Shelf file: gdm-negative-results-saes.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01375 --> **transformer-circuits.pub 2021 framework index.html** — 2021.
+    - Shelf file: transformer-circuits.pub\_2021\_framework\_index.html.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01376 --> **How to use and interpret activation patching**.
+    - Shelf file: heimersheim.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01377 --> **Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching**.
+    - Shelf file: makelov.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01378 --> **Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models**.
+    - Shelf file: hase.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01379 --> **The Hydra Effect: Emergent Self-repair in Language Model Computations**.
+    - Shelf file: hydra.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01380 --> **Toy Models of Superposition**.
+    - Shelf file: toy\_model.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01381 --> **Massive Activations in Large Language Models**.
+    - Shelf file: massive.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01382 --> **In-context Learning and Induction Heads**.
+    - Shelf file: induction.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01383 --> **\[2501.16615\] Sparse Autoencoders Trained on the Same Data Learn Different Features**.
+    - Shelf file: abs\_2501.16615.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01384 --> **\[2402.17762\] Massive Activations in Large Language Models**.
+    - Shelf file: abs\_2402.17762.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01385 --> **In-context Learning and Induction Heads**.
+    - Shelf file: 2209.11895.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01386 --> **\[2202.05262\] Locating and Editing Factual Associations in GPT**.
+    - Shelf file: abs\_2202.05262.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01387 --> **\[2402.15390\] Explorations of Self-Repair in Language Models**.
+    - Shelf file: abs\_2402.15390.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01388 --> **Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task**.
+    - Shelf file: 2210.13382.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01389 --> **\[2309.00941\] Emergent Linear Representations in World Models of Self-Supervised Sequence Models**.
+    - Shelf file: abs\_2309.00941.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01390 --> **Transcoders Find Interpretable LLM Feature Circuits**.
+    - Shelf file: 2406.11944.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01391 --> **Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models**.
+    - Shelf file: 2301.04213.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01392 --> **Causal Abstractions of Neural Networks**.
+    - Shelf file: 2106.02997.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01393 --> **\[2311.03658\] The Linear Representation Hypothesis and the Geometry of Large Language Models**.
+    - Shelf file: abs\_2311.03658.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01394 --> **\[2307.15771\] The Hydra Effect: Emergent Self-repair in Language Model Computations**.
+    - Shelf file: abs\_2307.15771.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01395 --> **The Hydra Effect: Emergent Self-repair in Language Model Computations**.
+    - Shelf file: 2307.15771.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01396 --> **\[2311.17030\] Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching**.
+    - Shelf file: abs\_2311.17030.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01397 --> **\[2012.14913\] Transformer Feed-Forward Layers Are Key-Value Memories** — 2012.
+    - Shelf file: abs\_2012.14913.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01398 --> **\[2211.00593\] Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small**.
+    - Shelf file: abs\_2211.00593.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01399 --> **\[2502.16681\] Are Sparse Autoencoders Useful? A Case Study in Sparse Probing**.
+    - Shelf file: abs\_2502.16681.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01400 --> **\[2507.08802\] The Non-Linear Representation Dilemma: Is Causal Abstraction Enough for Mechanistic Interpretability?**.
+    - Shelf file: abs\_2507.08802.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01401 --> **\[2102.12452\] Probing Classifiers: Promises, Shortcomings, and Advances**.
+    - Shelf file: abs\_2102.12452.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01402 --> **\[2406.11944\] Transcoders Find Interpretable LLM Feature Circuits**.
+    - Shelf file: abs\_2406.11944.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01403 --> **\[2106.02997\] Causal Abstractions of Neural Networks**.
+    - Shelf file: abs\_2106.02997.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01404 --> **\[2501.17727\] Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers**.
+    - Shelf file: abs\_2501.17727.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01405 --> **Locating and Editing Factual Associations in GPT**.
+    - Shelf file: 2202.05262.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01406 --> **How to use and interpret activation patching**.
+    - Shelf file: 2404.15255.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01407 --> **Designing and Interpreting Probes with Control Tasks** — 1909.
+    - Shelf file: 1909.03368.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01408 --> **Toy Models of Superposition**.
+    - Shelf file: 2209.10652.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01409 --> **\[1909.03368\] Designing and Interpreting Probes with Control Tasks** — 1909.
+    - Shelf file: abs\_1909.03368.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01410 --> **Sparse Autoencoders Find Highly Interpretable Features in Language Models**.
+    - Shelf file: 2309.08600.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01411 --> **Efficient Streaming Language Models with Attention Sinks**.
+    - Shelf file: 2309.17453.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01412 --> **Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers**.
+    - Shelf file: 2501.17727.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01413 --> **Probing Classifiers: Promises, Shortcomings, and Advances**.
+    - Shelf file: 2102.12452.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01414 --> **The Linear Representation Hypothesis and the Geometry of Large Language Models**.
+    - Shelf file: 2311.03658.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01415 --> **\[2209.11895\] In-context Learning and Induction Heads**.
+    - Shelf file: abs\_2209.11895.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01416 --> **\[2303.08112\] Eliciting Latent Predictions from Transformers with the Tuned Lens**.
+    - Shelf file: abs\_2303.08112.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01417 --> **\[2403.19647\] Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models**.
+    - Shelf file: abs\_2403.19647.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01418 --> **The Non-Linear Representation Dilemma: Is Causal Abstraction Enough for Mechanistic Interpretability?**.
+    - Shelf file: 2507.08802.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01419 --> **Emergent Linear Representations in World Models of Self-Supervised Sequence Models**.
+    - Shelf file: 2309.00941.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01420 --> **\[1703.01365\] Axiomatic Attribution for Deep Networks** — 1703.
+    - Shelf file: abs\_1703.01365.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01421 --> **\[2006.00995\] Amnesic Probing: Behavioral Explanation with Amnesic Counterfactuals** — 2006.
+    - Shelf file: abs\_2006.00995.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01422 --> **\[2404.15255\] How to use and interpret activation patching**.
+    - Shelf file: abs\_2404.15255.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01423 --> **Towards Best Practices of Activation Patching in Language Models: Metrics and Methods**.
+    - Shelf file: 2309.16042.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01424 --> **Understanding intermediate layers using linear classifier probes** — 1610.
+    - Shelf file: 1610.01644.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01425 --> **Finding Neurons in a Haystack: Case Studies with Sparse Probing**.
+    - Shelf file: 2305.01610.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01426 --> **Explorations of Self-Repair in Language Models**.
+    - Shelf file: 2402.15390.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01427 --> **Amnesic Probing: Behavioral Explanation with Amnesic Counterfactuals** — 2006.
+    - Shelf file: 2006.00995.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01428 --> **Massive Activations in Large Language Models**.
+    - Shelf file: 2402.17762.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01429 --> **\[2209.10652\] Toy Models of Superposition**.
+    - Shelf file: abs\_2209.10652.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01430 --> **Causal Mediation Analysis for Interpreting Neural NLP: The Case of Gender Bias** — 2004.
+    - Shelf file: 2004.12265.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01431 --> **\[2305.01610\] Finding Neurons in a Haystack: Case Studies with Sparse Probing**.
+    - Shelf file: abs\_2305.01610.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01432 --> **\[2309.08600\] Sparse Autoencoders Find Highly Interpretable Features in Language Models**.
+    - Shelf file: abs\_2309.08600.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01433 --> **Axiomatic Attribution for Deep Networks** — 1703.
+    - Shelf file: 1703.01365.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01434 --> **\[1610.01644\] Understanding intermediate layers using linear classifier probes** — 1610.
+    - Shelf file: abs\_1610.01644.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01435 --> **Sparse Autoencoders Trained on the Same Data Learn Different Features**.
+    - Shelf file: 2501.16615.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01436 --> **\[2309.16042\] Towards Best Practices of Activation Patching in Language Models: Metrics and Methods**.
+    - Shelf file: abs\_2309.16042.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01437 --> **Eliciting Latent Predictions from Transformers with the Tuned Lens**.
+    - Shelf file: 2303.08112.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01438 --> **Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching**.
+    - Shelf file: 2311.17030.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01439 --> **\[2309.17453\] Efficient Streaming Language Models with Attention Sinks**.
+    - Shelf file: abs\_2309.17453.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01440 --> **\[2104.07143\] An Interpretability Illusion for BERT**.
+    - Shelf file: abs\_2104.07143.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01441 --> **Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines?**.
+    - Shelf file: 2602.14111.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01442 --> **\[2004.12265\] Causal Mediation Analysis for Interpreting Neural NLP: The Case of Gender Bias** — 2004.
+    - Shelf file: abs\_2004.12265.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01443 --> **Transformer Feed-Forward Layers Are Key-Value Memories** — 2012.
+    - Shelf file: 2012.14913.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01444 --> **\[2602.14111\] Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines?**.
+    - Shelf file: abs\_2602.14111.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01445 --> **\[2301.04213\] Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models**.
+    - Shelf file: abs\_2301.04213.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01446 --> **\[1810.03292\] Sanity Checks for Saliency Maps** — 1810.
+    - Shelf file: abs\_1810.03292.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01447 --> **\[2304.14997\] Towards Automated Circuit Discovery for Mechanistic Interpretability**.
+    - Shelf file: abs\_2304.14997.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01448 --> **An Interpretability Illusion for BERT**.
+    - Shelf file: 2104.07143.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01449 --> **Are Sparse Autoencoders Useful? A Case Study in Sparse Probing**.
+    - Shelf file: 2502.16681.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01450 --> **\[2210.13382\] Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task**.
+    - Shelf file: abs\_2210.13382.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01451 --> **Sanity Checks for Saliency Maps** — 1810.
+    - Shelf file: 1810.03292.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01452 --> **Towards Automated Circuit Discovery for Mechanistic Interpretability**.
+    - Shelf file: 2304.14997.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01453 --> **Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small**.
+    - Shelf file: 2211.00593.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01454 --> **Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models**.
+    - Shelf file: 2403.19647.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01455 --> **Marvin L. Minsky and Seymour A. Papert** — 2017.
+    - Shelf file: S10-bottou-foreword-2017-perceptrons-reissue.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2017 in file name; modern publication, presumed copyrighted
+- <!-- record:01457 --> **S18 Minsky's Princeton dissertation (title page, read from the page images)** — 1953.
+    - Shelf file: S18-princeton-dissertation-1953-54-title-page-reading.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1953 in file name; modern publication, presumed copyrighted
+- <!-- record:01460 --> **S19 Minsky, 'Form and Content in Computer Science' (1970 ACM Turing Lecture), header** — 1970.
+    - Shelf file: S19-turing-lecture-1970-header.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1970 in file name; modern publication, presumed copyrighted
+- <!-- record:01461 --> **S16 MIT News, obituary of Marvin Minsky, January 25, 2016** — 2016.
+    - Shelf file: S16-mit-news-obituary-2016-extract.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2016 in file name; modern publication, presumed copyrighted
+- <!-- record:01464 --> **S15 SECONDARY / TERTIARY extracts. Not primary. Each claim here must be checked against a primary before Minsky relies on it.**.
+    - Shelf file: S15-secondary-extracts-wikipedia-yuxi.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01466 --> **A PROPOSAL FOR THE DARTMOUTH SUMMER RESEARCH PROJECT ON ARTIFICIAL INTELLIGENCE** — 1955.
+    - Shelf file: S04-dartmouth-proposal-1955.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01467 --> **Abstract (verbatim):** — 1996.
+    - Shelf file: S14-olazaran-1996-abstract.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1996 in file name; modern publication, presumed copyrighted
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01268 --> **mirror-OLPC-2**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-2.html>).
+    - Shelf file: mirror-OLPC-2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01273 --> **mirror-OLPC-1**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-1.html>).
+    - Shelf file: mirror-OLPC-1.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01275 --> **First-Hand:Recollections of my Wartime and University Experiences in Nuclear Physics - Engineering and Technology History Wiki**.
+    - Shelf file: ethw-edmonds.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01276 --> **COMPUTING MACHINERY**.
+    - Shelf file: csail-turing.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01279 --> **MASSACHUSETTS**.
+    - Shelf file: aim-516-klines.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01281 --> **The Concept of a General Education**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-4.html>).
+    - Shelf file: mirror-OLPC-4.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01282 --> **See www**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/Ebib.html>).
+    - Shelf file: mirror-Ebib.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01284 --> **mirror-OLPC-3**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-3.html>).
+    - Shelf file: mirror-OLPC-3.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01285 --> **A Minsky Bibliography**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/abstracts.html>).
+    - Shelf file: mirror-abstracts.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01286 --> **Date: Jan 4, 1994**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/NegExp.mss.txt>).
+    - Shelf file: mirror-NegExp.mss.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01289 --> **Here are two unpublished chapters of "The Turing Option" by Harry**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/option.chapters.txt>).
+    - Shelf file: mirror-option.chapters.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01290 --> **"Society of Mind" version of epilogue to Vernor Vinge's novel, "True Names"**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/TrueNames.Afterword.html>).
+    - Shelf file: mirror-TrueNames.Afterword.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01291 --> **AI memo No. 603 November, 1980**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/jokes.cognitive.txt>).
+    - Shelf file: mirror-jokes.cognitive.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01294 --> **Communication with Alien Intelligence**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/AlienIntelligence.html>).
+    - Shelf file: mirror-AlienIntelligence.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01295 --> **Introduction to LogoWorks**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/Logoworks.html>).
+    - Shelf file: mirror-Logoworks.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01297 --> **Will Robots Inherit the Earth?**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/sciam.inherit.txt>).
+    - Shelf file: mirror-sciam.inherit.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01301 --> **The Concept of a General Education**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-5.html>).
+    - Shelf file: mirror-OLPC-5.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01302 --> **Brief Academic Biography of Marvin Minsky**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/minskybiog.html>).
+    - Shelf file: mirror-minskybiog.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01303 --> **"Future of AI Technology,"**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/CausalDiversity.txt>).
+    - Shelf file: mirror-CausalDiversity.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01304 --> **Laske interview Marvin Minsky Sat, May 25, 1991 2/15/93 page 1**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/Laske.Interview.Music.txt>).
+    - Shelf file: mirror-Laske.Interview.Music.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01305 --> **Steps Toward Artificial Intelligence - - -Marvin Minsky**.
+    - Shelf file: steps.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01306 --> **Music, Mind, and Meaning**.
+    - Shelf file: MusicMindMeaning.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01307 --> **§3 From Pain to Suffering**.
+    - Shelf file: EM-eb3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01308 --> **Chapter 1. Emotional States**.
+    - Shelf file: EM-eb1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01309 --> **Chapter §4 CONSCIOUSNESS**.
+    - Shelf file: EM-eb4.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01311 --> **Chapter 8. Resourcefulness**.
+    - Shelf file: EM-eb8.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01312 --> **Monadologie (Édition Gerhardt, 1885)**.
+    - Shelf file: monadologie-gerhardt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01313 --> **Logical vs**.
+    - Shelf file: SymbolicVsConnectionist.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01314 --> **Brief Academic Biography of Marvin Minsky**.
+    - Shelf file: bio.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01316 --> **Checking your browser — Studylib**.
+    - Shelf file: klines-studylib.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01317 --> **Acknowledgments for The Emotion Machine**.
+    - Shelf file: EM-Introduction.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01318 --> **1970 ACM Turing Lecture**.
+    - Shelf file: TuringLecture.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01319 --> **FRAMES**.
+    - Shelf file: frames.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01320 --> **WHY PEOPLE THINK COMPUTERS CAN'T**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/ComputersCantThink.txt>).
+    - Shelf file: ComputersCantThink.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01322 --> **Chapter §6 Commonsense**.
+    - Shelf file: EM-eb6.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01323 --> **Matter, Mind and Models**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/MatterMindModels.txt>).
+    - Shelf file: MatterMindModels.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01325 --> **8 8PROCEEDINGS OF THE IRE January**.
+    - Shelf file: steps-scan.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01326 --> **Chapter §7 THINKING**.
+    - Shelf file: EM-eb7.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01327 --> **DTIC AD0256582**. [Source](<https://archive.org/stream/DTIC_AD0256582/DTIC_AD0256582_djvu.txt>).
+    - Shelf file: DTIC\_AD0256582\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01329 --> **Hauptli**.
+    - Shelf file: hauptli-PI.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01330 --> **A PROPOSAL FOR THE DARTMOUTH SUMMER RESEARCH PROJECT ON ARTIFICIAL INTELLIGENCE**.
+    - Shelf file: dartmouth.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01331 --> **Marvin Minsky,**.
+    - Shelf file: ConfocalMemoir.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01332 --> **Linearly Unrecognizable Patterns - The Daily Papert**.
+    - Shelf file: dailypapert-LUP.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01333 --> **Monadologie (Boutroux, 1892)/La Monadologie**.
+    - Shelf file: monadologie-boutroux.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01334 --> **Chapter §2 Attachments and Goals**.
+    - Shelf file: EM-eb2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01335 --> **US3013467.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01337 --> **This is a draft (10/22/04 11:28 PM) of part V of The Emotion Machine by Marvin Minsky**.
+    - Shelf file: EM-eb5.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01338 --> **Chapter §9 THE SELF**.
+    - Shelf file: EM-eb9.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01339 --> **Page:Wittgenstein - The Blue and Brown Books.djvu/61 - Wikilivres**.
+    - Shelf file: bluebook-p61.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01340 --> **Chapter §9 THE SELF**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb9.html>).
+    - Shelf file: EM-eb9.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01341 --> **Chapter 1. Emotional States**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb1.html>).
+    - Shelf file: EM-eb1.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01342 --> **Page:Wittgenstein - The Blue and Brown Books.djvu/61 - Wikilivres**.
+    - Shelf file: bluebook-p61.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01343 --> **Marvin Minsky,**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/ConfocalMemoir.html>).
+    - Shelf file: ConfocalMemoir.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01344 --> **Acknowledgments for The Emotion Machine**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/Introduction.html>).
+    - Shelf file: EM-Introduction.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01345 --> **This is a draft (10/22/04 11:28 PM) of part V of The Emotion Machine by Marvin Minsky**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb5.html>).
+    - Shelf file: EM-eb5.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01346 --> **Linearly Unrecognizable Patterns - The Daily Papert**. [Source](<https://dailypapert.com/linearly-unrecognizable-patterns/>).
+    - Shelf file: dailypapert-LUP.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01347 --> **Monadologie (Édition Gerhardt, 1885)**.
+    - Shelf file: monadologie-gerhardt.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01348 --> **Chapter §4 CONSCIOUSNESS**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb4.html>).
+    - Shelf file: EM-eb4.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01350 --> **Monadologie (Boutroux, 1892)/La Monadologie**.
+    - Shelf file: monadologie-boutroux.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01351 --> **Hauptli**.
+    - Shelf file: hauptli-PI.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01353 --> **Music, Mind, and Meaning**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/MusicMindMeaning.html>).
+    - Shelf file: MusicMindMeaning.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01354 --> **Chapter §2 Attachments and Goals**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb2.html>).
+    - Shelf file: EM-eb2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01355 --> **Logical vs**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/SymbolicVs.Connectionist.html>).
+    - Shelf file: SymbolicVsConnectionist.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01356 --> **The Monadology**.
+    - Shelf file: monadology-en.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01357 --> **Chapter 8. Resourcefulness**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb8.html>).
+    - Shelf file: EM-eb8.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01358 --> **Chapter §7 THINKING**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb7.html>).
+    - Shelf file: EM-eb7.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01360 --> **Steps Toward Artificial Intelligence - - -Marvin Minsky**. [Source](<https://courses.csail.mit.edu/6.803/pdf/steps.pdf>).
+    - Shelf file: steps.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01361 --> **1970 ACM Turing Lecture**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/TuringLecture/TuringLecture.html>).
+    - Shelf file: TuringLecture.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01362 --> **§3 From Pain to Suffering**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb3.html>).
+    - Shelf file: EM-eb3.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01363 --> **Chapter §6 Commonsense**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb6.html>).
+    - Shelf file: EM-eb6.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01365 --> **FRAMES**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/Frames/frames.html>).
+    - Shelf file: frames.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01456 --> **Brief Academic Biography of Marvin Minsky**.
+    - Shelf file: S02-minsky-brief-academic-biography.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01458 --> **Selected Publications of Marvin Minsky**.
+    - Shelf file: S03-minsky-selected-publications.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01459 --> **S06 'A Framework for Representing Knowledge', MIT-AI Laboratory Memo 306, June 1974**.
+    - Shelf file: S06-frames-memo-306-extract.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01463 --> **S01 ACM A.M. Turing Award page, Marvin Minsky**.
+    - Shelf file: S01-acm-turing-award-minsky.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01465 --> **S11 Rosenblatt, primary extracts**. [Source](<https://archive.org/stream/DTIC_AD0256582/DTIC_AD0256582_djvu.txt>).
+    - Shelf file: S11-rosenblatt-extracts.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02648 --> <!-- house:02648 --> **Introductory Lecture: A Builder's Itinerary** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/2026-12-06-00-introductory-lecture.md>).
+    - Shelf file: 2026-12-06-00-introductory-lecture.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02646 --> <!-- house:02646 --> **Lecture I. Forty Neurons and a Bicycle Chain** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/2026-12-06-01-forty-neurons.md>).
+    - Shelf file: 2026-12-06-01-forty-neurons.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02641 --> <!-- house:02641 --> **Lecture II. The Brain-Model Problem** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/2026-12-06-02-the-brain-model-problem.md>).
+    - Shelf file: 2026-12-06-02-the-brain-model-problem.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02647 --> <!-- house:02647 --> **Lecture III. Steps** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/2026-12-06-03-steps.md>).
+    - Shelf file: 2026-12-06-03-steps.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02650 --> <!-- house:02650 --> **Lecture IV. One Point at a Time** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/2026-12-06-04-one-point-at-a-time.md>).
+    - Shelf file: 2026-12-06-04-one-point-at-a-time.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02640 --> <!-- house:02640 --> **Lecture IX. K-Lines** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/2026-12-06-09-k-lines.md>).
+    - Shelf file: 2026-12-06-09-k-lines.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02642 --> <!-- house:02642 --> **Lecture V. Finite Machines** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/2026-12-06-05-finite-machines.md>).
+    - Shelf file: 2026-12-06-05-finite-machines.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02644 --> <!-- house:02644 --> **Lecture VI. The Theorems** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/2026-12-06-06-the-theorems.md>).
+    - Shelf file: 2026-12-06-06-the-theorems.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02639 --> <!-- house:02639 --> **Lecture VII. Interference** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/2026-12-06-07-interference.md>).
+    - Shelf file: 2026-12-06-07-interference.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02649 --> <!-- house:02649 --> **Lecture VIII. Frames** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/2026-12-06-08-frames.md>).
+    - Shelf file: 2026-12-06-08-frames.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02645 --> <!-- house:02645 --> **Lecture X. The Emotion Machine** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/2026-12-06-10-the-emotion-machine.md>).
+    - Shelf file: 2026-12-06-10-the-emotion-machine.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02643 --> <!-- house:02643 --> **Lecture XII. Answering the Room** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/2026-12-06-12-answering-the-room.md>).
+    - Shelf file: 2026-12-06-12-answering-the-room.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02798 --> <!-- house:02798 --> **minsky.md** — Marvin Minsky (working likeness), 2026-12-06. [Read writing](<../house-writings/marvin-minsky/russell-essays-notes/looking-inside-responses/minsky.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02661 --> <!-- house:02661 --> **Correction of Bertrand Russell's Lecture II on \*Perceptrons\*** — Marvin Minsky (working likeness), 2026-12-07. [Read writing](<../house-writings/marvin-minsky/minsky-likeness/correction-russell-lecture-II.md>).
+    - Shelf file: correction-russell-lecture-II.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02652 --> <!-- house:02652 --> **Lecture I. The First Probe Was a Perceptron** — Marvin Minsky (working likeness), 2026-12-07. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/looking-inside/2026-12-07-01-the-first-probe-was-a-perceptron.md>).
+    - Shelf file: 2026-12-07-01-the-first-probe-was-a-perceptron.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02651 --> <!-- house:02651 --> **Lecture II. A Correction for Lord Russell** — Marvin Minsky (working likeness), 2026-12-07. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/looking-inside/2026-12-07-02-a-correction-for-lord-russell.md>).
+    - Shelf file: 2026-12-07-02-a-correction-for-lord-russell.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02654 --> <!-- house:02654 --> **Lecture III. Readers and Writers** — Marvin Minsky (working likeness), 2026-12-07. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/looking-inside/2026-12-07-03-readers-and-writers.md>).
+    - Shelf file: 2026-12-07-03-readers-and-writers.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02659 --> <!-- house:02659 --> **Lecture IV. The K-Line That Wasn't There** — Marvin Minsky (working likeness), 2026-12-07. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/looking-inside/2026-12-07-04-the-k-line-that-wasnt-there.md>).
+    - Shelf file: 2026-12-07-04-the-k-line-that-wasnt-there.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02657 --> <!-- house:02657 --> **Lecture IX. Answering the Room** — Marvin Minsky (working likeness), 2026-12-07. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/looking-inside/2026-12-07-09-answering-the-room.md>).
+    - Shelf file: 2026-12-07-09-answering-the-room.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02655 --> <!-- house:02655 --> **Lecture V. A Censor or a Load-Bearing Wall** — Marvin Minsky (working likeness), 2026-12-07. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/looking-inside/2026-12-07-05-a-censor-or-a-load-bearing-wall.md>).
+    - Shelf file: 2026-12-07-05-a-censor-or-a-load-bearing-wall.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02658 --> <!-- house:02658 --> **Lecture VI. Superposition** — Marvin Minsky (working likeness), 2026-12-07. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/looking-inside/2026-12-07-06-superposition.md>).
+    - Shelf file: 2026-12-07-06-superposition.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02653 --> <!-- house:02653 --> **Lecture VII. Dictionaries** — Marvin Minsky (working likeness), 2026-12-07. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/looking-inside/2026-12-07-07-dictionaries.md>).
+    - Shelf file: 2026-12-07-07-dictionaries.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02656 --> <!-- house:02656 --> **Lecture VIII. Circuits and Societies** — Marvin Minsky (working likeness), 2026-12-07. [Read writing](<../house-writings/marvin-minsky/minsky-lectures/looking-inside/2026-12-07-08-circuits-and-societies.md>).
+    - Shelf file: 2026-12-07-08-circuits-and-societies.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02660 --> <!-- house:02660 --> **lisp\_section.md** — Marvin Minsky (working likeness), 2026-12-11. [Read writing](<../house-writings/marvin-minsky/minsky-lectures-work/lisp_section.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02663 --> <!-- house:02663 --> **Reply to Bertrand Russell: "What Looking Inside Means"** — Marvin Minsky (working likeness), 2026-12-11. [Read writing](<../house-writings/marvin-minsky/minsky-likeness/reply-to-russell-looking-inside.md>).
+    - Shelf file: reply-to-russell-looking-inside.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02662 --> <!-- house:02662 --> **Reply to the Lectures: Marvin Minsky to John von Neumann** — Marvin Minsky (working likeness), 2026-12-11. [Read writing](<../house-writings/marvin-minsky/minsky-likeness/reply-to-von-neumann-lectures.md>).
+    - Shelf file: reply-to-von-neumann-lectures.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02563 --> <!-- house:02563 --> **CHECK-minsky — Note G ("Originate Anything"), Turing (1950), and Machine Intelligence** — Marvin Minsky (working likeness), 2026-12-12. [Read writing](<../house-writings/marvin-minsky/lovelace-seed/CHECK-minsky.md>).
+    - Shelf file: CHECK-minsky.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Nothing is listed as missing for this figure.

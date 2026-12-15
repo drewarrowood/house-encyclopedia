@@ -1,0 +1,132 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: ACADEMIE DES SCIENCES.
+Author: (not recorded)
+Figure: Marie Curie
+Card: 3 of Disks · Work
+Date: 1910
+Edition: (not recorded)
+Source URL: https://bcpw.bg.pw.edu.pl/Content/7295/comptes_rendus_1910_v151_s523.pdf
+Refetch URL: https://bcpw.bg.pw.edu.pl/Content/7295/comptes_rendus_1910_v151_s523.pdf
+Rights: public-domain
+Rights basis: publication year 1910 in file name (before 1931): public domain in the US
+Catalog SHA-256: f422d4491140c56de1114c0d0c0cc064da4ba3a8cc576979f58b1e8f318edea5
+Fetched SHA-256: 92826303a1c0448514ca6078a50f2d1f18e7d620ea54c4719c8c094130797647
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from PDF
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+ACADEMIE                                     DES              SCIENCES.
+              S E A N C E D U L U N D I ii S E P T E M B R E 1 9 1 0 .
+
+                                     PRESIDENCE DE M. BOUCHARD.
+
+                                      CORRESPOND ANCE.
+
+   M. H. Guiixemard adresse des remerciments pour la distinction que
+l’Academie a accordee a ses travaux.
+
+  M. le S e c r e t a i r e      p e r p e t u e i-   signale, parini les pieces imprimees de la
+Correspondance :
+   i° Le XXIIs Bulletin de la S o c i e t e d ’ H i s t o i r e n a t u r e l l e d ’ A u t u n .
+(Presente par M. Michel L e v y .)
+  2 ° La Carle geologique de Victoria. (Adressee par le D e p a r t m e n t o f M i n e s
+
+de Melbourne.)
+
+   RADIOACTIVITE. — Sur le radium metallique. Note de Mme P. C u r ie
+                                           e t M.     A. D e b i e r x e .
+
+   Pour obtenir le radium metallique, nous avons utilise les methodes qui
+ontete decrites p arM . Guntz pour la preparation du baryum metallique ( ') .
+   Quelques experiences preliminaires ont ete faites sur le baryum, avec
+une quantite tres faible de matiere (o s,i environ), ce qui rend les operations
+tres delicates. Ces experiences ont servi a etablir le mode operatoire utilise
+pour la preparation du radium.
+
+  (')   (j u m z , C om ptes rendus, 1 9 0 1 - 1 9 0 . 5 .
+
+          C. U., 1910, a* Sem estre. (T . 151, N“ 1 0 .)                              70
+524                             ACADEMIE DES SCIENCES.
+
+   Le principe cle la methode consiste a preparer l’amalgame et a chasser
+le mercure par distillation dans des conditions convenables.
+
+    L ’amalgam e etait obtenu par I’e lec lro ly se d’ une solution de c h lo rure de radium
+parfaitement p ur (p oid s atom ique : 2 2 6 , 5 ) , avec une cathode de m ercure et une
+anode de platine irid ie. La quantite de sel RaCl'2 etait o», 106, la quantite de m ercure
+etait environ io®. A p r e s F e lec U o ly se , la solution conlenait encore o«, oo 85 de sel.
+L ’amalgam e decompose l’eau, il est tres alterable a Fair. II e lait entierem ent liq uid e,
+tandis que dans les memes conditio ns nous avons obtenu un am algam e de baryum
+contenant de n o m b reu x c ris ta u x . L ’amalgam e seclie etait rnpidement Iransporte dans
+une nacelle de fer, p reala ble m e n t re d u ite dans l ’hydrogene pur. Cette nacelle etait
+placee dans un tube de quartz, et le vide etait aussilót fait dans l’appareil.
+   L a distillation du m ercure est une operation extrem em ent delicate : elle doit etre
+faite sans q u ’a aucun moment Febullition puisse se p ro d u ire , parce que celle-ci
+determine des projections de m atiere. Nous avons finalement effectue la distillation
+dans l ’hvdrogene p u r, la pression de ce gaz etant toujo urs supe rieure a la pression de
+va p eu r saturee du m ercure a la tem peratu re de la nacelle. C ette tem perature etait
+connue par un couple th erm o-electriqu e dont une soudure penetrait dans le metal de
+la nacelle.
+   E ta n t donnee la faible quantite de m atiere s u r laquelle nous operions, nous avions
+besoin d ’ h vdrogene p articulierem ent p u r ; nous avons constate que 1 hydrogene purifie
+et desseche p ar les moyens ordinaires p ou vait encore alterer l’amalgame et le metal.
+P o u r achever la purification, l ’h yd rogene etait admis dans l ’ appareil au travers d ’un
+tube de platine chaufle a tem peratu re elevee dans un fo u r electrique. Ce procede de
+purification semble parfa it.
+
+    L a plus grande partie du mercure a ete distillee a 270° puis la tempe­
+rature a ete augmentee progressivement ainsi que la pression du gaz dans
+l’appareil. Alin de pouvoir observer le contenu de la nacąlle pendant toute
+la duree de l’operation, on chauflait a l’aide de bruleurs a gaz. Y ers 4oo°
+l ’amalgame etait solide mais fondait par elevation de temperature et
+degageait alors du mercure. Le point de fusion pouvait etre determine
+ tres exactement, il montait progressivement et a atteint -oo°. A cette
+temperature nous ne pouvions plus observer de distillation de mercure,
+aucune condensation ne se produisant sur la paroi froide. P a r contre, le
+metal a commence it se volatiliser abondamment et la vapeur attaquait
+energiquement le tube de quartz. L ’ operation a alors ete arretee. La nacelle
+contenait un metal blaric brillant, ayant une fusion brusque vers 700". Nous
+pensons que ce metal etait du radium sensiblement pur. 11 adherait forte-
+ment au fer et ne pouvait en etre detache facilement.
+    Le metal radium s’altere tres rapidemenl it I’air, il noircit immedia-
+                       SEANCE DU    5 SEPTEMBRE     iq io .                 525
+ lenient, probablemenl par suite de la formation d’un azoture. Quelques
+ parcelles de metal ont ete detachees a I’aide d’un petit burin, l’une d’ elles
+ tombant sur du papier blanc a produit un noircissemenl analogue a une
+ brulure. Le metal detache mis au contacl de l’eau, la decompose energique-
+ment et se dissout en grande partie, ce qui indiquerait que l’oxyde est
+soluble. II reste un residu noiratre qui s’est presque totalement dissous par
+addition de tres peu d’acide chlorhydrique, ce residu devait etre de l’azo-
+ture resultant de l’alteration du metal a fa ir. La dissolution dans 1’acide
+dilue ayarit ete presque complete, le mercure lie pouvait etre present-dans
+le inelal en quantite appreciable.
+   L a nacelle avec le metal restant a ete enfermee dans un lube scelle dans
+le vide pour permettre la mesure du rayonnement penetrant du inelal et
+pouvoir nous assurer que ses proprietes radioactives sont celles qu’011
+peut prevoir.
+   L ’equilibre radioactif n’est pas encore atteint, mais les premieres
+inesures montrent que l’accroissement de l’activite se fait bien suivant la loi
+de production de l’emanation, et que la radioactivite limite du metal doit
+etre a peu pres normale.
+   Le radium metallique etant beaucoup plus volatil que le baryum, nous
+nous proposons de le purifier par sublimation dans le vide sur une plaque
+de metal refroidie.
+
+HADIOACTIVITE. — Sur les ravons
+                           J    i3 du     radium a son minimum d ’hbtivite.
+                        Note de M. L kov Koi.owrat.
+
+     M. O. Hahn et Mllc L. Meitner ont Irouve recemment ( Phys. Zeitsc/ir.,
+I. X , 1909, p. 7 4 1) qu’une matiere contenant du radium et debarrassee,
+par la cliaufie ou par voie chimique, de l ’emanation et du depot actif, emet
+un rayonnement [3 qui doit, par consequent, etre attribue au radium lui—
+meme; jusque-la on avait admis (jue les rayons ft d ’une substance radifere
+ne \ enaient (jue des produits R a B , R a C et R aK . I )’apres ces auteurs, le
+nouveau rayonnement ' est tres absorbable (coefficient d’absorption
+[j. = 3 12 cm- ' ) ; il constituait, dans leurs experiences, une fraction notable
+du rayonnement           emis par la matiere lorsque le radium est en equilibre
+avec ses produits; cette fraction peut etre evaluee a 7 pour 100 environ, si
+l’on lient compte de ce que les rayons etaient absorbćs a un degre inćgal
+avant de penetrer dans la chambre d ionisation.

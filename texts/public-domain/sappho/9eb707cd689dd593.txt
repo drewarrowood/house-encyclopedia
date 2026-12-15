@@ -1,0 +1,172 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: sap me03
+Author: (not recorded)
+Figure: Sappho
+Card: Queen of Cups
+Date: (not recorded)
+Edition: LP/Voigt-type compilation; see README.txt
+Source URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me03.html
+Refetch URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me03.html
+Rights: public-domain
+Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+Catalog SHA-256: 9eb707cd689dd593641f05f088bdb8efaa0d507a3c4cf01d078d25172011c675
+Fetched SHA-256: 56b2c3f75b8e00e19fe60ce4dbe2c91ce424d133f4be93a9a3f2a036e5990618
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+<<< operis index   <<< retro   porro >>>
+
+BIBLIOTHECA AUGUSTANA
+
+ 
+
+Sappho
+
+ca. 630 - post 590
+
+	 
+
+Μελῶν γ´
+
+ 
+
+D. 56 - D. 62
+
+ 
+
+___________________________________________________
+
+ 
+
+ 
+
+	 
+
+D. 56  L.-P. 54
+
+(Snell)
+
+Pollux X 124 (II 227 Bethe)
+
+ 
+
+ἔλθοντ᾽ ἐξ ὀράνω πορφυρίαν περθέμενον χλάμυν
+
+ 
+
+_____
+
+ 
+
+D. 57  L.-P. 53
+
+(Snell)
+
+Schol. Theocr. 28 argum. (p. 334 Wendel)
+
+ 
+
+⊗
+
+Βροδοπάχεες ἄγναι Χάριτες, δεῦτε Δίος κόραι
+
+ 
+
+_____
+
+ 
+
+D. 58  L.-P. 55
+
+(Snell)
+
+Stob. flor. IV 12 (III 221 Hense)
+
+ 
+
+κατθάνοισα δὲ κείσηι, οὐδέ ποτα μναμοσύνα σέθεν
+
+ἔσσετ᾽ οὐδὲ πόθα <εἰς> ὔστερον· οὐ γὰρ πεδέχηις βρόδων
+
+τῶν ἐκ Πιερίας, ἀλλ᾽ ἀφάνης κἀν Ἀίδα δόμωι
+
+φοιτάσηις πὲδ ἀμαύρων νεκύων ἐκπεποταμένα.
+
+ 
+
+_____
+
+ 
+
+D. 59  L.-P. 147
+
+(Snell)
+
+Favorin. (Dio Prus.) or. 37, 47 (II 29 Arnim)
+
+ 
+
+μνάσεσθαί τινα φαῖμι . . . κἄψερον ἀμμέων.
+
+ 
+
+_____
+
+ 
+
+D. 60  L.-P. 56
+
+(Snell)
+
+Chrysipp. peri apoph. 13 (SVF II 55 Arnim)
+
+ 
+
+οὐδ᾽ ἴαν δοκίμωμι προσίδοισαν φάος ἀλίω
+
+ἔσσεσθαι σοφίαν πάρθενον εἰς οὔδενά πω χρόνον
+
+τεαύταν
+
+ 
+
+_____
+
+ 
+
+D. 61  L.-P. 57
+
+(Snell)
+
+vv. 1 et 3: Athen. I, 21 b,c (I, 46 Kaibel)
+
+v. 2: Maxim Tyr. 18, 9 (p. 231 Hobein)
+
+ 
+
+τίς δ᾽ ἀγροΐωτις θέλγει νόον . . . 
+
+ἀγροΐωτιν ἐπεμμένα στόλαν . . . 
+
+οὐκ ἐπισταμένα τὰ βράκε᾽ ἔλκην ἐπὶ τὼν σφύρων;
+
+ 
+
+_____
+
+ 
+
+D. 62  L.-P. i.a. 11
+
+(Treu)
+
+Anon. ap. Aldum Manutium, thes. cornuc. 268c
+
+ 
+
+Ἤρων ἐξεδίδαξ᾽ ἐ<γ> Γυάρων τὰν ἀνυόδρομον
+
+<<< operis index   <<< retro   porro >>>

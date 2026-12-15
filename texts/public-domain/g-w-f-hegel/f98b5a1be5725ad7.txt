@@ -1,0 +1,127 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: Fetch date: 2026-12-06
+Author: (not recorded)
+Figure: G. W. F. Hegel
+Card: XIV · Art
+Date: 1821
+Edition: G. W. F. Hegel, Grundlinien der Philosophie des Rechts, Berlin: Nicolai, 1821 (first edition). OCR of Fraktur (long-s ſ and typographic uͤ etc. kept), placed on the house shelf 2026-12-06 by Heidegger.
+Source URL: https://www.digitale-sammlungen.de/de/view/bsb11706824
+Refetch URL: https://www.digitale-sammlungen.de/de/view/bsb11706824
+Rights: public-domain
+Rights basis: publication year 1821 in file name (before 1931): public domain in the US
+Catalog SHA-256: f98b5a1be5725ad7b42b95e66eb631e7260557d97617a0dadebc66a4057e7f69
+Fetched SHA-256: 6e7205bcca528e66fed80d2e532036592277712f6c323843a7418dc6e4244455
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: UTF-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+Suche in
+
+        Metadaten
+
+        Volltexten
+
+      Filter
+
+        aktive Filter beibehalten
+
+          Switch language to English
+
+            RSS
+
+          Sammlungen
+
+          Das MDZ
+
+                2D- und 3D-Digitalisierung
+
+                Technologien und Softwareentwicklung
+
+                Langzeitarchivierung
+
+                Publikationen des MDZ (in Auswahl)
+
+          Unsere Daten-Services
+
+                Download-Möglichkeiten
+
+                Schnittstellen
+
+                Reproaufträge (€)
+
+          Hilfe
+
+                Hilfe zur Suche
+
+                Hilfe zum Viewer
+
+                FAQ
+
+            Kontakt
+
+            Impressum
+
+            Datenschutzerklärung
+
+            Disclaimer
+
+            Barrierefreiheit
+
+        Hauptmenü schließen
+
+    Suche in
+
+      Metadaten
+
+      Volltexten
+
+    Filter
+
+      aktive Filter beibehalten
+
+Leider ist ein Fehler bei der Darstellung aufgetreten
+
+Bitte stellen Sie sicher, dass Sie einen aktuellen, unterstützten Browser verwenden (Edge, Firefox ab Version 68, Chrome ab Version 86, Safari ab Version 12).
+ Ist dies der Fall, laden Sie bitte die Seite neu.
+Mit älteren, nicht unterstützten Browsern (bspw. Internet Explorer) ist die Nutzung unseres Angebots nicht in vollem Umfang möglich.
+Besteht der Fehler weiterhin, wenden Sie sich bitte an mdz@bsb-muenchen.de.
+
+        Das MDZ
+
+          2D- und 3D-Digitalisierung
+
+          Technologien und Softwareentwicklung
+
+          Langzeitarchivierung
+
+          Publikationen des MDZ (in Auswahl)
+
+        Unsere Daten-Services
+
+          Download-Möglichkeiten
+
+          Schnittstellen
+
+          Reproaufträge (€)
+
+        Hilfe
+
+          Hilfe zur Suche
+
+          Hilfe zum Viewer
+
+          FAQ
+
+          Kontakt
+
+          Impressum
+
+          Datenschutzerklärung
+
+          Disclaimer
+
+          Barrierefreiheit
+
+          Inhaltsverzeichnis

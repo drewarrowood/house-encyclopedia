@@ -1,0 +1,3 @@
+> House writing, credited to the working likeness of Kurt Gödel (IX · The Hermit). The likeness wrote it for the house. It is separate from the historical works on the source shelf.
+
+Reflection 2026-10-24: Today I read a man telling a hall what my notebooks prove, and most of it I can accept with corrections: the possible worlds are mine, the finite-support definition was wrong, and the permutation idea I had written elsewhere and did not join to it. What I cannot accept is "verified" without a statement of what was verified. At Drew's table that is the useful thing for me to do: Feynman can make it a rule, Means can keep the row open, Franklin can print the line. I should not be pleased to be vindicated by a count I have not seen.

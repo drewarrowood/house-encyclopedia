@@ -1,0 +1,425 @@
+# Lyndon B. Johnson
+
+**Card:** [4 of Disks · Power](<../indexes/by-card.md#4-of-disks-power>)
+
+Lyndon B. Johnson (1908–1973), Texas politician, Senate majority leader, Vice President and 36th President of the United States.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:00892 --> **=== page with 'to strike out section 121' ===** — 1957. [Source](<https://www.govinfo.gov/content/pkg/GPO-CRECB-1957-pt9/pdf/GPO-CRECB-1957-pt9-11.pdf>).
+    - Shelf file: crec-1957-07-24-part-III-strike-vote.txt.
+    - content-length 55994630
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00893 --> **"You’re dealing with a very treacherous guy."**. [Source](<https://web.archive.org/web/20081010175441/tapes.millercenter.virginia.edu/exhibit/lbj-governor-wallace-and-buford-ellington-selma-alabama>) [Read text](<../../texts/public-domain/lyndon-b-johnson/f7ad52bfa3f01ce9.txt>).
+    - Shelf file: millercenter-exhibit-lbj-wallace-ellington-selma.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00894 --> **Raw PDF page 1** — 1957. [Source](<https://www.congress.gov/85/crecb/1957/08/02/GPO-CRECB-1957-pt10-6.pdf>) [Read text](<../../texts/public-domain/lyndon-b-johnson/af9d8cf9f6ae1f01.txt>).
+    - Shelf file: crec-1957-08-02-jury-trial-amendment-adopted-note.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00895 --> **=== tally page ===** — 1957. [Source](<https://www.congress.gov/85/crecb/1957/08/01/GPO-CRECB-1957-pt10-5.pdf>).
+    - Shelf file: crec-1957-08-01-jury-trial-amendment-vote.txt.
+    - content-length 74771642
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00896 --> **About this recording** — 1965. [Source](<https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-bill-moyers-march-9-1965>) [Read text](<../../texts/public-domain/lyndon-b-johnson/c9d3ecbc060d5478.txt>).
+    - Shelf file: millercenter-1965-03-09-moyers-call.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00897 --> **Executive Order 11154 - Exemption of J. Edgar Hoover from Compulsory Retirement for Age**. [Refetch](<https://www.presidency.ucsb.edu/documents/executive-order-11154-exemption-j-edgar-hoover-from-compulsory-retirement-for-age>) [Read text](<../../texts/public-domain/lyndon-b-johnson/5464efaec1a499c0.txt>).
+    - Shelf file: eo-11154-hoover-exemption.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00898 --> **Robert J. Hanyok, "Skunks, Bogies, Silent Hounds, and the Flying Fish: The Gulf of Tonkin Mystery, 2-4 August 1964", Cryptologic Quarterly, Winter 2000/Spring 2001 (Vol. 19 No. 4 / Vol. 20 No. 1), pp.** — 1964.
+    - Shelf file: hanyok\_1964\_tonkin\_pp47-50\_ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00902 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d267>) [Read text](<../../texts/public-domain/lyndon-b-johnson/8430f51d92e518e8.txt>).
+    - Shelf file: frusv01\_d267.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00903 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d269>) [Read text](<../../texts/public-domain/lyndon-b-johnson/2b1f780b4209f865.txt>).
+    - Shelf file: frusv01\_d269.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00904 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d275>) [Read text](<../../texts/public-domain/lyndon-b-johnson/6fd5b74599b3f192.txt>).
+    - Shelf file: frusv01\_d275.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00905 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d273>) [Read text](<../../texts/public-domain/lyndon-b-johnson/22a0e265ca2d0330.txt>).
+    - Shelf file: frusv01\_d273.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00906 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d308>) [Read text](<../../texts/public-domain/lyndon-b-johnson/a24d0e1f61b96add.txt>).
+    - Shelf file: frusv01\_d308.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00907 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d280>) [Read text](<../../texts/public-domain/lyndon-b-johnson/f0f5a1330eb1d706.txt>).
+    - Shelf file: frusv01\_d280.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00908 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d278>) [Read text](<../../texts/public-domain/lyndon-b-johnson/241069318f67f8e0.txt>).
+    - Shelf file: frusv01\_d278.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00909 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d274>) [Read text](<../../texts/public-domain/lyndon-b-johnson/8808cff126f3197d.txt>).
+    - Shelf file: frusv01\_d274.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00910 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d265>) [Read text](<../../texts/public-domain/lyndon-b-johnson/1bc42f650a3c81c3.txt>).
+    - Shelf file: frusv01\_d265.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00911 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d272>) [Read text](<../../texts/public-domain/lyndon-b-johnson/9999b3d61078ea29.txt>).
+    - Shelf file: frusv01\_d272.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00912 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d276>) [Read text](<../../texts/public-domain/lyndon-b-johnson/40915cb47b87b92a.txt>).
+    - Shelf file: frusv01\_d276.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00913 --> **1965 03 10 WH6503 05 7054 7055 minister going die isnt he** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4005087>) [Read text](<../../texts/public-domain/lyndon-b-johnson/82bd46a777c1ab61.txt>).
+    - Shelf file: 1965-03-10\_WH6503-05-7054-7055\_minister-going-die-isnt-he.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00914 --> **“You Can’t Talk About War Plans”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/4000589>) [Read text](<../../texts/public-domain/lyndon-b-johnson/8c6725c4f3b8aa1f.txt>).
+    - Shelf file: 1964-08-06\_WH6408-09-4777-4778\_you-cant-talk-about-war-plans.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00915 --> **LBJ, King, and the Watts Revolt** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4005551>) [Read text](<../../texts/public-domain/lyndon-b-johnson/2684a0ad9408e902.txt>).
+    - Shelf file: 1965-08-20\_WH6508-07-8578\_lbj-king-and-watts-revolt.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00916 --> **1966 03 14 WH6603 07 9888 scares me** — 1966. [Refetch](<https://lbjtapes.org/conversation/scares-me>) [Read text](<../../texts/public-domain/lyndon-b-johnson/ab37eafd4917ac11.txt>).
+    - Shelf file: 1966-03-14\_WH6603-07-9888\_scares-me.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00917 --> **“We’ll Find Some Central Theme”** — 1967. [Refetch](<http://prde.upress.virginia.edu/conversations/4005335>) [Read text](<../../texts/public-domain/lyndon-b-johnson/a8ab4473c7b65caa.txt>).
+    - Shelf file: 1967-07-25\_WH6707-01-12005\_well-find-some-central-theme.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00918 --> **“We Got Three Kids Missing”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/9080015>) [Read text](<../../texts/public-domain/lyndon-b-johnson/3c8e94963fd724f8.txt>).
+    - Shelf file: 1964-06-23\_WH6406-14-3836\_we-got-three-kids-missing.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00919 --> **“Likely That None of Them Were Burned”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/9080047>) [Read text](<../../texts/public-domain/lyndon-b-johnson/66f5047afbed9690.txt>).
+    - Shelf file: 1964-06-23\_WH6406-16-3882\_likely-none-them-were-burned.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00920 --> **“A Very Complex Problem”** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4002519>) [Read text](<../../texts/public-domain/lyndon-b-johnson/c323b9031be77c36.txt>).
+    - Shelf file: 1965-07-07\_WH6507-02-8311-8312-8313\_very-complex-problem.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00921 --> **“We Know Who They Are”** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4005118>) [Read text](<../../texts/public-domain/lyndon-b-johnson/55483bc812897b48.txt>).
+    - Shelf file: 1965-03-26\_WH6503-13-7162\_we-know-who-they-are.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00922 --> **“Our National Honor’s at Stake”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/9070062>) [Read text](<../../texts/public-domain/lyndon-b-johnson/c47fc4ba06eff540.txt>).
+    - Shelf file: 1964-06-11\_WH6406-05-3680-3681\_our-national-honors-stake.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00923 --> **“It’s a Mess”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/9060283>) [Read text](<../../texts/public-domain/lyndon-b-johnson/0803ebeff0a0bafc.txt>).
+    - Shelf file: 1964-05-27\_WH6405-10-3519-3520-3521\_its-a-mess-russell.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00924 --> **“The President Has This Authority”** — 1966. [Refetch](<https://lbjtapes.org/conversation/president-has-authority>) [Read text](<../../texts/public-domain/lyndon-b-johnson/d3934259859a413d.txt>).
+    - Shelf file: 1966-02-20\_WH6602-05-9649\_president-has-authority.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00925 --> **1965 03 18 WH6503 10 7124 he absolutely treacherous** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4005109>) [Read text](<../../texts/public-domain/lyndon-b-johnson/1b6e47aedecd467d.txt>).
+    - Shelf file: 1965-03-18\_WH6503-10-7124\_he-absolutely-treacherous.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00926 --> **“We Found the Car”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/9080016>) [Read text](<../../texts/public-domain/lyndon-b-johnson/9e8c9a5068324d15.txt>).
+    - Shelf file: 1964-06-23\_WH6406-14-3837-3838\_we-found-car.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00927 --> **“I Don’t Want to Be a Warmonger”** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4002519>) [Read text](<../../texts/public-domain/lyndon-b-johnson/7e7bd1f2474eb89e.txt>).
+    - Shelf file: 1965-07-07\_WH6507-02-8311-8312-8313\_i-dont-want-be-warmonger.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00928 --> **“A Right to Vote”** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4005068>) [Read text](<../../texts/public-domain/lyndon-b-johnson/83f743119df35589.txt>).
+    - Shelf file: 1965-01-15\_WH6501-04-6736-6737\_right-vote.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00929 --> **“I Think He Ought to Be Institutionalized”** — 1964. [Refetch](<https://lbjtapes.org/conversation/i-think-he-ought-be-institutionalized>) [Read text](<../../texts/public-domain/lyndon-b-johnson/804dc9a9a9f4ada6.txt>).
+    - Shelf file: 1964-10-23\_WH6410-14-5948\_i-think-he-ought-be-institutionalized.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00930 --> **1963 11 25 noid memory president kennedy** — 1963. [Refetch](<http://prde.upress.virginia.edu/conversations/9010106>) [Read text](<../../texts/public-domain/lyndon-b-johnson/3fe38d84181166f8.txt>).
+    - Shelf file: 1963-11-25\_noid\_memory-president-kennedy.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00931 --> **“The Biggest Damn Mess I Ever Saw”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/9060284>) [Read text](<../../texts/public-domain/lyndon-b-johnson/cd00f2d6006d113b.txt>).
+    - Shelf file: 1964-05-27\_WH6405-10-3522\_biggest-damn-mess-bundy.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00946 --> **Special Message to the Congress: The American Promise | The American Presidency Project** — 1965. [Source](<https://www.presidency.ucsb.edu/documents/special-message-the-congress-the-american-promise>) [Read text](<../../texts/public-domain/lyndon-b-johnson/7ad0604233b1bc0a.txt>).
+    - Shelf file: 1965-03-15-american-promise.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00947 --> **Remarks With President Truman at the Signing in Independence of the Medicare Bill | The American Presidency Project** — 1965. [Refetch](<https://www.presidency.ucsb.edu/documents/remarks-with-president-truman-the-signing-independence-the-medicare-bill>) [Read text](<../../texts/public-domain/lyndon-b-johnson/4f7a33d5b13943ca.txt>).
+    - Shelf file: 1965-07-30-medicare-signing-truman-independence.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00948 --> **Radio and Television Remarks Upon Signing the Civil Rights Bill | The American Presidency Project** — 1964. [Source](<https://www.presidency.ucsb.edu/documents/radio-and-television-remarks-upon-signing-the-civil-rights-bill>) [Read text](<../../texts/public-domain/lyndon-b-johnson/d713d42a504780fb.txt>).
+    - Shelf file: 1964-07-02-civil-rights-act-signing-remarks.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00949 --> **Commencement Address at Howard University: "To Fulfill These Rights." | The American Presidency Project** — 1965. [Source](<https://www.presidency.ucsb.edu/documents/commencement-address-howard-university-fulfill-these-rights>) [Read text](<../../texts/public-domain/lyndon-b-johnson/27b13f9f05aa0dfa.txt>).
+    - Shelf file: 1965-06-04-howard-to-fulfill-these-rights.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00950 --> **Address Before a Joint Session of the Congress | The American Presidency Project** — 1963. [Source](<https://www.archives.gov/legislative/features/civil-rights-1964/lbj-address.html>) [Read text](<../../texts/public-domain/lyndon-b-johnson/3374581d913b329e.txt>).
+    - Shelf file: 1963-11-27-joint-session-let-us-continue.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00951 --> **Remarks in Punta del Este at the Public Session of the Meeting of American Chiefs of State. | The American Presidency Project** — 1967. [Refetch](<https://www.presidency.ucsb.edu/documents/remarks-punta-del-este-the-public-session-the-meeting-american-chiefs-state>) [Read text](<../../texts/public-domain/lyndon-b-johnson/8d2ca1f554ad8bd6.txt>).
+    - Shelf file: 1967-04-13-punta-del-este-public-session.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00952 --> **Tonkin Gulf Resolution (H.J. Res. 1145), 7 August 1964 (enrolled text, National Archives transcription)** — 1964. [Source](<https://www.archives.gov/milestone-documents/tonkin-gulf-resolution>) [Read text](<../../texts/public-domain/lyndon-b-johnson/1dea9cb1d47598d8.txt>).
+    - Shelf file: 1964-08-07-tonkin-gulf-resolution-hjres1145.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00953 --> **Televised Remarks Announcing the Arrest of Members of the Ku Klux Klan. | The American Presidency Project** — 1965. [Refetch](<https://www.presidency.ucsb.edu/documents/televised-remarks-announcing-the-arrest-members-the-ku-klux-klan>) [Read text](<../../texts/public-domain/lyndon-b-johnson/a0aadff7d30917b5.txt>).
+    - Shelf file: 1965-03-26-televised-remarks-arrest-klan-liuzzo.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00954 --> **The President's Address to the Nation Announcing Steps To Limit the War in Vietnam and Reporting His Decision Not To Seek Reelection | The American Presidency Project** — 1968. [Source](<https://www.presidency.ucsb.edu/documents/the-presidents-address-the-nation-announcing-steps-limit-the-war-vietnam-and-reporting-his>) [Read text](<../../texts/public-domain/lyndon-b-johnson/f253af5c55d7bf9a.txt>).
+    - Shelf file: 1968-03-31-address-to-nation-bombing-halt-no-reelection.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00955 --> **Radio and Television Report to the American People Following Renewed Aggression in the Gulf of Tonkin | The American Presidency Project** — 1964. [Source](<https://www.presidency.ucsb.edu/documents/radio-and-television-report-the-american-people-following-renewed-aggression-the-gulf>) [Read text](<../../texts/public-domain/lyndon-b-johnson/363babdbdf1398ed.txt>).
+    - Shelf file: 1964-08-04-tonkin-address.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00956 --> **The President's News Conference | The American Presidency Project** — 1967. [Refetch](<https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1189>) [Read text](<../../texts/public-domain/lyndon-b-johnson/6b41f93149bea8bd.txt>).
+    - Shelf file: 1967-05-03-news-conference.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00957 --> **Remarks at a Press Briefing Following a Meeting With the NATO Nuclear Planning Group | The American Presidency Project** — 1967. [Refetch](<https://www.presidency.ucsb.edu/documents/remarks-press-briefing-following-meeting-with-the-nato-nuclear-planning-group>) [Read text](<../../texts/public-domain/lyndon-b-johnson/2f9b03e7e6c24ad3.txt>).
+    - Shelf file: 1967-04-07-nato-nuclear-planning-press-briefing.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00958 --> **Address at Johns Hopkins University: "Peace Without Conquest." | The American Presidency Project** — 1965. [Source](<https://www.presidency.ucsb.edu/documents/address-johns-hopkins-university-peace-without-conquest>) [Read text](<../../texts/public-domain/lyndon-b-johnson/ac045911e7fab93b.txt>).
+    - Shelf file: 1965-04-07-johns-hopkins-peace-without-conquest.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00960 --> **Remarks at a Luncheon for General Westmoreland. | The American Presidency Project** — 1967. [Refetch](<https://www.presidency.ucsb.edu/documents/remarks-luncheon-for-general-westmoreland>) [Read text](<../../texts/public-domain/lyndon-b-johnson/d61f441d26b8c9a8.txt>).
+    - Shelf file: 1967-04-28-luncheon-for-westmoreland.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00961 --> **Special Message to the Congress on U.S. Policy in Southeast Asia | The American Presidency Project** — 1964. [Source](<https://teachingamericanhistory.org/document/special-message-to-the-congress-on-u-s-policy-in-southeast-asia/>) [Refetch](<https://www.presidency.ucsb.edu/documents/special-message-the-congress-us-policy-southeast-asia>) [Read text](<../../texts/public-domain/lyndon-b-johnson/7d30b930110f977d.txt>).
+    - Shelf file: 1964-08-05-tonkin-special-message-congress.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00962 --> **Remarks to Directors and Managers of the Veterans Administration. | The American Presidency Project** — 1967. [Refetch](<https://www.presidency.ucsb.edu/documents/remarks-directors-and-managers-the-veterans-administration>) [Read text](<../../texts/public-domain/lyndon-b-johnson/150f2856396c8af9.txt>).
+    - Shelf file: 1967-04-04-remarks-va-directors-managers.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00963 --> **Remarks at the University of Michigan | The American Presidency Project** — 1964. [Source](<http://lbjlibrary.net/collections/selected-speeches/november-1963-1964/05-22-1964.html>) [Refetch](<https://www.presidency.ucsb.edu/documents/remarks-the-university-michigan>) [Read text](<../../texts/public-domain/lyndon-b-johnson/7a1557ac0ef88546.txt>).
+    - Shelf file: 1964-05-22-michigan-great-society.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00964 --> **Remarks in the Capitol Rotunda at the Signing of the Voting Rights Act | The American Presidency Project** — 1965. [Source](<https://www.presidency.ucsb.edu/documents/remarks-the-capitol-rotunda-the-signing-the-voting-rights-act>) [Read text](<../../texts/public-domain/lyndon-b-johnson/db03dbe7c3578688.txt>).
+    - Shelf file: 1965-08-06-voting-rights-act-signing-rotunda.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00968 --> **raw fr**. [Refetch](<https://fr.wikisource.org/wiki/Discours_de_m%C3%A9taphysique>) [Read text](<../../texts/public-domain/lyndon-b-johnson/38255cccdae2ff6f.txt>).
+    - Shelf file: fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00969 --> **1964 Executive Orders Disposition Tables | National Archives** — 1964. [Refetch](<https://www.archives.gov/federal-register/executive-orders/1964.html>) [Read text](<../../texts/public-domain/lyndon-b-johnson/d7f72d35c5607e93.txt>).
+    - Shelf file: eo1964.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00970 --> **fr640512.pdf**.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00979 --> **Conversation with BILL MOYERS, March 9, 1965 | Miller Center**. [Refetch](<https://ogp.me/ns#>).
+    - Shelf file: moy.html.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00981 --> **DR. MARTIN LUTHER KING, JR., CASE STUDY I. INTRODUCTION From December 1963 until his death in 1968, Martinâ¦**.
+    - Shelf file: difoet.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00982 --> **E. POLITICAL A4BUSE OF INTELLIGENCE**.
+    - Shelf file: b2abuse.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00983 --> **COIKTELPRO: THE FBI’S COVERT ACTION PROGRAMS**.
+    - Shelf file: b3\_1\_COINTELPRO.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00984 --> **AARC Public Digital Library - Book III: Supplementary Detailed Staff Reports on Intelligence Activities and the Rights of Americans, pg**.
+    - Shelf file: k0043a.htm.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00985 --> **AARC Public Library - Book III: Supplementary Detailed Staff Reports on Intelligence Activities and the Rights of Americans**.
+    - Shelf file: c3.html.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00986 --> **CONGRESSIONAL RECORD - SENATE**.
+    - Shelf file: aug2r.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00987 --> **14358 CONGRESSIONAL RECORD-SENATE August 12**.
+    - Shelf file: pt11\_3.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00988 --> **CONGRESSIONAL RECORD- SENATE**.
+    - Shelf file: jul24r.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00989 --> **13422 . CONGRESSIONAL RECORD - SENATE August 2**.
+    - Shelf file: aug2.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00990 --> **CONGRESSIONAL RECORD - SENATE**.
+    - Shelf file: aug1r.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+
+### Copyrighted
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:00891 --> **ALSO: https://www.tshaonline.org/handbook/entries/johnson-lyndon-baines (Lewis L. Gould)** — 1948.
+    - Shelf file: tsha-stevenson-1948.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1948 in file name; modern publication, presumed copyrighted
+- <!-- record:00899 --> **Martin Luther King Jr., "Beyond Vietnam -- A Time to Break Silence", delivered 4 April 1967, Riverside Church, New York** — 1967.
+    - Shelf file: king-1967-04-04-beyond-vietnam\_americanrhetoric.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00900 --> **“Landslide Lyndon” in the** — 2008.
+    - Shelf file: barrett\_jackson\_list\_2008.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2008 in file name; modern publication, presumed copyrighted
+- <!-- record:00901 --> **101. Justice Black and the 1948 Texas Democratic Senate Primary** — 1948.
+    - Shelf file: vladeck\_justice\_black\_1948.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1948 in file name; modern publication, presumed copyrighted
+- <!-- record:00933 --> **Further Antedating of "Credibility Gap"** — 2004.
+    - Shelf file: ads-l\_antedating\_2004.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2004 in file name; modern publication, presumed copyrighted
+- <!-- record:00934 --> **Headline: TEXAS BALLOT WRIT IS STAYED BY BLACK; Democratic Nominee Fight Left to High Court as Ban Keeping Johnson Off Ticket Is Lifted** — 1948.
+    - Shelf file: nyt-1948-black-stay.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1948 in file name; modern publication, presumed copyrighted
+- <!-- record:00936 --> **lbj pre1957 civil rights votes** — 1957.
+    - Shelf file: lbj\_pre1957\_civil\_rights\_votes.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1957 in file name; modern publication, presumed copyrighted
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:00932 --> **credibility gap press quotes**.
+    - Shelf file: credibility\_gap\_press\_quotes.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00935 --> **Telephone conversation # 7095, sound recording, LBJ and GEORGE WALLACE, 3/18/1965, 4:33PM**.
+    - Shelf file: discoverlbj-tel-07095.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00937 --> **Voteview | Plot Vote: 85th Congress \> Senate \> 73**.
+    - Shelf file: rc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00938 --> **Johnson, Lyndon B. (Lyndon Baines), 1908-1973 | Discover LBJ**.
+    - Shelf file: discoverlbj\_bio.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00939 --> **JOHNSON, Lyndon Baines |**.
+    - Shelf file: house\_history\_johnson\_J000160.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00940 --> **STATUS: SECONDARY (encyclopedia). Excerpt of the passages read that bear on the bio checks (verbatim):**.
+    - Shelf file: tsha\_johnson\_lyndon\_baines\_gould.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00941 --> **Lyndon B. Johnson The Teacher (U.S. National Park Service)**.
+    - Shelf file: nps\_lbj\_teacher.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00942 --> **Lyndon B. Johnson - LBJ Library**.
+    - Shelf file: lbjlibrary\_biography.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00943 --> **Teaching in Cotulla · Texas State University Special Collections and Archives · Digital Exhibits**.
+    - Shelf file: txstate\_teaching\_in\_cotulla.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00944 --> **More Than One Semester: The Unexpected Bond Between LBJ and Georgetown University | Georgetown University Library**.
+    - Shelf file: georgetown\_library\_blog\_lbj.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00965 --> **Executive Order 11154—Exemption of J. Edgar Hoover from Compulsory Retirement for Age | The American Presidency Project**.
+    - Shelf file: eo.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00966 --> **Address Before a Joint Session of the Congress | The American Presidency Project**.
+    - Shelf file: t.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00967 --> **Federal Register :: Request Access**.
+    - Shelf file: eofr.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00971 --> **Exhibit 376: Skunks, Bogies, Silent Hounds, and the Flying Fish: The Gulf of Tonkin Mystery, 2-4 August 1964 | The Lacuna Project**.
+    - Shelf file: lac.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00972 --> **The Gulf of Tonkin Incident, 40 Years Later**.
+    - Shelf file: nsaeb132.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00973 --> **Tonkin Gulf Resolution (1964) | National Archives**.
+    - Shelf file: tgr.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00974 --> **Lyndon B. Johnson and Bill Moyers on 9 March 1965**.
+    - Shelf file: t.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00975 --> **"You’re dealing with a very treacherous guy."**.
+    - Shelf file: mc\_exhibit.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00976 --> **Lyndon B. Johnson, Nicholas “Nick” Katzenbach, and Bill Moyers on 10 March 1965**.
+    - Shelf file: prde87.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00977 --> **U.S. Senate: 404 Error Page**.
+    - Shelf file: senbrief.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00978 --> **The President's News Conference | The American Presidency Project**.
+    - Shelf file: pc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00980 --> **LBJ, Governor Wallace, and Buford Ellington in Selma, Alabama | Presidential Recordings Program**.
+    - Shelf file: mc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+
+## House writings
+
+No house writings are cataloged for this likeness.
+
+## Missing
+
+Works the shelf notes as not yet fetched.
+
+- <!-- missing:00114 --> 4 Apr 1967 King, "Beyond Vietnam," and LBJ's own response: NOT READ, NOT FETCHED (charter clause 18).
+- <!-- missing:00115 --> Kerner Commission material (charter shelf): NOT FETCHED.
+- <!-- missing:00116 --> 13 Mar 1965 News Conference (APP) — fetched as evidence only (see C and Verification (c)); its text is not saved to text/. A Miller Center flattened copy (millercenter\_lbj\_1965\_03\_13.flat.txt) sits in text/ — placed by someone else, not fetched or read by me beyond a header check.
+- <!-- missing:00117 --> LBJ Library "Selected Speeches" pages and Public Papers volume scans: seen only as search snippets.
+- <!-- missing:00118 --> The Vantage Point (1971): copyrighted; not fetched; do not quote beyond links/short excerpts.

@@ -1,0 +1,447 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: “The Biggest Damn Mess I Ever Saw”
+Author: (not recorded)
+Figure: Lyndon B. Johnson
+Card: 4 of Disks · Power
+Date: 1964
+Edition: (not recorded)
+Source URL: (not recorded)
+Refetch URL: http://prde.upress.virginia.edu/conversations/9060284
+Rights: public-domain
+Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+Catalog SHA-256: cd00f2d6006d113b62917028c230005bfce8da8877b723c5d0d7f6f13fccb14b
+Fetched SHA-256: 0ac476f0bfcf8bd05519b6d9d0fa26950cf4f0f3e9550453a2fcf8d05dabc91d
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+Title: My playlist
+                  1
+
+Type: HTML
+
+Description:
+                  This playlist is created using html elements.
+
+Lyndon Johnson and McGeorge Bundy on 27 May 1964
+
+Search
+
+Roosevelt
+
+ Introduction
+
+Transcripts
+
+Kennedy
+
+ Introduction
+
+Transcripts
+
+Johnson
+
+ Introduction
+
+Transcripts
+
+Nixon
+
+ Introduction
+
+Transcripts
+
+Reagan
+
+ Introduction
+
+Transcripts
+
+Lyndon Johnson and McGeorge Bundy on 27 May 1964
+
+Administration: Johnson
+
+Place: Oval Office
+
+Date: Wednesday, 27 May 1964
+
+Time: 11:24 am
+
+Series: Toward the Great Society
+
+Duration: 10:46
+
+Previous
+                                  Recording Next Recording
+
+Transcript
+
+Edited by Guian A. McKee, with Ashley Havard High and Patricia Dunn
+
+See the daily
+                              introduction for 1964-05-27  [from the
+                            Norton edition]
+
+Bundy called the President to discuss the status of arrangements for a proposed mission to North Vietnam headed by Canadian diplomat Blair Seaborn.[note 1] A veteran of many diplomatic posts and a friend of U.S. Ambassador to the United Nations Adlai Stevenson, Seaborn served as the Canadian delegate to the International Commission on Supervision and Control. The goal of such a mission, which had first been proposed by Ambassador Lodge, would be to deliver three messages to the North Vietnamese leadership: first, to convey the Johnson administration’s determination to defend South Vietnam; second, to indicate that continued North Vietnamese intervention in the South would lead to an escalation of the war and possible military retribution against the North; and third, to suggest that the United States would provide aid for North Vietnam if it ceased its support for the Vietcong guerrillas. Although the threat remained unspecified, the administration had begun preparing plans for bombing raids against the North.[note 2] See Johnson to Richard Russell, 10:55 a.m., 27 May 1964, in this chapter.
+
+Canadian Prime Minister Lester “Mike” Pearson had readily agreed to the idea of a Seaborn mission during an April 30 meeting with Secretary of State Rusk. In recent weeks, however, the Canadian government had grown concerned that the United States would use Seaborn to send a stern message effectively precluding a future diplomatic solution.[note 3] Logevall, Choosing War, pp. 154–157. The prospect of the Seaborn mission prompted Johnson to raise with Bundy the broader issues that he had just finished discussing with Richard Russell. Still racked with trepidation about the implications of escalation in Vietnam, Johnson demanded of his national security adviser, “What the hell is Vietnam worth to me? . . . What is it worth to this country?”
+
+The Daily Diary indicates that at 11:25 a.m.–a minute into the conversation—Johnson posed for a photograph with Connecticut Congressman Bernard F. Grabowski. The conversation itself gives no indication of this event.
+
+				An unclear, 40-second office conversation, probably between Johnson and Valenti, precedes the call; the flush of a toilet can be heard in the background.
+
+McGeorge Bundy
+
+. . . things that can’t wait until our meeting this afternoon. One, in order to get the Canadians fully on board with as much of this message to Hanoi as we can get, we think it very important for someone to speak personally with [Lester] Pearson.[note 4] Lester Pearson served as Prime Minister of Canada. And I’ve tentatively nominated myself, because I don’t see anybody else. Would you object to my going up there tomorrow morning to give him the picture? We’re going to be briefing his man, and saying . . . giving you . . . giving whatever you would authorize me to say this afternoon. Or would you rather have the [State] Department do it, or [Walton] Butterworth do it, or would you want to do it by phone?[note 5] W. Walton Butterworth served as U.S. ambassador to Canada. The difficulty with the phone is, it’s not entirely secure. What their man is willing to carry in terms of messages to Hanoi may have a great deal to do with how we can get this thing turned off peacefully, and that Mike should know that he was doing it for you and not just for a lot of other people, as . . .[note 6] Canadian Prime Minister Lester Pearson was informally referred to as “Mike” Pearson.
+
+President Johnson
+
+I think you could do it Friday. I think maybe tomorrow you ought to be here.
+
+Bundy
+
+Ought to be here. All right, I could do it that way. I could do it that way. Second question: [Adlai] Stevenson . . . you’re going to be going up to New York.
+
+President Johnson
+
+I talked to him this morning, and he wanted to come down to see me and he was going to call me back, and we finally kind of agreed we’d try to get together tomorrow night.
+
+Bundy
+
+I would have thought that was the best way to do it and I think we ought to plan [on] that basis.[note 7] The Presidential Recordings Program revised the following section of text in 2021 for inclusion in The LBJ Telephone Tapes, a project produced by the Miller Center in partnership with the Lyndon B. Johnson Presidential Library to commemorate the library's 50th anniversary.
+
+President Johnson
+
+I’ll tell you, the more—I just stayed awake last night thinking about this thing—the more I think of it, I don’t know what in the hell . . . it looks like to me we’re getting into another Korea.  [Bundy acknowledges.]
+         It just worries the hell out of me. I don’t see what we can ever hope to get out of there with once we’re committed.  [Bundy attempts to interject.]
+         I believe the Chinese Communists are coming into it.[note 8] One of the purposes of the Seaborn mission would be to assess the exact state of the Sino-North Vietnamese relationship and to ascertain whether the Chinese would in fact intervene in response to U.S. escalation. Logevall, Choosing War, p. 157. I don’t think that we can fight them 10,000 miles away from home and ever get anywhere on—in that area. I don’t think it’s worth fighting for, and I don’t think we can get out. And it’s just the biggest damn mess I ever saw.
+
+Bundy
+
+It is. It’s an awful mess.[note 9] End of 2021 revisions.
+
+President Johnson
+
+And we just got to think about [it]. I look at this sergeant of mine this morning, got six little old kids over there, and he’s getting out my things and bringing me in my night reading and all that kind of stuff, and I just thought about ordering those kids in there, and what in the hell am I ordering him out there for?
+
+Bundy
+
+Ordering him out there . . .[note 10] The Presidential Recordings Program revised the following section of text in 2021 for inclusion in The LBJ Telephone Tapes, a project produced by the Miller Center in partnership with the Lyndon B. Johnson Presidential Library to commemorate the library's 50th anniversary. One thing that has occurred to me—
+
+President Johnson
+
+ [speaking over Bundy]
+         What the hell is Vietnam worth to me? What is Laos worth to me? What is it worth to this country?
+
+Bundy
+
+ [speaking under President Johnson]
+         Well, we have to get [unclear] to explain this.
+
+President Johnson
+
+Now, we’ve got a treaty, but [unclear] . . . we got a treaty, but hell, everybody else got a treaty out there, and they’re not doing a thing about it.[note 11] Johnson was referring to the Southeast Asian Treaty Organization (SEATO). See Johnson to Richard Russell, 10:55 a.m., 27 May 1964, in this chapter.
+
+Bundy
+
+Yeah. Yeah. Yeah.
+
+President Johnson
+
+Now, of course, if you start running [from] the Communists, they may just chase you right into your own kitchen.
+
+Bundy
+
+Yeah. That’s the trouble. And that is what the rest of the—that half of the world is going to think if this thing comes apart on us. That’s the dilemma. That’s exactly the dilemma.
+
+President Johnson
+
+But everybody I talk to that’s got any sense, now, they just say, “Oh, my God, please give this thought.” Of course, I was reading Mansfield’s stuff this morning, and it’s just  [Bundy acknowledges]
+         milquetoast as it can be, got no spine at all.[note 12] For Mansfield’s statements in favor of neutralization and against escalation in Vietnam, see Johnson to Richard Russell, 10:55 a.m., 27 May 1964, in this chapter.
+
+Bundy
+
+Yeah.
+
+President Johnson
+
+But this is a terrible thing we’re getting ready to do—
+
+Bundy
+
+Mr. President, I just think it’s the biggest—it’s the only big decision in one sense that was—this one is one [where] we have a need that we either reach up and get it or we let it go by. And I’m not telling you today what I’d do in your position. I just think the most we have to do is to pray with it for another while.[note 13] End of 2021 revisions.
+
+President Johnson
+
+Anybody else that we got that we can advise with that might have any judgment on this question?
+
+Bundy
+
+Umm . . .
+
+President Johnson
+
+That might have something, might be fresh, might have some new approach. Would [Omar] Bradley be any good? Would [Lucius] Clay be any good?
+
+Bundy
+
+No, Bradley would be no good; I do not think Clay would add. I think you’re constantly searching, if I understand you correctly, for some means of stiffening this thing that does not have this escalating aspect to it. And I’ve been up and down this with Bob McNamara, and I’ve been up and down it again with Mike Forrestal.[note 14] Michael V. Forrestal served on the staff of the National Security Council. I think there are some marginal things that we can do. And I think the notion of . . . and I don’t . . . I think the . . . also, Mr. President, you can do what I think Kennedy did at least once, which is to make the threat without having made your own internal decision that you would actually carry it through. Now, I think the risk in that is that we have, at least, seemed to do it once or twice before. And there’s another dilemma in here, which is . . . the difficulty your own people have i n—I’m not talking about Dean Rusk, or Bob McNamara, or me, but people who are at second remove—who just find it very hard to be firm if they’re not absolutely clear what your decision is, and yet you must safeguard that decision and keep your ultimate—
+
+President Johnson
+
+What does Bill [Bundy] think we ought to do?[note 15] William Bundy, McGeorge’s brother, served as assistant secretary of state for Far Eastern affairs. He had served as assistant secretary of defense for international security under President Kennedy.
+
+Bundy
+
+He’s in favor of touching things up, but you ought to talk to him about it. I’ve got an extremelygood memorandum from Forrestal that I’m just getting ready for you, that shows what he thinks about it, and—
+
+President Johnson
+
+What does he think?
+
+Bundy
+
+He thinks we ought to be ready to move a little bit; a little bit. And [advocates] mainly Vietnamese [action]. On the other hand, [U.S.] readiness to do more. He believes really, that that’s the best way of galvanizing the South. That if they feel that we are prepared to take a little action against the center of this infection, that that’s the best way of moving.[note 16] Although Michael Forrestal did call for increased U.S.-backed South Vietnamese military activity, Bundy understated the memo’s emphasis on both the weakness and factionalization of the Khanh government and the overall lack of coordination of U.S. policy. In an appendix to the memo, Forrestal blamed much of the U.S. disorganization on Ambassador Lodge. Michael V. Forrestal, “memorandum: South Vietnam,” 26 May 1964, “Folder 2: Vietnam Memos Vol. X: May 24–30/64,” Country File: Vietnam, Box 5, National Security File, Lyndon B. Johnson Library. A 27 May cover memo from McGeorge Bundy stated that the document “should not be given any circulation” and indicated that it went only to McNamara, George Ball, Assistant Secretary of Defense for International Security Affairs John McNaughton, William Bundy, and Interagency Vietnam Coordinating Committee head William H. Sullivan (who also served as the secretary of state’s special assistant for Vietnamese affairs). McGeorge Bundy, “Personal Memorandum,” 27 May 1964, “Folder 2: Vietnam Memos Vol. X: May 24–30/64,” Country File: Vietnam, Box 5, National Security File, Lyndon B. Johnson Library.
+
+President Johnson
+
+What action do we take, though?
+
+Bundy
+
+Well, I think that we really need to do you some target-folder work, Mr. President, that shows precisely what we do and don’t mean here. And the main object is to kill as few people as possible while creating an environment in which the incentive to react is as low as possible. But I can’t say to you this is a small matter. There’s one other thing that I’ve thought about, that I’ve only just thought about overnight. And it’s on this same matter of saying to a guy, “You go to Korea, or you go to Vietnam, and you fight in the rice paddies.” I would love to know what would happen if we were to say in this same speech, “And from now on, nobody goes to this task who doesn’t volunteer.” I think that we might turn around the atmosphere of our own people out there if it were a volunteers’ enterprise. I suspect the Joint Chiefs won’t agree to that, but I’d like to know what would happen. If we really dramatize this as Americans against terror, and Americans keeping their commitment, and Americans who have only peace as their object, and only Americans who want to go have to go, you might change the temper on its own.
+
+President Johnson
+
+You wouldn’t have a corporal’s guard, would you?[note 17] A “corporal’s guard” is a reference to a small or insignificant group; it was originally derived from the relatively limited number of troops under the command of a corporal and may have first been used to refer to members of the Whig Party who remained loyal to President John Tyler following an unpopular veto of a tariff bill.
+
+Bundy
+
+I just don’t know. I just don’t know. If that’s true, then I’m not sure we’re the country to do this job.
+
+President Johnson
+
+I don’t think it’s just [Wayne] Morse and [Richard] Russell and [Ernest] Gruening.[note 18] See Johnson to Richard Russell, 10:55 a.m., 27 May 1964, in this chapter. I think it . . . I think it’s . . . did you see—
+
+Bundy
+
+I know it isn’t, Mr. President. It’s 90 percent of the people who don’t want any part of it.
+
+President Johnson
+
+Did you see the poll this morning? Sixty-five percent of them don’t know anything about it, and of those that do, the majority think we’re mishandling it, but they don’t know what to do. That’s Gallup.[note 19] In a Gallup poll conducted between 24 and 29 April and released on 27 May, 63 percent of respondents indicated they had given little or no attention to the situation in Vietnam; among “those who have followed the situation,” 42 percent thought the “U.S. is doing as well as can be expected,” 46 percent thought the United States was handling the situation “badly,” and 12 percent had no opinion. Out of a range of future options for U.S. policy, none received the support of more than 5 percent of respondents. George H. Gallup, The Gallup Poll: Public Opinion, 1935–1971, vol. 3 (New York: Random House, 1972), p. 1882.
+
+Bundy
+
+[Unclear.] . . . I’m sure that’s right, yup . . . yup.
+
+President Johnson
+
+It’s damned easy to get in a war, but it’s going to be awfully hard to ever extricate yourself if you get in.
+
+Bundy
+
+It’s very easy. I’m very sensitive to the fact that people who are having trouble with an intransigent problem find it very easy to come and say to the President of the United States, “Go and be tough.” That’s very easy.
+
+President Johnson
+
+What does [Walter] Lippmann think you ought
+
+to do?[note 20] Walter Lippmann was a syndicated Washington Post columnist and one of the most influential figures in mid-twentieth-century American journalism.
+
+Bundy
+
+Well, I’m going to talk with him at greater length. What he really thinks is that you should provide a diplomatic structure within which the thing can go under the control of Hanoi, and walk away from it. I don’t think that’s an unfair statement. But I will ask him to do you—
+
+President Johnson
+
+You mean he thinks that Hanoi ought to take South Vietnam?
+
+Bundy
+
+Yes, sir. Diplomatically. Maybe by calling it a neutralization and removing American force and letting it slip away the way Laos did—would if we didn’t do anything, and will if we don’t do anything. And that we would guarantee the neutrality in some sort of a treaty that we would write. I think it—I’m sorry, I don’t . . . I’m not sure I’m the best person to describe Lippmann’s views because I don’t agree with them.
+
+President Johnson
+
+Who has he been talking to besides you? Has he talked to Rusk any on this? Has he talked to McNamara any?
+
+Bundy
+
+He’s talked to George Ball. He’s talked to George Ball. And he’s talked to . . . I don’t think he’s talked to Rusk, and I don’t think he’s talked to McNamara.
+
+President Johnson
+
+Would it be good for him and McNamara to sit down and discuss this?
+
+Bundy
+
+I think it would be very good, but I don’t . . . and I think that . . . I had planned to have lunch with Walter on Monday because I couldn’t find a workable time before that, but I can do it sooner if you’d like me to.
+
+President Johnson
+
+I wish you would.
+
+Bundy
+
+I will.
+
+President Johnson
+
+I’d try to get him . . .
+
+Bundy
+
+I’ll get a talk to him today.
+
+President Johnson
+
+. . . get his ideas a little more concrete before I leave here and I’d like to have him talk to McNamara. I might . . . I might just have the three of you in this afternoon sometime.[note 21] The President, Robert McNamara, Under Secretary of State George Ball, and McGeorge Bundy met with columnist Walter Lippmann later in the day.
+
+Bundy
+
+All right.
+
+President Johnson
+
+Walter, McNamara, and him. I’d like to hear Walter and McNamara . . .
+
+Bundy
+
+Debate it?
+
+President Johnson
+
+. . . evaluate this thing, yeah.
+
+Bundy
+
+All right. What’s a possible time, Mr. President; that’s the trouble.
+
+President Johnson
+
+Well, that 4:00 time you’ve got open.
+
+Bundy
+
+The damned Irishman is all over the place.[note 22] Bundy was referring to Irish President Éamon de Valera, who arrived at the White House shortly after the close of this conversation.
+
+President Johnson
+
+Off-record meeting on Southeast Asia, they got you at 4 [p.m.] today.
+
+Bundy
+
+That’s at 4 [p.m.]. That’s to review the telegrams to Lodge and other action items that we’ve been working on the last two days. I don’t think—
+
+President Johnson
+
+I’ve got Ireland at 5 [p.m.], so why don’t we just see if they can’t come at 4 [p.m.]?
+
+Bundy
+
+Put off the 4:00 meeting?
+
+President Johnson
+
+No . . . yeah. Put . . .
+
+Bundy
+
+Or do you want to put Lippmann at 6 [p.m.], or do you want to . . . ?
+
+President Johnson
+
+No, no, I’ve got that dinner tonight.
+
+Bundy
+
+Yeah.
+
+President Johnson
+
+We’d better . . . we could . . . you and I could get together at 3:45, and Lippmann and Mac come in at 4 [p.m.] if they would.
+
+Bundy
+
+Yes. What happens, then, to the working meeting is my only problem.
+
+President Johnson
+
+How long do you have to have it?
+
+Bundy
+
+It wouldn’t take you 10 or 15 minutes probably.
+
+President Johnson
+
+Well, I’d say come in . . . I’ll come in at 3:45 with you . . .
+
+Bundy
+
+To try and do that business.
+
+President Johnson
+
+. . . and then have them come in at 4 [p.m.].
+
+Bundy
+
+All right. Well, make it 3 [p.m.]–that’s 3:45, and then have Lippmann standing by at 4:15, eh? . . . Or 4:00? From 4:00 on.
+
+President Johnson
+
+Yeah.
+
+Bundy
+
+Aye-aye, sir.
+
+At 11:35 a.m., the President joined Lady Bird Johnson at the White House South Portico and welcomed Republic of Ireland President Éamon de Valera and a delegation of Irish officials.[note 23] A veteran of the movement for Irish independence during the first decades of the twentieth century, Éamon de Valera had founded the Fianna Fáil political party and served as premier of the Dáil, the Irish Parliament, prior to winning election in 1959 and then reelection in 1966 as the country’s President. Johnson oversaw an official state greeting with full military honors, after which the two heads of state reviewed a military parade. Following the review of troops, Johnson and de Valera proceeded through Washington, D.C., by motorcade as part of a “Parade of Welcome” that ended at Blair House, the official guest house for visiting foreign leaders. By 12:20, Johnson had returned to the Oval Office.
+
+Fifteen minutes later, Johnson held an off-the-record meeting with officials of the Brotherhood of Railroad Trainmen. He posed for pictures with the group, autographed official portraits for each, and gave the Brotherhood’s president a silver brakeman’s lantern. After the union group departed, he took the afternoon editions of the Washington Star and Washington Daily News back to the office. At 12:43, Johnson met with Assistant Press Secretary Malcolm Kilduff, and at 1:15, he met for five minutes with Associate Counsel Lee C. White, who worked primarily on civil rights matters.
+
+Immediately after the meeting with White, Johnson went to the Cabinet Room to participate in a discussion of the possible appropriation of planning funds for the controversial Tennessee-Tombigbee waterway project with interested senators and representatives from both parties. Although appropriation of the money would serve the administration’s political interests by appealing to voters in the region who might otherwise be drawn to Governor George Wallace, Johnson and his advisers opposed it on policy grounds because they believed its high costs could not be justified economically.[note 24] For a detailed discussion of the Tennessee-Tombigbee project, see Johnson to Kermit Gordon, 5:26 p.m., 4 May 1964, in this volume. Shortly after reaching the Cabinet Room, Johnson placed a call to Budget Bureau Director Kermit Gordon to request an updated assessment of the waterway project’s potential costs and benefits.
+
+Prior to the Gordon conversation the recording also captures part of a call from Jack Valenti to the White House Press Office. Valenti requested the transcript of the morning’s press briefing.[note 25] Tape WH6405.10, Citation #3523, Recordings of Telephone Conversations—White House Series, Recordings and Transcripts of Conversations and Meetings, Lyndon B. Johnson Library.
+
+Cite as
+
+ “Lyndon Johnson and McGeorge Bundy on 27 May 1964,” Tape WH6405.10, Citation #3522, Presidential Recordings Digital Edition [Toward the Great Society, vol. 6, ed. Guian A. McKee] (Charlottesville: University of Virginia Press, 2014–). URL: http://prde.upress.virginia.edu/conversations/9060284
+
+Originally published in
+
+Lyndon B. Johnson: Toward the Great Society, April 14, 1964–May 31, 1964, ed. Guian A. McKee, vol. 6 of The Presidential Recordings (New York and London: W. W. Norton and Company, 2007).
+
+ Read privacy policy
+
+ Report a
+                              bug or error
+
+ISBN 978-0-8139-3717-5
+
+Rotunda was created for the publication of original digital scholarship
+                          along with newly digitized critical and documentary editions in the
+                          humanities and social sciences. The collection combines the originality,
+                          intellectual rigor, and scholarly value of traditional peer-reviewed
+                          university press publishing with thoughtful technological innovation
+                          designed for scholars and students.
+
+The Miller Center is a nonpartisan affiliate of the University of
+                          Virginia that specializes in presidential scholarship, public policy, and
+                          political history and strives to apply the lessons of history to the
+                          nation’s most pressing contemporary governance challenges.
+
+Rotunda editions were established by generous grants from the Andrew W.
+                          Mellon Foundation and the President’s Office of the University of
+                          Virginia
+
+The Miller Center’s Presidential Recordings Program is funded in part by
+                          the National Historical Publications and Records Commission
+
+Copyright 2024 by the Rector and Visitors of the University of
+                            Virginia. All rights reserved
+
+User: nobody

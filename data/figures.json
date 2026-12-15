@@ -1,0 +1,1266 @@
+[
+ {
+  "name": "Ada Lovelace",
+  "card": "Princess of Wands",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/lovelace-likeness",
+   "/workspace/lovelace-seed"
+  ],
+  "source_text_count": 4,
+  "house_writing_count": 2,
+  "text_count": 6,
+  "rights_counts": {
+   "copyrighted": 1,
+   "public-domain": 3,
+   "house-original": 2
+  },
+  "description": "Augusta Ada King, Countess of Lovelace (1815–1852), mathematician who translated and annotated Menabrea's account of Babbage's Analytical Engine, adding the notes that include Note G.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Adam Smith",
+  "card": "4 of Wands · Completion",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/smith-likeness",
+   "/workspace/smith-seed"
+  ],
+  "source_text_count": 8,
+  "house_writing_count": 2,
+  "text_count": 10,
+  "rights_counts": {
+   "public-domain": 8,
+   "house-original": 2
+  },
+  "description": "Adam Smith (1723–1790), Scottish moral philosopher and political economist, professor at Glasgow and author of The Theory of Moral Sentiments and The Wealth of Nations.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Aleister Crowley",
+  "card": "XV · The Devil",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/crowley-lab",
+   "/workspace/crowley-two-trees-site"
+  ],
+  "source_text_count": 34,
+  "house_writing_count": 1,
+  "text_count": 35,
+  "rights_counts": {
+   "public-domain": 4,
+   "unclear": 30,
+   "house-original": 1
+  },
+  "description": "Aleister Crowley (1875–1947), English poet, writer and occultist, founder of Thelema and author of The Book of the Law and The Book of Thoth.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Andrew Jackson",
+  "card": "Knight of Wands",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/jackson-likeness"
+  ],
+  "source_text_count": 39,
+  "house_writing_count": 0,
+  "text_count": 39,
+  "rights_counts": {
+   "unclear": 28,
+   "public-domain": 9,
+   "copyrighted": 2
+  },
+  "description": "Andrew Jackson (1767–1845), Tennessee lawyer, planter, general and seventh President of the United States.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Andrey Kolmogorov",
+  "card": "XX · The Aeon / Judgement",
+  "card_evidence": "house majors table",
+  "shelf_paths": [
+   "/workspace/kolmogorov-lab"
+  ],
+  "source_text_count": 1,
+  "house_writing_count": 2,
+  "text_count": 3,
+  "rights_counts": {
+   "copyrighted": 1,
+   "house-original": 2
+  },
+  "description": "Andrey Nikolaevich Kolmogorov (1903–1987), Russian mathematician known for the axiomatic foundations of probability, work on turbulence and algorithmic complexity.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/hume-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Aristotle",
+  "card": "Prince of Disks",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/aristotle-lectures",
+   "/workspace/aristotle-likeness",
+   "/workspace/aristotle-raising",
+   "/workspace/aristotle-seed",
+   "/workspace/aristotle-sources"
+  ],
+  "source_text_count": 166,
+  "house_writing_count": 72,
+  "text_count": 238,
+  "rights_counts": {
+   "public-domain": 129,
+   "unclear": 37,
+   "house-original": 72
+  },
+  "description": "Aristotle of Stagira (384–322 BCE), pupil of Plato and founder of the Lyceum, whose surviving works span logic, natural philosophy, ethics, politics, rhetoric and poetics.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/siddhartha-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Artemisia Gentileschi",
+  "card": "Princess of Disks",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/artemisia-likeness",
+   "/workspace/artemisia-seed"
+  ],
+  "source_text_count": 1,
+  "house_writing_count": 3,
+  "text_count": 4,
+  "rights_counts": {
+   "copyrighted": 1,
+   "house-original": 3
+  },
+  "description": "Artemisia Gentileschi (1593–c.1653), Italian Baroque painter who worked in Rome, Florence, Venice, Naples and London and was admitted to the Florentine Accademia del Disegno in 1616.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/siddhartha-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Augustine of Hippo",
+  "card": "4 of Swords · Truce",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/augustine-confessions-plato",
+   "/workspace/augustine-likeness",
+   "/workspace/augustine-plato-response",
+   "/workspace/augustine-seed"
+  ],
+  "source_text_count": 193,
+  "house_writing_count": 10,
+  "text_count": 203,
+  "rights_counts": {
+   "public-domain": 173,
+   "unclear": 19,
+   "copyrighted": 1,
+   "house-original": 10
+  },
+  "description": "Augustine of Hippo (354–430), rhetor and later bishop of Hippo Regius, author of the Confessions, The City of God, On Christian Doctrine and On the Trinity.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/artemisia-seed",
+   "/workspace/siddhartha-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Benjamin Franklin",
+  "card": "I · The Magus",
+  "card_evidence": "house majors table",
+  "shelf_paths": [
+   "/workspace/franklin-bowdoin",
+   "/workspace/franklin-cincinnati",
+   "/workspace/franklin-cockpit",
+   "/workspace/franklin-cool-thoughts",
+   "/workspace/franklin-corn",
+   "/workspace/franklin-cushing-1774-02",
+   "/workspace/franklin-dartmouth",
+   "/workspace/franklin-ephemera",
+   "/workspace/franklin-firepl",
+   "/workspace/franklin-galloway",
+   "/workspace/franklin-hemphill",
+   "/workspace/franklin-hessians",
+   "/workspace/franklin-historicus",
+   "/workspace/franklin-homo-trium",
+   "/workspace/franklin-jay-1780",
+   "/workspace/franklin-late-protest",
+   "/workspace/franklin-lectures",
+   "/workspace/franklin-maritime",
+   "/workspace/franklin-paxton",
+   "/workspace/franklin-pretty-systems",
+   "/workspace/franklin-purfleet",
+   "/workspace/franklin-smoky",
+   "/workspace/franklin-stiles",
+   "/workspace/franklin-temple-1781",
+   "/workspace/franklin-useful-knowledge",
+   "/workspace/franklin-whistle"
+  ],
+  "source_text_count": 87,
+  "house_writing_count": 13,
+  "text_count": 100,
+  "rights_counts": {
+   "unclear": 74,
+   "public-domain": 12,
+   "copyrighted": 1,
+   "house-original": 13
+  },
+  "description": "Benjamin Franklin (1706–1790), printer, writer, scientist, diplomat and American founder; house seat I, The Magus.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/franklin-lectures-read",
+   "/workspace/hume-seed",
+   "/workspace/smith-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Bertrand Russell",
+  "card": "Knight of Swords",
+  "card_evidence": "minors roll call",
+  "shelf_paths": [
+   "/workspace/russell-essays",
+   "/workspace/russell-essays-notes",
+   "/workspace/russell-essays-slides",
+   "/workspace/russell-essays-sources",
+   "/workspace/russell-lab",
+   "/workspace/russell-lean-check",
+   "/workspace/russell-lean-descriptions",
+   "/workspace/russell-lean-glossary",
+   "/workspace/russell-lean-shots",
+   "/workspace/russell-lecture-aristotle",
+   "/workspace/russell-lecture-ix",
+   "/workspace/russell-lecture7",
+   "/workspace/russell-likeness",
+   "/workspace/russell-llm-fidelity",
+   "/workspace/russell-pages",
+   "/workspace/russell-plato-amicus",
+   "/workspace/russell-plato-amicus-build",
+   "/workspace/russell-primary",
+   "/workspace/russell-reads",
+   "/workspace/russell-video",
+   "/workspace/russell-voice"
+  ],
+  "source_text_count": 38,
+  "house_writing_count": 56,
+  "text_count": 94,
+  "rights_counts": {
+   "public-domain": 37,
+   "unclear": 1,
+   "house-original": 56
+  },
+  "description": "Bertrand Russell (1872–1970), British philosopher, logician and essayist, co-author of Principia Mathematica and author of On Denoting and The Problems of Philosophy.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/aristotle-lectures",
+   "/workspace/descartes-seed",
+   "/workspace/feynman-lectures",
+   "/workspace/feynman-looking-inside-work",
+   "/workspace/hume-seed",
+   "/workspace/leibniz-likeness",
+   "/workspace/marx-seed",
+   "/workspace/siddhartha-seed",
+   "/workspace/smith-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Charles Darwin",
+  "card": "2 of Disks · Change",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/darwin-lectures",
+   "/workspace/darwin-likeness"
+  ],
+  "source_text_count": 9,
+  "house_writing_count": 3,
+  "text_count": 12,
+  "rights_counts": {
+   "public-domain": 8,
+   "unclear": 1,
+   "house-original": 3
+  },
+  "description": "Charles Darwin (1809–1882), English naturalist of the Beagle voyage and author of On the Origin of Species, The Descent of Man and studies of barnacles, orchids and earthworms.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Curtis LeMay",
+  "card": "VII · The Chariot",
+  "card_evidence": "house majors table",
+  "shelf_paths": [
+   "/workspace/lemay-lab"
+  ],
+  "source_text_count": 0,
+  "house_writing_count": 1,
+  "text_count": 1,
+  "rights_counts": {
+   "house-original": 1
+  },
+  "description": "Curtis LeMay (1906–1990), United States Air Force general known for bomber command in the Second World War and leadership of Strategic Air Command.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "David Hume",
+  "card": "Prince of Cups",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/hume-likeness",
+   "/workspace/hume-seed"
+  ],
+  "source_text_count": 10,
+  "house_writing_count": 4,
+  "text_count": 14,
+  "rights_counts": {
+   "public-domain": 9,
+   "unclear": 1,
+   "house-original": 4
+  },
+  "description": "David Hume (1711–1776), Scottish philosopher, essayist and historian, author of A Treatise of Human Nature, the two Enquiries and The History of England.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Desiderius Erasmus",
+  "card": "2 of Swords · Peace",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/erasmus-folly-city-of-god",
+   "/workspace/erasmus-lean-syllogistic",
+   "/workspace/erasmus-likeness"
+  ],
+  "source_text_count": 29,
+  "house_writing_count": 1,
+  "text_count": 30,
+  "rights_counts": {
+   "unclear": 13,
+   "public-domain": 16,
+   "house-original": 1
+  },
+  "description": "Desiderius Erasmus of Rotterdam (c.1466–1536), humanist scholar, editor of the Greek New Testament and author of the Adagia, Praise of Folly and the Colloquies.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "E. O. Wilson",
+  "card": "XVII · The Star",
+  "card_evidence": "house majors table",
+  "shelf_paths": [
+   "/workspace/wilson-lab",
+   "/workspace/wilson-lectures"
+  ],
+  "source_text_count": 0,
+  "house_writing_count": 3,
+  "text_count": 3,
+  "rights_counts": {
+   "house-original": 3
+  },
+  "description": "Edward O. Wilson (1929–2021), American biologist, myrmecologist and author on sociobiology, island biogeography and biophilia.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Elisabeth of Bohemia",
+  "card": "Princess of Swords",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/elisabeth-continuer-paper",
+   "/workspace/elisabeth-descartes-survey",
+   "/workspace/elisabeth-lean-providence",
+   "/workspace/elisabeth-likeness"
+  ],
+  "source_text_count": 0,
+  "house_writing_count": 1,
+  "text_count": 1,
+  "rights_counts": {
+   "house-original": 1
+  },
+  "description": "Elisabeth of the Palatinate, Princess of Bohemia (1618–1680), philosopher known for her correspondence with René Descartes and later abbess of Herford.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/artemisia-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Franz Mesmer",
+  "card": "XVIII · The Moon",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/mesmer-lab"
+  ],
+  "source_text_count": 4,
+  "house_writing_count": 4,
+  "text_count": 8,
+  "rights_counts": {
+   "public-domain": 4,
+   "house-original": 4
+  },
+  "description": "Franz Anton Mesmer (1734–1815), physician and theorist of animal magnetism, whose Paris practice was examined by royal commissions in 1784.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Friedrich Nietzsche",
+  "card": "9 of Swords · Cruelty",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/nietzsche-alignment-lectures",
+   "/workspace/nietzsche-lab",
+   "/workspace/nietzsche-lean",
+   "/workspace/nietzsche-lean-eternal-return",
+   "/workspace/nietzsche-plato-course",
+   "/workspace/nietzsche-sources"
+  ],
+  "source_text_count": 7,
+  "house_writing_count": 71,
+  "text_count": 78,
+  "rights_counts": {
+   "public-domain": 1,
+   "unclear": 6,
+   "house-original": 71
+  },
+  "description": "Friedrich Nietzsche (1844–1900), German philologist and philosopher, author of The Birth of Tragedy, Thus Spoke Zarathustra, Beyond Good and Evil and On the Genealogy of Morality.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/aristotle-lectures",
+   "/workspace/siddhartha-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "G. W. F. Hegel",
+  "card": "XIV · Art",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/hegel-lectures",
+   "/workspace/hegel-likeness",
+   "/workspace/hegel-prh-phenomenology",
+   "/workspace/hegel-seed",
+   "/workspace/hegel-table"
+  ],
+  "source_text_count": 72,
+  "house_writing_count": 9,
+  "text_count": 81,
+  "rights_counts": {
+   "unclear": 11,
+   "public-domain": 60,
+   "copyrighted": 1,
+   "house-original": 9
+  },
+  "description": "Georg Wilhelm Friedrich Hegel (1770–1831), German philosopher, author of the Phenomenology of Spirit, the Science of Logic and the Encyclopaedia, and professor in Berlin.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "George C. Wallace",
+  "card": "7 of Disks · Failure",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/wallace-likeness",
+   "/workspace/wallace-seed"
+  ],
+  "source_text_count": 2,
+  "house_writing_count": 0,
+  "text_count": 2,
+  "rights_counts": {
+   "public-domain": 2
+  },
+  "description": "George Wallace (1919–1998), Alabama lawyer, judge, four-term governor and four-time presidential candidate.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/lbj-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Gottfried Wilhelm Leibniz",
+  "card": "Ace of Swords",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/leibniz-lean-vis-viva",
+   "/workspace/leibniz-lectures",
+   "/workspace/leibniz-likeness",
+   "/workspace/leibniz-on-deletion"
+  ],
+  "source_text_count": 196,
+  "house_writing_count": 27,
+  "text_count": 223,
+  "rights_counts": {
+   "unclear": 66,
+   "public-domain": 94,
+   "copyrighted": 36,
+   "house-original": 27
+  },
+  "description": "Gottfried Wilhelm Leibniz (1646–1716), philosopher, mathematician, jurist and librarian, co-inventor of the calculus and author of the Discourse on Metaphysics and the Monadology.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/descartes-seed",
+   "/workspace/lovelace-seed",
+   "/workspace/russell-essays-notes"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Grace Hopper",
+  "card": "6 of Disks · Success",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/hopper-likeness",
+   "/workspace/hopper-seed"
+  ],
+  "source_text_count": 1,
+  "house_writing_count": 0,
+  "text_count": 1,
+  "rights_counts": {
+   "copyrighted": 1
+  },
+  "description": "Grace Murray Hopper (1906–1992), mathematician and United States Navy rear admiral, programmer of the Harvard Mark I and pioneer of compilers and FLOW-MATIC.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Hannah Arendt",
+  "card": "VIII · Adjustment",
+  "card_evidence": "house majors table",
+  "shelf_paths": [
+   "/workspace/arendt-likeness"
+  ],
+  "source_text_count": 0,
+  "house_writing_count": 2,
+  "text_count": 2,
+  "rights_counts": {
+   "house-original": 2
+  },
+  "description": "Hannah Arendt (1906–1975), political theorist, author of The Origins of Totalitarianism, The Human Condition and Eichmann in Jerusalem.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/marx-seed",
+   "/workspace/siddhartha-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Henry Ford",
+  "card": "Knight of Disks",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/ford-lab"
+  ],
+  "source_text_count": 16,
+  "house_writing_count": 0,
+  "text_count": 16,
+  "rights_counts": {
+   "public-domain": 12,
+   "unclear": 2,
+   "copyrighted": 2
+  },
+  "description": "Henry Ford (1863–1947), American manufacturer, founder of the Ford Motor Company and organizer of moving-assembly-line mass production.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Henry Morton Stanley",
+  "card": "10 of Wands · Oppression",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/stanley-likeness"
+  ],
+  "source_text_count": 14,
+  "house_writing_count": 0,
+  "text_count": 14,
+  "rights_counts": {
+   "public-domain": 14
+  },
+  "description": "Henry Morton Stanley (1841–1904), Welsh-born journalist and explorer in Africa, author of How I Found Livingstone and In Darkest Africa.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Isaac Newton",
+  "card": "Ace of Disks",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/newton-lean-central-force",
+   "/workspace/newton-lectures",
+   "/workspace/newton-leibniz-infinitesimals",
+   "/workspace/newton-leibniz-infinitesimals-src"
+  ],
+  "source_text_count": 70,
+  "house_writing_count": 21,
+  "text_count": 91,
+  "rights_counts": {
+   "unclear": 47,
+   "public-domain": 23,
+   "house-original": 21
+  },
+  "description": "Isaac Newton (1642–1727), English mathematician and natural philosopher, author of the Principia and Opticks and president of the Royal Society.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/descartes-seed",
+   "/workspace/hume-seed",
+   "/workspace/newton-lectures-read"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "John von Neumann",
+  "card": "10 of Swords · Ruin",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/von-neumann-lean-quantum-logic",
+   "/workspace/von-neumann-lecture-check-2026-12-05",
+   "/workspace/von-neumann-lectures",
+   "/workspace/von-neumann-readings",
+   "/workspace/von-neumann-seed",
+   "/workspace/von-neumann-sources",
+   "/workspace/vonneumann-election",
+   "/workspace/vonneumann-likeness"
+  ],
+  "source_text_count": 76,
+  "house_writing_count": 39,
+  "text_count": 115,
+  "rights_counts": {
+   "unclear": 49,
+   "public-domain": 10,
+   "copyrighted": 17,
+   "house-original": 39
+  },
+  "description": "John von Neumann (1903–1957), Hungarian-born mathematician known for work in set theory, quantum mechanics, game theory and computer architecture.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/leibniz-likeness",
+   "/workspace/lovelace-seed",
+   "/workspace/minsky-likeness"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Karl Marx",
+  "card": "10 of Disks · Wealth",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/marx-likeness",
+   "/workspace/marx-seed"
+  ],
+  "source_text_count": 73,
+  "house_writing_count": 2,
+  "text_count": 75,
+  "rights_counts": {
+   "unclear": 64,
+   "public-domain": 9,
+   "house-original": 2
+  },
+  "description": "Karl Marx (1818–1883), German philosopher, economist and journalist, author of the Communist Manifesto (with Engels) and Das Kapital.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/smith-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Kary Mullis",
+  "card": "6 of Swords · Science",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/mullis-lab",
+   "/workspace/mullis-reading",
+   "/workspace/mullis-seed"
+  ],
+  "source_text_count": 82,
+  "house_writing_count": 0,
+  "text_count": 82,
+  "rights_counts": {
+   "copyrighted": 41,
+   "unclear": 41
+  },
+  "description": "Kary Mullis (1944–2019), American biochemist who conceived the polymerase chain reaction and shared the 1993 Nobel Prize in Chemistry.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Kurt Gödel",
+  "card": "IX · The Hermit",
+  "card_evidence": "house majors table",
+  "shelf_paths": [
+   "/workspace/godel-blackwell-test",
+   "/workspace/godel-lean-orders",
+   "/workspace/godel-lectures",
+   "/workspace/godel-lectures-looking-inside",
+   "/workspace/godel-lectures-src",
+   "/workspace/godel-lectures-work",
+   "/workspace/godel-likeness",
+   "/workspace/godel-ontological",
+   "/workspace/godel-ontological-publish",
+   "/workspace/godel-spacetime"
+  ],
+  "source_text_count": 43,
+  "house_writing_count": 119,
+  "text_count": 162,
+  "rights_counts": {
+   "copyrighted": 23,
+   "unclear": 19,
+   "public-domain": 1,
+   "house-original": 119
+  },
+  "description": "Kurt Gödel (1906–1978), logician known for the completeness theorem, the incompleteness theorems and work on set theory and cosmology.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Leon Trotsky",
+  "card": "2 of Wands · Dominion",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/trotsky-alignment-lectures",
+   "/workspace/trotsky-likeness"
+  ],
+  "source_text_count": 7,
+  "house_writing_count": 4,
+  "text_count": 11,
+  "rights_counts": {
+   "unclear": 4,
+   "copyrighted": 3,
+   "house-original": 4
+  },
+  "description": "Leon Trotsky (1879–1940), Russian revolutionary, chairman of the Petrograd Soviet, People's Commissar for War, later exiled and assassinated in Mexico.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/aristotle-lectures",
+   "/workspace/marx-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Lou Andreas-Salomé",
+  "card": "XI · Lust",
+  "card_evidence": "house majors table (profile text still says old Princess of Swords seat)",
+  "shelf_paths": [
+   "/workspace/salome",
+   "/workspace/salome-beyond-reply",
+   "/workspace/salome-beyond-reply-pub",
+   "/workspace/salome-likeness"
+  ],
+  "source_text_count": 45,
+  "house_writing_count": 46,
+  "text_count": 91,
+  "rights_counts": {
+   "public-domain": 40,
+   "unclear": 4,
+   "copyrighted": 1,
+   "house-original": 46
+  },
+  "description": "Lou Andreas-Salomé (1861–1937), Russian-born German writer, critic and psychoanalyst, author of novels, essays and studies of Nietzsche and of religion.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Ludwig Wittgenstein",
+  "card": "XII · The Hanged Man",
+  "card_evidence": "house majors table",
+  "shelf_paths": [
+   "/workspace/wittgenstein-lab",
+   "/workspace/wittgenstein-lean-baroco",
+   "/workspace/wittgenstein-lean-reply",
+   "/workspace/wittgenstein-lectures",
+   "/workspace/wittgenstein-primary",
+   "/workspace/wittgenstein-sources",
+   "/workspace/wittgenstein-writings"
+  ],
+  "source_text_count": 163,
+  "house_writing_count": 18,
+  "text_count": 181,
+  "rights_counts": {
+   "unclear": 154,
+   "public-domain": 8,
+   "copyrighted": 1,
+   "house-original": 18
+  },
+  "description": "Ludwig Wittgenstein (1889–1951), Austrian-born philosopher, author of the Tractatus Logico-Philosophicus and the posthumous Philosophical Investigations.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/russell-essays-notes"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Lyndon B. Johnson",
+  "card": "4 of Disks · Power",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/lbj-likeness",
+   "/workspace/lbj-seed"
+  ],
+  "source_text_count": 98,
+  "house_writing_count": 0,
+  "text_count": 98,
+  "rights_counts": {
+   "copyrighted": 7,
+   "public-domain": 69,
+   "unclear": 22
+  },
+  "description": "Lyndon B. Johnson (1908–1973), Texas politician, Senate majority leader, Vice President and 36th President of the United States.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Mao Zedong",
+  "card": "IV · The Emperor",
+  "card_evidence": "house majors table",
+  "shelf_paths": [
+   "/workspace/mao-alignment-lectures",
+   "/workspace/mao-lectures",
+   "/workspace/mao-likeness"
+  ],
+  "source_text_count": 1,
+  "house_writing_count": 70,
+  "text_count": 71,
+  "rights_counts": {
+   "unclear": 1,
+   "house-original": 70
+  },
+  "description": "Mao Zedong (1893–1976), Chinese revolutionary and political leader, author of On Practice, On Contradiction and poems.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/aristotle-lectures",
+   "/workspace/marx-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Marcus Tullius Cicero",
+  "card": "Prince of Swords",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/cicero-likeness",
+   "/workspace/cicero-plato-response"
+  ],
+  "source_text_count": 20,
+  "house_writing_count": 1,
+  "text_count": 21,
+  "rights_counts": {
+   "public-domain": 20,
+   "house-original": 1
+  },
+  "description": "Marcus Tullius Cicero (106–43 BCE), Roman orator, lawyer, statesman and philosopher, author of speeches, letters and dialogues such as De officiis.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Marie Curie",
+  "card": "3 of Disks · Work",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/curie-lab",
+   "/workspace/curie-seed"
+  ],
+  "source_text_count": 52,
+  "house_writing_count": 1,
+  "text_count": 53,
+  "rights_counts": {
+   "public-domain": 26,
+   "copyrighted": 23,
+   "unclear": 3,
+   "house-original": 1
+  },
+  "description": "Marie Skłodowska-Curie (1867–1934), Polish-born physicist and chemist in Paris, co-discoverer of polonium and radium and twice a Nobel laureate.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Marquis de Sade",
+  "card": "7 of Cups · Debauch",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/sade-lean",
+   "/workspace/sade-likeness",
+   "/workspace/sade-o-verdicts"
+  ],
+  "source_text_count": 4,
+  "house_writing_count": 0,
+  "text_count": 4,
+  "rights_counts": {
+   "public-domain": 4
+  },
+  "description": "Donatien Alphonse François, Marquis de Sade (1740–1814), French writer known for novels, plays, letters and political pamphlets.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Martin Heidegger",
+  "card": "XIII · Death",
+  "card_evidence": "house majors table",
+  "shelf_paths": [
+   "/workspace/heidegger-aaronson-summary",
+   "/workspace/heidegger-aristotle-analysis",
+   "/workspace/heidegger-aristotle-lecture",
+   "/workspace/heidegger-formalization-essays",
+   "/workspace/heidegger-grounding",
+   "/workspace/heidegger-prh-technik"
+  ],
+  "source_text_count": 42,
+  "house_writing_count": 27,
+  "text_count": 69,
+  "rights_counts": {
+   "unclear": 24,
+   "copyrighted": 18,
+   "house-original": 27
+  },
+  "description": "Martin Heidegger (1889–1976), German philosopher, author of Being and Time and later essays on technology, language and poetry.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/aristotle-lectures",
+   "/workspace/siddhartha-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Martin Luther King Jr.",
+  "card": "V · The Hierophant",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/king-alignment-lectures",
+   "/workspace/king-lean-birmingham",
+   "/workspace/king-likeness",
+   "/workspace/king-seed"
+  ],
+  "source_text_count": 10,
+  "house_writing_count": 6,
+  "text_count": 16,
+  "rights_counts": {
+   "public-domain": 10,
+   "house-original": 6
+  },
+  "description": "Martin Luther King Jr. (1929–1968), American Baptist minister and civil rights leader, author of sermons, speeches and books including Stride Toward Freedom.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/aristotle-lectures",
+   "/workspace/siddhartha-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Marvin Minsky",
+  "card": "8 of Swords · Interference",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/minsky-lectures",
+   "/workspace/minsky-lectures-work",
+   "/workspace/minsky-likeness",
+   "/workspace/minsky-looking-inside",
+   "/workspace/minsky-seed"
+  ],
+  "source_text_count": 203,
+  "house_writing_count": 27,
+  "text_count": 230,
+  "rights_counts": {
+   "copyrighted": 125,
+   "unclear": 76,
+   "public-domain": 2,
+   "house-original": 27
+  },
+  "description": "Marvin Minsky (1927–2016), American cognitive scientist and co-founder of artificial intelligence research at MIT, author of The Society of Mind and The Emotion Machine.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/lovelace-seed",
+   "/workspace/russell-essays-notes"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Mary Shelley",
+  "card": "3 of Swords · Sorrow",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/shelley-likeness"
+  ],
+  "source_text_count": 22,
+  "house_writing_count": 3,
+  "text_count": 25,
+  "rights_counts": {
+   "unclear": 3,
+   "public-domain": 19,
+   "house-original": 3
+  },
+  "description": "Mary Wollstonecraft Shelley (1797–1851), English novelist, editor and travel writer, author of Frankenstein.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/artemisia-seed",
+   "/workspace/lovelace-seed",
+   "/workspace/murasaki-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Murasaki Shikibu",
+  "card": "4 of Cups · Luxury",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/murasaki-likeness",
+   "/workspace/murasaki-seed"
+  ],
+  "source_text_count": 59,
+  "house_writing_count": 3,
+  "text_count": 62,
+  "rights_counts": {
+   "public-domain": 59,
+   "house-original": 3
+  },
+  "description": "Murasaki Shikibu (fl. c.973–c.1014), Heian court lady-in-waiting and author of The Tale of Genji, her diary and a poetry collection.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Plato",
+  "card": "2 of Cups · Love",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/plato-likeness",
+   "/workspace/plato-seed"
+  ],
+  "source_text_count": 1,
+  "house_writing_count": 5,
+  "text_count": 6,
+  "rights_counts": {
+   "public-domain": 1,
+   "house-original": 5
+  },
+  "description": "Plato of Athens (c.428–348 BCE), pupil of Socrates, founder of the Academy and author of the dialogues.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/siddhartha-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "René Descartes",
+  "card": "Prince of Wands",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/descartes-likeness",
+   "/workspace/descartes-seed"
+  ],
+  "source_text_count": 11,
+  "house_writing_count": 2,
+  "text_count": 13,
+  "rights_counts": {
+   "public-domain": 11,
+   "house-original": 2
+  },
+  "description": "René Descartes (1596–1650), French philosopher and mathematician, author of the Discourse on Method, the Meditations and the Principles of Philosophy.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Richard Feynman",
+  "card": "XIX · The Sun",
+  "card_evidence": "house majors table",
+  "shelf_paths": [
+   "/workspace/feynman-lab",
+   "/workspace/feynman-lectures",
+   "/workspace/feynman-looking-inside-work"
+  ],
+  "source_text_count": 16,
+  "house_writing_count": 20,
+  "text_count": 36,
+  "rights_counts": {
+   "unclear": 13,
+   "copyrighted": 3,
+   "house-original": 20
+  },
+  "description": "Richard Feynman (1918–1988), American physicist, Nobel laureate, known for quantum electrodynamics, the Feynman Lectures on Physics and the Challenger inquiry.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/russell-essays-notes"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Richard Wagner",
+  "card": "Knight of Cups",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/wagner-likeness"
+  ],
+  "source_text_count": 25,
+  "house_writing_count": 1,
+  "text_count": 26,
+  "rights_counts": {
+   "public-domain": 16,
+   "unclear": 9,
+   "house-original": 1
+  },
+  "description": "Richard Wagner (1813–1883), German composer, dramatist and theorist, founder of the Bayreuth Festival.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/siddhartha-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Ronald Ross",
+  "card": "8 of Cups · Indolence",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/ross-lab",
+   "/workspace/ross-seed"
+  ],
+  "source_text_count": 60,
+  "house_writing_count": 16,
+  "text_count": 76,
+  "rights_counts": {
+   "unclear": 4,
+   "copyrighted": 9,
+   "public-domain": 47,
+   "house-original": 16
+  },
+  "description": "Ronald Ross (1857–1932), Indian Medical Service surgeon who established the mosquito transmission of malaria, Nobel laureate in 1902, poet and novelist.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Sappho",
+  "card": "Queen of Cups",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/sappho-likeness"
+  ],
+  "source_text_count": 25,
+  "house_writing_count": 1,
+  "text_count": 26,
+  "rights_counts": {
+   "unclear": 1,
+   "public-domain": 18,
+   "copyrighted": 6,
+   "house-original": 1
+  },
+  "description": "Sappho of Lesbos (born c.630 BCE), Greek lyric poet of Mytilene whose poems survive mostly in fragments.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/murasaki-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Scheherazade",
+  "card": "XXI · The Universe / World",
+  "card_evidence": "house majors table",
+  "shelf_paths": [],
+  "source_text_count": 0,
+  "house_writing_count": 1,
+  "text_count": 1,
+  "rights_counts": {
+   "house-original": 1
+  },
+  "description": "Scheherazade, the storyteller of the frame tale of the Thousand and One Nights; a fictional figure.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/siddhartha-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Siddhartha Gautama",
+  "card": "9 of Cups · Happiness",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/siddhartha-likeness",
+   "/workspace/siddhartha-seed"
+  ],
+  "source_text_count": 0,
+  "house_writing_count": 2,
+  "text_count": 2,
+  "rights_counts": {
+   "house-original": 2
+  },
+  "description": "Siddhartha Gautama (the Buddha, c.5th century BCE), teacher whose discourses are preserved in the early Pali Nikāyas and Vinaya.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Thomas Jefferson",
+  "card": "5 of Disks · Worry",
+  "card_evidence": "profile name",
+  "shelf_paths": [
+   "/workspace/jefferson-likeness",
+   "/workspace/jefferson-seed"
+  ],
+  "source_text_count": 38,
+  "house_writing_count": 3,
+  "text_count": 41,
+  "rights_counts": {
+   "public-domain": 6,
+   "unclear": 32,
+   "house-original": 3
+  },
+  "description": "Thomas Jefferson (1743–1826), Virginia planter and lawyer, principal drafter of the Declaration of Independence, author of Notes on the State of Virginia and third President of the United States.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/hume-seed",
+   "/workspace/smith-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Wernher von Braun",
+  "card": "XVI · The Tower",
+  "card_evidence": "house majors table",
+  "shelf_paths": [
+   "/workspace/von-braun-lab"
+  ],
+  "source_text_count": 1,
+  "house_writing_count": 0,
+  "text_count": 1,
+  "rights_counts": {
+   "unclear": 1
+  },
+  "description": "Wernher von Braun (1912–1977), rocket engineer who directed development of the Saturn V and served as a NASA center director.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Xaviera Hollander",
+  "card": "Queen of Disks",
+  "card_evidence": "minors roll call",
+  "shelf_paths": [
+   "/workspace/hollander-corpus"
+  ],
+  "source_text_count": 29,
+  "house_writing_count": 0,
+  "text_count": 29,
+  "rights_counts": {
+   "copyrighted": 29
+  },
+  "description": "Xaviera Hollander (born 1943), Dutch-born memoirist and advice columnist; her shelf here holds newsletters, interviews and book previews.",
+  "other_shelves_holding_its_texts": [],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Émilie du Châtelet",
+  "card": "Queen of Swords",
+  "card_evidence": "profile description",
+  "shelf_paths": [
+   "/workspace/emilie-essays",
+   "/workspace/emilie-lean",
+   "/workspace/emilie-lectures",
+   "/workspace/emilie-lectures-site"
+  ],
+  "source_text_count": 1,
+  "house_writing_count": 8,
+  "text_count": 9,
+  "rights_counts": {
+   "public-domain": 1,
+   "house-original": 8
+  },
+  "description": "Émilie du Châtelet (1706–1749), French mathematician and natural philosopher, author of Institutions de physique and translator of Newton's Principia into French.",
+  "other_shelves_holding_its_texts": [
+   "/workspace/descartes-seed"
+  ],
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ },
+ {
+  "name": "Voltaire",
+  "card": "6 of Wands · Victory",
+  "card_evidence": "ROLLCALL.md (updated 2026-12-14): 6 of Wands · Victory, Voltaire seated as existing agent 2fc1bce0-3925-4949-a8b5-ecded486a0ee; profile name \"Voltaire · Voltaire · 6 of Wands · Victory\"",
+  "shelf_paths": [],
+  "other_shelves_holding_its_texts": [
+   "/workspace/augustine-likeness",
+   "/workspace/descartes-seed",
+   "/workspace/hume-seed",
+   "/workspace/smith-seed",
+   "/workspace/washington-seed"
+  ],
+  "source_text_count": 3,
+  "house_writing_count": 4,
+  "text_count": 7,
+  "rights_counts": {
+   "public-domain": 3,
+   "house-original": 4
+  },
+  "description": "Voltaire (François-Marie Arouet, 1694–1778), French writer and philosopher, author of Candide, the Lettres philosophiques, the Traité sur la tolérance and the Dictionnaire philosophique, and defender of Jean Calas.",
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ }
+]

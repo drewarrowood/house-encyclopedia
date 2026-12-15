@@ -1,0 +1,413 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: PAGE TITLE: Historical Documents - Office of the Historian
+Author: (not recorded)
+Figure: Lyndon B. Johnson
+Card: 4 of Disks · Power
+Date: (not recorded)
+Edition: (not recorded)
+Source URL: (not recorded)
+Refetch URL: https://history.state.gov/historicaldocuments/frus1964-68v01/d278
+Rights: public-domain
+Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+Catalog SHA-256: 241069318f67f8e0588aada1a1d99fccb90e257c6bf96e637e67c1d89530d7ea
+Fetched SHA-256: 9f8196bee4489bc7bf3f49cb6e41dbfa5caa943db85db9b4f9327a2a51bfe16c
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+Menu
+
+                        Menu
+
+                                Home
+
+                                Historical Documents
+
+                                        Foreign Relations of the United States
+
+                                    About the
+                                            Foreign Relations Series
+
+                                    Status
+                                        of the Foreign Relations Series
+
+                                    History of the
+                                            Foreign Relations Series
+
+                                    Ebooks Initiative
+
+                                    Quarterly
+                                        Releases
+
+                                Department History
+
+                                    Overview
+
+                                    Biographies
+                                        of the Secretaries of State
+
+                                    Principal Officers and Chiefs of Mission
+
+                                    Travels of
+                                        the Secretary of State
+
+                                    Travels of
+                                        the President
+
+                                    Visits by Foreign Heads
+                                        of State
+
+                                    World War I and the
+                                        Department
+
+                                    Buildings of the
+                                        Department of State
+
+                                    U.S.
+                                        Diplomatic Couriers
+
+                                    U.S.
+                                        Marine Corps
+
+                                Guide to Countries
+
+                                    Guide to Country Recognition and
+                                        Relations
+
+                                    World Wide Diplomatic Archives
+                                        Index
+
+                                More Resources
+
+                                    Browse Resources by Subject Tag
+
+                                    Conferences
+
+                                    Contact Us
+
+                                    Developer Resources & APIs
+
+                                    Educational Resources
+
+                                    Frequently Asked Questions
+
+                                    Key Milestones
+
+                                    Open Government Initiative
+
+                                    A Short History
+                                        of the Department
+
+                                About Us
+
+Home
+
+Historical Documents
+
+Foreign Relations of the United States, 1964–1968, Volume I, Vietnam, 1964
+
+Document 278
+
+Foreign Relations of the United States, 1964–1968, Volume I,
+                    Vietnam, 1964
+
+278. Summary Notes of the 538th Meeting of the National Security
+                                Council1
+
+Washington, August 4, 1964, 6:15–6:40
+                                    p.m.
+
+Gulf of Tonkin Attack
+
+Secretary McNamara: The North
+                            Vietnamese PT boats have continued their
+                            attacks on the two U.S. destroyers in international waters in the Gulf
+                            of Tonkin. No enemy aircraft was involved. Our efforts to learn the
+                            exact situation and protect the Patrol have been complicated by a very
+                            low ceiling. One of the two destroyers was fired on by automatic weapons
+                            and was lit up by search lights.
+
+Secretary Rusk: An immediate and
+                            direct reaction by us is necessary. The unprovoked attack on the high
+                            seas is an act of war for all practical purposes. We have been trying to
+                            get a signal to Hanoi and Peking. Our response to this attack may be
+                            that signal. We are informing NATO,
+                                SEATO, and the UN. As an indication of Hanoi’s intentions,
+                            this second attack was a more serious decision for the North Vietnamese
+                            than the decision to make the first attack.
+
+Secretary McNamara: We have
+                            agreed to air strikes on two bases in the north of North Vietnam and two
+                            base complexes in the south of North Vietnam. A fifth target has been
+                            deleted because it is close to Communist China. In addition, any North
+                            Vietnamese PT boats and Swatows found off
+                            Vietnam outside the three-mile limit will be attacked as part of an
+                            armed reconnaissance program. (The execute order as actually set is
+                                attached-JCS 7720.)2
+
+CIA Director McCone: The proposed U.S. reprisals will result in a
+                            sharp North Vietnamese military reaction, but such actions would not
+                            represent a deliberate decision to provoke or accept a major escalation
+                            of the Vietnamese war. (The text of Mr. McCone’s estimate of probable North Vietnamese and
+                            Chinese Communist reactions to our reprisal is attached.)3
+
+The President: Do they want a war by attacking our ships in the middle of
+                            the Gulf of Tonkin?
+
+Director McCone: No. The North
+                            Vietnamese are reacting defensively to our attacks on their off-shore
+                            islands. They are responding out of pride and on the basis of defense
+                            considerations. The attack is a signal to us that the North Vietnamese
+                            have the will and determination to continue the war. They are raising
+                            the ante.
+
+            [Page 612]
+
+The President: Are we going to react to their shooting at our ships over
+                            40 miles from their shores? If yes, we should do more than merely return
+                            the fire of the attacking ships. If this is so, then the question
+                            involves no more than the number of North Vietnamese targets to be
+                            attacked.
+
+Secretary McNamara: Our
+                            intelligence officers report that a Chinese Communist air regiment is
+                            moving to North Vietnam.
+
+USIA Director Rowan: Do we know for a fact that the
+                            North Vietnamese provocation took place? Can we nail down exactly what
+                            happened? We must be prepared to be accused of fabricating the
+                            incident.
+
+Secretary McNamara: We will know
+                            definitely in the morning. As of now, only highly classified information
+                            nails down the incident. This information we cannot use and must rely on
+                            other reports we will be receiving.
+
+Secretary Rusk: We should ask the
+                            Congressional leaders whether we should seek a Congressional resolution.
+                            (The draft resolution read by Secretary Rusk is attached.) This short and clear draft is similar
+                            to the Mid-East resolution.
+
+Secretary McNamara: In addition
+                            to the air strikes, we plan to send major U.S. reinforcements into the
+                            area. These include ships, men and planes. (A detailed listing of these
+                            forces is attached.)4
+
+A draft statement for the President was revised.5
+                            It is to be made public by the President as soon as the U.S. attack
+                            planes are over target.
+
+Bromley
+                                        Smith
+
+Attachment
+
+DRAFT JOINT RESOLUTION ON SOUTHEAST ASIA6
+
+Whereas warships of the Communist regime in North Viet-Nam have
+                                committed a series of unprovoked armed attacks in international
+                                waters against naval units of the United States;
+
+Whereas these attacks are a part of a continuous, deliberate and
+                                systematic campaign of aggression and subversion carried on against
+                                free nations, and particularly against the peoples of Southeast
+                                Asia, by the Communist regime in North Viet-Nam;
+
+Whereas such Communist aggression and subversion constitutes a
+                                serious threat to international peace and security and is
+                                inconsistent with the purposes and principles of the United
+                                Nations;
+
+            [Page 613]
+
+Whereas the Communist regime in North Viet-Nam has flouted its
+                                obligations under the Geneva Accords of 1954 and has engaged in
+                                aggression against the independence and territorial integrity of the
+                                Republic of Viet-Nam by carrying out a systematic plan for the
+                                subversion of the Government of the Republic of Viet-Nam, by
+                                furnishing direction, training, personnel and arms for the conduct
+                                of guerrilla warfare within the Republic of Viet-Nam and by the
+                                ruthless use of terror against the peaceful population of that
+                                country;
+
+Whereas in violation of its undertakings in the Geneva Agreements of
+                                1962 the Communist regime in North Viet-Nam has engaged in
+                                aggression against the independence and territorial integrity of
+                                Laos by maintaining forces on Laotian territory, by the use of that
+                                territory for the infiltration of arms and equipment into the
+                                Republic of Viet-Nam, and by providing direction, men and equipment
+                                for persistent armed attacks against the Government of National
+                                Union of the Kingdom of Laos;
+
+Whereas at the request of the Government of the Republic of Viet-Nam,
+                                the United States is assisting the people of that country to
+                                maintain their independence and political integrity with no
+                                territorial, military or political ambitions of its own, but solely
+                                to assure that the peoples of Southeast Asia will be left in peace
+                                by their neighbors to work out their destinies in their own way,
+
+Now, therefore, be it resolved by the Senate and House of
+                                Representatives of the United States of America in Congress
+                                Assembled:
+
+That the United States will not tolerate unprovoked and illegal armed
+                                attacks on its forces, that it will take such measures as may be
+                                necessary to prevent such attacks and otherwise to protect its
+                                forces and that the maintenance of international peace and security
+                                in Southeast Asia, including the preservation of the political
+                                independence and territorial integrity of the nations of Southeast
+                                Asia, is required by the national interest of the United States;
+
+Sec. 2. To this end, the Congress supports the determination of the
+                                President, as Commander-in-Chief of the Armed Forces of the United
+                                States: (a)to respond instantly with the use of appropriate force to
+                                        repel any unprovoked attack against the armed forces of the
+                                        United States and to take such other steps as may be
+                                        necessary to protect these forces and(b)upon request from any nation in Southeast Asia, to take,
+                                        consistently with the Charter of the United Nations, all
+                                        measures including the use of armed force to assist that
+                                        nation in the defense of its political independence and
+                                        territorial integrity against aggression or
+                                        subversion.
+
+Source: Johnson
+                                Library, National Security File, NSC Meetings, Vol. 3, Tab 20. Top
+                                Secret; Sensitive; For the President Only. Drafted by Bromley Smith.↩
+
+See Document
+                            276.↩
+
+Not found.↩
+
+Not printed.↩
+
+See Document 286.↩
+
+Top Secret. There is no indication on the
+                                    source text of the drafter.↩
+
+Contents
+
+            Preface
+
+            List of Sources
+
+            List of Abbreviations
+
+            List of Persons
+
+            Vietnam
+
+                  I. The Khanh Coup, January 1–31 (Documents 1–27)
+
+                  II. U.S. Assessment of the Khanh Government, February 1–March 4 (Documents 28–69)
+
+                  III. The McNamara-Taylor Mission To Vietnam and the
+                            McNamara Report, March 4–April
+                        3 (Documents 70–107)
+
+                  IV. The Rusk Mission To Vietnam,
+                        April 17–19, and Planning for Pressures Against the North, April 4–May
+                        7 (Documents 108–145)
+
+                  V. The Second McNamara-Taylor Mission To Vietnam And Planning
+                        Discussions, May 8–26 (Documents 146–180)
+
+                  VI. The Second Rusk Visit To Saigon;
+                        The Honolulu Meeting; The De
+                            Gaulle-Ball
+                        Conversation; Seaborn’s Discussions in Hanoi, May 26–June 25 (Documents 181–225)
+
+                  VII. Taylor’s First Month as Ambassador; the Increase in U.S. Advisory
+                        Forces in Vietnam, June 25–July 31 (Documents 226–254)
+
+                  VIII. U.S. Reaction To Events in the Gulf of Tonkin, August 1–10 (Documents 255–308)
+
+                  IX. Changes in the Government of South Vietnam, August 11–September
+                        5 (Documents 309–338)
+
+                  X. Ambassador Taylor’s Visit to Washington, September 6–10 (Documents 339–345)
+
+                  XI. U.S. Efforts To Strengthen the Government of South Vietnam, September
+                        11–October 31 (Documents 346–392)
+
+                  XII. Proceedings of the NSC Working Group on Vietnam, November 1–December
+                        7 (Documents 393–440)
+
+                  XIII. U.S. Response to the Governmental Crisis In South Vietnam, December
+                        8–31 (Documents 441–479)
+
+            Index
+
+Persons
+
+McCone, John
+                            A.McNamara, Robert
+                                S.Rowan, Carl
+                            T.Rusk, DeanSmith, Bromley
+
+Abbreviations & Terms
+
+CIAJCSNATOPTSEATOUNUSIA
+
+Historical Documents
+
+About the Foreign Relations Series
+
+Status of the Foreign Relations Series
+
+History of the Foreign Relations Series
+
+Foreign Relations Ebooks
+
+Other Electronic Resources
+
+Guide to Sources on Vietnam, 1969-1975
+
+Citing the Foreign Relations series
+
+Learn more
+
+                                Home
+
+                                Search
+
+                                FAQ
+
+Topics
+
+                                Historical Documents
+
+                                Department History
+
+                                Countries
+
+Contact
+
+                                About Us
+
+                                Contact Us
+
+Policies
+
+                                Accessibility Statement
+
+                                Privacy Policy
+
+                                External Link Policy
+
+                                Copyright
+                                    Information
+
+                                Content Warning
+
+Office of the Historian, Shared Knowledge Services, Bureau of Administration
+
+                                United States Department of
+                                State
+
+                                history@state.gov
+
+Report an issue on this page

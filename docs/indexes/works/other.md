@@ -1,0 +1,2076 @@
+# Unknown author and other
+
+## Unknown author
+
+- <!-- record:01171 --> **rticles** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01027 --> **"ange:** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01303 --> **"Future of AI Technology,"** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/CausalDiversity.txt>).
+- <!-- record:02178 --> **"I want to put Marbella on the map for cultural events". Surin... http://www.surinenglish.com/20081210/whattodo/want-marbe...** — copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:01290 --> **"Society of Mind" version of epilogue to Vernor Vinge's novel, "True Names"** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/TrueNames.Afterword.html>).
+- <!-- record:00893 --> **"You’re dealing with a very treacherous guy."** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/f7ad52bfa3f01ce9.txt>) [Source](<https://web.archive.org/web/20081010175441/tapes.millercenter.virginia.edu/exhibit/lbj-governor-wallace-and-buford-ellington-selma-alabama>).
+- <!-- record:00975 --> **"You’re dealing with a very treacherous guy."** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00665 --> **& ie +t Cédel\_** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00384 --> **(Cite as: John van Wyhe ed., 2002-. The Complete Work of Charles Darwin Online, http://darwin-online.org.uk/)** — 1859, public-domain, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://darwin-online.org.uk/content/contentblock?basepage=1&itemID=F373&hitpage=130&viewtype=text>).
+- <!-- record:01923 --> **(lake notice about local changes in the shared Mathlib checkout omitted)** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00708 --> **(Seva vecnvasesse®** — 1929, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:01900 --> **. 7 SVSh** — 1872, public-domain, [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+- <!-- record:01018 --> **. ilsfopbihen Schriften** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00388 --> **/\* Layout-neutral wrapper: the placement's own box is the article above it. \*/.mm-replacement-host.svelte-1hgbdq1 {display:contents;}** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://sacred-texts.com/oto/engccxx.htm>).
+- <!-- record:00166 --> **02-IMP\_Saggi\_Artemisia.indd 78** — 2011, copyrighted, [Artemisia Gentileschi](<../../figures/artemisia-gentileschi.md>).
+- <!-- record:01575 --> **09-aoi.txt** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/d5161c055115a45e.txt>).
+- <!-- record:00771 --> **1. Home** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00901 --> **101. Justice Black and the 1948 Texas Democratic Senate Primary** — 1948, copyrighted, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01774 --> **1083 | BRACERS** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/73aafbb91555884d.txt>) [Source](<https://bracers.mcmaster.ca/1083>).
+- <!-- record:01029 --> **11172343bsb\_djvu.txt** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00989 --> **13422 . CONGRESSIONAL RECORD - SENATE August 2** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:02183 --> **14 Festival Award Winners Announced During the 2008 Philadelphia** — 2008, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:00987 --> **14358 CONGRESSIONAL RECORD-SENATE August 12** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01230 --> **18th Brumaire of Louis Bonaparte. Karl Marx 1852** — 1852, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1852/18th-brumaire>).
+- <!-- record:01229 --> **18th Brumaire of Louis Bonaparte. VII** — 1852, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1852/18th-brumaire>).
+- <!-- record:00930 --> **1963 11 25 noid memory president kennedy** — 1963, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/3fe38d84181166f8.txt>).
+- <!-- record:00969 --> **1964 Executive Orders Disposition Tables | National Archives** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/d7f72d35c5607e93.txt>).
+- <!-- record:00913 --> **1965 03 10 WH6503 05 7054 7055 minister going die isnt he** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/82bd46a777c1ab61.txt>).
+- <!-- record:00925 --> **1965 03 18 WH6503 10 7124 he absolutely treacherous** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/1b6e47aedecd467d.txt>).
+- <!-- record:00916 --> **1966 03 14 WH6603 07 9888 scares me** — 1966, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/ab37eafd4917ac11.txt>).
+- <!-- record:01318 --> **1970 ACM Turing Lecture** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01361 --> **1970 ACM Turing Lecture** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/TuringLecture/TuringLecture.html>).
+- <!-- record:01502 --> **1993 Nobel Prize in Chemistry** — 2002, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20020608191119/http://www.karymullis.com:80/nobel.html>).
+- <!-- record:01517 --> **1993 Nobel Prize in Chemistry** — 2002, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:00017 --> **2 SLOFPT20 ΤΉ 1** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:02104 --> **2.1 We make to ourselves pictures of facts.** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:01546 --> **20091015080103 http://www.virusmyth.com/aids/hiv/kmforeword.htm 200 text/html 4008** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01543 --> **20091015081723 http://www.virusmyth.com/aids/hiv/kmdancing.htm 200 text/html 14681** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01693 --> **3. Country case studies** — unclear, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01981 --> **336 John von Neumann** — 1930, public-domain, [John von Neumann](<../../figures/john-von-neumann.md>). [Read text](<../../../texts/public-domain/john-von-neumann/5631530c8b11949f.txt>) [Source](<https://www.leocorry.com/_files/ugd/e6fef7_aaa629a4a38a4164a6ec4f326a206d28.pdf>).
+- <!-- record:01039 --> **376 ii. allgemeiner und gelehrter briefwechsel 1700–1701 N. 185** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00833 --> **404 Page Not Found | The American Presidency Project** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:01918 --> **658 The Neumann Compendium** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00396 --> **76 FULHAM ROAD,** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%2010_djvu.txt>).
+- <!-- record:00382 --> **777 REVISED** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://www.tarrdaniel.com/documents/Thelemagick/aa/documents/Student_Reading_Curriculum/02_Liber_777_DCCLXXVII_Revised.pdf>).
+- <!-- record:00391 --> **777 REVISED** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://www.tarrdaniel.com/documents/Thelemagick/aa/documents/Student_Reading_Curriculum/02_Liber_777_DCCLXXVII_Revised.pdf>).
+- <!-- record:01325 --> **8 8PROCEEDINGS OF THE IRE January** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01965 --> **92 9MA THE MA TICS: J. v. NE UMANN PR;OC. N. A. S.** — 1936, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01982 --> **9MA THE MA TICS: J. v. NE UMANN** — 1936, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00404 --> **: Vorone I PRICE FIV E SHILLING cual** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%201_djvu.txt>).
+- <!-- record:00706 --> **:jfev«xa£-** — 1887, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00892 --> **=== page with 'to strike out section 121' ===** — 1957, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Source](<https://www.govinfo.gov/content/pkg/GPO-CRECB-1957-pt9/pdf/GPO-CRECB-1957-pt9-11.pdf>).
+- <!-- record:00895 --> **=== tally page ===** — 1957, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Source](<https://www.congress.gov/85/crecb/1957/08/01/GPO-CRECB-1957-pt10-5.pdf>).
+- <!-- record:01741 --> **===== BMJ 18 Dec 1897, printed page 1786 (IA leaf 1791; OCR of sim\_british-medical-journal\_july-3-december-25-1897) =====** — 1897, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/6802328fe9e51e4e.txt>) [Source](<https://archive.org/details/sim_british-medical-journal_july-3-december-25-1897>).
+- <!-- record:01293 --> **==Kakutani's theorem on 2-spheres==** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Kakutani%27s_theorem_%28geometry%29&action=raw>).
+- <!-- record:01434 --> **\[1610.01644\] Understanding intermediate layers using linear classifier probes** — 1610, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01420 --> **\[1703.01365\] Axiomatic Attribution for Deep Networks** — 1703, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01446 --> **\[1810.03292\] Sanity Checks for Saliency Maps** — 1810, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01409 --> **\[1909.03368\] Designing and Interpreting Probes with Control Tasks** — 1909, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01442 --> **\[2004.12265\] Causal Mediation Analysis for Interpreting Neural NLP: The Case of Gender Bias** — 2004, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01421 --> **\[2006.00995\] Amnesic Probing: Behavioral Explanation with Amnesic Counterfactuals** — 2006, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01397 --> **\[2012.14913\] Transformer Feed-Forward Layers Are Key-Value Memories** — 2012, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01401 --> **\[2102.12452\] Probing Classifiers: Promises, Shortcomings, and Advances** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01440 --> **\[2104.07143\] An Interpretability Illusion for BERT** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01403 --> **\[2106.02997\] Causal Abstractions of Neural Networks** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01386 --> **\[2202.05262\] Locating and Editing Factual Associations in GPT** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01429 --> **\[2209.10652\] Toy Models of Superposition** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01415 --> **\[2209.11895\] In-context Learning and Induction Heads** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01450 --> **\[2210.13382\] Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01398 --> **\[2211.00593\] Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01445 --> **\[2301.04213\] Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01416 --> **\[2303.08112\] Eliciting Latent Predictions from Transformers with the Tuned Lens** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01447 --> **\[2304.14997\] Towards Automated Circuit Discovery for Mechanistic Interpretability** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01431 --> **\[2305.01610\] Finding Neurons in a Haystack: Case Studies with Sparse Probing** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01394 --> **\[2307.15771\] The Hydra Effect: Emergent Self-repair in Language Model Computations** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01389 --> **\[2309.00941\] Emergent Linear Representations in World Models of Self-Supervised Sequence Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01432 --> **\[2309.08600\] Sparse Autoencoders Find Highly Interpretable Features in Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01436 --> **\[2309.16042\] Towards Best Practices of Activation Patching in Language Models: Metrics and Methods** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01439 --> **\[2309.17453\] Efficient Streaming Language Models with Attention Sinks** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01393 --> **\[2311.03658\] The Linear Representation Hypothesis and the Geometry of Large Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01396 --> **\[2311.17030\] Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01387 --> **\[2402.15390\] Explorations of Self-Repair in Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01384 --> **\[2402.17762\] Massive Activations in Large Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01417 --> **\[2403.19647\] Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01422 --> **\[2404.15255\] How to use and interpret activation patching** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01402 --> **\[2406.11944\] Transcoders Find Interpretable LLM Feature Circuits** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01383 --> **\[2501.16615\] Sparse Autoencoders Trained on the Same Data Learn Different Features** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01404 --> **\[2501.17727\] Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01399 --> **\[2502.16681\] Are Sparse Autoencoders Useful? A Case Study in Sparse Probing** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01400 --> **\[2507.08802\] The Non-Linear Representation Dilemma: Is Causal Abstraction Enough for Mechanistic Interpretability?** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01444 --> **\[2602.14111\] Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines?** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00637 --> **\[2609.36279v5\] Proofs Without Nominals: Gödel's Ontological Argument, its Shallow Embedding, and the Open Questions of the Monatshefte Notes** — copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:01542 --> **\[\["timestamp","original","statuscode","mimetype","length"\],** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:02102 --> **\[iiir-1\]** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02122 --> **\[iiir-1\]** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:00604 --> **\[John Temple\] to James Bowdoin, 20 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00380 --> **\[This table may be quoted in official correspondence** — 1909, public-domain, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Read text](<../../../texts/public-domain/aleister-crowley/637bbb1c2c04f0a4.txt>) [Source](<https://keepsilence.org/the-equinox/777/table-of-correspondences_low.pdf>).
+- <!-- record:00386 --> **\[This table may be quoted in official correspondence** — 1909, public-domain, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Read text](<../../../texts/public-domain/aleister-crowley/6e8e2690698d9f28.txt>) [Source](<https://keepsilence.org/the-equinox/777/table-of-correspondences_low.pdf>).
+- <!-- record:01795 --> **^Digitized by Google** — unclear, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:00862 --> **^to^rUraqs of** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingslibrarye07jeffuoft>).
+- <!-- record:01037 --> **A 1. SCIENTIA GENERALIS. CHARACTERISTICA.** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00381 --> **A few of the principal correspondences of the Qabalah** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>).
+- <!-- record:01767 --> **A Free Man's Worship** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>).
+- <!-- record:02141 --> **A Lecture on Ethics – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:01285 --> **A Minsky Bibliography** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/abstracts.html>).
+- <!-- record:01330 --> **A PROPOSAL FOR THE DARTMOUTH SUMMER RESEARCH PROJECT ON ARTIFICIAL INTELLIGENCE** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01349 --> **A PROPOSAL FOR THE DARTMOUTH SUMMER RESEARCH PROJECT ON ARTIFICIAL INTELLIGENCE** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html>).
+- <!-- record:01466 --> **A PROPOSAL FOR THE DARTMOUTH SUMMER RESEARCH PROJECT ON ARTIFICIAL INTELLIGENCE** — 1955, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00674 --> **A REMARK ABOUT THE RELATIONSHIP** — 1949, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00778 --> **A Thousand Year Conclusion? Machination and Calculation in the Nietzsche lectures** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00780 --> **A Thousand Year Conclusion? Machination and Calculation in the Nietzsche lectures** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01038 --> **A VI,6 retrodigitalisiert - Version 2018.10.23** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00453 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1996, copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00454 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911, public-domain, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00456 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1903, public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Read text](<../../../texts/public-domain/marie-curie/2d8296202ed01799.txt>).
+- <!-- record:00457 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1903, public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Read text](<../../../texts/public-domain/marie-curie/6b6422136519b62e.txt>).
+- <!-- record:00459 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911, public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Read text](<../../../texts/public-domain/marie-curie/0f196a85821e0d74.txt>).
+- <!-- record:00460 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1903, public-domain, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00461 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911, public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Read text](<../../../texts/public-domain/marie-curie/d9a6bfacd70f4fd5.txt>).
+- <!-- record:00463 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911, public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Read text](<../../../texts/public-domain/marie-curie/85cfb18d07b059c0.txt>).
+- <!-- record:00464 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1903, public-domain, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00465 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911, public-domain, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:01518 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01530 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01532 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:00890 --> **A-C1-Counterexample-to-the-Entropy-Conjecture-September-25-2026** — 2026, copyrighted, [Andrey Kolmogorov](<../../figures/andrey-kolmogorov.md>).
+- <!-- record:00984 --> **AARC Public Digital Library - Book III: Supplementary Detailed Staff Reports on Intelligence Activities and the Rights of Americans, pg** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00985 --> **AARC Public Library - Book III: Supplementary Detailed Staff Reports on Intelligence Activities and the Rights of Americans** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00896 --> **About this recording** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/c9d3ecbc060d5478.txt>) [Source](<https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-bill-moyers-march-9-1965>).
+- <!-- record:01469 --> **Abstract** — 1968, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.nature.com/articles/218663b0>).
+- <!-- record:01467 --> **Abstract (verbatim):** — 1996, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00363 --> **Academica priora** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/9555469d442503d8.txt>) [Source](<https://la.wikisource.org/wiki/Academica_priora>).
+- <!-- record:00439 --> **ACADEMIE DES SCIENCES.** — 1910, public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Read text](<../../../texts/public-domain/marie-curie/f422d4491140c56d.txt>) [Source](<https://bcpw.bg.pw.edu.pl/Content/7295/comptes_rendus_1910_v151_s523.pdf>).
+- <!-- record:01930 --> **acc.txt** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01896 --> **ACCOUNTS AND PAPERS:** — 1904, public-domain, [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+- <!-- record:01317 --> **Acknowledgments for The Emotion Machine** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01344 --> **Acknowledgments for The Emotion Machine** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/Introduction.html>).
+- <!-- record:01186 --> **acollectionpape00leibgoog** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00997 --> **Acta eruditorum** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00440 --> **Acte de mariage de Pierre et Marie Curie (1895) | Archives de Sceaux** — 1895, public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Source](<https://archives.sceaux.fr/curie-pierre-et-marie>).
+- <!-- record:00958 --> **Address at Johns Hopkins University: "Peace Without Conquest." | The American Presidency Project** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/ac045911e7fab93b.txt>) [Source](<https://www.presidency.ucsb.edu/documents/address-johns-hopkins-university-peace-without-conquest>).
+- <!-- record:00950 --> **Address Before a Joint Session of the Congress | The American Presidency Project** — 1963, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/3374581d913b329e.txt>) [Source](<https://www.archives.gov/legislative/features/civil-rights-1964/lbj-address.html>).
+- <!-- record:00966 --> **Address Before a Joint Session of the Congress | The American Presidency Project** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01242 --> **Address of the Central Committee to the Communist League by Marx and Engels** — 1850, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1847/communist-lea>).
+- <!-- record:00809 --> **Africans in America/Part 4/John Ross letter** — 1836, public-domain, [Andrew Jackson](<../../figures/andrew-jackson.md>). [Read text](<../../../texts/public-domain/andrew-jackson/1e0c272179165d43.txt>).
+- <!-- record:01508 --> **After the 'Eureka,' a Nobelist Drops Out** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://archive.nytimes.com/www.nytimes.com/library/national/science/091598sci-mullis.html>).
+- <!-- record:01531 --> **After the 'Eureka,' a Nobelist Drops Out** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01291 --> **AI memo No. 603 November, 1980** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/jokes.cognitive.txt>).
+- <!-- record:01490 --> **AIDS and GLOBAL WARMING** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:00153 --> **Alexander** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00511 --> **allen 04** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Source](<https://archive.org/details/opusepistolarumd04erasuoft>).
+- <!-- record:00534 --> **ALSO BYGREG GRANDIN** — unclear, [Henry Ford](<../../figures/henry-ford.md>).
+- <!-- record:01488 --> **Also listed (not fetched): https://www.virusmyth.com/aids/hiv/kmforeword.htm** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.duesberg.com/viewpoints/kintro.html>).
+- <!-- record:00891 --> **ALSO: https://www.tshaonline.org/handbook/entries/johnson-lyndon-baines (Lewis L. Gould)** — 1948, copyrighted, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01427 --> **Amnesic Probing: Behavioral Explanation with Amnesic Counterfactuals** — 2006, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01635 --> **AN ACCOUNT OF THE BOOK ENTITULED** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://www.maths.tcd.ie/pub/HistMath/People/Newton/CommerciumAccount/CommAcc.pdf>).
+- <!-- record:00616 --> **An Account of the New Invented Pennsylvanian Fire-Places, \[15 …** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01701 --> **An Application of the Theory of Probabilities to the Study of** — 1916, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01448 --> **An Interpretability Illusion for BERT** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01271 --> **An Interview with** — 1989, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01928 --> **analyst** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>). [Source](<https://math.dartmouth.edu/~matc/Readers/HowManyAngels/Analyst/Analyst.html>).
+- <!-- record:00162 --> **Analytica Posteriora (Posterior Analytics)** — 1928, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/05081ef357244d19.txt>) [Source](<https://classics.mit.edu/Aristotle/posterior.mb.txt>).
+- <!-- record:00113 --> **Analytica priora** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/31c457515cd83efa.txt>).
+- <!-- record:00163 --> **Analytica Priora (Prior Analytics)** — 1928, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/c330e5ede3008f57.txt>) [Source](<https://classics.mit.edu/Aristotle/prior.mb.txt>).
+- <!-- record:01708 --> **Ancora sulla malaria. Nota preliminare** — 1899, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/3080b3a224fcd1e6.txt>) [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5>).
+- <!-- record:02176 --> **Andalucia Travel Guide: English theater in Marbella** — copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:00772 --> **Andrew J. Mitchell - Nihilism in Transition** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:02199 --> **Angel of Death - Press Release** — 2025, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:01955 --> **ANNALS OF MATHEMATICS** — 1943, unclear, [John von Neumann](<../../figures/john-von-neumann.md>). [Source](<https://archive.org/details/sim_annals-of-mathematics_1943-10_44_4>).
+- <!-- record:01959 --> **ANNALS OF MATHEMATICS** — 1936, unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01960 --> **ANNALS OF MATHEMATICS** — 1936, unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01962 --> **ANNALS OF MATHEMATICS** — 1940, unclear, [John von Neumann](<../../figures/john-von-neumann.md>). [Source](<https://archive.org/details/sim_annals-of-mathematics_1940-01_41_1>).
+- <!-- record:01964 --> **ANNALS OF MATHEMATICS** — 1943, unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01966 --> **ANNALS OF MATHEMATICS** — 1936, unclear, [John von Neumann](<../../figures/john-von-neumann.md>). [Source](<https://archive.org/details/sim_annals-of-mathematics_1936-01_37_1>).
+- <!-- record:01943 --> **ANNALS OP MATHEMATICS** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01951 --> **ANNALS OP MATHEMATICS** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00879 --> **apes** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingsofthomas0013andr>).
+- <!-- record:01684 --> **apoliteia-einleitung.txt** — unclear, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+- <!-- record:01681 --> **apoliteia.html** — unclear, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+- <!-- record:00009 --> **ar nh eS** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:02177 --> **Archive | Search surinenglish** — copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:00433 --> **archive\_cr126\_1898\_rayonsmisparle00curi\_djvu.txt** — 1898, public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Source](<http://www.archive.org/details/rayonsmisparleOOcuri>).
+- <!-- record:00432 --> **archive\_cr127\_1898\_surunesubstancen127curi\_djvu.txt** — 1898, public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Read text](<../../../texts/public-domain/marie-curie/5c86eb8c76415cda.txt>) [Source](<http://www.archive.org/details/surunesubstancen127curi>).
+- <!-- record:01449 --> **Are Sparse Autoencoders Useful? A Case Study in Sparse Probing** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01925 --> **Aristote : Hermeneia (bilingue)** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00089 --> **Aristotelis Analytica Priora et Posteriora** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/e400d0b9f87befa1.txt>).
+- <!-- record:01111 --> **Aristotle, athenaion-politeia (tlg0086.tlg003), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/598c8ca4dedcea16.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg003/tlg0086.tlg003.1st1K-grc1.xml>).
+- <!-- record:01110 --> **Aristotle, athenaion-politeia (tlg0086.tlg003), Greek, edition id 1st1K-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/2ed3a2b20a586a3f.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg003/tlg0086.tlg003.1st1K-grc2.xml>).
+- <!-- record:01115 --> **Aristotle, athenaion-politeia (tlg0086.tlg003), Greek, edition id perseus-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/1ab6a1f5c674b5a3.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg003/tlg0086.tlg003.perseus-grc2.xml>).
+- <!-- record:01116 --> **Aristotle, de-anima (tlg0086.tlg002), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/0d805473c0538193.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc1.xml>).
+- <!-- record:01126 --> **Aristotle, de-anima (tlg0086.tlg002), Greek, edition id 1st1K-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/448fd6dacf87febc.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc2.xml>).
+- <!-- record:01146 --> **Aristotle, de-anima-codex-E-variant (tlg0086.tlg052), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/4e58f5cdf400f6a8.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg052/tlg0086.tlg052.1st1K-grc1.xml>).
+- <!-- record:01141 --> **Aristotle, de-audibilibus (tlg0086.tlg004), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/eee2c6f7cdf8fe52.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg004/tlg0086.tlg004.1st1K-grc1.xml>).
+- <!-- record:01136 --> **Aristotle, de-caelo (tlg0086.tlg005), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/b37166a0ccdb3f27.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg005/tlg0086.tlg005.1st1K-grc1.xml>).
+- <!-- record:01139 --> **Aristotle, de-coloribus (tlg0086.tlg007), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/d533f5f8e790688d.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg007/tlg0086.tlg007.1st1K-grc1.xml>).
+- <!-- record:01118 --> **Aristotle, de-divinatione-per-somnum (tlg0086.tlg008), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/19cd486e32f4d4e0.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg008/tlg0086.tlg008.1st1K-grc1.xml>).
+- <!-- record:01107 --> **Aristotle, de-insomniis (tlg0086.tlg016), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/03fb850192a2fc59.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg016/tlg0086.tlg016.1st1K-grc1.xml>).
+- <!-- record:01120 --> **Aristotle, de-iuventute-et-vita-et-morte (tlg0086.tlg018), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/d2b799a4fddd65b5.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg018/tlg0086.tlg018.1st1K-grc1.xml>).
+- <!-- record:01154 --> **Aristotle, de-lineis-insecabilibus (tlg0086.tlg019), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/b22fa8240dac04a0.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg019/tlg0086.tlg019.1st1K-grc1.xml>).
+- <!-- record:01114 --> **Aristotle, de-longitudine-et-brevitate-vitae (tlg0086.tlg020), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/518723b7bdb215a2.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg020/tlg0086.tlg020.1st1K-grc1.xml>).
+- <!-- record:01149 --> **Aristotle, de-melisso-xenophane-gorgia (tlg0086.tlg047), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/26cf3eefd18fe3bb.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg047/tlg0086.tlg047.1st1K-grc1.xml>).
+- <!-- record:01123 --> **Aristotle, de-memoria (tlg0086.tlg024), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/b244a622f066d260.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg024/tlg0086.tlg024.1st1K-grc1.xml>).
+- <!-- record:01153 --> **Aristotle, de-plantis (tlg0086.tlg039), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/0ada8fae39c28c2b.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg039/tlg0086.tlg039.1st1K-grc1.xml>).
+- <!-- record:01134 --> **Aristotle, de-respiratione (tlg0086.tlg037), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/3b7b3a3e622b25fc.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg037/tlg0086.tlg037.1st1K-grc1.xml>).
+- <!-- record:01133 --> **Aristotle, de-sensu (tlg0086.tlg041), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/c685f4d8b6807963.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg041/tlg0086.tlg041.1st1K-grc1.xml>).
+- <!-- record:01127 --> **Aristotle, de-somno (tlg0086.tlg042), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/371c486faafd3c9c.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg042/tlg0086.tlg042.1st1K-grc1.xml>).
+- <!-- record:01155 --> **Aristotle, de-spiritu (tlg0086.tlg043), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/54d88fb3373d3067.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg043/tlg0086.tlg043.1st1K-grc1.xml>).
+- <!-- record:01150 --> **Aristotle, de-ventorum-situ (tlg0086.tlg046), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/2e409ee947eb5838.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg046/tlg0086.tlg046.1st1K-grc1.xml>).
+- <!-- record:01138 --> **Aristotle, divisiones-aristoteleae (tlg0086.tlg048), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/e799198eccf4e146.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg048/tlg0086.tlg048.1st1K-grc1.xml>).
+- <!-- record:01147 --> **Aristotle, economics (tlg0086.tlg029), Greek, edition id perseus-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/7d5516ef7ba0ffce.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg029/tlg0086.tlg029.perseus-grc2.xml>).
+- <!-- record:01143 --> **Aristotle, epistulae (tlg0086.tlg011), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/666dc70f50b8b89f.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg011/tlg0086.tlg011.1st1K-grc1.xml>).
+- <!-- record:01106 --> **Aristotle, eudemian-ethics (tlg0086.tlg009), Greek, edition id perseus-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/0b7cac4468ebbb83.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg009/tlg0086.tlg009.perseus-grc2.xml>).
+- <!-- record:01121 --> **Aristotle, generation-and-corruption (tlg0086.tlg013), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/a44dd0e02ff037f3.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg013/tlg0086.tlg013.1st1K-grc1.xml>).
+- <!-- record:01128 --> **Aristotle, generation-and-corruption (tlg0086.tlg013), Greek, edition id 1st1K-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/a7758976f60cf446.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg013/tlg0086.tlg013.1st1K-grc2.xml>).
+- <!-- record:01129 --> **Aristotle, generation-of-animals (tlg0086.tlg012), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/cca74c4a609e46f1.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg012/tlg0086.tlg012.1st1K-grc1.xml>).
+- <!-- record:01125 --> **Aristotle, history-of-animals (tlg0086.tlg014), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/3df5a7a18484e0fb.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg014/tlg0086.tlg014.1st1K-grc1.xml>).
+- <!-- record:01144 --> **Aristotle, magna-moralia (tlg0086.tlg022), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/c582f353ad017f4c.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg022/tlg0086.tlg022.1st1K-grc1.xml>).
+- <!-- record:01152 --> **Aristotle, mechanica (tlg0086.tlg023), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/b128ad7375e9452c.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg023/tlg0086.tlg023.1st1K-grc1.xml>).
+- <!-- record:01131 --> **Aristotle, metaphysics (tlg0086.tlg025), Greek, edition id perseus-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/8623ced513b01728.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml>).
+- <!-- record:01119 --> **Aristotle, meteorologica (tlg0086.tlg026), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/78cfc3d577a6f6e7.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml>).
+- <!-- record:01108 --> **Aristotle, meteorologica (tlg0086.tlg026), Greek, edition id 1st1K-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/fc63a38ffd2f966c.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc2.xml>).
+- <!-- record:01137 --> **Aristotle, mirabilium-auscultationes (tlg0086.tlg027), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/46bb24915978e708.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg027/tlg0086.tlg027.1st1K-grc1.xml>).
+- <!-- record:01122 --> **Aristotle, movement-of-animals (tlg0086.tlg021), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/ba0a61894024a4d7.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg021/tlg0086.tlg021.1st1K-grc1.xml>).
+- <!-- record:01124 --> **Aristotle, nicomachean-ethics (tlg0086.tlg010), Greek, edition id perseus-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/dde7e810b2e56ba5.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg010/tlg0086.tlg010.perseus-grc2.xml>).
+- <!-- record:01130 --> **Aristotle, parts-of-animals (tlg0086.tlg030), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/6d8dafbaa0d54bf2.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg030/tlg0086.tlg030.1st1K-grc1.xml>).
+- <!-- record:01109 --> **Aristotle, physics (tlg0086.tlg031), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/4229d28ed6cdd9cb.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg031/tlg0086.tlg031.1st1K-grc1.xml>).
+- <!-- record:01151 --> **Aristotle, physics-alternative-text (tlg0086.tlg054), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/ecb0e4b7f3b79989.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg054/tlg0086.tlg054.1st1K-grc1.xml>).
+- <!-- record:01142 --> **Aristotle, physiognomonica (tlg0086.tlg032), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/9f561e2bf22a10ae.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg032/tlg0086.tlg032.1st1K-grc1.xml>).
+- <!-- record:01113 --> **Aristotle, poetics (tlg0086.tlg034), Greek, edition id digicorpus-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/0cc6734b5d64db9b.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg034/tlg0086.tlg034.digicorpus-grc2.xml>).
+- <!-- record:01135 --> **Aristotle, poetics (tlg0086.tlg034), Greek, edition id perseus-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/43401e9df066859c.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml>).
+- <!-- record:01112 --> **Aristotle, politics (tlg0086.tlg035), Greek, edition id perseus-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/04fcfc09003e1a4c.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml>).
+- <!-- record:01145 --> **Aristotle, problemata (tlg0086.tlg036), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/f9cecf8eeb9a5c91.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml>).
+- <!-- record:01132 --> **Aristotle, progression-of-animals (tlg0086.tlg015), Greek, edition id 1st1K-grc1** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/08c3654b6a6b46d2.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg015/tlg0086.tlg015.1st1K-grc1.xml>).
+- <!-- record:01117 --> **Aristotle, rhetoric (tlg0086.tlg038), Greek, edition id perseus-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/c914602128d8e783.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml>).
+- <!-- record:00022 --> **ARISTOTLE, son of Nicomachus and Phaestis, was** — 1925, public-domain, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:01140 --> **Aristotle, virtues-and-vices (tlg0086.tlg045), Greek, edition id perseus-grc2** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/c09640ad6a6fd342.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg045/tlg0086.tlg045.perseus-grc2.xml>).
+- <!-- record:01626 --> **Arithmetica Unroerſaks ;** — 1707, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>). [Read text](<../../../texts/public-domain/isaac-newton/792712a6f8e31cb6.txt>) [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707>).
+- <!-- record:00541 --> **arnold-faurote-1915.txt** — 1915, public-domain, [Henry Ford](<../../figures/henry-ford.md>). [Read text](<../../../texts/public-domain/henry-ford/0a0c6cc1d6360390.txt>) [Source](<https://archive.org/details/fordmethodsandf00faurgoog>).
+- <!-- record:01269 --> **ARTICLE** — 2016, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01324 --> **Artificial Forms of Life** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01364 --> **Artificial Forms of Life** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00764 --> **arXiv Query: search\_query=&id\_list=2109.00110&start=0&max\_results=10** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00765 --> **arXiv Query: search\_query=&id\_list=2205.12615&start=0&max\_results=10** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00759 --> **arXiv Query: search\_query=&id\_list=2302.12433&start=0&max\_results=10** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00757 --> **arXiv Query: search\_query=&id\_list=2403.18120&start=0&max\_results=10** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00758 --> **arXiv Query: search\_query=&id\_list=2406.01940&start=0&max\_results=10** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00762 --> **arXiv Query: search\_query=&id\_list=2406.07222&start=0&max\_results=10** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00754 --> **arXiv Query: search\_query=&id\_list=2410.10135&start=0&max\_results=10** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00756 --> **arXiv Query: search\_query=&id\_list=2507.04719&start=0&max\_results=10** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00761 --> **arXiv Query: search\_query=&id\_list=2511.03108&start=0&max\_results=10** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00358 --> **Augustine of Hippo - Wikipedia** — copyrighted, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Source](<https://en.wikipedia.org/wiki/Augustine_of_Hippo>).
+- <!-- record:00260 --> **Augustine: Confessions I** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/a58842bc031c139c.txt>).
+- <!-- record:00196 --> **Augustine: Confessions II** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/fa80114c79a7dee3.txt>).
+- <!-- record:00291 --> **Augustine: Confessions III** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/c2d0061c3b8cfea9.txt>).
+- <!-- record:00242 --> **Augustine: Confessions IV** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/957cb6a1abf75946.txt>).
+- <!-- record:00247 --> **Augustine: Confessions IX** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/961d09882cb714d5.txt>).
+- <!-- record:00332 --> **Augustine: Confessions V** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/7c03be8dd94b5391.txt>).
+- <!-- record:00274 --> **Augustine: Confessions VI** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/24b016daf77fb1c4.txt>).
+- <!-- record:00313 --> **Augustine: Confessions VII** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/66554868bf0e96a4.txt>).
+- <!-- record:00172 --> **Augustine: Confessions VIII** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/9b79428108692235.txt>).
+- <!-- record:00193 --> **Augustine: Confessions X** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/bf0cab07d25ff28a.txt>).
+- <!-- record:00306 --> **Augustine: Confessions XI** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/d8ec987bf5ce2fa5.txt>).
+- <!-- record:00329 --> **Augustine: Confessions XII** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/d99deeaaf66f9e0e.txt>).
+- <!-- record:00168 --> **Augustine: Confessions XIII** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/54554601a79f1cac.txt>).
+- <!-- record:00204 --> **Augustine: De Civitate Dei Liber I** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/0d2d19d7875ff6e0.txt>).
+- <!-- record:00300 --> **Augustine: De Civitate Dei Liber II** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/d31b8ecb92d2e94e.txt>).
+- <!-- record:00205 --> **Augustine: De Civitate Dei Liber III** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/1d965c6110bab739.txt>).
+- <!-- record:00259 --> **Augustine: De Civitate Dei Liber IV** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/589206e989648a67.txt>).
+- <!-- record:00297 --> **Augustine: De Civitate Dei Liber IX** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/45df8edb846ad8c1.txt>).
+- <!-- record:00213 --> **Augustine: De Civitate Dei Liber V** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/272c832db486547c.txt>).
+- <!-- record:00191 --> **Augustine: De Civitate Dei Liber VI** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/53d13afceb264ebe.txt>).
+- <!-- record:00315 --> **Augustine: De Civitate Dei Liber VII** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/eda4eca919da285d.txt>).
+- <!-- record:00317 --> **Augustine: De Civitate Dei Liber VIII** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/bc2e79a0123e11a9.txt>).
+- <!-- record:00219 --> **Augustine: De Civitate Dei Liber X** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/f23f1303eee7446c.txt>).
+- <!-- record:00296 --> **Augustine: De Civitate Dei Liber XI** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/98058ce985c69ca5.txt>).
+- <!-- record:00220 --> **Augustine: De Civitate Dei Liber XII** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/3c5b88edd655cdac.txt>).
+- <!-- record:00229 --> **Augustine: De Civitate Dei Liber XIII** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/9934a48b1e99761d.txt>).
+- <!-- record:00198 --> **Augustine: De Civitate Dei Liber XIV** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/b8333eb8be3c6f15.txt>).
+- <!-- record:00225 --> **Augustine: De Civitate Dei Liber XIX** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/e4c464869449ee44.txt>).
+- <!-- record:00232 --> **Augustine: De Civitate Dei Liber XV** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/659082fee9f76371.txt>).
+- <!-- record:00270 --> **Augustine: De Civitate Dei Liber XVI** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/de04b0bad0b6db99.txt>).
+- <!-- record:00212 --> **Augustine: De Civitate Dei Liber XVII** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/ebbd2f707776c123.txt>).
+- <!-- record:00210 --> **Augustine: De Civitate Dei Liber XVIII** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/eafabbcc41efb73f.txt>).
+- <!-- record:00182 --> **Augustine: De Civitate Dei Liber XX** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/93646b824a6984d0.txt>).
+- <!-- record:00293 --> **Augustine: De Civitate Dei Liber XXI** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/dda6754fbb0d3f4b.txt>).
+- <!-- record:00283 --> **Augustine: De Civitate Dei Liber XXII** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/85fa18ad9bf87202.txt>).
+- <!-- record:00176 --> **Augustinus Hipponensis - Contra Gaudentium Donatistarum episcopum libri duo** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/d988cb2b85e64f1c.txt>).
+- <!-- record:00314 --> **Augustinus Hipponensis - Contra Gaudentium Donatistarum episcopum libri duo** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/06424998ee382f98.txt>).
+- <!-- record:00180 --> **Augustinus Hipponensis - Contra litteras Petiliani donatistae libri tres** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/e878d5da23354000.txt>).
+- <!-- record:00221 --> **Augustinus Hipponensis - Contra litteras Petiliani donatistae libri tres** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/5a588c6442ef3aa4.txt>).
+- <!-- record:00299 --> **Augustinus Hipponensis - Contra litteras Petiliani donatistae libri tres** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/849b126148d41818.txt>).
+- <!-- record:00211 --> **Augustinus Hipponensis - Contra Mendacium liber unus** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/ee444e0738f13689.txt>).
+- <!-- record:00303 --> **Augustinus Hipponensis - De Civitate Dei - Liber 01** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/9453f515e8f887ea.txt>).
+- <!-- record:00179 --> **Augustinus Hipponensis - De Civitate Dei - Liber 02** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/31367e214808bafd.txt>).
+- <!-- record:00298 --> **Augustinus Hipponensis - De Civitate Dei - Liber 03** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/80ea62ad2fd9b7d0.txt>).
+- <!-- record:00279 --> **Augustinus Hipponensis - De Civitate Dei - Liber 04** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/baa73f940a3d5a15.txt>).
+- <!-- record:00257 --> **Augustinus Hipponensis - De Civitate Dei - Liber 05** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/329cac58b725407f.txt>).
+- <!-- record:00228 --> **Augustinus Hipponensis - De Civitate Dei - Liber 06** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/e587df963168df6a.txt>).
+- <!-- record:00195 --> **Augustinus Hipponensis - De Civitate Dei - Liber 07** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/8ae3b297a8ebaae0.txt>).
+- <!-- record:00288 --> **Augustinus Hipponensis - De Civitate Dei - Liber 08** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/47924c78e4f5f1c4.txt>).
+- <!-- record:00281 --> **Augustinus Hipponensis - De Civitate Dei - Liber 09** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/326fd36b865f968a.txt>).
+- <!-- record:00186 --> **Augustinus Hipponensis - De Civitate Dei - Liber 10** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/b15b33526b2bc9c9.txt>).
+- <!-- record:00316 --> **Augustinus Hipponensis - De Civitate Dei - Liber 11** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/5ed3bf2498767465.txt>).
+- <!-- record:00206 --> **Augustinus Hipponensis - De Civitate Dei - Liber 12** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/94f7ab8502d6b9cd.txt>).
+- <!-- record:00331 --> **Augustinus Hipponensis - De Civitate Dei - Liber 13** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/7b7fcda97cee49c1.txt>).
+- <!-- record:00175 --> **Augustinus Hipponensis - De Civitate Dei - Liber 14** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/b7e2614d617c2078.txt>).
+- <!-- record:00304 --> **Augustinus Hipponensis - De Civitate Dei - Liber 15** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/9bd54563561045bb.txt>).
+- <!-- record:00181 --> **Augustinus Hipponensis - De Civitate Dei - Liber 16** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/4ac6772fefcb5f50.txt>).
+- <!-- record:00287 --> **Augustinus Hipponensis - De Civitate Dei - Liber 17** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/65015b6d7d94222a.txt>).
+- <!-- record:00330 --> **Augustinus Hipponensis - De Civitate Dei - Liber 18** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/c268127a333d3eb7.txt>).
+- <!-- record:00226 --> **Augustinus Hipponensis - De Civitate Dei - Liber 19** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/8fff01a46cd5b138.txt>).
+- <!-- record:00241 --> **Augustinus Hipponensis - De Civitate Dei - Liber 20** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/8f97c59ac4b411cb.txt>).
+- <!-- record:00209 --> **Augustinus Hipponensis - De Civitate Dei - Liber 21** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/bf1ca42910025ca3.txt>).
+- <!-- record:00189 --> **Augustinus Hipponensis - De Civitate Dei - Liber 22** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/13d3ed7d5ae3d44c.txt>).
+- <!-- record:00309 --> **Augustinus Hipponensis - De correptione et gratia liber unus** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/9eb7cf151b2c7f4c.txt>).
+- <!-- record:00200 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber I** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/32c17e02ff1b9105.txt>).
+- <!-- record:00237 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber II** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/1616067aee5b242c.txt>).
+- <!-- record:00248 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber III** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/0f3c9e2314c962d9.txt>).
+- <!-- record:00335 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber IV** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/cf0e08d7f51d0f76.txt>).
+- <!-- record:00222 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Prologus** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/87ece7237d30de4d.txt>).
+- <!-- record:00230 --> **Augustinus Hipponensis - De dono perseverantiae liber unus** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/822b45377d03cf26.txt>).
+- <!-- record:00321 --> **Augustinus Hipponensis - De Gratia et libero arbitrio liber unus** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/b3c4cbf8a95508bc.txt>).
+- <!-- record:00249 --> **Augustinus Hipponensis - De Libero Arbitrio libri tres - Liber I** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/e12a76181105aa87.txt>).
+- <!-- record:00357 --> **Augustinus Hipponensis - De Libero Arbitrio libri tres - Liber I** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/45b7bba3db8df6f5.txt>).
+- <!-- record:00882 --> **Augustinus Hipponensis - De Libero Arbitrio libri tres - Liber I** — public-domain, [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>). [Read text](<../../../texts/public-domain/martin-luther-king-jr/ed2897d82bb5fdea.txt>) [Source](<https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_1_libro.htm>).
+- <!-- record:00238 --> **Augustinus Hipponensis - De mendacio liber unus** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/5f144318c13a85ed.txt>).
+- <!-- record:00188 --> **Augustinus Hipponensis - De natura et gratia - Liber** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/9b4601fc9743bc2e.txt>).
+- <!-- record:00271 --> **Augustinus Hipponensis - De Spiritu et littera liber unus - Liber** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/22165515eb0c9d8a.txt>).
+- <!-- record:00234 --> **Augustinus Hipponensis - De Trinitate - Liber 08** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/fe5770782ae1d5b3.txt>).
+- <!-- record:00177 --> **Augustinus Hipponensis - De Trinitate - Liber 09** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/5ed1932fcaf0dab5.txt>).
+- <!-- record:00239 --> **Augustinus Hipponensis - De Trinitate - Liber 10** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/4d1ca967a6e2730e.txt>).
+- <!-- record:00197 --> **Augustinus Hipponensis - De Trinitate - Liber 15** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/c07b5b7043fb34aa.txt>).
+- <!-- record:00255 --> **Augustinus Hipponensis - De Vera Religione liber unus - Liber** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/9dd6cb6ac2d265f0.txt>).
+- <!-- record:00217 --> **Augustinus Hipponensis - Enchiridion de Fide, Spe et Charitate liber unus** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/db8943796fb3c04f.txt>).
+- <!-- record:00240 --> **Augustinus Hipponensis - Epistola 100** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/15b734e6da6e9670.txt>).
+- <!-- record:00174 --> **Augustinus Hipponensis - Epistola 105** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/8cd4bcbf72ecdf5d.txt>).
+- <!-- record:00184 --> **Augustinus Hipponensis - Epistola 130** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/db6c65f669c9d431.txt>).
+- <!-- record:00199 --> **Augustinus Hipponensis - Epistola 133** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/c6286b02f849dc9b.txt>).
+- <!-- record:00236 --> **Augustinus Hipponensis - Epistola 134** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/dc0b394f006a0482.txt>).
+- <!-- record:00280 --> **Augustinus Hipponensis - Epistola 139** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/837bf33a116e2162.txt>).
+- <!-- record:00190 --> **Augustinus Hipponensis - Epistola 153** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/37a41a48f3caf5fa.txt>).
+- <!-- record:00285 --> **Augustinus Hipponensis - Epistola 173** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/b7d25ecb4c508cbe.txt>).
+- <!-- record:00323 --> **Augustinus Hipponensis - Epistola 185** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/5600b89c17d50678.txt>).
+- <!-- record:00356 --> **Augustinus Hipponensis - Epistola 185** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00881 --> **Augustinus Hipponensis - Epistola 185** — public-domain, [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>).
+- <!-- record:00289 --> **Augustinus Hipponensis - Epistola 204** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/457603799582f211.txt>).
+- <!-- record:00268 --> **Augustinus Hipponensis - Epistola 87** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/e829462a4c3e2923.txt>).
+- <!-- record:00294 --> **Augustinus Hipponensis - Epistola 89** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/c780692cb37dd3a2.txt>).
+- <!-- record:00302 --> **Augustinus Hipponensis - Epistola 93** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/411719b66d8a5872.txt>).
+- <!-- record:00359 --> **Augustinus Hipponensis - Epistola 93** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00880 --> **Augustinus Hipponensis - Epistola 93** — public-domain, [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>). [Read text](<../../../texts/public-domain/martin-luther-king-jr/0f67f5a2bdd6f1de.txt>) [Source](<https://www.augustinus.it/latino/lettere/lettera_094_testo.htm>).
+- <!-- record:00325 --> **Augustinus Hipponensis - In Epistolam Ioannis ad Parthos tractatus decem - 7** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/b03f04ee3679a8db.txt>).
+- <!-- record:00318 --> **Augustinus Hipponensis - In Psalmum 127 enarratio** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/794c862a8652edc1.txt>).
+- <!-- record:00276 --> **Augustinus Hipponensis - In Psalmum 136 enarratio** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/a97ce2ef60c7ce40.txt>).
+- <!-- record:00169 --> **Augustinus Hipponensis - In Psalmum 138 enarratio** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/6999dacb8153e110.txt>).
+- <!-- record:00295 --> **Augustinus Hipponensis - In Psalmum 32 enarratio II** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/29baaac4a965fa4f.txt>).
+- <!-- record:00301 --> **Augustinus Hipponensis - In Psalmum 37 enarratio** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/ebe6a485233b1bb0.txt>).
+- <!-- record:00282 --> **Augustinus Hipponensis - In Psalmum 41 enarratio** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/fac35135bd825a78.txt>).
+- <!-- record:00218 --> **Augustinus Hipponensis - In Psalmum 61 enarratio** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/f6a9e0d8fe9087cd.txt>).
+- <!-- record:00263 --> **Augustinus Hipponensis - In Psalmum 64 enarratio** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/c48a89b3e829cd0f.txt>).
+- <!-- record:00275 --> **Augustinus Hipponensis - In Psalmum 86 enarratio** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/b8e89039402ea4e3.txt>).
+- <!-- record:00227 --> **Augustinus Hipponensis - In Psalmum 99 enarratio** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/55cb4618e94ddab1.txt>).
+- <!-- record:00223 --> **Augustinus Hipponensis - Retractationum libri duo - Liber I** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/8451a8ae938e0d08.txt>).
+- <!-- record:00245 --> **Augustinus Hipponensis - Retractationum libri duo - Liber II** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/a50a68a1bdfc14af.txt>).
+- <!-- record:00272 --> **Augustinus Hipponensis - Retractationum libri duo - Prologus** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/08d286d4613e7dd0.txt>).
+- <!-- record:00214 --> **Augustinus Hipponensis - Sermo 105** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/cf59489a913c111c.txt>).
+- <!-- record:00273 --> **Augustinus Hipponensis - Sermo 117** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/fe416cd5649ace74.txt>).
+- <!-- record:00312 --> **Augustinus Hipponensis - Sermo 169** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/4b192d55c829a998.txt>).
+- <!-- record:00256 --> **Augustinus Hipponensis - Sermo 340** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/351bf65d6f084f28.txt>).
+- <!-- record:00320 --> **Augustinus Hipponensis - Sermo 355** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/37ba8272b41a390e.txt>).
+- <!-- record:00250 --> **Augustinus Hipponensis - Sermo 356** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/52fd9d54ab8c3178.txt>).
+- <!-- record:00264 --> **Augustinus Hipponensis - Sermo 43** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/237230f4d89457d4.txt>).
+- <!-- record:00324 --> **Augustinus Hipponensis - Sermo 52** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/053c57c17205cca0.txt>).
+- <!-- record:00328 --> **Augustinus Hipponensis - Sermo 80** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/f8f1136b8f0aae9d.txt>).
+- <!-- record:00327 --> **Augustinus Hipponensis - Sermo 81** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/ba71ed4b41aa69df.txt>).
+- <!-- record:00333 --> **Augustinus: de Trinitate Liber IX** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/1041f5436608f583.txt>).
+- <!-- record:00252 --> **Augustinus: de Trinitate Liber VIII** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/48ac421a17f2718f.txt>).
+- <!-- record:00208 --> **Augustinus: de Trinitate Liber X** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/abe83908ccab8e62.txt>).
+- <!-- record:00254 --> **Augustinus: de Trinitate Liber XV** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/0c0bd7ffdf16cf03.txt>).
+- <!-- record:00820 --> **Augustus C. Buell Fraudulent Historian** — copyrighted, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00836 --> **Augustus C. Buell Fraudulent Historian** — copyrighted, [Andrew Jackson](<../../figures/andrew-jackson.md>). [Source](<https://www2.hsp.org/collections/files/pmhb_article_0.pdf>).
+- <!-- record:01800 --> **aus fremder seele 1896.ocr** — 1896, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/b64d27b56ee82dbc.txt>).
+- <!-- record:01812 --> **Aus fremder Seele. Eine Spätherbstgeschichte — Lou Andreas-Salomé** — 1896, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/92769efe01271a5d.txt>) [Source](<https://archive.org/details/Andreas-Salome_1896_Aus_fremder_Seele>).
+- <!-- record:00645 --> **Australasian Journal of Logic** — 1928, public-domain, [Kurt Gödel](<../../figures/kurt-godel.md>). [Read text](<../../../texts/public-domain/kurt-godel/3846f0ab4b7abcca.txt>) [Source](<https://ojs.victoria.ac.nz/ajl/article/download/8098/8395/14809>).
+- <!-- record:00662 --> **Australasian Journal of Logic** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<https://ojs.victoria.ac.nz/ajl/article/download/8098/8395/14809>).
+- <!-- record:02054 --> **author: Ludwig Wittgenstein** — 1922, public-domain, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>). [Read text](<../../../texts/public-domain/ludwig-wittgenstein/599a943e6c36ebe6.txt>) [Source](<https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus>).
+- <!-- record:02055 --> **author: Ludwig Wittgenstein** — 1922, unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>). [Source](<https://github.com/wittgenstein-project/wittgenstein-published-works>).
+- <!-- record:02060 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02061 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02062 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>). [Source](<https://www.wittgensteinproject.org/w/images/1/1b/W%C3%B6rterbuch_f%C3%BCr_Volks-_und_B%C3%BCrgerschulen.pdf>).
+- <!-- record:02063 --> **author: Ludwig Wittgenstein** — 1914, unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02064 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02065 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02066 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02067 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02068 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02069 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02070 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02071 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02072 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02073 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02074 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02075 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02076 --> **author: Ludwig Wittgenstein** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:00641 --> **Auto formalisation of Gödel’s Second Incompleteness Theorem in** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:01890 --> **autobiography\_1909.txt** — 1909, public-domain, [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+- <!-- record:00518 --> **Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers** — copyrighted, [Richard Feynman](<../../figures/richard-feynman.md>).
+- <!-- record:01412 --> **Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01756 --> **AVAILABILITY** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://catalog.hathitrust.org/Record/000484972>).
+- <!-- record:00822 --> **Avalon Project - President Jackson's Veto Message Regarding the Bank of the United States; July 10, 1832** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00424 --> **Award ceremony speech - NobelPrize.org** — 1911, copyrighted, [Marie Curie](<../../figures/marie-curie.md>). [Source](<https://www.nobelprize.org/prizes/chemistry/1911/ceremony-speech/>).
+- <!-- record:01433 --> **Axiomatic Attribution for Deep Networks** — 1703, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01670 --> **Axioms, or Laws of Motion** — 1729, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01963 --> **Aywats OF MaTHEMATICS** — 1936, unclear, [John von Neumann](<../../figures/john-von-neumann.md>). [Source](<https://archive.org/details/TheLogicOfQuantumMechanics1936>).
+- <!-- record:00355 --> **b -fi II** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:01008 --> **Baal =** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01188 --> **babbage 1864 passages** — 1864, public-domain, [Ada Lovelace](<../../figures/ada-lovelace.md>). [Source](<https://archive.org/details/passagesfromlifeOObabb>).
+- <!-- record:01173 --> **BARRY LOEWER** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01902 --> **barttelot life 1890** — 1890, public-domain, [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>). [Source](<http://archive.org/details/lifeofedmundmusgOObart>).
+- <!-- record:00714 --> **Bayer. Staatsbibliothek** — 1838, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00721 --> **Bayer. Staatsbibliothek** — 1836, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00723 --> **Bayer. Staatsbibliothek** — 1832, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00727 --> **Bayer. Staatsbibliothek** — 1840, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00731 --> **Bayer. Staatsbibliothek** — 1845, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:01022 --> **Bayer. Staatsbibliothek** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00998 --> **BayesChe ek MDZ DignaliteingsZentrun** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00326 --> **bayle commentaire 1686 t3 archive djvu** — 1686, public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00353 --> **BayleOeuvDiv1737t2\_djvu.txt** — 1737, public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/9f5ec08c0fd28003.txt>).
+- <!-- record:00729 --> **bd03-logik-1-seinslehre-1833.txt** — 1833, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00718 --> **bd08-rechtsphilosophie-1833.txt** — 1833, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00722 --> **bd10 1 aesthetik 1 1835** — 1835, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00720 --> **bd12 religionsphilosophie 2 1832** — 1832, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00716 --> **bd13 geschichte der philosophie 1 1833** — 1833, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00719 --> **bd16 vermischte schriften 1 1834** — 1834, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:01025 --> **be dt me ge mr a ts" 0 00 me** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:02154 --> **Bemerkungen über die Grundlagen der Mathematik – I App I – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02164 --> **Bemerkungen über die Grundlagen der Mathematik – I App II – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02134 --> **Bemerkungen über die Grundlagen der Mathematik – I App III – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02128 --> **Bemerkungen über die Grundlagen der Mathematik – I – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02167 --> **Bemerkungen über die Grundlagen der Mathematik – II – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02171 --> **Bemerkungen über die Grundlagen der Mathematik – III – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02130 --> **Bemerkungen über die Grundlagen der Mathematik – IV – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02149 --> **Bemerkungen über die Grundlagen der Mathematik – V – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02153 --> **Bemerkungen über die Grundlagen der Mathematik – VI – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02143 --> **Bemerkungen über die Grundlagen der Mathematik – VII – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02140 --> **Bemerkungen über die Grundlagen der Mathematik – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:01804 --> **BENCHMARK • OPEN ACCESS You may also like** — 2026, copyrighted, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:00632 --> **Benjamin Franklin to Cadwallader Colden (1745-08-15) | Letter Library – Letter Library** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00620 --> **Benjamin Franklin to Julien-David Le Roy: “Maritime Observatio …** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00549 --> **Benjamin Franklin to Sarah Bache** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01771 --> **Bertrand Russell to Gottlob Frege, 16 June 1902, and Frege’s reply, 22 June 1902.** — 1902, public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/b8ebc0a0ee86a6f1.txt>).
+- <!-- record:00768 --> **Bibliography of Martin Heidegger’s Writings** — 2020, copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00773 --> **Bibliography of Martin Heidegger’s Writings** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00710 --> **BIBLIOTHECA** — 1837, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00724 --> **BIBLIOTHECA** — 1833, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00726 --> **BIBLIOTHECA** — 1837, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00730 --> **BIBLIOTHECA** — 1835, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:01773 --> **bibliotheca Augustana** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://www.hs-augsburg.de/~harsch/germanica/Chronologie/19Jh/Frege/fre_brif.html>).
+- <!-- record:00038 --> **bigenes** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:01176 --> **binary** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://www.leibniz-translations.com/binary>).
+- <!-- record:00437 --> **Biographie de Marie Curie, née Maria Sklodowska - Musée Curie** — unclear, [Marie Curie](<../../figures/marie-curie.md>). [Source](<https://musee.curie.fr/decouvrir/la-famille-curie/biographie-de-marie-curie>).
+- <!-- record:01950 --> **birkhoff1958** — 1958, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01511 --> **BL Lac identified as a Radio Source | Nature** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01947 --> **Bohmian Non-commutative Dynamics:** — copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00408 --> **BOOK 4 - Part I.** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://www.tarrdaniel.com/documents/Thelemagick/publication/english/Liber_DCCC.html>).
+- <!-- record:01859 --> **BOOK: Frankenstein in Baghdad, Ahmed Saadawi, trans. Jonathan Wright (Penguin Books, 2018)** — unclear, [Mary Shelley](<../../figures/mary-shelley.md>).
+- <!-- record:01860 --> **BOOK: Frankenstein in Baghdad, Ahmed Saadawi, trans. Jonathan Wright (Penguin Books, 2018), ISBN 9780143128793** — unclear, [Mary Shelley](<../../figures/mary-shelley.md>).
+- <!-- record:01861 --> **BOOK: Sea of Rust, C. Robert Cargill (Harper Voyager US / Gollancz UK, 2017)** — unclear, [Mary Shelley](<../../figures/mary-shelley.md>).
+- <!-- record:01792 --> **BOUOHT WITH THE INCOME** — 1896, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:01770 --> **bracers 53946** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/205c72a13bab8c77.txt>) [Source](<https://bracers.mcmaster.ca/53946>).
+- <!-- record:01772 --> **bracers 76734** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/fa1823f18d18443e.txt>) [Source](<https://bracers.mcmaster.ca/1083>).
+- <!-- record:01012 --> **BRD a** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01302 --> **Brief Academic Biography of Marvin Minsky** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/minskybiog.html>).
+- <!-- record:01314 --> **Brief Academic Biography of Marvin Minsky** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01456 --> **Brief Academic Biography of Marvin Minsky** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01852 --> **brothers poem** — copyrighted, [Sappho](<../../figures/sappho.md>). [Source](<https://dcc.dickinson.edu/sappho/brothers-poem>).
+- <!-- record:00354 --> **bub gb dhg JPlTH8C** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:01680 --> **Buddhismus** — unclear, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+- <!-- record:01049 --> **C 1. PHILOSOPHIA NATURALIS** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00635 --> **Can Mathematics be Proved Consistent? : Gödel's** — 2020, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00661 --> **Can Mathematics be Proved Consistent? : Gödel's** — 2020, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<https://helda.helsinki.fi/server/api/core/bitstreams/bb83777c-35a8-4cc6-b8a4-25695888b056/content>).
+- <!-- record:00517 --> **Cargo Cult Science** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>). [Source](<https://calteches.library.caltech.edu/51/2/CargoCult.htm>).
+- <!-- record:01491 --> **carlson 1985 meta** — 1985, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.nature.com/articles/318419a0>).
+- <!-- record:00889 --> **Case 1:76-cv-01186-JLS** — 2025, public-domain, [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>). [Read text](<../../../texts/public-domain/martin-luther-king-jr/f9b768fed3ba62d2.txt>) [Source](<https://storage.courtlistener.com/recap/gov.uscourts.dcd.278184/gov.uscourts.dcd.278184.2.0.pdf>).
+- <!-- record:00884 --> **Case 1:76-cv-01186-RJL** — 2026, public-domain, [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>). [Read text](<../../../texts/public-domain/martin-luther-king-jr/42fb9bedd518ccc6.txt>) [Source](<https://storage.courtlistener.com/recap/gov.uscourts.dcd.278184/gov.uscourts.dcd.278184.27.0.pdf>).
+- <!-- record:00069 --> **Categoriae** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/84bffcc8822d4894.txt>).
+- <!-- record:00158 --> **Categoriae (Categories)** — 1928, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/672bf6b2f5460415.txt>) [Source](<https://classics.mit.edu/Aristotle/categories.mb.txt>).
+- <!-- record:01940 --> **Categories by Aristotle — Ancient Greek Text | Ancient Library** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00763 --> **categories.1.1** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01392 --> **Causal Abstractions of Neural Networks** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01430 --> **Causal Mediation Analysis for Interpreting Neural NLP: The Case of Gender Bias** — 2004, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00709 --> **CENTRAL CIRCULATION BOOKSTACKS** — 1895, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00519 --> **challenger-appf** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>).
+- <!-- record:01308 --> **Chapter 1. Emotional States** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01341 --> **Chapter 1. Emotional States** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb1.html>).
+- <!-- record:01311 --> **Chapter 8. Resourcefulness** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01357 --> **Chapter 8. Resourcefulness** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb8.html>).
+- <!-- record:01334 --> **Chapter §2 Attachments and Goals** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01354 --> **Chapter §2 Attachments and Goals** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb2.html>).
+- <!-- record:01309 --> **Chapter §4 CONSCIOUSNESS** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01348 --> **Chapter §4 CONSCIOUSNESS** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb4.html>).
+- <!-- record:01322 --> **Chapter §6 Commonsense** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01363 --> **Chapter §6 Commonsense** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb6.html>).
+- <!-- record:01326 --> **Chapter §7 THINKING** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01358 --> **Chapter §7 THINKING** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb7.html>).
+- <!-- record:01338 --> **Chapter §9 THE SELF** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01340 --> **Chapter §9 THE SELF** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb9.html>).
+- <!-- record:01316 --> **Checking your browser — Studylib** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00837 --> **Cherokee Phoenix** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00841 --> **Cherokee Phoenix** — 1830, public-domain, [Andrew Jackson](<../../figures/andrew-jackson.md>). [Read text](<../../../texts/public-domain/andrew-jackson/ae7fac869705f968.txt>).
+- <!-- record:00815 --> **Chief John Ross Protests the Treaty of New Echota (U.S. National Park Service)** — 1836, public-domain, [Andrew Jackson](<../../figures/andrew-jackson.md>). [Read text](<../../../texts/public-domain/andrew-jackson/67d607d01c3086ea.txt>).
+- <!-- record:02175 --> **Child No More: A Memoir — Google Books official preview pages** — copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:00183 --> **CHURCH FATHERS: City of God, Book I (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/65edf89e590cd1a2.txt>).
+- <!-- record:00261 --> **CHURCH FATHERS: City of God, Book IV (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/0cb7238a3ec4162d.txt>).
+- <!-- record:00233 --> **CHURCH FATHERS: City of God, Book XII (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/363bd3d1a55dcd0e.txt>).
+- <!-- record:00334 --> **CHURCH FATHERS: City of God, Book XIV (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/833f2d92ea9c4c46.txt>).
+- <!-- record:00224 --> **CHURCH FATHERS: City of God, Book XIX (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/5a54acc7d049b093.txt>).
+- <!-- record:00216 --> **CHURCH FATHERS: City of God, Book XV (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/09cedae978a04a82.txt>).
+- <!-- record:00322 --> **CHURCH FATHERS: Confessions, Book X (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/68948e7d4ff785bd.txt>).
+- <!-- record:00251 --> **CHURCH FATHERS: Handbook on Faith, Hope and Love (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/ef8c48d13d265499.txt>).
+- <!-- record:00187 --> **CHURCH FATHERS: Homilies on First John (Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/b197b7467356d4a0.txt>).
+- <!-- record:00265 --> **CHURCH FATHERS: Homily 7 on First John (Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/6ea86484786bb4d1.txt>).
+- <!-- record:00243 --> **CHURCH FATHERS: Letter 100 (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/bff16c9616c9952b.txt>).
+- <!-- record:00292 --> **CHURCH FATHERS: Letter 130 (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/f3bef993b62998ce.txt>).
+- <!-- record:00307 --> **CHURCH FATHERS: Letter 133 (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/3dcc0aea39a49f01.txt>).
+- <!-- record:00231 --> **CHURCH FATHERS: Letter 139 (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/d820b2dca8c83ee8.txt>).
+- <!-- record:00202 --> **CHURCH FATHERS: Letter 173 (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/b84f48ae5b18e62f.txt>).
+- <!-- record:00167 --> **CHURCH FATHERS: Letter 185 (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/75c62a54f70ab0b6.txt>).
+- <!-- record:00269 --> **CHURCH FATHERS: Letter 87 (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/3d186ff276f269f1.txt>).
+- <!-- record:00201 --> **CHURCH FATHERS: Letter 89 (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/08ccd9a17e7d2902.txt>).
+- <!-- record:00284 --> **CHURCH FATHERS: Letter 93 (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/3b08491abdcd60b9.txt>).
+- <!-- record:00267 --> **CHURCH FATHERS: On Grace and Free Will (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/6357681c03674391.txt>).
+- <!-- record:00244 --> **CHURCH FATHERS: On Lying (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/3bd08a0bea87f1f9.txt>).
+- <!-- record:00170 --> **CHURCH FATHERS: On Nature and Grace (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/28fa702feddce8c8.txt>).
+- <!-- record:00207 --> **CHURCH FATHERS: On Rebuke and Grace (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/3f439ba8d386a911.txt>).
+- <!-- record:00258 --> **CHURCH FATHERS: On the Predestination of the Saints (Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/e977af732e7dd427.txt>).
+- <!-- record:00194 --> **CHURCH FATHERS: On the Predestination of the Saints, Book I (Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/5dd0532246758b7a.txt>).
+- <!-- record:00290 --> **CHURCH FATHERS: On the Spirit and the Letter (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/76305f084c83c86c.txt>).
+- <!-- record:00278 --> **CHURCH FATHERS: To Consentius, Against Lying (St. Augustine)** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/29618c720c24f588.txt>).
+- <!-- record:00364 --> **Cicero: Academica** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/88c0f446876351ba.txt>) [Source](<https://www.thelatinlibrary.com/cicero/acad.shtml>).
+- <!-- record:00373 --> **Cicero: ad Atticum II** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/81f430c3211f4016.txt>) [Source](<https://www.thelatinlibrary.com/cicero/att2.shtml>).
+- <!-- record:00510 --> **Cicero: ad Atticum VII** — public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/7b80e4101d246f03.txt>) [Source](<https://www.thelatinlibrary.com/cicero/att7.shtml>).
+- <!-- record:00377 --> **Cicero: ad Atticum XII** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/d0a2eda67da0a145.txt>) [Source](<https://www.thelatinlibrary.com/cicero/att2.shtml>).
+- <!-- record:00508 --> **Cicero: ad Familiares VI** — public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/0de74320965ad14b.txt>) [Source](<https://www.thelatinlibrary.com/cicero/fam6.shtml>).
+- <!-- record:00369 --> **Cicero: ad Familiares XI** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/6a75f1983cfbc70d.txt>) [Source](<https://www.thelatinlibrary.com/cicero/fam11.shtml>).
+- <!-- record:00362 --> **Cicero: de Fato** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/d1cc02ed7e1ef646.txt>) [Source](<https://www.thelatinlibrary.com/cicero/fato.shtml>).
+- <!-- record:00370 --> **Cicero: de Legibus III** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/d5dd38f97206d7e5.txt>) [Source](<https://www.thelatinlibrary.com/cicero/leg3.shtml>).
+- <!-- record:00378 --> **Cicero: De Natura Deorum I** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/0a76a1540dcaebd2.txt>) [Source](<https://www.thelatinlibrary.com/cicero/nd1.shtml>).
+- <!-- record:00376 --> **Cicero: de Officiis I** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+- <!-- record:00365 --> **Cicero: de Oratore III** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/d8455f43feda49de.txt>) [Source](<https://www.thelatinlibrary.com/cicero/oratore3.shtml>).
+- <!-- record:00361 --> **Cicero: de Re Publica I** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/8f20f93751d7d64d.txt>) [Source](<https://www.thelatinlibrary.com/cicero/repub1.shtml>).
+- <!-- record:00374 --> **Cicero: de Re Publica II** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/2eaa4304505160eb.txt>) [Source](<https://www.thelatinlibrary.com/cicero/repub1.shtml>).
+- <!-- record:00372 --> **Cicero: In Catilinam IV** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+- <!-- record:00368 --> **Cicero: Orator ad M. Brutum** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/b187327740783b1e.txt>) [Source](<https://www.thelatinlibrary.com/cicero/orator.shtml>).
+- <!-- record:00509 --> **Cicero: Philippic II** — public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/0fa9abfcd7749b1a.txt>) [Source](<https://www.thelatinlibrary.com/cicero/phil2.shtml>).
+- <!-- record:00379 --> **Cicero: Philippic V** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/3aeaebae688dc771.txt>) [Source](<https://www.thelatinlibrary.com/cicero/phil5.shtml>).
+- <!-- record:00507 --> **Cicero: Philippic VII** — public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/0d0084a8653b0748.txt>) [Source](<https://www.thelatinlibrary.com/cicero/phil7.shtml>).
+- <!-- record:00506 --> **Cicero: Philippic XIII** — public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/ce955446a037203c.txt>).
+- <!-- record:00367 --> **Cicero: Tusculan Disputations I** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/902c1d8eb8f05909.txt>) [Source](<https://www.thelatinlibrary.com/cicero/tusc1.shtml>).
+- <!-- record:00371 --> **Cicero: Tusculan Disputations II** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+- <!-- record:00360 --> **Cicero: Tusculan Disputations V** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/c035edd9f049e7df.txt>) [Source](<https://www.thelatinlibrary.com/cicero/tusc5.shtml>).
+- <!-- record:01903 --> **Claude’s Constitution \\ Anthropic Skip to main content News Research Policy Commitments Company Try** — unclear, [Leon Trotsky](<../../figures/leon-trotsky.md>).
+- <!-- record:00814 --> **CMStory | Charlotte Mecklenburg Library** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00484 --> **cogitationes privatae larvatus** — public-domain, [René Descartes](<../../figures/rene-descartes.md>). [Read text](<../../../texts/public-domain/rene-descartes/ae7874e9b4d71b1d.txt>) [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Descartes/Édition_Adam_et_Tannery/Tome_10/Texte_entier>).
+- <!-- record:00983 --> **COIKTELPRO: THE FBI’S COVERT ACTION PROGRAMS** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01634 --> **Collection of PAP E RS, /** — 1717, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>). [Read text](<../../../texts/public-domain/isaac-newton/6c2cd7253a60c7d1.txt>) [Source](<https://archive.org/details/bim_eighteenth-century_a-collection-of-papers-_1717>).
+- <!-- record:00548 --> **COLLECTIONS** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Source](<https://archive.org/download/bowdointemplepap00bowdrich/bowdointemplepap00bowdrich_djvu.txt>).
+- <!-- record:01718 --> **Coltivazione delle semilune malariche dell’uomo nell’Anopheles claviger Fabr. (sinonimo: Anopheles maculipennis Meig.)** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/0b2a137efacc898a.txt>) [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>).
+- <!-- record:00949 --> **Commencement Address at Howard University: "To Fulfill These Rights." | The American Presidency Project** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/27b13f9f05aa0dfa.txt>) [Source](<https://www.presidency.ucsb.edu/documents/commencement-address-howard-university-fulfill-these-rights>).
+- <!-- record:00246 --> **COMMENTAIRE** — 1686, public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00286 --> **COMMENTAIRE** — 1686, public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:01294 --> **Communication with Alien Intelligence** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/AlienIntelligence.html>).
+- <!-- record:01247 --> **Communist Manifesto (Preface)** — 1872, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1848/communist-man>).
+- <!-- record:00450 --> **Comptes Rendus de l'Académie des Sciences** — unclear, [Marie Curie](<../../figures/marie-curie.md>). [Source](<https://comptes-rendus.academie-sciences.fr/page/marie-skodowska-curie_en/>).
+- <!-- record:00792 --> **Computer Oral History Collection, 1969-1973, 1977** — 1969, copyrighted, [Grace Hopper](<../../figures/grace-hopper.md>). [Source](<https://www.si.edu/media/NMAH/NMAH-AC0196_hopp690107.pdf>).
+- <!-- record:01921 --> **computerbrain** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>). [Source](<https://archive.org/images/glogo.jpg>).
+- <!-- record:01276 --> **COMPUTING MACHINERY** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01901 --> **congo founding 1885** — 1885, public-domain, [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>). [Read text](<../../../texts/public-domain/henry-morton-stanley/45049c6054512aaa.txt>) [Source](<http://archive.org/details/congofoundingofi1885stan1>).
+- <!-- record:00986 --> **CONGRESSIONAL RECORD - SENATE** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00990 --> **CONGRESSIONAL RECORD - SENATE** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00988 --> **CONGRESSIONAL RECORD- SENATE** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00803 --> **Constitution of Cherokee Nation, 1827** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00625 --> **Content from https://founders.archives.gov/documents/Franklin/01-19-02-0165** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Source](<https://founders.archives.gov/documents/Franklin/01-19-02-0165>).
+- <!-- record:00626 --> **Content from https://founders.archives.gov/documents/Franklin/01-19-02-0168** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Source](<https://founders.archives.gov/documents/Franklin/01-19-02-0168>).
+- <!-- record:00568 --> **Content from https://founders.archives.gov/documents/Franklin/01-27-02-0408** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Source](<https://founders.archives.gov/documents/Franklin/01-27-02-0408>).
+- <!-- record:00646 --> **Content from https://link.springer.com/article/10.1007/s00605-025-02083-0** — 2025, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<https://doi.org/10.1007/s00605-025-02083-0>).
+- <!-- record:01984 --> **Continuous geometry - Wikipedia** — copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00979 --> **Conversation with BILL MOYERS, March 9, 1965 | Miller Center** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00491 --> **Corinthians I** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+- <!-- record:00876 --> **CORl^JELL,.** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/cu31924027055718>).
+- <!-- record:00854 --> **CORNELL** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/cu31924027055650>).
+- <!-- record:00865 --> **CORNELL** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/cu31924027055627>).
+- <!-- record:00869 --> **CORNELL** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/cu31924027055676>).
+- <!-- record:00873 --> **CORNELL** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/cu31924027055700>).
+- <!-- record:01084 --> **CORNELL** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/cu31924032339511>).
+- <!-- record:01782 --> **CORNELL** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/568e7903a77f7b1f.txt>) [Source](<https://archive.org/details/cu31924001610421>).
+- <!-- record:00345 --> **corpusscriptorum44auguuoft** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00338 --> **corpusscriptorum53kais** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00336 --> **CORPVS** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00341 --> **CORPVS** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:01787 --> **Correspondance inédite du marquis de Sade — Donatien Alphonse François de Sade** — 1929, public-domain, [Marquis de Sade](<../../figures/marquis-de-sade.md>). [Read text](<../../../texts/public-domain/marquis-de-sade/1d367f73cf0c4b0c.txt>) [Source](<https://fr.wikisource.org/wiki/Correspondance_in%C3%A9dite_du_marquis_de_Sade>).
+- <!-- record:01521 --> **Cosmological Significance of Time Reversal | Nature** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:00932 --> **credibility gap press quotes** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01239 --> **Critique of the Gotha Programme-- I** — 1875, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1875/gotha/ch0>).
+- <!-- record:01233 --> **Critique of the Gotha Programme-- IV** — 1875, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1875/gotha/ch0>).
+- <!-- record:01689 --> **CS-TSR** — unclear, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:00615 --> **csac franklin speech 1787** — 1787, public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00339 --> **CSEL52 djvu** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:01470 --> **cshl 1986 excerpt** — 1986, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://symposium.cshlp.org/content/51/263>).
+- <!-- record:01482 --> **CURRICULUM VITAE** — 2009, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01535 --> **CURRICULUM VITAE** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://karymullis.com/pdf/karymullis-cv.pdf>).
+- <!-- record:00667 --> **cwV.pdf** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<https://www.leocorry.com/_files/ugd/e6fef7_aaa629a4a38a4164a6ec4f326a206d28.pdf>).
+- <!-- record:01484 --> **DANCING** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.gbv.de/dms/goettingen/238375161.pdf>).
+- <!-- record:01489 --> **Dancing Naked in the Mind Field** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://archive.nytimes.com/www.nytimes.com/books/first/m/mullis-mind.html>).
+- <!-- record:01528 --> **Dancing Naked in the Mind Field** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01507 --> **DANCING NAKED IN THE MIND FIELD | Kirkus Reviews** — copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.kirkusreviews.com/book-reviews/kary-mullis/dancign-naked-in-the-mind-field/>).
+- <!-- record:01529 --> **DANCING NAKED IN THE MIND FIELD | Kirkus Reviews** — copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01907 --> **Dario Amodei — We Must Pace the Frontier Dario Amodei Contents Why Pace? Embedded Evaluators Pacing** — unclear, [Leon Trotsky](<../../figures/leon-trotsky.md>).
+- <!-- record:00468 --> **Darwin, C. R. 1859. On the origin of species by means of natural selection, or the preservation of favoured races in the struggle for life. London: John Murray. \[1st edition\]** — 1859, public-domain, [Charles Darwin](<../../figures/charles-darwin.md>).
+- <!-- record:00470 --> **Darwin, C. R. 1868. The variation of animals and plants under domestication. London: John Murray. First edition, first issue. Volume 2.** — 1868, public-domain, [Charles Darwin](<../../figures/charles-darwin.md>).
+- <!-- record:00466 --> **Darwin, C. R. 1871. The descent of man, and selection in relation to sex. London: John Murray. vol. 1.** — 1871, public-domain, [Charles Darwin](<../../figures/charles-darwin.md>).
+- <!-- record:00467 --> **Darwin, C. R. 1871. The descent of man, and selection in relation to sex. London: John Murray. Volume. 2. 1st edition.** — 1871, public-domain, [Charles Darwin](<../../figures/charles-darwin.md>).
+- <!-- record:01814 --> **das-haus — Lou Andreas-Salomé** — 1921, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/b1fdc50620d5c450.txt>) [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/das-haus>).
+- <!-- record:00703 --> **DATE** — 1910, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/e616cc6c32411835.txt>) [Source](<http://www.archive.org/details/cu31924091023832>).
+- <!-- record:01286 --> **Date: Jan 4, 1994** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/NegExp.mss.txt>).
+- <!-- record:01547 --> **David Jay Brown interview with Kary Mullis, 22 September 2003** — 2003, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://karymullis.com/pdf/kmullis-interview.pdf>).
+- <!-- record:00080 --> **De anima** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/ed8e8daed9f9d513.txt>).
+- <!-- record:00104 --> **De anima** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/bbd7e9619e01fcf0.txt>).
+- <!-- record:00072 --> **De anima (codicis E fragmenta recensionis a vulgata diversae)** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/fa3ed422b1141325.txt>).
+- <!-- record:00073 --> **De animalium incessu** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/ce1540dd973fff0e.txt>).
+- <!-- record:00107 --> **De animalium motione** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/52c2d0c607e85d18.txt>).
+- <!-- record:00733 --> **de briefe 1887 werke 19 1** — 1887, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/c73cb539b3e47161.txt>) [Source](<https://archive.org/details/11879364>).
+- <!-- record:00077 --> **De caelo** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/d4df9f3c5cf86dd8.txt>).
+- <!-- record:00366 --> **De Divinatione Liber Alter** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read text](<../../../texts/public-domain/marcus-tullius-cicero/759ad153a5fe000d.txt>) [Source](<https://www.thelatinlibrary.com/cicero/divinatione2.shtml>).
+- <!-- record:00375 --> **De Divinatione Liber Prior** — public-domain, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+- <!-- record:00105 --> **De divinatione per somnum** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/1f1e8599b0c48b68.txt>).
+- <!-- record:00700 --> **de enzyklopaedie 1830 hegelde suhrkamp** — 1830, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00066 --> **De Generatione Animalium** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/9be68cd4f78085a1.txt>).
+- <!-- record:00083 --> **De generatione et corruptione** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/2c4b701ead1ba0ab.txt>).
+- <!-- record:00090 --> **De generatione et corruptione** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/7f7890642b1777de.txt>).
+- <!-- record:00699 --> **de glauben und wissen 1802 pg** — 1802, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00094 --> **De insomniis** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/fdc4389a580a9d44.txt>).
+- <!-- record:00081 --> **De interpretatione** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/17aae7b1a15560c5.txt>).
+- <!-- record:00161 --> **De Interpretatione (On Interpretation)** — 1928, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/33a387c105487214.txt>) [Source](<https://classics.mit.edu/Aristotle/interpretation.mb.txt>).
+- <!-- record:00114 --> **De iuventute et senectute, De vita et morte** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/a50eaaed0fc3a6ef.txt>).
+- <!-- record:00091 --> **De longitudine et brevitate vitae** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/5bfbaf7ae5d9e02a.txt>).
+- <!-- record:00085 --> **De memoria et reminiscentia** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/eb485f9740c1c3f1.txt>).
+- <!-- record:01156 --> **De mundo** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00087 --> **De partibus animalium** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/5ad617948707893c.txt>).
+- <!-- record:00734 --> **de philosophie der geschichte 1840** — 1840, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/18fb1078aee83633.txt>) [Source](<https://archive.org/details/11760714>).
+- <!-- record:00698 --> **de philosophie der geschichte pg** — unclear, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Source](<https://archive.org/details/11760714>).
+- <!-- record:00448 --> **De quoi est morte Marie Curie ? - Blog - Musée Curie** — unclear, [Marie Curie](<../../figures/marie-curie.md>). [Source](<https://musee.curie.fr/blog/de-quoi-est-morte-marie-curie>).
+- <!-- record:00735 --> **de rechtsphilosophie 1821** — 1821, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/f3e8fffdfc3e36cc.txt>) [Source](<https://archive.org/details/11706824>).
+- <!-- record:00110 --> **De respiratione** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/df3880e3b69dff3c.txt>).
+- <!-- record:00067 --> **De sensu et sensibilibus** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/1c488b74f3ad121c.txt>).
+- <!-- record:00494 --> **De Servo Arbitrio "On the Enslaved Will" or The Bondage of Will** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Source](<https://ccel.org/ccel/l/luther/bondage/cache/bondage.txt>).
+- <!-- record:00099 --> **De somno et vigilia** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/a999307b9e5c5946.txt>).
+- <!-- record:00088 --> **De sophisticis elenchis** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/8d7c09905be0b436.txt>).
+- <!-- record:00164 --> **De Sophisticis Elenchis (On Sophistical Refutations)** — 1928, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/123dad5bc3178ec4.txt>) [Source](<https://classics.mit.edu/Aristotle/sophist_refut.mb.txt>).
+- <!-- record:00070 --> **De spiritu** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/f6a766ff7b4aabca.txt>).
+- <!-- record:00816 --> **December 10, 1832: Nullification Proclamation | Miller Center** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00832 --> **December 6, 1830: Second Annual Message to Congress | Miller Center** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00658 --> **Deciphering Gödel** — 2026, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<https://aitp-conference.org/2026/slides/JvP.pdf>).
+- <!-- record:00668 --> **Deciphering Gödel** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:01651 --> **Dedication** — 1729, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01649 --> **Definitions** — 1729, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01798 --> **der teufel und seine grossmutter 1922.ocr** — 1922, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:01815 --> **Der Teufel und seine Großmutter. Traumspiel — Lou Andreas-Salomé** — 1922, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Source](<https://digital.ulb.hhu.de/ihd/content/titleinfo/153696>).
+- <!-- record:01831 --> **Des Dichters Erleben — Lou Andreas-Salomé** — 1919, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/9c1594e38659043b.txt>) [Source](<https://archive.org/details/1919neuerundscha01franuoft>).
+- <!-- record:00524 --> **Designing and Interpreting Probes with Control Tasks** — 1909, copyrighted, [Richard Feynman](<../../figures/richard-feynman.md>).
+- <!-- record:01407 --> **Designing and Interpreting Probes with Control Tasks** — 1909, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01746 --> **DHRUBAJYOTI CHTTOPADHYAY** — 2015, copyrighted, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01788 --> **Dialogue entre un prêtre et un moribond — Donatien Alphonse François de Sade** — 1782, public-domain, [Marquis de Sade](<../../figures/marquis-de-sade.md>). [Read text](<../../../texts/public-domain/marquis-de-sade/216d11fb075bb969.txt>) [Source](<https://fr.wikisource.org/wiki/Dialogue_entre_un_pr%C3%AAtre_et_un_moribond>).
+- <!-- record:01554 --> **Diaries of Court Ladies of Old Japan (Sarashina, Murasaki Shikibu, Izumi Shikibu)** — 1920, public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/2ad5c4509b9693c0.txt>) [Source](<https://archive.org/details/diariesofcourtla00omorrich>).
+- <!-- record:01797 --> **die stunde ohne gott 1922.ocr** — 1922, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:01824 --> **Die Stunde ohne Gott und andere Kindergeschichten — Lou Andreas-Salomé** — 1922, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Source](<https://digital.ulb.hhu.de/ihd/content/titleinfo/154033>).
+- <!-- record:01811 --> **die-erotik — Lou Andreas-Salomé** — 1910, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/78dafea09ce53224.txt>) [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/die-erotik>).
+- <!-- record:00712 --> **differenzschrift 1801** — 1801, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00512 --> **Digitized by** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Source](<https://archive.org/details/opusepistolarumd01eras>).
+- <!-- record:00501 --> **Digitized by tine Internet Arciiive** — 1917, public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/14f9cd027bd332b3.txt>) [Source](<https://archive.org/details/complaintofpeace00eras>).
+- <!-- record:00532 --> **Digitized for FRASER** — 1926, public-domain, [Henry Ford](<../../figures/henry-ford.md>). [Source](<https://fraser.stlouisfed.org/files/docs/publications/bls_mlr/bls_mlr_192612.pdf>).
+- <!-- record:01165 --> **Diogenes Laertius V.1-35, Greek** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/d6a976b8aa942370.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0004/tlg001/tlg0004.tlg001.perseus-grc2.xml>).
+- <!-- record:01167 --> **Diogenes Laertius, Lives of Eminent Philosophers V.1-35 (Aristotle, with will and catalogue), English** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0004/tlg001/tlg0004.tlg001.perseus-eng2.xml>).
+- <!-- record:01170 --> **Dionysius of Halicarnassus, Epistula ad Ammaeum (First Letter to Ammaeus), Greek only** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/2389bae4a507e41e.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0081/tlg008/tlg0081.tlg008.perseus-grc2.xml>).
+- <!-- record:01796 --> **Dir e Zukunft** — 1899, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:01692 --> **DIRECTORATE OF NATIONAL VECTOR BORNE DISEASES CONTROL PROGRAMME, 22 SHAM NATH MARG, DELHI-110054** — 2024, copyrighted, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:00480 --> **Discours de la méthode (Leyde, 1637) — French, AT VI 1–78** — 1637, public-domain, [René Descartes](<../../figures/rene-descartes.md>). [Read text](<../../../texts/public-domain/rene-descartes/f51a053f8dd90818.txt>) [Source](<https://fr.wikisource.org/wiki/Discours_de_la_méthode/Édition_Adam_et_Tannery>).
+- <!-- record:01786 --> **Discours prononcé à la Fête décernée par la Section des Piques, aux mânes de Marat et de Le Pelletier — Donatien Alphonse François de Sade** — 1793, public-domain, [Marquis de Sade](<../../figures/marquis-de-sade.md>). [Read text](<../../../texts/public-domain/marquis-de-sade/1f89cdcfb7d59ce6.txt>) [Source](<https://fr.wikisource.org/wiki/Les_Crimes_de_l%E2%80%99amour/Section_des_Piques>).
+- <!-- record:01184 --> **Discourse on Metaphysics** — 1686, copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01081 --> **Discourse on Metaphysics (1908)** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/0e83591bcf807a76.txt>) [Source](<https://en.wikisource.org/wiki/Discourse_on_Metaphysics>).
+- <!-- record:01366 --> **distill.pub 2020 circuits zoom-in** — 2020, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00086 --> **Divisiones Aristoteleae** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/b061fad1287ba7fe.txt>).
+- <!-- record:00385 --> **Do what thou wilt shall be the whole of the Law** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/CollectedPdfsByAleisterCrowley/AleisterCrowley-MagickInTheoryAndPractice.pdf>).
+- <!-- record:00389 --> **Do what thou wilt shall be the whole of the Law** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/CollectedPdfsByAleisterCrowley/AleisterCrowley-MagickInTheoryAndPractice.pdf>).
+- <!-- record:00409 --> **Do what thou wilt shall be the whole of the Law** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/CollectedPdfsByAleisterCrowley/AleisterCrowley-MagickInTheoryAndPractice.pdf>).
+- <!-- record:01378 --> **Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01391 --> **Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00014 --> **DOMIAG** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:01496 --> **Dr. Kary Banks Mullis** — 2026, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20261124234150/https://www.karymullis.com/>).
+- <!-- record:01498 --> **Dr. Kary Banks Mullis** — 2009, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20090621000249/http://www.karymullis.com:80/lectures.shtml>).
+- <!-- record:01500 --> **Dr. Kary Banks Mullis** — 2009, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20090621000323/http://www.karymullis.com:80/pcr.shtml>).
+- <!-- record:01503 --> **Dr. Kary Banks Mullis** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20241107003139/https://karymullis.com/books.html>).
+- <!-- record:01504 --> **Dr. Kary Banks Mullis** — 2009, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20090621000328/http://www.karymullis.com:80/science.shtml>).
+- <!-- record:01505 --> **Dr. Kary Banks Mullis** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20241106232142/https://karymullis.com/biography.html>).
+- <!-- record:01512 --> **Dr. Kary Banks Mullis** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01519 --> **Dr. Kary Banks Mullis** — 2009, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01523 --> **Dr. Kary Banks Mullis** — 2009, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01524 --> **Dr. Kary Banks Mullis** — 2009, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01527 --> **Dr. Kary Banks Mullis** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:00885 --> **DR. MARTIN LUTHER KING, JR., CASE STUDY** — public-domain, [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>). [Source](<https://www.intelligence.senate.gov/sites/default/files/94755_III.pdf>).
+- <!-- record:00888 --> **DR. MARTIN LUTHER KING, JR., CASE STUDY** — public-domain, [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>).
+- <!-- record:00981 --> **DR. MARTIN LUTHER KING, JR., CASE STUDY I. INTRODUCTION From December 1963 until his death in 1968, Martinâ¦** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01102 --> **dreams** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01826 --> **Drei Briefe an einen Knaben (Kurt Wolff, Leipzig 1917) — Lou Andreas-Salomé** — 1917, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/e9c9b81a5dc7c594.txt>) [Source](<https://scholarsarchive.byu.edu/sophnf_essay/1781/>).
+- <!-- record:01327 --> **DTIC AD0256582** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://archive.org/stream/DTIC_AD0256582/DTIC_AD0256582_djvu.txt>).
+- <!-- record:01911 --> **DUCING** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00982 --> **E. POLITICAL A4BUSE OF INTELLIGENCE** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00543 --> **ea25001-summary** — public-domain, [Henry Ford](<../../figures/henry-ford.md>). [Source](<https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip>).
+- <!-- record:01009 --> **Early European Books, Copyright © 201 1 ProQuest LLC.** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00621 --> **Early Journal Content on JSTOR, Free to Anyone in the World** — copyrighted, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01262 --> **Economic Manuscripts: Capital Vol. I - 1867 Preface** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01263 --> **Economic Manuscripts: Capital Vol. I - Chapter One** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01237 --> **Economic Manuscripts: Capital Vol. I - Chapter Seven** — unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch07.h>).
+- <!-- record:01260 --> **Economic Manuscripts: Capital, Vol.3, Chapter 9** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:00055 --> **Economics** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:01628 --> **ees i.** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://archive.org/details/gri_c00033125008801785>).
+- <!-- record:01411 --> **Efficient Streaming Language Models with Attention Sinks** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00777 --> **EINE VERLÄSSLICHE AUSGABE** — 2021, copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01682 --> **einleitung-de.txt** — unclear, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+- <!-- record:00783 --> **elden tm** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01437 --> **Eliciting Latent Predictions from Transformers with the Tuned Lens** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01419 --> **Emergent Linear Representations in World Models of Self-Supervised Sequence Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01388 --> **Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01082 --> **ems mon** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf>).
+- <!-- record:00707 --> **en dyde philosophy of right 1896** — 1896, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/3ca35f7977fd0f65.txt>) [Source](<http://www.archive.org/details/cu31924014578979>).
+- <!-- record:00704 --> **en speirs sanderson philosophy of religion 1895 vol3** — 1895, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00498 --> **ENCHIRIDION MILITIS CHRISTIANI** — 1905, public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/354502710cbd31a7.txt>) [Source](<https://archive.org/details/bookcalledinlati00erasuoft>).
+- <!-- record:00808 --> **Enslaved Cemetery** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00813 --> **Enslaved Community | Andrew Jackson’s Hermitage** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00805 --> **Enslaved Stories | Andrew Jackson’s Hermitage** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00717 --> **enzyklopaedie-1817-heidelberg.txt** — 1817, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00713 --> **enzyklopaedie-1827-2aufl** — 1827, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/e416c6ff8de87acd.txt>) [Source](<https://archive.org/details/10045976>).
+- <!-- record:01468 --> **Enzymatic amplification of beta-globin genomic sequences and restriction site analysis for diagnosis of sickle cell anemia.** — 1985, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://pubmed.ncbi.nlm.nih.gov/2999980/>).
+- <!-- record:01856 --> **epigrammata sapphous edmonds in bergk order** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/19b00799c644528e.txt>) [Source](<https://el.wikisource.org/wiki/Επιγράμματα_Σαπφούς>).
+- <!-- record:00112 --> **Epistulae** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/d607e79fb5a9d561.txt>).
+- <!-- record:00775 --> **EPT 2/1 articles** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00397 --> **equinox 1 04** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%204_djvu.txt>).
+- <!-- record:00402 --> **equinox-1-05** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%205_djvu.txt>).
+- <!-- record:00504 --> **Eramus: Colloquia** — public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+- <!-- record:00496 --> **Eramus: Querela Pacis** — public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/e6f1b835b03867db.txt>).
+- <!-- record:00503 --> **Eramus: Querela Pacis** — public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/0545bdb960637f60.txt>) [Source](<https://www.thelatinlibrary.com/erasmus/querela.shtml>).
+- <!-- record:00492 --> **Eramus: Selected Writings** — public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+- <!-- record:00493 --> **Eramus: The Praise of Folly** — public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/2a28b9fb54a7d81d.txt>).
+- <!-- record:00505 --> **Eramus: The Praise of Folly** — public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/837b68e01a8a6809.txt>) [Source](<https://www.thelatinlibrary.com/erasmus/moriae.shtml>).
+- <!-- record:00495 --> **Erasmus: Institutio** — public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/6a2ab6f66e42378f.txt>) [Source](<https://www.thelatinlibrary.com/erasmus/inst.shtml>).
+- <!-- record:00502 --> **Erasmus�s Education of a Christian Prince** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Source](<https://stoics.com/erasmus_s_education_of_a_chris.html>).
+- <!-- record:00705 --> **eset a** — 1929, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:01004 --> **ESSAIS DE** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00021 --> **et LR ars** — 1925, public-domain, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00059 --> **Eudemian Ethics** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00670 --> **Ever Your Kurt** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:01182 --> **Exchange of papers between Leibniz and Clarke** — 1715, copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00897 --> **Executive Order 11154 - Exemption of J. Edgar Hoover from Compulsory Retirement for Age** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/5464efaec1a499c0.txt>).
+- <!-- record:00965 --> **Executive Order 11154—Exemption of J. Edgar Hoover from Compulsory Retirement for Age | The American Presidency Project** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00971 --> **Exhibit 376: Skunks, Bogies, Silent Hounds, and the Flying Fish: The Gulf of Tonkin Mystery, 2-4 August 1964 | The Lacuna Project** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01426 --> **Explorations of Self-Repair in Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01740 --> **EXTRACT from British Medical Journal, 26 Feb 1898, 1(1939):550–551.** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01725 --> **EXTRACT from Indian Medical Gazette vol. 32 (1897), pp. 357–358.** — 1897, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Source](<https://archive.org/details/in.ernet.dli.2015.65027>).
+- <!-- record:01745 --> **EXTRACT from Indian Medical Gazette vol. 32 (1897).** — 1897, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Source](<https://archive.org/details/in.ernet.dli.2015.65027>).
+- <!-- record:00607 --> **Extract of a Letter from London, \[19 February 1774\]** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00688 --> **Extract: C. (BB) Spirit, B. The Spirit in Self-Estrangement, III. Absolute Freedom & Terror.** — public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/738b85c2772ffe0c.txt>) [Source](<https://www.gutenberg.org/ebooks/6698>).
+- <!-- record:00692 --> **Extract: Part IV, Section III, Chapter III: “The Éclaircissement and Revolution.”** — public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/af7ab2352beeeb41.txt>) [Source](<https://www.digitale-sammlungen.de/de/view/bsb11760714>).
+- <!-- record:00696 --> **Extract: VI. Der Geist, B. Der sich entfremdete Geist. Die Bildung, III. Die absolute Freiheit und der Schrecken** — public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/47c2cd0d39b3fbb3.txt>) [Source](<https://www.gutenberg.org/ebooks/6698>).
+- <!-- record:00681 --> **Extract: Vierter Theil, Dritter Abschnitt (Die neue Zeit), Drittes Capitel: „Die Aufklärung und Revolution.“** — unclear, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Source](<https://www.digitale-sammlungen.de/de/view/bsb11760714>).
+- <!-- record:00694 --> **Extract: §§ 243–248 (Pöbel, Armut, Kolonisation) and § 258 (der Staat), including the Anmerkung to § 258 as printed in this edition.** — 1911, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/df2a60fc5743005f.txt>) [Source](<https://archive.org/details/grundlinienderph00hege>).
+- <!-- record:00023 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/ac8a68e8a0fc7941.txt>) [Source](<https://archive.org/details/worksofaristotle06arisuoft>).
+- <!-- record:00024 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1927, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/8276fcb081dc8ab6.txt>) [Source](<https://archive.org/details/worksofaristotle07arisuoft>).
+- <!-- record:00025 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1924, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/f8e96b050ac28cd1.txt>) [Source](<https://archive.org/details/worksofaristotle11arisuoft>).
+- <!-- record:00026 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/d214707f16cdecc0.txt>) [Source](<https://archive.org/details/worksofaristotle06arisuoft>).
+- <!-- record:00027 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/9bb81a7bbaad0841.txt>) [Source](<https://archive.org/details/worksofaristotle06arisuoft>).
+- <!-- record:00028 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/0df83cc68cb284e6.txt>) [Source](<https://archive.org/details/worksofaristotle06arisuoft>).
+- <!-- record:00029 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/91c083a694d97b61.txt>) [Source](<https://archive.org/details/worksofaristotle03arisuoft>).
+- <!-- record:00030 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/1fab18f9ef7cc6b6.txt>) [Source](<https://archive.org/details/worksofaristotle03arisuoft>).
+- <!-- record:00031 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/efa8e4e02c16eb6b.txt>) [Source](<https://archive.org/details/worksofaristotle06arisuoft>).
+- <!-- record:00032 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/fffea21e160da2be.txt>) [Source](<https://archive.org/details/worksofaristotle06arisuoft>).
+- <!-- record:00033 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/a3b2db70ad4b7786.txt>) [Source](<https://archive.org/details/worksofaristotle06arisuoft>).
+- <!-- record:00034 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1925, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/2997a2ed657215b7.txt>) [Source](<https://archive.org/details/worksofaristotle0009wdro_l1v5>).
+- <!-- record:00035 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/f2bc4f233ef7ee60.txt>) [Source](<https://archive.org/details/worksofaristotle06arisuoft>).
+- <!-- record:00036 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1925, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/3142814b6ebb5de7.txt>) [Source](<https://archive.org/details/worksofaristotle0009wdro_l1v5>).
+- <!-- record:00037 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/3a2526a0e80ba1a4.txt>) [Source](<https://archive.org/details/worksofaristotle06arisuoft>).
+- <!-- record:00040 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/62381818ae63dee3.txt>) [Source](<https://archive.org/details/worksofaristotle03arisuoft>).
+- <!-- record:00041 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1930, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/fe6488da4fff2da8.txt>) [Source](<https://archive.org/details/worksofaristotle0002unse_a5k0>).
+- <!-- record:00042 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1930, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/8f5fed5221eb37cb.txt>) [Source](<https://archive.org/details/worksofaristotle0002unse_a5k0>).
+- <!-- record:00043 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/a87fe8fa2234e3ed.txt>) [Source](<https://archive.org/details/worksofaristotle03arisuoft>).
+- <!-- record:00807 --> **Farewell Address | The American Presidency Project** — public-domain, [Andrew Jackson](<../../figures/andrew-jackson.md>). [Read text](<../../../texts/public-domain/andrew-jackson/01ddae446815d1e1.txt>).
+- <!-- record:00967 --> **Federal Register :: Request Access** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01810 --> **fenitschka-eine-ausschweifung — Lou Andreas-Salomé** — 1898, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/c7f94179b4ee7f8a.txt>) [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/fenitschka-eine-ausschweifung>).
+- <!-- record:00686 --> **Fetch date: 2026-12-06** — 1821, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/f98b5a1be5725ad7.txt>) [Source](<https://www.digitale-sammlungen.de/de/view/bsb11706824>).
+- <!-- record:00697 --> **Fetch date: 2026-12-06** — unclear, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Source](<https://archive.org/details/cu31924014578979>).
+- <!-- record:01425 --> **Finding Neurons in a Haystack: Case Studies with Sparse Probing** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01275 --> **First-Hand:Recollections of my Wartime and University Experiences in Nuclear Physics - Engineering and Technology History Wiki** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00623 --> **flat** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00544 --> **FLAT INV** — public-domain, [Henry Ford](<../../figures/henry-ford.md>). [Source](<https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip>).
+- <!-- record:00860 --> **ford writings vol07 cu31924027055684** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/cu31924027055684>).
+- <!-- record:00857 --> **ford writings vol08 cu31924027055692** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/cu31924027055692>).
+- <!-- record:00558 --> **founders 01 21 02 0018** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00562 --> **founders 01 21 02 0018 clean** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00619 --> **Founders Online excerpts used in the lectures (copied from pages fetched 2026-12-06)** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01853 --> **fr16 annis via wikipedia** — copyrighted, [Sappho](<../../figures/sappho.md>). [Source](<https://en.wikipedia.org/wiki/Sappho_16>).
+- <!-- record:01854 --> **fr31 via wikipedia** — copyrighted, [Sappho](<../../figures/sappho.md>). [Source](<https://en.wikipedia.org/wiki/Sappho_31>).
+- <!-- record:01855 --> **fr58 tithonus janko via wikipedia** — copyrighted, [Sappho](<../../figures/sappho.md>). [Source](<https://en.wikipedia.org/wiki/Tithonus_poem>).
+- <!-- record:00970 --> **fr640512.pdf** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00084 --> **Fragmenta Deperditae Partis Primae** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/b8c2ca46953cdee6.txt>).
+- <!-- record:01319 --> **FRAMES** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01365 --> **FRAMES** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/Frames/frames.html>).
+- <!-- record:00572 --> **franklin galloway pref** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00578 --> **franklin hemphill t37** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00577 --> **franklin hemphill t65** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00576 --> **franklin hemphill t90** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00579 --> **franklin hemphill y37** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00575 --> **franklin hemphill y65** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00574 --> **franklin hemphill y90** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00610 --> **franklin jay 1780 y355a** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00612 --> **franklin late protest rp** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00628 --> **franklin smoky 1787** — 1787, public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00629 --> **franklin smoky 1787clean** — 1787, public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00886 --> **FREEDOM OF** — public-domain, [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>). [Read text](<../../../texts/public-domain/martin-luther-king-jr/ada90b8826ebb508.txt>) [Source](<https://vault.fbi.gov/Martin%20Luther%20King%2C%20Jr./Martin%20Luther%20King%2C%20Jr.%20Part%2001/at_download/file>).
+- <!-- record:00606 --> **From Benjamin Franklin to David Williams, 21 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00581 --> **From Benjamin Franklin to Deborah Franklin, 20 February 1774 …** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0045>).
+- <!-- record:00588 --> **From Benjamin Franklin to John Foxcroft, 18 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00552 --> **From Benjamin Franklin to Joseph Galloway, 18 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00601 --> **From Benjamin Franklin to Joseph Galloway, 18 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00583 --> **From Benjamin Franklin to Josiah Tucker, 12 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00594 --> **From Benjamin Franklin to Josiah Tucker, 22 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0049>).
+- <!-- record:00596 --> **From Benjamin Franklin to Josiah Tucker, 26 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00586 --> **From Benjamin Franklin to Samuel Cooper, 25 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00582 --> **From Benjamin Franklin to Samuel Noble, 14 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00585 --> **From Benjamin Franklin to the New Jersey Assembly Committee of …** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00599 --> **From Benjamin Franklin to Thomas Cushing, 15\[–19\]? February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00595 --> **From Benjamin Franklin to Thomas Foxcroft, 18 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0039>).
+- <!-- record:00593 --> **From Benjamin Franklin to William Franklin, 18 February 1774 …** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01665 --> **Front Matter to the Principia (1687) (Normalized)** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01672 --> **Front Matter to the Principia (1713) (Normalized)** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:00933 --> **Further Antedating of "Credibility Gap"** — 2004, copyrighted, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01720 --> **Further Researches upon the Cycle of Human Malaria in the Body of the Mosquito** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/99e82aeb03f7e968.txt>) [Source](<https://archive.org/details/in.ernet.dli.2015.65028>).
+- <!-- record:01742 --> **fwEHCOME INSTITUTE 1** — 1897, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/6f15bdb034f3383c.txt>).
+- <!-- record:01031 --> **G O T T F R I E D W I L H E L M** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01032 --> **G O T T F R I E D W I L H E L M** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01048 --> **G O T T F R I E D W I L H E L M** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01045 --> **G O T T F R I E D W I L H E L M L E I B N I Z** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01047 --> **G O T T F R I E D W I L H E L M L E I B N I Z** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01054 --> **G O T T F R I E D W I L H E L M L E I B N I Z** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01100 --> **gait anim** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01374 --> **gdm-negative-results-saes** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01820 --> **Gedanken über das Liebesproblem — Lou Andreas-Salomé** — 1900, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Source](<https://archive.org/details/neue-deutsche-rundschau-freie-buhne-11.1900-bd.-2>).
+- <!-- record:00684 --> **General Introduction to the Philosophy of History by Hegel** — unclear, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Source](<https://archive.org/details/11760714>).
+- <!-- record:00840 --> **General Washington and General Jackson, on negro soldiers ...** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00053 --> **generation of animals platt1912 vol5** — 1912, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/b95005b5003897a7.txt>) [Source](<https://archive.org/details/worksofaristotle0005jand>).
+- <!-- record:01478 --> **genetica 1995 abstract** — 1995, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://link.springer.com/article/10.1007/BF01435010>).
+- <!-- record:00149 --> **Geography** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00151 --> **Geography (Books 6-14)** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00736 --> **GEORG** — 1840, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/e47854e254fbd216.txt>) [Source](<https://archive.org/details/10045976>).
+- <!-- record:01172 --> **Gerhardt, Die philosophischen Schriften, vol. VII (Berlin 1890), pp. 261-262** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/diephilosophisch0007leib>).
+- <!-- record:01005 --> **GOTHOFREDI GUILLELMI** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/gothofrediguille02leib>).
+- <!-- record:00999 --> **gothofrediguille03leib** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/gothofrediguille03leib>).
+- <!-- record:01001 --> **gothofrediguille04leib djvu** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/gothofrediguille04leib>).
+- <!-- record:01034 --> **Gottfried Wilhelm Leibniz** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01035 --> **GOTTFRIED WILHELM LEIBNIZ** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01040 --> **GOTTFRIED WILHELM LEIBNIZ** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01051 --> **GOTTFRIED WILHELM LEIBNIZ** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01059 --> **Gottfried Wilhelm Leibniz** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/81d6dcfb89a7e99e.txt>) [Source](<https://fr.wikisource.org/wiki/Discours_de_m%C3%A9taphysique>).
+- <!-- record:01060 --> **Gottfried Wilhelm Leibniz** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/27b462901c685f64.txt>) [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/9>).
+- <!-- record:01062 --> **Gottfried Wilhelm Leibniz** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/45715eb7b57a5e21.txt>) [Source](<https://fr.wikisource.org/wiki/Syst%C3%A8me_nouveau_de_la_nature>).
+- <!-- record:01067 --> **Gottfried Wilhelm Leibniz** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/b579079c0aef5b49.txt>) [Source](<https://fr.wikisource.org/wiki/Essais_de_Th%C3%A9odic%C3%A9e/Premi%C3%A8re_partie>).
+- <!-- record:01068 --> **Gottfried Wilhelm Leibniz** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/b57edabd8f658ae7.txt>) [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/1>).
+- <!-- record:01083 --> **Gottfried Wilhelm Leibniz** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/587243a6e6177640.txt>) [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/3>).
+- <!-- record:01085 --> **Gottfried Wilhelm Leibniz** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/dd35359fcd601f64.txt>) [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/7>).
+- <!-- record:01086 --> **Gottfried Wilhelm Leibniz** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/48232c11ba7c3096.txt>) [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/5>).
+- <!-- record:01185 --> **Gottfried Wilhelm Leibniz** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/84ad4b35245910c5.txt>) [Source](<https://fr.wikisource.org/wiki/Essais_de_Th%C3%A9odic%C3%A9e/Deuxi%C3%A8me_partie>).
+- <!-- record:01738 --> **grassi-1900-studi-di-uno-zoologo\_b21354170\_djvu.txt** — 1900, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/c9bcfb5517c1cac5.txt>).
+- <!-- record:00528 --> **Greetings from The On-Line Encyclopedia of Integer Sequences! http://oeis.org/** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>).
+- <!-- record:00530 --> **Greetings from The On-Line Encyclopedia of Integer Sequences! http://oeis.org/** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>).
+- <!-- record:01972 --> **Grete Hermann: An early contributor to quantum theory** — copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01807 --> **Grundformen der Kunst. Eine psychologische Studie — Lou Andreas-Salomé** — 1898, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/670471ad79c9e796.txt>) [Source](<https://www.lyriktheorie.uni-wuppertal.de/texte/1898_andreas.html>).
+- <!-- record:01886 --> **HANDBOUND** — 1896, public-domain, [Adam Smith](<../../figures/adam-smith.md>). [Read text](<../../../texts/public-domain/adam-smith/4823e1b41cd88a2c.txt>) [Source](<https://archive.org/details/lecturesonjustic00smituoft>).
+- <!-- record:01050 --> **HANNOVER 1695 − 1700** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01329 --> **Hauptli** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01351 --> **Hauptli** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00934 --> **Headline: TEXAS BALLOT WRIT IS STAYED BY BLACK; Democratic Nominee Fight Left to High Court as Ban Keeping Johnson Off Ticket Is Lifted** — 1948, copyrighted, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00687 --> **Hegel's Philosophy of Right: Preface** — unclear, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00781 --> **Heidegger and Nietzsche** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00788 --> **Heidegger’s Nietzsche and The Origin of the** — 2022, copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00789 --> **Heidegger’s Nietzsche and The Origin of the** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01806 --> **henrik ibsens frauengestalten 1892 2aufl1906.ocr.de** — 1892, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/a37c39acc3cb80e8.txt>) [Source](<https://archive.org/details/henrikibsensfrau00andruoft>).
+- <!-- record:01289 --> **Here are two unpublished chapters of "The Turing Option" by Harry** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/option.chapters.txt>).
+- <!-- record:00082 --> **Historia animalium** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/ad1354d9c9199aee.txt>).
+- <!-- record:00537 --> **Historic, archived document** — 1926, public-domain, [Henry Ford](<../../figures/henry-ford.md>). [Read text](<../../../texts/public-domain/henry-ford/916b868312ee56e1.txt>) [Source](<https://archive.org/details/pathologicalsurv1380weir>).
+- <!-- record:00823 --> **History & Culture - Trail Of Tears National Historic Trail (U.S. National Park Service)** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00875 --> **Hohn Carter Bron.** — 1774, public-domain, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Read text](<../../../texts/public-domain/thomas-jefferson/4f30582e77e0c235.txt>) [Source](<https://archive.org/details/summaryviewofrig00jeff_1>).
+- <!-- record:00856 --> **homalTicffcr^OK** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingslibrarye02jeffuoft>).
+- <!-- record:01376 --> **How to use and interpret activation patching** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01406 --> **How to use and interpret activation patching** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00563 --> **HtttotBttg of pmahurBl?** — 1860, public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01857 --> **hymn to aphrodite smyth 1900** — 1900, public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/fc20ead137d16698.txt>) [Source](<https://el.wikisource.org/wiki/Ύμνος_προς_την_Αφροδίτη>).
+- <!-- record:01858 --> **hymnoi kai epithalamia** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/f19cbdf7f941853a.txt>) [Source](<https://el.wikisource.org/wiki/Ύμνοι_και_Επιθαλάμια>).
+- <!-- record:00847 --> **i i ifl i i** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingslibrarye16jeffuoft>).
+- <!-- record:01053 --> **I. HANNOVER 1686 − Oktober 1687** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01042 --> **I. LEIPZIG UND MAINZ 1663 − März 1672** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00559 --> **I. WEDDERBURN’S SPEECH BEFORE THE PRIVY COUNCIL** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00561 --> **I. WEDDERBURN’S SPEECH BEFORE THE PRIVY COUNCIL** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01669 --> **ia 1704 newton opticks 1ed** — 1704, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://archive.org/details/1704-newton-opticks-1ed>).
+- <!-- record:01631 --> **ia bim eighteenth century analysis per quantum se newton sir isaac 1745** — 1745, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>). [Read text](<../../../texts/public-domain/isaac-newton/1b01126e284ea649.txt>) [Source](<https://archive.org/details/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745>).
+- <!-- record:01653 --> **ia bim eighteenth century arithmetica universalis newton sir isaac 1720** — 1720, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>). [Read text](<../../../texts/public-domain/isaac-newton/50e9b4b2cb728b35.txt>) [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720>).
+- <!-- record:01671 --> **ia bim eighteenth century lectiones opticae engli newton sir isaac 1728** — 1728, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>). [Read text](<../../../texts/public-domain/isaac-newton/6d34fc02ea51de1c.txt>) [Source](<https://archive.org/details/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728>).
+- <!-- record:01654 --> **ia opticksortreatisnewt** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01640 --> **ia-bim\_eighteenth-century\_philosophiae-naturalis-p\_newton-sir-isaac\_1726.txt** — 1726, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>). [Read text](<../../../texts/public-domain/isaac-newton/9504cb36ba9f865d.txt>) [Source](<https://archive.org/details/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726>).
+- <!-- record:01660 --> **ia-philosophinatur00cotegoog.txt** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01664 --> **ia-principiamathem00newtgoog.txt** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://archive.org/details/principiamathem00newtgoog>).
+- <!-- record:01615 --> **ia-universalarithm00hallgoog.txt** — public-domain, [Isaac Newton](<../../figures/isaac-newton.md>). [Read text](<../../../texts/public-domain/isaac-newton/3b0d06a3d166a830.txt>) [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720>).
+- <!-- record:01071 --> **ia\_acollectionpape00leibgoog.txt** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/347572f2ab8e3e85.txt>) [Source](<https://archive.org/details/acollectionpape00leibgoog>).
+- <!-- record:01078 --> **ia\_leibnizensmathe04leibgoog\_norm.txt** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/985f87475862a600.txt>) [Source](<https://archive.org/details/leibnizensmathe04leibgoog>).
+- <!-- record:01080 --> **ia\_leibnizensmathe10leibgoog\_norm.txt** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/6ce8a00c8998267a.txt>) [Source](<https://archive.org/details/leibnizensmathe10leibgoog>).
+- <!-- record:01026 --> **ICON** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01726 --> **idlesex.** — 1897, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01793 --> **IE: an un m Te nn Yang** — 1919, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:00622 --> **IGtbrary** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00557 --> **II. The Report of the Privy Council Committee** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01713 --> **Il ciclo evolutivo degli emosporidi. Nota preliminare** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/6ff9b90b402e9512.txt>) [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>).
+- <!-- record:00877 --> **iliiliiiiii** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingslibrarye17jeffuoft>).
+- <!-- record:00852 --> **illilli ik s** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingslibrarye14jeffuoft>).
+- <!-- record:01278 --> **Ilya Sutskever** — 2012, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00711 --> **im, eee** — 1842, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:01920 --> **IMPARTING IIIS MUTHEMATICAL INSIGHT TO STUDENTS, VON NEUMANN FILLS BLACKBOARD WITH SYMBOLS AS HE OUTLINES 'THE SOLUTION OF A PROULEM** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01922 --> **IMPARTING IIIS MUTHEMATICAL INSIGHT TO STUDENTS, VON NEUMANN FILLS BLACKBOARD WITH SYMBOLS AS HE OUTLINES 'THE SOLUTION OF A PROULEM** — 1957, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01893 --> **in darkest africa 1890 v1** — 1890, public-domain, [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+- <!-- record:01897 --> **in darkest africa 1890 v2** — 1890, public-domain, [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+- <!-- record:01382 --> **In-context Learning and Induction Heads** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01385 --> **In-context Learning and Induction Heads** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01676 --> **Index:Principia Mathematica (Motte).djvu** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01691 --> **India** — 2024, copyrighted, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01910 --> **Inhalt** — unclear, [Wernher von Braun](<../../figures/wernher-von-braun.md>).
+- <!-- record:01033 --> **INHALTSVERZEICHNIS** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00486 --> **inst1740** — 1740, public-domain, [Émilie du Châtelet](<../../figures/emilie-du-chatelet.md>). [Source](<https://archive.org/details/institutionsdephOOduch>).
+- <!-- record:00669 --> **International Conference** — 2026, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:01750 --> **International Library of Psychology** — 2015, public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://archive.org/details/in.ernet.dli.2015.221533>).
+- <!-- record:00644 --> **INTERNATIONALE TAGUNG** — 2026, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:01453 --> **Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00760 --> **interpretation.1.1** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01295 --> **Introduction to LogoWorks** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/Logoworks.html>).
+- <!-- record:01646 --> **INTRODUCTION TO THE** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://www.maths.tcd.ie/pub/HistMath/People/Newton/Quadratura/HarrisIQ.pdf>).
+- <!-- record:01952 --> **Introduction to “The First Draft of a Report on the EDVAC”** — 1945, unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00659 --> **Intuitionistic and modal logic in Gödel's Resultate** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<https://helda.helsinki.fi/server/api/core/bitstreams/3abacc75-7a99-4db7-8680-6f8c808f2fba/content>).
+- <!-- record:00654 --> **Intuitionistic and modal logic in Gödel's Resultate Grundlagen - University of Helsinki Research Portal** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00527 --> **Intuitionistic tautology (\`itauto\`) decision procedure** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>).
+- <!-- record:01944 --> **Is logic empirical?** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01377 --> **Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01438 --> **Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01622 --> **ISAACI NEW TONE Ey. Aur** — 1729, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>). [Read text](<../../../texts/public-domain/isaac-newton/f5d598ad9a074688.txt>) [Source](<https://archive.org/details/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729>).
+- <!-- record:01613 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01623 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01625 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01647 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687** — public-domain, [Isaac Newton](<../../figures/isaac-newton.md>). [Read text](<../../../texts/public-domain/isaac-newton/0fcb75be098e358b.txt>) [Source](<https://la.wikisource.org/wiki/Philosophiae_Naturalis_Principia_Mathematica/Liber_III>).
+- <!-- record:01652 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01656 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:00861 --> **iSbe'lHrjtit^s of .** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingslibrarye05jeffuoft>).
+- <!-- record:01942 --> **Item 3: Detailed description of proposed research** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01968 --> **J. von Neumann’s views on** — 2003, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00806 --> **jackson\_jackson - Horseshoe Bend National Military Park (U.S. National Park Service)** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00811 --> **jackson\_pinckney - Horseshoe Bend National Military Park (U.S. National Park Service)** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:01739 --> **Jan. 1897.\] ELLIOT O^T THE TREA.TMBNT OP gRANULAR OPHTHALMIA.** — 1897, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:00545 --> **January 6, 2026** — public-domain, [Henry Ford](<../../figures/henry-ford.md>). [Read text](<../../../texts/public-domain/henry-ford/43d0e220067decd8.txt>) [Source](<https://static.nhtsa.gov/odi/inv/2025/INIM-EA25001-34975.pdf>).
+- <!-- record:00547 --> **January 6, 2026** — 2026, public-domain, [Henry Ford](<../../figures/henry-ford.md>). [Read text](<../../../texts/public-domain/henry-ford/9f67742a7c347d44.txt>) [Source](<https://static.nhtsa.gov/odi/inv/2025/INIM-EA25001-34975.pdf>).
+- <!-- record:00683 --> **JARD LiBRARl** — 1857, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/bbc12d374f4d8d59.txt>) [Source](<https://archive.org/details/11760714>).
+- <!-- record:01801 --> **jesus der jude 1896.ocr** — 1896, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:01819 --> **Jesus der Jude — Lou Andreas-Salomé** — 1896, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Source](<https://books.google.com/books?id=CBEDAAAAIAAJ&pg=PA342>).
+- <!-- record:01187 --> **JID:YHMAT AID:2946 /FLA** — 2017, copyrighted, [Ada Lovelace](<../../figures/ada-lovelace.md>).
+- <!-- record:00012 --> **JOHN M. KELLY LIBDAEY** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00011 --> **JOHN M. KELLY LIBRARY** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00018 --> **JOHN M. KELLY LIBRARY** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00400 --> **John St. John** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://www.tarrdaniel.com/documents/Thelemagick/publication/english/Liber_DCCCLX.html>).
+- <!-- record:00938 --> **Johnson, Lyndon B. (Lyndon Baines), 1908-1973 | Discover LBJ** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00939 --> **JOHNSON, Lyndon Baines |** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01548 --> **Julia Puppe, “Groundbreaking discoveries of the past and the future” (profile/interview posted on karymullis.com)** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20090530012538id_/http://www.karymullis.com:80/new/pdf/jpuppe.pdf>).
+- <!-- record:00829 --> **July 10, 1832: Bank Veto | Miller Center** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00472 --> **k of Charles Darwin Online (http://d** — 1859, public-domain, [Charles Darwin](<../../figures/charles-darwin.md>).
+- <!-- record:00473 --> **k of Charles Darwin Online (http://d** — unclear, [Charles Darwin](<../../figures/charles-darwin.md>).
+- <!-- record:00663 --> **kanamori 2007 godel and set theory BSL13** — 2007, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:01245 --> **Karl Marx & Friedrich Engels: Prefaces to the Communist Manifesto (incl. 1872 German edition preface)** — 1872, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm>).
+- <!-- record:01226 --> **Karl Marx - Das Kapital. Band I** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01228 --> **Karl Marx - Das Kapital. Drittes Buch** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01261 --> **Karl Marx and the Close of His System-ch3** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01264 --> **Karl Marx and the Close of His System-ch4** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01223 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 16 – September 1864 bis Juli 1870 - MLCLASSIC** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01219 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 18 – März 1872 bis Mai 1875 - MLCLASSIC** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01225 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 28 – Briefe Januar 1852 bis Dezember 1855 - MLCLASSIC** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01218 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 30 – Briefe Januar 1860 bis September 1864 - MLCLASSIC** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01221 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 31 – Briefe Oktober 1864 bis Dezember 1867 - MLCLASSIC** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01227 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 32 – Briefe Januar 1868 bis Mitte Juli 1870 - MLCLASSIC** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01232 --> **Karl Marx: Capital Vol. I — Afterword to the Second German Edition (1873, Moore-Aveling trans.)** — 1873, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1867-c1/p3.htm>).
+- <!-- record:01236 --> **Karl Marx: Capital Vol. I — Ch. 1 Commodities (Moore-Aveling trans.)** — 1867, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm>).
+- <!-- record:01240 --> **Karl Marx: Capital Vol. I — Ch. 10 The Working-Day (Moore-Aveling trans., factory inspectors)** — 1867, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm>).
+- <!-- record:01235 --> **Karl Marx: Capital Vol. I — Ch. 26 The Secret of Primitive Accumulation (Moore-Aveling trans.)** — 1867, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch26.htm>).
+- <!-- record:01234 --> **Karl Marx: Capital Vol. I — Ch. 7 The Labour-Process and the Process of Producing Surplus-Value (Moore-Aveling trans.)** — 1867, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm>).
+- <!-- record:01255 --> **Karl Marx: Der achtzehnte Brumaire des Louis Bonaparte (1852) — Kapitel I** — 1852, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1852/brumaire/kapitel1.htm>).
+- <!-- record:01252 --> **Karl Marx: Der achtzehnte Brumaire des Louis Bonaparte (1852) — Kapitel VII** — 1852, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1852/brumaire/kapitel7.htm>).
+- <!-- record:01248 --> **Karl Marx: Der Bürgerkrieg in Frankreich (1871) — Teil III (Pariser Kommune)** — 1871, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1871/05/teil3.htm>).
+- <!-- record:01254 --> **Karl Marx: Kritik des Gothaer Programms (1875) — Randglossen** — 1875, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1875/kritik/randglos.htm>).
+- <!-- record:01243 --> **Karl Marx: Letter to Vera Zasulich (8 March 1881, trans. from French)** — 1881, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1881/zasulich/reply.htm>).
+- <!-- record:01253 --> **Karl Marx: Ökonomisch-philosophische Manuskripte (1844) — Die entfremdete Arbeit** — 1844, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1844/oek-phil/1-4_frem.htm>).
+- <!-- record:01249 --> **Karl Marx: Randglossen zum Programm d. deutschen Arbeiterpartei (1875)** — 1875, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1875/k>).
+- <!-- record:01231 --> **Karl Marx: The British Rule in India (NYDT, 25 June 1853, original English)** — 1853, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1853/06/25.htm>).
+- <!-- record:01246 --> **Karl Marx: The Future Results of British Rule in India (NYDT, 8 Aug 1853, original English)** — 1853, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1853/07/22.htm>).
+- <!-- record:01251 --> **Karl Marx: Thesen über Feuerbach (1845, Originalfassung)** — 1845, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue-or.htm>).
+- <!-- record:01241 --> **Karl Marx: Theses on Feuerbach (1845, W. Lough trans.)** — 1845, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1845/theses/theses.htm>).
+- <!-- record:01250 --> **Karl Marx: Zur Judenfrage (1844, Deutsch-Französische Jahrbücher)** — 1844, public-domain, [Karl Marx](<../../figures/karl-marx.md>). [Read text](<../../../texts/public-domain/karl-marx/e7265f1130fef1e9.txt>) [Source](<https://de.wikisource.org/wiki/Zur_Judenfrage>).
+- <!-- record:01256 --> **Karl Marx: Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung (1844, Deutsch-Französische Jahrbücher)** — 1844, public-domain, [Karl Marx](<../../figures/karl-marx.md>). [Read text](<../../../texts/public-domain/karl-marx/6a52a9e20c68a23c.txt>) [Source](<https://de.wikisource.org/wiki/Zur_Kritik_der_Hegel%E2%80%99schen_Rechtsphilosophie>).
+- <!-- record:01501 --> **Kary Mullis -- early days** — 2002, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20020804003328/http://www.karymullis.com:80/early.html>).
+- <!-- record:01533 --> **Kary Mullis -- early days** — 2002, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01494 --> **Kary Mullis -- science** — 2002, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20020804025919/http://www.karymullis.com:80/science.html>).
+- <!-- record:01520 --> **Kary Mullis -- science** — 2002, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01499 --> **Kary Mullis' biography** — 2002, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20020608185823/http://www.karymullis.com:80/bio.html>).
+- <!-- record:01516 --> **Kary Mullis' biography** — 2002, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01534 --> **Kary Mullis, foreword to Peter H. Duesberg, \*Inventing the AIDS Virus\* (Regnery, 1996)** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.duesberg.com/viewpoints/kintro.html>).
+- <!-- record:01539 --> **Kary Mullis, “Advice to Young Scientists” (on karymullis.com, 2009 site)** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20090621000328id_/http://www.karymullis.com:80/science.shtml>).
+- <!-- record:01541 --> **Kary Mullis, “AIDS and Global Warming” (website essay)** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<http://www.karymullis.com/pdf/On_AIDS_and_Global_Warming.pdf>).
+- <!-- record:01537 --> **Kary Mullis, “The benefits of science” / “Thoughts About Science” (November 2000)** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20020804025919id_/http://www.karymullis.com:80/science.html>).
+- <!-- record:01540 --> **Kary Mullis, “The History of Disease” (website essay, 2009)** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20090530012533id_/http://www.karymullis.com:80/new/pdf/history-of-disease-2009.pdf>).
+- <!-- record:01538 --> **Kary Mullis, “Thoughts about books” (25 July 2006)** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20090704173311id_/http://www.karymullis.com:80/pdf/thoughts-books.pdf>).
+- <!-- record:01724 --> **Keprlnted from the British Medical Journal, December 18th, 1897.** — 1897, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01830 --> **Ketzereien gegen die moderne Frau (Die Zukunft, 11 Feb 1899) — Lou Andreas-Salomé** — 1899, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/7d5d306810d0807d.txt>) [Source](<https://scholarsarchive.byu.edu/sophnf_essay/399/>).
+- <!-- record:01755 --> **klement imp** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/453885a9de1f0912.txt>) [Source](<https://people.umass.edu/klement/imp/>).
+- <!-- record:00728 --> **kr, Da m, Km ai** — 1832, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:01472 --> **kristian 2015 jmolmed PMC4469262** — 2015, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4469262/>).
+- <!-- record:00636 --> **Kurt Godel** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00666 --> **Kurt Godel** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1746-8361.1958.tb01464.x>).
+- <!-- record:00651 --> **Kurt Gödel \> Gödel’s Documents (Stanford Encyclopedia of Philosophy/Fall 2026 Edition)** — 2026, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<https://plato.stanford.edu/archives/fall2026/entries/goedel/documents.html>).
+- <!-- record:00648 --> **Kurt Gödel, ›Gott‹ und ›Teufel‹ – Berlin-Brandenburgische Akademie der Wissenschaften** — 2026, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00653 --> **Kurt Gödel. 28 April 1906-14 January 1978** — 1980, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00640 --> **Kurt Gödels theologische Notizen** — 2026, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00664 --> **Kurt Gödels theologische Notizen** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00478 --> **La Géométrie (Leyde, 1637) — French, AT VI 367–485, complete (Books I–III)** — 1637, public-domain, [René Descartes](<../../figures/rene-descartes.md>). [Read text](<../../../texts/public-domain/rene-descartes/d8ad7a044bc37ac0.txt>) [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Descartes/Édition_Adam_et_Tannery/Tome_6/Texte_entier>).
+- <!-- record:01705 --> **La malaria propagata per mezzo di peculiari insetti. II Nota preliminare** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/b3d7623305ad0a01.txt>) [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>).
+- <!-- record:01066 --> **La Monadologie (éd. Bertrand)** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://fr.wikisource.org/wiki/La_Monadologie_(éd._Bertrand>).
+- <!-- record:01352 --> **La Monadologie (éd. Bertrand)/Texte entier** — public-domain, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://fr.wikisource.org/wiki/La_Monadologie_(éd._Bertrand>).
+- <!-- record:01948 --> **larson** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01304 --> **Laske interview Marvin Minsky Sat, May 25, 1991 2/15/93 page 1** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/Laske.Interview.Music.txt>).
+- <!-- record:01862 --> **LATER RETELLING — NOT A RECORD OF 1816.** — 1831, public-domain, [Mary Shelley](<../../figures/mary-shelley.md>). [Read text](<../../../texts/public-domain/mary-shelley/0d497d44bb7abbf5.txt>) [Source](<https://www.gutenberg.org/cache/epub/42324/pg42324.txt>).
+- <!-- record:00844 --> **LAWFUL TO KEEP: Jefferson's 1780s text is public domain; the Monticello page intro/headnote is Monticello's and is included only as fetched** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/bim_eighteenth-century_notes-on-the-state-of-vi_jefferson-thomas_1787>).
+- <!-- record:00842 --> **LAWFUL TO KEEP: yes. Jefferson died 1826; 1787 printing is public domain. No access restriction in the item metadata.** — 1787, public-domain, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Read text](<../../../texts/public-domain/thomas-jefferson/238deb1b21e13ba8.txt>) [Source](<https://archive.org/details/bim_eighteenth-century_notes-on-the-state-of-vi_jefferson-thomas_1787>).
+- <!-- record:00936 --> **lbj pre1957 civil rights votes** — 1957, copyrighted, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00980 --> **LBJ, Governor Wallace, and Buford Ellington in Selma, Alabama | Presidential Recordings Program** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00915 --> **LBJ, King, and the Watts Revolt** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/2684a0ad9408e902.txt>).
+- <!-- record:00525 --> **Lean verification of the Riemann Hypothesis | Lean community blog** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>). [Source](<https://leanprover-community.github.io/blog/posts/riemann-hypothesis/>).
+- <!-- record:01809 --> **lebensrueckblick — Lou Andreas-Salomé** — 1951, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/03b67ab2cdd80d28.txt>) [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/lebensrueckblick>).
+- <!-- record:01917 --> **Lectures on** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01055 --> **Leibniz (et ses correspondants)** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/fcb7ec47cf7ac09e.txt>) [Source](<https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Querelle.Newton2>).
+- <!-- record:01056 --> **Leibniz (et ses correspondants)** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/a6bc884db88f61e5.txt>) [Source](<https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Num%C3%A9ration.binaire>).
+- <!-- record:01076 --> **Leibniz (et ses correspondants)** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/fdb1e1a1ccc90816.txt>) [Source](<https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Mouvements>).
+- <!-- record:01087 --> **Leibniz (et ses correspondants)** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/cec8131f51c1d1f0.txt>) [Source](<https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Querelle.Newton2>).
+- <!-- record:00996 --> **leibnizensmathe04leibgoog\_djvu.txt** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01028 --> **leibnizensmathe06leibgoog\_djvu.txt** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01007 --> **leibnizensmathe07leibgoog\_djvu.txt** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/72b76f37b38fb872.txt>) [Source](<https://archive.org/details/leibnizensmathe07leibgoog>).
+- <!-- record:01000 --> **leibnizensmathe10leibgoog\_djvu.txt** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/762396357086ad9f.txt>).
+- <!-- record:01024 --> **leibnizensmathe12leibgoog\_djvu.txt** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01017 --> **leibnizensmathe16leibgoog\_djvu.txt** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/ae517a497f309e03.txt>).
+- <!-- record:01970 --> **Leo Corry** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01908 --> **Leon Trotsky: More on the Suppression of Kronstadt (1938)** — 1938, unclear, [Leon Trotsky](<../../figures/leon-trotsky.md>).
+- <!-- record:01909 --> **Leon Trotsky: More on the Suppression of Kronstadt (1938)** — 1938, unclear, [Leon Trotsky](<../../figures/leon-trotsky.md>).
+- <!-- record:00500 --> **LES ADAGES D'ERASME,** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Source](<https://archive.org/stream/ErasmusAdages3oo1-4150Tome4BellesLettresEtLeGracJ-cSaladinEditeur/Adages-tome-4_djvu.txt>).
+- <!-- record:01884 --> **LETTER** — 1776, public-domain, [Adam Smith](<../../figures/adam-smith.md>). [Source](<https://en.wikisource.org/wiki/The_Life_of_David_Hume>).
+- <!-- record:00630 --> **Letter from Benjamin Franklin to Ezra Stiles – Paul Salahuddin Armstrong** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00553 --> **Letter from London, \[on or after 7 February 1774\]** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00589 --> **Letter from London, \[on or after 7 February 1774\]** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01061 --> **Letter H** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01072 --> **Letter H** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01057 --> **Letter H: 15 February 1701, Leibniz to Bouvet – Leibniz-Bouvet Correspondence** — 1701, public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/1633470142fb76b5.txt>) [Source](<https://archive.swarthmore.edu/leibniz-bouvet/letters/letter-h-15-february-1701-leibniz-to-bouvet/index.html>).
+- <!-- record:01070 --> **Letter I** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01074 --> **Letter I** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01063 --> **Letter I: 4 November 1701, Bouvet to Leibniz – Leibniz-Bouvet Correspondence** — 1701, public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/e5554a58a99e0a54.txt>) [Source](<https://archive.swarthmore.edu/leibniz-bouvet/letters/letter-i-4-november-1701-bouvet-to-leibniz/index.html>).
+- <!-- record:00128 --> **Letters** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:01765 --> **Letters of Bertrand Russell.** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://catalog.hathitrust.org/Record/000484972>).
+- <!-- record:00262 --> **LIBER DECIMUS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/063baa72ee321027.txt>).
+- <!-- record:00253 --> **LIBER DUODECIMUS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/20bd5aeaba312690.txt>).
+- <!-- record:00308 --> **LIBER NONUS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/29c374f7f1a6e2d5.txt>).
+- <!-- record:00171 --> **LIBER OCTAVUS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/3439a537fc85bfb4.txt>).
+- <!-- record:00203 --> **LIBER PRIMVS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/ce9d957d4259f5cc.txt>).
+- <!-- record:00235 --> **LIBER QVARTUS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/6b66e309cafba6e7.txt>).
+- <!-- record:00185 --> **LIBER QVINTUS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/3670f007dd179013.txt>).
+- <!-- record:00403 --> **Liber Samekh** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://www.tarrdaniel.com/documents/Thelemagick/publication/english/Liber_DCCC.html>).
+- <!-- record:00173 --> **LIBER SECUNDUS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/3d31dec9a1d2e067.txt>).
+- <!-- record:00310 --> **LIBER SEPTIMUS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/9fb601975e3dbca5.txt>).
+- <!-- record:00277 --> **LIBER SEXTUS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/7bb44a2be979899a.txt>).
+- <!-- record:00215 --> **LIBER TERTIUS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/cf19c3d0e4563973.txt>).
+- <!-- record:00319 --> **LIBER TERTIUS DECIMUS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/d9c445ac6c07f0ca.txt>).
+- <!-- record:00305 --> **LIBER UNDECIMUS** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/8c92bfa23cc5d4a2.txt>).
+- <!-- record:00405 --> **LIBER XXX AERVM** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%205_djvu.txt>).
+- <!-- record:00390 --> **liber777 ia** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/stream/CollectedPdfsByAleisterCrowley/AleisterCrowley-Liber777_djvu.txt>).
+- <!-- record:00848 --> **LIBRARY** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/jeffersonthomas06lipsrich>).
+- <!-- record:02051 --> **LIBRARY** — 1971, copyrighted, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>). [Source](<https://archive.org/download/tractatuslogicop1971witt/tractatuslogicop1971witt_djvu.txt>).
+- <!-- record:02057 --> **LIBRARY** — 1922, public-domain, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:00850 --> **LIBRARY OF** — 1904, public-domain, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Read text](<../../../texts/public-domain/thomas-jefferson/de302e0d8d7340f3.txt>) [Source](<https://archive.org/details/lifemoralsofjesu04jeff>).
+- <!-- record:01850 --> **License: CC BY-SA (Dickinson College Commentaries)** — copyrighted, [Sappho](<../../figures/sappho.md>). [Source](<https://dcc.dickinson.edu/sappho-preface>).
+- <!-- record:01851 --> **License: CC BY-SA (Dickinson College Commentaries)** — copyrighted, [Sappho](<../../figures/sappho.md>). [Source](<https://dcc.dickinson.edu/sappho-introduction>).
+- <!-- record:01733 --> **liilBRARylg!** — 1908, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/bd901ad5ebc34848.txt>).
+- <!-- record:01332 --> **Linearly Unrecognizable Patterns - The Daily Papert** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01346 --> **Linearly Unrecognizable Patterns - The Daily Papert** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://dailypapert.com/linearly-unrecognizable-patterns/>).
+- <!-- record:00858 --> **lipscomb bergh vol01 writingsofthomas01jeff** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingsofthomas01jeff>).
+- <!-- record:00872 --> **lipscomb bergh vol03 writingslibrary03jeff** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingslibrary03jeff>).
+- <!-- record:00867 --> **lipscomb bergh vol09 writingslibrarye00jeffuoft** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingslibrarye00jeffuoft>).
+- <!-- record:00864 --> **lipscomb bergh vol10 writingslibrarye10jeffuoft** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingslibrarye10jeffuoft>).
+- <!-- record:00851 --> **lipscomb bergh vol12 writingsofthomas0012andr** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingsofthomas0012andr>).
+- <!-- record:00859 --> **lipscomb bergh vol18 writingsofthomas0018unse** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingsofthomas0018unse>).
+- <!-- record:00846 --> **lipscomb-bergh-vol04\_writingsthomasj40statgoog.txt** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingsthomasj40statgoog>).
+- <!-- record:00855 --> **lipscomb-bergh-vol08 writingsofthomas0008unse** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingsofthomas0008unse>).
+- <!-- record:00863 --> **lipscomb-bergh-vol15\_writingsthomasj25statgoog.txt** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingsthomasj25statgoog>).
+- <!-- record:01783 --> **LITTLE BLUE DOOK NO, A \*1H ^** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/0809ff4f997857cd.txt>) [Source](<https://archive.org/details/whyiamnotchristi1372russ>).
+- <!-- record:01736 --> **LIVERPOOL SCHOOL OF TROPICAL DISEASES. MEMOIR I.** — 1899, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/4d8e3e6ded06179d.txt>).
+- <!-- record:00152 --> **Lives of the Eminent Philosophers/Book V** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00818 --> **loc witherspoon** — public-domain, [Andrew Jackson](<../../figures/andrew-jackson.md>). [Read text](<../../../texts/public-domain/andrew-jackson/432c689603dc567e.txt>) [Source](<https://tile.loc.gov/storage-services/service/mss/maj/01065//01065_0057_0059.xml>).
+- <!-- record:01405 --> **Locating and Editing Factual Associations in GPT** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01313 --> **Logical vs** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01355 --> **Logical vs** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/SymbolicVs.Connectionist.html>).
+- <!-- record:02058 --> **Logisch-Philosophische Abhandlung** — 1921, public-domain, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>). [Read text](<../../../texts/public-domain/ludwig-wittgenstein/66c8ce3e8bb26df7.txt>) [Source](<https://pure.mpg.de/rest/items/item_2407573_3/component/file_2563973/content>).
+- <!-- record:02159 --> **Logisch-philosophische Abhandlung – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:01097 --> **longev short** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00689 --> **Lordship and Bondage** — unclear, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:01698 --> **LSHTM** — 1911, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/33ca909f269d0191.txt>) [Source](<https://archive.org/details/b21351508>).
+- <!-- record:01700 --> **LSHTM** — 1911, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/e6191e6dc5084f76.txt>) [Source](<https://archive.org/details/b21351508>).
+- <!-- record:01077 --> **lt binary webfetch excerpt** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://www.leibniz-translations.com/binary>).
+- <!-- record:00192 --> **Luke** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00942 --> **Lyndon B. Johnson - LBJ Library** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00974 --> **Lyndon B. Johnson and Bill Moyers on 9 March 1965** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00941 --> **Lyndon B. Johnson The Teacher (U.S. National Park Service)** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00976 --> **Lyndon B. Johnson, Nicholas “Nick” Katzenbach, and Bill Moyers on 10 March 1965** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01834 --> **lyragraecabeingr01edmouoft** — unclear, [Sappho](<../../figures/sappho.md>). [Source](<https://archive.org/details/lyragraecabeingrO1edmouoft>).
+- <!-- record:01785 --> **L’auteur des Crimes de l’Amour à Villeterque, folliculaire — Donatien Alphonse François de Sade** — 1801, public-domain, [Marquis de Sade](<../../figures/marquis-de-sade.md>). [Read text](<../../../texts/public-domain/marquis-de-sade/cf12851351decc2f.txt>) [Source](<https://fr.wikisource.org/wiki/Les_Crimes_de_l%E2%80%99amour/L%E2%80%99auteur_des_Crimes_de_l%E2%80%99Amour_%C3%A0_Villeterque>).
+- <!-- record:00340 --> **M RIPTORVM ECCLESIASTICORVM** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00675 --> **MA THEMA TICS: K. GODEL** — 1938, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:01914 --> **ma100.mets** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00065 --> **Magna Moralia** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/fad0c3783377debb.txt>).
+- <!-- record:01697 --> **Malaria Journal** — 2004, copyrighted, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:00878 --> **manual-parliamentary-practice-1820-davis-force\_amanualparliame02jeffgoog.txt** — 1820, public-domain, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Read text](<../../../texts/public-domain/thomas-jefferson/cfdee01d8482ee12.txt>) [Source](<https://archive.org/details/amanualparliame02jeffgoog>).
+- <!-- record:00810 --> **March 4, 1837: Farewell Address | Miller Center** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00443 --> **Marie and Pierre Curie and the discovery of polonium and radium - NobelPrize.org** — 1996, copyrighted, [Marie Curie](<../../figures/marie-curie.md>). [Source](<https://www.nobelprize.org/prizes/chemistry/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/>).
+- <!-- record:00430 --> **Marie Curie** — public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Read text](<../../../texts/public-domain/marie-curie/f4bfb3e57dddce26.txt>) [Source](<https://fr.wikisource.org/wiki/Rayons_émis_par_les_composés_de_l’uranium_et_du_thorium>).
+- <!-- record:00447 --> **Marie Curie - A Student in Paris (1891-1897)** — copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00442 --> **Marie Curie - Polish Girlhood (1867-1891)** — copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00445 --> **Marie Curie - Polish Girlhood (1867-1891)** — copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00446 --> **Marie Curie - Scandal and Recovery (1910-1913)** — copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00449 --> **Marie Curie - Scandal and Recovery (1910-1913)** — copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00451 --> **Marie Curie - Scandal and Recovery (1910-1913)** — copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00455 --> **Marie Curie - Scandal and Recovery (1910-1913)** — copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00462 --> **Marie Curie - Scandal and Recovery (1910-1913)** — copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00458 --> **Marie Curie - Site Map** — copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00438 --> **Marie Curie - The Radium Institute (1919-1934)** — copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00444 --> **Marie Curie - The Radium Institute (1919-1934)** — copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00441 --> **Marie Curie - Tragedy and Adjustment (1906-1910)** — copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00420 --> **Marie Curie – Biographical - NobelPrize.org** — 1903, copyrighted, [Marie Curie](<../../figures/marie-curie.md>). [Source](<https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/>).
+- <!-- record:00422 --> **Marie Curie – Biographical - NobelPrize.org** — 1911, copyrighted, [Marie Curie](<../../figures/marie-curie.md>). [Source](<https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/biographical/>).
+- <!-- record:00421 --> **Marie Curie – Facts - NobelPrize.org** — 1911, copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00426 --> **Marie Curie – Facts - NobelPrize.org** — 1903, copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00423 --> **Marie Curie – Nobel Lecture - NobelPrize.org** — 1911, copyrighted, [Marie Curie](<../../figures/marie-curie.md>). [Source](<https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/>).
+- <!-- record:00785 --> **Martin Heidegger (1889–1976)** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00899 --> **Martin Luther King Jr., "Beyond Vietnam -- A Time to Break Silence", delivered 4 April 1967, Riverside Church, New York** — 1967, copyrighted, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01492 --> **martin nature 1994 meta** — 1994, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.nature.com/articles/371097b0>).
+- <!-- record:01321 --> **Marvin L. Minsky and Seymour A. Papert** — 2017, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01455 --> **Marvin L. Minsky and Seymour A. Papert** — 2017, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01315 --> **Marvin Minsky and Seymour Papen** — 1969, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01331 --> **Marvin Minsky,** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01343 --> **Marvin Minsky,** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/ConfocalMemoir.html>).
+- <!-- record:01220 --> **Marx an Engels – 16. August 1867 - MLCLASSIC** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01244 --> **Marx-Zasulich Correspondence February/March 1881** — 1881, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1881/zasulich/repl>).
+- <!-- record:01279 --> **MASSACHUSETTS** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01381 --> **Massive Activations in Large Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01428 --> **Massive Activations in Large Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01748 --> **Mathematical Logic as Based on the Theory of Types** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>).
+- <!-- record:00992 --> **mathematischesch04leibuoft** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/mathematischesch04leibuoft>).
+- <!-- record:01323 --> **Matter, Mind and Models** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/MatterMindModels.txt>).
+- <!-- record:00489 --> **Matthew** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+- <!-- record:00554 --> **mauduit djvu** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00817 --> **May 27, 1830: Veto Message Regarding Funding of Infrastructure Development | Miller Center** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00767 --> **mdpi death of god** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00485 --> **Meditationes de prima philosophia (Paris, 1641; 2nd ed. Amsterdam 1642) — Latin, Meditations I–VI, AT VII** — 1641, public-domain, [René Descartes](<../../figures/rene-descartes.md>). [Source](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_(Adam_et_Tannery>).
+- <!-- record:00483 --> **Méditations Métaphysiques/Quatrièmes objections, faites par Arnauld** — 1824, public-domain, [René Descartes](<../../figures/rene-descartes.md>). [Read text](<../../../texts/public-domain/rene-descartes/4b45b58976b42491.txt>).
+- <!-- record:00475 --> **Méditations Métaphysiques/Réponses de l’auteur aux quatrièmes objections** — 1824, public-domain, [René Descartes](<../../figures/rene-descartes.md>). [Read text](<../../../texts/public-domain/rene-descartes/a8b1a5c115b97915.txt>).
+- <!-- record:00793 --> **Meditations on First Philosophy (1641) -- English translation by John Veitch (1901)** — public-domain, [David Hume](<../../figures/david-hume.md>). [Read text](<../../../texts/public-domain/david-hume/ad58e5fabf350082.txt>) [Source](<https://en.wikisource.org/wiki/Meditations_on_First_Philosophy>).
+- <!-- record:01183 --> **Meditations on Knowledge, Truth and Ideas** — 1684, copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01732 --> **MEMOIRS** — 1923, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/fa53826b17e87f73.txt>).
+- <!-- record:01735 --> **MEMOIRS** — 1923, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:00825 --> **Memorial of the Cherokee Nation, December 1829 | Teach US History** — 1829, public-domain, [Andrew Jackson](<../../figures/andrew-jackson.md>). [Read text](<../../../texts/public-domain/andrew-jackson/063c763b26b55ade.txt>).
+- <!-- record:01098 --> **memory** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01805 --> **menschenkinder-1899.ocr.de.txt** — 1899, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/818b55e658777bea.txt>) [Source](<https://archive.org/details/menschenkindern00andrgoog>).
+- <!-- record:00013 --> **MENTE** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00058 --> **Metaphysics** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00156 --> **Metaphysics A.9 — against the separated Forms (990a33–993a10)** — public-domain, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:01939 --> **Metaphysics by Aristotle — Ancient Greek Text | Ancient Library** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00157 --> **Metaphysics H (VIII), chapters 1–6 — matter, form, unity (1042a3–1045b23)** — public-domain, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00154 --> **Metaphysics M (XIII), chapters 4–5 and 9 — the Forms and separation (1078b7–1080a11; 1085a3–1086b13)** — public-domain, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00155 --> **Metaphysics Z (VII), chapters 1–17 — substance (1028a10–1041b33)** — public-domain, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00755 --> **metaphysics.4.iv** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00062 --> **Meteorologica** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/9d89e0724097b51c.txt>).
+- <!-- record:00095 --> **Meteorologica** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/0fdbe3bde804237e.txt>).
+- <!-- record:01658 --> **METHOD of FLUXIONS** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://archive.org/details/methodoffluxions00newt>).
+- <!-- record:01224 --> **MIA - Deutsch: Karl Marx u. Friedrich Engels** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:00945 --> **millercenter lbj 1965 03 13.flat** — 1965, public-domain, [George C. Wallace](<../../figures/george-c-wallace.md>).
+- <!-- record:00959 --> **millercenter lbj 1965 03 15.flat** — 1965, public-domain, [George C. Wallace](<../../figures/george-c-wallace.md>). [Read text](<../../../texts/public-domain/george-c-wallace/18392a03ef8890c8.txt>) [Source](<https://www.presidency.ucsb.edu/documents/special-message-the-congress-the-american-promise>).
+- <!-- record:01310 --> **Minsky-Papert 1971 Progress Report** — 1971, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01359 --> **Minsky-Papert 1971 Progress Report** — 1971, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/PR1971.html>).
+- <!-- record:01273 --> **mirror-OLPC-1** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-1.html>).
+- <!-- record:01268 --> **mirror-OLPC-2** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-2.html>).
+- <!-- record:01284 --> **mirror-OLPC-3** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-3.html>).
+- <!-- record:01222 --> **mlwerke.de: Karl Marx/Friedrich Engels** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01892 --> **mmimmmmmmmiwnt ,ivi\*w ---yy** — 1890, public-domain, [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+- <!-- record:01333 --> **Monadologie (Boutroux, 1892)/La Monadologie** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01350 --> **Monadologie (Boutroux, 1892)/La Monadologie** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01312 --> **Monadologie (Édition Gerhardt, 1885)** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01347 --> **Monadologie (Édition Gerhardt, 1885)** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01073 --> **Monadology (1890)** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://en.wikisource.org/wiki/Monadology_(Leibniz>).
+- <!-- record:01091 --> **Monadology (1898)** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://en.wikisource.org/wiki/Monadology_(Leibniz>).
+- <!-- record:01887 --> **MORAL SENTIMENTS. |** — 1790, public-domain, [Adam Smith](<../../figures/adam-smith.md>).
+- <!-- record:00944 --> **More Than One Semester: The Unexpected Bond Between LBJ and Georgetown University | Georgetown University Library** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01093 --> **motion animals** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01927 --> **motte-sec1** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:02135 --> **Ms-101 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02101 --> **ms-101.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02155 --> **Ms-102 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02081 --> **ms-102.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02146 --> **Ms-103 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02023 --> **Ms-114.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02018 --> **Ms-115.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02172 --> **Ms-117 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02118 --> **ms-117.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02158 --> **Ms-121 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02120 --> **ms-121.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02162 --> **Ms-122 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02098 --> **ms-122.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02137 --> **Ms-123 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02111 --> **ms-123.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02126 --> **Ms-124 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02142 --> **Ms-125 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02080 --> **ms-125.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02163 --> **Ms-126 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02119 --> **ms-126.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02145 --> **Ms-127 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02115 --> **ms-127.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02012 --> **Ms-139a.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02013 --> **Ms-141.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02022 --> **Ms-148.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02020 --> **Ms-149.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02021 --> **Ms-150.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02027 --> **Ms-152.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02026 --> **Ms-153a.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02029 --> **Ms-153b.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02017 --> **Ms-154.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02025 --> **Ms-155.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02030 --> **Ms-156a.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02132 --> **Ms-161 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02124 --> **ms-161.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02136 --> **Ms-162a – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02087 --> **ms-162a.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02144 --> **Ms-162b – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02094 --> **ms-162b.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02127 --> **Ms-163 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02113 --> **ms-163.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02138 --> **Ms-164 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02088 --> **ms-164.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02147 --> **Ms-172 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02090 --> **ms-172.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02156 --> **Ms-173 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02108 --> **ms-173.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02160 --> **Ms-174 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02086 --> **ms-174.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02174 --> **Ms-175 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02103 --> **ms-175.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02169 --> **Ms-176 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02100 --> **ms-176.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02166 --> **Ms-177 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02077 --> **ms-177.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:01016 --> **Mu. DU de** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00830 --> **mUm\\ f mith.** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:01552 --> **murasaki-nikki-gunsho-ruiju-ja.txt** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Source](<https://ja.wikisource.org/wiki/紫式部日記_(群書類從>).
+- <!-- record:01550 --> **murasaki-nikki-shibuya-ja.txt** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Source](<https://ja.wikisource.org/wiki/紫式部日記_(渋谷栄一校訂>).
+- <!-- record:01551 --> **murasaki-shu-nichibunken-ja.txt** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/0c759b76444c9693.txt>) [Source](<https://lapis.nichibun.ac.jp/waka/waka_i120.html>).
+- <!-- record:01553 --> **murasaki-shu-shibuya-jissen-ja.txt** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/8340b856ee72b6e3.txt>) [Source](<http://www.sainet.or.jp/~eshibuya/text56.html>).
+- <!-- record:01685 --> **musarion gw04** — unclear, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+- <!-- record:01306 --> **Music, Mind, and Meaning** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01353 --> **Music, Mind, and Meaning** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/MusicMindMeaning.html>).
+- <!-- record:00797 --> **my own life davidhume** — public-domain, [David Hume](<../../figures/david-hume.md>). [Read text](<../../../texts/public-domain/david-hume/cfc99722b54f0480.txt>).
+- <!-- record:01675 --> **N O N -S T A N D A R D ANALYSIS** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01052 --> **N. 122 REGULA INVENIENDI 509** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01036 --> **N. 211 FRAGMENTA QUINQUE DE CONTENTO ET CONTINUO 1003** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01030 --> **N. 250 ii. allgemeiner und gelehrter briefwechsel 1701–1702 415** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01041 --> **N. 306 DISCOURS DE METAPHYSIQUE 1529** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01044 --> **N. 307 DE VOLUNTATE DEI PARTICULARI REJICIENDA CONTRA MALEBRANCHIUM1589** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01046 --> **N. 421 DE RELIGIONE MAGNORUM VIRORUM 2469** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01373 --> **nanda-pragmatic-vision** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01690 --> **National Center for Vector Borne Disease Control** — 2025, copyrighted, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:00542 --> **National Transportation Safety Board** — public-domain, [Henry Ford](<../../figures/henry-ford.md>). [Read text](<../../../texts/public-domain/henry-ford/1647674819f3294a.txt>) [Source](<https://www.ntsb.gov/safety/safety-recs/recletters/H-26-001-006.pdf>).
+- <!-- record:00546 --> **National Transportation Safety Board** — public-domain, [Henry Ford](<../../figures/henry-ford.md>).
+- <!-- record:01474 --> **Navigate to:** — copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.nobelprize.org/prizes/chemistry/1993/mullis/biographical/>).
+- <!-- record:01477 --> **Navigate to:** — 2005, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.nobelprize.org/prizes/chemistry/1993/mullis/interview/>).
+- <!-- record:01480 --> **Navigate to:** — 1993, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.nobelprize.org/prizes/chemistry/1993/mullis/lecture/>).
+- <!-- record:01794 --> **ndr-1900-bd2\_djvu.txt** — 1900, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:01179 --> **New Essays on Human Understanding** — 1705, copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01180 --> **New Essays on Human Understanding** — 1705, copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:02198 --> **Newsletter - 78th Birthday** — 2021, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02203 --> **Newsletter - Boeklancering september 2026** — copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02189 --> **Newsletter - June 2016** — 2016, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02193 --> **Newsletter - New Year 2019** — 2019, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02194 --> **Newsletter 2020** — 2020, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02190 --> **Newsletter August 2016** — 2016, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02192 --> **Newsletter February 2017** — 2017, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02187 --> **Newsletter July 2008** — 2008, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02195 --> **Newsletter July 2020** — 2020, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02188 --> **Newsletter October 2012** — 2012, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02191 --> **Newsletter October 2016** — 2016, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02196 --> **Newsletter September 2020** — 2020, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:00056 --> **Nicomachean Ethics** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:01938 --> **Nicomachean Ethics by Aristotle | Ancient Library** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00533 --> **niebuhr 1927** — 1927, public-domain, [Henry Ford](<../../figures/henry-ford.md>).
+- <!-- record:01833 --> **Nietzsche letters 1882 relating to Lou von Salomé (Schlechta edition text via zeno.org)** — 1882, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/35d2bf8e3367986e.txt>) [Source](<http://www.zeno.org/Philosophie/M/Nietzsche>).
+- <!-- record:01683 --> **NIETZSCHES GESAMMELTE WERKE** — unclear, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+- <!-- record:02201 --> **Nieuwsbrief - Juni 2025** — 2025, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:00787 --> **Nihilism in Transition: From Heidegger’s Nietzsche Lectures to the Four Notebooks** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00536 --> **nlrb 14 346 ford 1939** — 1939, copyrighted, [Henry Ford](<../../figures/henry-ford.md>). [Source](<https://babel.hathitrust.org/cgi/ssd?id=mdp.39015073776257;seq=360>).
+- <!-- record:00538 --> **nlrb 4 621 ford 1937** — 1937, copyrighted, [Henry Ford](<../../figures/henry-ford.md>). [Source](<https://babel.hathitrust.org/cgi/ssd?id=mdp.39015030088226;seq=635>).
+- <!-- record:01818 --> **nn and** — 1931, unclear, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Source](<https://archive.org/details/Andreas_Salome_1931_Mein_Dank_an_Freud_k>).
+- <!-- record:01737 --> **nobel 1902 lecture 1904 printing researchesonmala00ross** — 1902, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Source](<http://www.archive.org/details/researchesonmalaOOross>).
+- <!-- record:01506 --> **Nobel dude** — 2000, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.salon.com/2000/03/29/mullis/>).
+- <!-- record:01515 --> **Nobel dude - Salon.com** — 2000, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:00425 --> **Nobel Prize in Physics 1903 - Presentation Speech - NobelPrize.org** — 1903, copyrighted, [Marie Curie](<../../figures/marie-curie.md>). [Source](<https://www.nobelprize.org/prizes/physics/1903/ceremony-speech/>).
+- <!-- record:01473 --> **Nobel Voices Video History Project, 2000-2001** — 2000, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://mads.si.edu/mads/id/NMAH-AC0771_mullis>).
+- <!-- record:01021 --> **NOVISSIMA** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00004 --> **NRLF** — 1882, public-domain, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:01075 --> **ns latin webfetch excerpt** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<http://www.studien-von-zeitfragen.net/Mnemeion/Leibniz/NOVISS_1/noviss_1.HTM>).
+- <!-- record:00407 --> **NuMBER VI** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%206_djvu.txt>).
+- <!-- record:01912 --> **Numerical Integration of the Barotropic Vorticity Equation | Tellus** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00991 --> **NUNC COGNOSCO EX PARTE** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/diephilosophisch0007leib>).
+- <!-- record:01058 --> **NUNC COGNOSCO EX PARTE** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/diephilosophisch0007leib>).
+- <!-- record:01899 --> **NV 4} PPE ib ak Bistnded ae sean ace** — 1890, public-domain, [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+- <!-- record:00476 --> **objectiones iv arnauld** — public-domain, [René Descartes](<../../figures/rene-descartes.md>). [Source](<https://fr.wikisource.org/wiki/Méditations_Métaphysiques/Quatrièmes_objections>).
+- <!-- record:02182 --> **OCR of newsday.pdf (image PDF; tesseract 5)** — copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02180 --> **OCR of Tortonto-star-sept06.pdf (image PDF; tesseract 5)** — copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:00794 --> **of national characters davidhume** — public-domain, [David Hume](<../../figures/david-hume.md>). [Read text](<../../../texts/public-domain/david-hume/271ce534e42a2e8d.txt>).
+- <!-- record:00350 --> **Oigitized by** — 1571, public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/f48c7d0ae35d40f9.txt>).
+- <!-- record:00690 --> **ON CONTRADICTION** — 1937, copyrighted, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:01191 --> **ON CONTRADICTION** — unclear, [Mao Zedong](<../../figures/mao-zedong.md>).
+- <!-- record:01763 --> **On Denoting** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/14af9de506a85531.txt>).
+- <!-- record:01762 --> **On Denoting (1905)** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/41eb31cc6f00dc73.txt>) [Source](<https://en.wikisource.org/api/rest_v1/page/html/On_Denoting>).
+- <!-- record:00676 --> **On Formally Undecidable** — 1931, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:01929 --> **On Interpretation by Aristotle — Ancient Greek Text | Ancient Library** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01941 --> **On Interpretation by Aristotle — Ancient Greek Text | Ancient Library** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01935 --> **On the Heavens by Aristotle — Ancient Greek Text | Ancient Library** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01259 --> **On The Jewish Question by Karl Marx** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:00565 --> **On the Price of Corn and Management of the Poor – Founding.com** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01934 --> **On the Soul by Aristotle — Ancient Greek Text | Ancient Library** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00513 --> **OPVS EPISTOLARVM** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Source](<https://archive.org/details/opusepistolarumd03erasuoft>).
+- <!-- record:00515 --> **OPVS EPISTOLARVM** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+- <!-- record:00471 --> **origin1859-darwinonline** — 1859, public-domain, [Charles Darwin](<../../figures/charles-darwin.md>).
+- <!-- record:00469 --> **origin1872** — 1872, public-domain, [Charles Darwin](<../../figures/charles-darwin.md>).
+- <!-- record:01827 --> **Öriginal from** — 1885, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/1fc568e671a9a976.txt>) [Source](<https://archive.org/details/Andreas-Salome_1885_Kampf>).
+- <!-- record:01616 --> **Original letter from Isaac Newton to Richard Bentley, dated 10 December 1692 (Normalized) The Newton Project Home** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00254>).
+- <!-- record:01661 --> **Original letter from Isaac Newton to Richard Bentley, dated 17 January 1692/3 (Normalized) The Newton Project Home** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01674 --> **Original letter from Richard Bentley to Newton (Normalized)** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01483 --> **Page image: https://alumni.berkeley.edu/wp-content/uploads/2019/12/Mullis4.png** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://alumni.berkeley.edu/california-magazine/winter-2019/intolerable-genius-berkeleys-most-controversial-nobel-laureate/>).
+- <!-- record:00452 --> **Page image: https://archives.sceaux.fr/sites/default/files/2019-02/sceaux.png** — 1895, public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Source](<https://archives.sceaux.fr/curie-pierre-et-marie>).
+- <!-- record:01906 --> **Page image: https://assets.claude.com/3c056c7e35be469488122bc6ebc455a862c3e144.jpg** — 2026, copyrighted, [Leon Trotsky](<../../figures/leon-trotsky.md>). [Source](<https://www.anthropic.com/constitution>).
+- <!-- record:01971 --> **Page image: https://ebin.pub/img/is-logic-empirical.jpg** — 1968, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00776 --> **Page image: https://heideggerswritings.org/wp-content/uploads/2026/03/Heidegger-768x166.png** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00782 --> **Page image: https://plato.stanford.edu/symbols/sep-man-red.png** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>). [Source](<https://plato.stanford.edu/entries/heidegger/>).
+- <!-- record:01486 --> **Page image: https://www.ausdoc.com.au/wp-content/uploads/2024/02/Mullis\_Kary-1.jpg** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.ausdoc.com.au/news/the-dark-side-of-the-maverick-scientist-behind-a-medical-revolution/>).
+- <!-- record:00791 --> **Page image: https://www.beyng.com/images/LaterMH.jpg** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00516 --> **Page image: https://www.feynmanlectures.caltech.edu/img/FLP\_I/f01-00/f01-00.jpg** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>).
+- <!-- record:00523 --> **Page image: https://www.feynmanlectures.caltech.edu/img/FLP\_I/f06-01/f06-01\_tc\_big.svgz** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>).
+- <!-- record:00826 --> **Page Not Found | Miller Center** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00902 --> **PAGE TITLE: Historical Documents - Office of the Historian** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/8430f51d92e518e8.txt>).
+- <!-- record:00903 --> **PAGE TITLE: Historical Documents - Office of the Historian** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/2b1f780b4209f865.txt>).
+- <!-- record:00904 --> **PAGE TITLE: Historical Documents - Office of the Historian** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/6fd5b74599b3f192.txt>).
+- <!-- record:00905 --> **PAGE TITLE: Historical Documents - Office of the Historian** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/22a0e265ca2d0330.txt>).
+- <!-- record:00906 --> **PAGE TITLE: Historical Documents - Office of the Historian** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/a24d0e1f61b96add.txt>).
+- <!-- record:00907 --> **PAGE TITLE: Historical Documents - Office of the Historian** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/f0f5a1330eb1d706.txt>).
+- <!-- record:00908 --> **PAGE TITLE: Historical Documents - Office of the Historian** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/241069318f67f8e0.txt>).
+- <!-- record:00909 --> **PAGE TITLE: Historical Documents - Office of the Historian** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/8808cff126f3197d.txt>).
+- <!-- record:00910 --> **PAGE TITLE: Historical Documents - Office of the Historian** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/1bc42f650a3c81c3.txt>).
+- <!-- record:00911 --> **PAGE TITLE: Historical Documents - Office of the Historian** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/9999b3d61078ea29.txt>).
+- <!-- record:00912 --> **PAGE TITLE: Historical Documents - Office of the Historian** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/40915cb47b87b92a.txt>).
+- <!-- record:01339 --> **Page:Wittgenstein - The Blue and Brown Books.djvu/61 - Wikilivres** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01342 --> **Page:Wittgenstein - The Blue and Brown Books.djvu/61 - Wikilivres** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00039 --> **Pah oat, ¢ j .** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://archive.org/details/worksofaristotleQ002unse_a5k0>).
+- <!-- record:00499 --> **PARMHESIS h AD ' VERAM VIRTV** — 1523, public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+- <!-- record:01937 --> **Parts of Animals by Aristotle — Ancient Greek Text | Ancient Library** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01932 --> **peri\_herm.html** — public-domain, [John von Neumann](<../../figures/john-von-neumann.md>). [Source](<https://el.wikisource.org/wiki/Περὶ_ἑρμηνείας>).
+- <!-- record:02200 --> **Persberight - Juni 2025** — 2025, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:00129 --> **Phaedo** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:01657 --> **Philosophiae Naturalis Principia Mathematica** — 1729, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01069 --> **PHILOSOPHICAL WORKS** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01090 --> **PHILOSOPHICAL WORKS** — 1890, public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/ccfe28262c037586.txt>) [Source](<https://archive.org/details/philosophicalwor00leibuoft>).
+- <!-- record:02150 --> **Philosophie der Psychologie – Ein Fragment – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02133 --> **Philosophie – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02168 --> **Philosophische Bemerkungen – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02139 --> **Philosophische Grammatik – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02173 --> **Philosophische Untersuchungen – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:01002 --> **PHILOSOPHISCHEN SCHRIFTEN** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/diephilosophisch0005leib>).
+- <!-- record:01006 --> **PHILOSOPHISCHEN SCHRIFTEN** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/diephilosophisch0004leib>).
+- <!-- record:01011 --> **PHILOSOPHISCHEN SCHRIFTEN** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/diephilosophisch0001leib>).
+- <!-- record:01013 --> **PHILOSOPHISCHEN SCHRIFTEN** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/diephilosophisch0006leib>).
+- <!-- record:01020 --> **PHILOSOPHISCHEN SCHRIFTEN** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/diephilosophisch0002leib>).
+- <!-- record:01079 --> **PHILOSOPHISCHEN SCHRIFTEN** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://archive.org/details/diephilosophisch0002leib>).
+- <!-- record:01509 --> **Photograph by Jim Wilson, The New York Times/Redux** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.nationalgeographic.com/science/article/the-eccentric-scientist-behind-the-gold-standard-covid-19-pcr-test>).
+- <!-- record:00068 --> **Physica** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/bf5ed935bb5ee53c.txt>).
+- <!-- record:00079 --> **Physica (textus alter)** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/25a9ace4c69a94fc.txt>).
+- <!-- record:00429 --> **PHYSICO-CHIMIE. — Sur une substance nuui-el/e radio-aclive, cunlenuc dans** — 1898, public-domain, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:01936 --> **Physics by Aristotle — Ancient Greek Text | Ancient Library** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00753 --> **physics.2.ii** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00435 --> **PHYSIQUE. — Rayons émis par les composés de V uranium et du thorium.** — 1898, public-domain, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00434 --> **PHYSIQUE. — Sur une nomelle substance fortement radio-active, contenue dans** — 1898, public-domain, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00431 --> **Pierre Curie** — public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Read text](<../../../texts/public-domain/marie-curie/1287d48853a5c81b.txt>) [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Pierre_Curie/23>).
+- <!-- record:00436 --> **Pierre Curie** — public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Read text](<../../../texts/public-domain/marie-curie/59e640cf8edeb65c.txt>) [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Pierre_Curie/24>).
+- <!-- record:01163 --> **Plutarch, Alexander 7** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/>).
+- <!-- record:01159 --> **Plutarch, Alexander 7, Greek** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/>).
+- <!-- record:01162 --> **Plutarch, Alexander 8** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/>).
+- <!-- record:01161 --> **Plutarch, Alexander 8, Greek** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/>).
+- <!-- record:01166 --> **Plutarch, Sulla 26 (Sulla at Athens/Apellicon's library)** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg033/>).
+- <!-- record:01157 --> **Plutarch, Sulla 26, Greek** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg033/>).
+- <!-- record:00057 --> **Poetics** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:01258 --> **Political Economy-Authors-Bohm-Bawerk** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:00060 --> **Politics** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00751 --> **politics.1.one** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01495 --> **Polymerase Chain Reaction (PCR)** — 2002, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20020608192313/http://www.karymullis.com:80/pcr.html>).
+- <!-- record:01525 --> **Polymerase Chain Reaction (PCR)** — 2002, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:00406 --> **pone** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%209_djvu.txt>).
+- <!-- record:00514 --> **ponerme ΠΣ λέχος a PEE N PRONUS. NRI pee SSICOQDCIROQONUNISTUSE** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Source](<https://archive.org/details/opusepistolarumd02erasuoft>).
+- <!-- record:00351 --> **port-royal-logique-1878-p289** — 1878, public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/43c9559ab64c798a.txt>).
+- <!-- record:00752 --> **posterior.2.ii** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00526 --> **Postmortem for Kernel Soundness Bug #14576 — Leonardo de Moura** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>). [Source](<https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/>).
+- <!-- record:01065 --> **Pour les autres éditions de ce texte, voir Monadologie.** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://fr.wikisource.org/wiki/Monadologie_(%C3%89dition_Gerhardt>).
+- <!-- record:01614 --> **Preface** — 1729, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:00678 --> **Preface to the Phenomenology of Spirit** — unclear, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:01891 --> **Presented to** — 1890, public-domain, [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+- <!-- record:00348 --> **Presented to the** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:01894 --> **Price 50 Cents.** — 1891, public-domain, [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+- <!-- record:00410 --> **PRICE FIVE SHILLINGS Numere III** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%203_djvu.txt>).
+- <!-- record:01757 --> **Principia Mathematica, 2nd edition, Volume I (Cambridge University Press, 1925),** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://catalog.hathitrust.org/Record/000484972>).
+- <!-- record:00482 --> **Principia philosophiae (Amsterdam: Elzevier, 1644) — LATIN, AT VIII-1 pp. 1–317 (incomplete at the end)** — 1644, public-domain, [René Descartes](<../../figures/rene-descartes.md>). [Read text](<../../../texts/public-domain/rene-descartes/25a3832f2a44731c.txt>) [Source](<https://la.wikisource.org/wiki/Principia_philosophiae>).
+- <!-- record:01177 --> **Principles of Nature and Grace** — 1714, copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00165 --> **Prior Analytics I.1–7, Jenkinson translation, with Bekker numbers as they appear in the 1928 Oxford volume** — 1928, public-domain, [Aristotle](<../../figures/aristotle.md>). [Source](<https://classics.mit.edu/Aristotle/prior.mb.txt>).
+- <!-- record:00750 --> **prior.1.i** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01413 --> **Probing Classifiers: Promises, Shortcomings, and Advances** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00821 --> **Proclamation 43—Regarding the Nullifying Laws of South Carolina | The American Presidency Project** — public-domain, [Andrew Jackson](<../../figures/andrew-jackson.md>). [Read text](<../../../texts/public-domain/andrew-jackson/a53230dba0112571.txt>).
+- <!-- record:02056 --> **Project Gutenberg #5740 — English text (Ogden/Ramsey 1922) including preface.** — public-domain, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>). [Source](<https://www.gutenberg.org/ebooks/5740>).
+- <!-- record:02053 --> **Project Gutenberg #5740 — German text of the 1922 bilingual edition (Ogden/Ramsey).** — public-domain, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>). [Source](<https://www.gutenberg.org/ebooks/5740>).
+- <!-- record:01969 --> **Projection-algebras and Quantum Logic** — copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00639 --> **Proof analysis of two Gödelian sequent calculi** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00642 --> **Proof Theory in the Age of AI** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00638 --> **Proofs Without Nominals: Gödel’s Ontological Argument, its** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00650 --> **Proofs Without Nominals: Gödel’s Ontological Argument, its Shallow Embedding, and the Open Questions of the Monatshefte Notes** — copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:01094 --> **prophesying** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00633 --> **proposal** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00845 --> **Proposals to Revise the Virginia Constitution: I. Thomas Jeffe …** — 1816, unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://founders.archives.gov/documents/Jefferson/03-10-02-0128-0002>).
+- <!-- record:00044 --> **Provided by The Internet Classics Archive.** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00045 --> **Provided by The Internet Classics Archive.** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00046 --> **Provided by The Internet Classics Archive.** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00047 --> **Provided by The Internet Classics Archive.** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00048 --> **Provided by The Internet Classics Archive.** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00049 --> **Provided by The Internet Classics Archive.** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00050 --> **Provided by The Internet Classics Archive.** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00051 --> **Provided by The Internet Classics Archive.** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00052 --> **Provided by The Internet Classics Archive.** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:01095 --> **Provided by The Internet Classics Archive.** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01099 --> **Provided by The Internet Classics Archive.** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01101 --> **Provided by The Internet Classics Archive.** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01103 --> **Provided by The Internet Classics Archive.** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01104 --> **Provided by The Internet Classics Archive.** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01105 --> **Provided by The Internet Classics Archive.** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01148 --> **Pseudo-Aristotle, De mundo (stoa0033a.tlg028), Greek** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/f48291b4304b00cd.txt>) [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/stoa0033a/tlg028/stoa0033a.tlg028.1st1K-grc1.xml>).
+- <!-- record:01296 --> **Publication No.: 9438** — 1954, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01949 --> **Quantum Logic and Probability Theory (Stanford Encyclopedia of Philosophy)** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01549 --> **Questions from Maria Vasilescu (Q&A posted on karymullis.com)** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20090424032613id_/http://www.karymullis.com:80/new/pdf/qa-vasilescu.pdf>).
+- <!-- record:01174 --> **Quod Ens Perfectissimum existit** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00948 --> **Radio and Television Remarks Upon Signing the Civil Rights Bill | The American Presidency Project** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/d713d42a504780fb.txt>) [Source](<https://www.presidency.ucsb.edu/documents/radio-and-television-remarks-upon-signing-the-civil-rights-bill>).
+- <!-- record:00955 --> **Radio and Television Report to the American People Following Renewed Aggression in the Gulf of Tonkin | The American Presidency Project** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/363babdbdf1398ed.txt>) [Source](<https://www.presidency.ucsb.edu/documents/radio-and-television-report-the-american-people-following-renewed-aggression-the-gulf>).
+- <!-- record:01829 --> **rainer maria rilke 1928.ocr.de** — 1928, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/2873e801a0f2bf2f.txt>) [Source](<https://archive.org/details/b30010160>).
+- <!-- record:01715 --> **Rapporti tra la malaria e gli artropodi** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/61425025195c3d25.txt>) [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>).
+- <!-- record:01719 --> **Rapporti tra la malaria e peculiari insetti (zanzaroni e zanzare palustri)** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/9b92f8bfd122ee4e.txt>) [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>).
+- <!-- record:00657 --> **Rätsel um verlorenen Gödel-Beweis gelöst - Künstliche Intelligenz - derStandard.at › Wissenschaft** — 2026, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<https://www.derstandard.at/story/3000000344396/raetsel-um-verlorenen-goedel-beweis-geloest>).
+- <!-- record:00968 --> **raw fr** — public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/38255cccdae2ff6f.txt>).
+- <!-- record:00894 --> **Raw PDF page 1** — 1957, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/af9d8cf9f6ae1f01.txt>) [Source](<https://www.congress.gov/85/crecb/1957/08/02/GPO-CRECB-1957-pt10-6.pdf>).
+- <!-- record:01497 --> **Recommended reading** — 2002, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20020608185259/http://www.karymullis.com:80/book.html>).
+- <!-- record:01526 --> **Recommended reading** — 2002, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:00656 --> **Rectangular axioms, perfect set properties and** — 2008, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00725 --> **REIHE Br In ee e** — 1840, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00960 --> **Remarks at a Luncheon for General Westmoreland. | The American Presidency Project** — 1967, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/d61f441d26b8c9a8.txt>).
+- <!-- record:00957 --> **Remarks at a Press Briefing Following a Meeting With the NATO Nuclear Planning Group | The American Presidency Project** — 1967, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/2f9b03e7e6c24ad3.txt>).
+- <!-- record:00963 --> **Remarks at the University of Michigan | The American Presidency Project** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/7a1557ac0ef88546.txt>) [Source](<http://lbjlibrary.net/collections/selected-speeches/november-1963-1964/05-22-1964.html>).
+- <!-- record:00951 --> **Remarks in Punta del Este at the Public Session of the Meeting of American Chiefs of State. | The American Presidency Project** — 1967, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/8d2ca1f554ad8bd6.txt>).
+- <!-- record:00964 --> **Remarks in the Capitol Rotunda at the Signing of the Voting Rights Act | The American Presidency Project** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/db03dbe7c3578688.txt>) [Source](<https://www.presidency.ucsb.edu/documents/remarks-the-capitol-rotunda-the-signing-the-voting-rights-act>).
+- <!-- record:00962 --> **Remarks to Directors and Managers of the Veterans Administration. | The American Presidency Project** — 1967, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/150f2856396c8af9.txt>).
+- <!-- record:00947 --> **Remarks With President Truman at the Signing in Independence of the Medicare Bill | The American Presidency Project** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/4f7a33d5b13943ca.txt>).
+- <!-- record:00627 --> **rep.pdf** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01731 --> **REPORT** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/17a65d941adfc008.txt>).
+- <!-- record:01743 --> **REPORT** — 1899, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/8bbf58a5859b10f2.txt>).
+- <!-- record:00618 --> **Report of the Royal Commission to Investigate Animal Magnetism …** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01723 --> **Reprinted from the British Medical Journal, July 1st, 1899,** — 1899, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/178a1d51de77b2fa.txt>).
+- <!-- record:01729 --> **Reprinted from the Indian Medical Gazette, Vol. XXXIII** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/ddaa5eebf819bff2.txt>).
+- <!-- record:01730 --> **Reprinted from the luliuu h\\mU», VjL XXXIII** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/9b3b30118a8bd3ed.txt>).
+- <!-- record:01727 --> **Reprint«d from The Indian Medical OaxetU, Vol. XXXIV** — 1899, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/bec17f9ef9143266.txt>).
+- <!-- record:00127 --> **Republic** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/df88f199e74e1e9f.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:01686 --> **republic 7 514a 518d burnet perseus** — public-domain, [Plato](<../../figures/plato.md>).
+- <!-- record:01695 --> **Republic of India** — 2025, copyrighted, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:00591 --> **Request for a Printing, 19 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00600 --> **Request for a Reprinting, 26 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0053>).
+- <!-- record:00096 --> **Res Publica Atheniensium** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/5f9d7188f6f5c142.txt>).
+- <!-- record:01704 --> **Resoconto degli studi fatti sulla malaria durante il mese di gennaio** — 1899, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/96915ccb04c49798.txt>) [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5>).
+- <!-- record:01471 --> **Retargeting pre-existing human antibodies to a bacterial pathogen with an alpha-Gal conjugated aptamer - PMC** — 2015, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4469262/>).
+- <!-- record:00631 --> **REVEREND AND DEAR SIR—** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01703 --> **Review** — 2012, copyrighted, [Ronald Ross](<../../figures/ronald-ross.md>). [Source](<https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1002588>).
+- <!-- record:01983 --> **REVIEWS** — 1966, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00672 --> **REVIEWS OF MODERN PHYSICS VOLUME 21, NUM HER 3 JULY, 1949** — 1949, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00529 --> **RH Lean proof: verification files** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>). [Source](<https://math.mit.edu/~drew/grh/index.html>).
+- <!-- record:01721 --> **RO N A L D R o s s** — 1902, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01753 --> **ro THE READER** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://archive.org/details/dli.ernet.247278>).
+- <!-- record:00898 --> **Robert J. Hanyok, "Skunks, Bogies, Silent Hounds, and the Flying Fish: The Gulf of Tonkin Mystery, 2-4 August 1964", Cryptologic Quarterly, Winter 2000/Spring 2001 (Vol. 19 No. 4 / Vol. 20 No. 1), pp.** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01946 --> **rocks** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01092 --> **rose\_1886\_aristotelis\_fragmenta\_archive-org-OCR.txt** — 1886, public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01722 --> **ross 1897 bmj offprint alt b30473883** — 1897, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01734 --> **ross-1908-mauritius\_reportonprevent00rossgoog\_djvu.txt** — 1908, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/5764bf5fc4a7fe08.txt>).
+- <!-- record:01791 --> **ROUGHT WITH THE INCOME** — 1896, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:00671 --> **Russell's mathematical logic** — 1944, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00995 --> **russell1900** — 1900, public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/2bb73e2a49a42bef.txt>) [Source](<http://www.archive.org/details/cu31924052172271>).
+- <!-- record:00010 --> **s hboweteo Τῇ** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:01980 --> **S U 2 NIEDERSÄCHSISCHE STAATS- UND** — 1932, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01913 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1928, public-domain, [John von Neumann](<../../figures/john-von-neumann.md>). [Read text](<../../../texts/public-domain/john-von-neumann/364af10527c3200d.txt>).
+- <!-- record:01976 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927, public-domain, [John von Neumann](<../../figures/john-von-neumann.md>). [Read text](<../../../texts/public-domain/john-von-neumann/d1f4c4cc5a4e078c.txt>).
+- <!-- record:01977 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927, public-domain, [John von Neumann](<../../figures/john-von-neumann.md>). [Read text](<../../../texts/public-domain/john-von-neumann/540d6e842f20b992.txt>).
+- <!-- record:01979 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927, public-domain, [John von Neumann](<../../figures/john-von-neumann.md>). [Read text](<../../../texts/public-domain/john-von-neumann/749f3e69f3da5c16.txt>).
+- <!-- record:01985 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927, public-domain, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01919 --> **S V E N S K A** — 1950, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01916 --> **S V E N S K A G E O F Y S I S K A F O R E N I N G E N** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00346 --> **s — MR CREE** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:01463 --> **S01 ACM A.M. Turing Award page, Marvin Minsky** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01459 --> **S06 'A Framework for Representing Knowledge', MIT-AI Laboratory Memo 306, June 1974** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01462 --> **S07 Confocal microscope: US Patent 3,013,467 and Minsky's memoir** — public-domain, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Read text](<../../../texts/public-domain/marvin-minsky/26b945f462617f21.txt>).
+- <!-- record:01465 --> **S11 Rosenblatt, primary extracts** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://archive.org/stream/DTIC_AD0256582/DTIC_AD0256582_djvu.txt>).
+- <!-- record:01464 --> **S15 SECONDARY / TERTIARY extracts. Not primary. Each claim here must be checked against a primary before Minsky relies on it.** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01461 --> **S16 MIT News, obituary of Marvin Minsky, January 25, 2016** — 2016, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01457 --> **S18 Minsky's Princeton dissertation (title page, read from the page images)** — 1953, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01460 --> **S19 Minsky, 'Form and Content in Computer Science' (1970 ACM Turing Lecture), header** — 1970, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00655 --> **S2SRSPSESESESBERSRSSSRESSCER SR SREB SRSRSRSRER** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:01043 --> **SACHVERZEICHNIS** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00838 --> **SAMUEL A. WORCESTER, PLAINTIFF IN ERROR v. THE STATE OF GEORGIA. | Supreme Court | US Law | LII / Legal Information Institute** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00347 --> **SANCTI AURELII** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00337 --> **sanctiaureliaugu34augu** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Source](<https://archive.org/details/sanctiaureliaugu34augu>).
+- <!-- record:00344 --> **sanctiaureliaugu402augu** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00349 --> **sanctiaureliiau01augu** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Source](<http://www.archive.org/details/sanctiaureliiau01augu>).
+- <!-- record:01451 --> **Sanity Checks for Saliency Maps** — 1810, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01441 --> **Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines?** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01840 --> **sap f** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/bfba00bc9e76bd75.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_f.html>).
+- <!-- record:01835 --> **sap intr** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/c8352eba38f51d9c.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_intr.html>).
+- <!-- record:01849 --> **sap me00** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/0d019ca60a193881.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me00.html>).
+- <!-- record:01845 --> **sap me01** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/f02b6a7c8b22fcbf.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me01.html>).
+- <!-- record:01838 --> **sap me02** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/7e2afa83dd0b6af9.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me02.html>).
+- <!-- record:01837 --> **sap me03** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/9eb707cd689dd593.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me03.html>).
+- <!-- record:01847 --> **sap me04** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/42a3f137b30a5b4a.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me04.html>).
+- <!-- record:01839 --> **sap me05** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/abcb4eead740d001.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me05.html>).
+- <!-- record:01843 --> **sap me06** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/301b2cbc47c59fad.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me06.html>).
+- <!-- record:01841 --> **sap me07** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/5ec35f520f2ee813.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me07.html>).
+- <!-- record:01844 --> **sap me08** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/efb10a1665192a0e.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me08.html>).
+- <!-- record:01848 --> **sap me09** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/6f72f1d87dc7d164.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me09.html>).
+- <!-- record:01836 --> **sap me10** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/df780affd33f821d.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me10.html>).
+- <!-- record:01842 --> **sap mein** — public-domain, [Sappho](<../../figures/sappho.md>). [Read text](<../../../texts/public-domain/sappho/c3611c205ee3522f.txt>) [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_mein.html>).
+- <!-- record:01846 --> **sappho mele combined** — public-domain, [Sappho](<../../figures/sappho.md>).
+- <!-- record:00490 --> **sblgnt\_1Cor.txt** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+- <!-- record:00487 --> **sblgnt\_Luke.txt** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+- <!-- record:00488 --> **sblgnt\_Matt.txt** — unclear, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+- <!-- record:00479 --> **Scope: the five May–July 1643 letters and the Elisabeth letters of 1645 in AT IV. Letters of 1646–1649 (AT IV–V) are NOT included here.** — 1643, public-domain, [René Descartes](<../../figures/rene-descartes.md>). [Read text](<../../../texts/public-domain/rene-descartes/f9605ce62c870d97.txt>) [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Descartes/Édition_Adam_et_Tannery/Tome_3/Texte_entier>).
+- <!-- record:00835 --> **Second Annual Message | The American Presidency Project** — public-domain, [Andrew Jackson](<../../figures/andrew-jackson.md>). [Read text](<../../../texts/public-domain/andrew-jackson/3bba6d308516c861.txt>).
+- <!-- record:01617 --> **Section I** — 1729, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01655 --> **Section I** — 1729, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01618 --> **Section X** — 1729, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01282 --> **See www** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/Ebib.html>).
+- <!-- record:02050 --> **Seite 6 von 47** — 1921, public-domain, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>). [Read text](<../../../texts/public-domain/ludwig-wittgenstein/701b67ef5dbeefa6.txt>) [Source](<https://pure.mpg.de/rest/items/item_2407573_3/component/file_2563973/content>).
+- <!-- record:00673 --> **Selected letters of Kurt Gödel to his mother (Marianne) and brother** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:01458 --> **Selected Publications of Marvin Minsky** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00555 --> **Ser ee as** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01510 --> **shapin lrb** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.lrb.co.uk/the-paper/v21/n13/steven-shapin/nobel-savage>).
+- <!-- record:01864 --> **shelley memorials 1859 2nd ed IA cu31924013550052 OCR** — 1859, public-domain, [Mary Shelley](<../../figures/mary-shelley.md>). [Read text](<../../../texts/public-domain/mary-shelley/8472daa59bc8701b.txt>) [Source](<https://archive.org/download/cu31924013550052/cu31924013550052_djvu.txt>).
+- <!-- record:00399 --> **SIENE OTEN NVERENUNMETUNME SITIO nals es TEE TOTIS TET EEN:** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%203%2C%20No.%201_djvu.txt>).
+- <!-- record:01832 --> **Sigmund Freud: 'Lou Andreas-Salomé' (Nachruf). Internationale Zeitschrift für Psychoanalyse XXIII (1937), Heft 1, S. 5** — 1937, unclear, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Source](<https://archive.org/details/z2319371>).
+- <!-- record:01761 --> **sim mind 1905 10 14 56** — 1905, public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/40b8d539a7cc7dff.txt>) [Source](<https://archive.org/details/sim_mind_1905-10_14_56>).
+- <!-- record:01189 --> **Sketch of The Analytical Engine** — 1843, public-domain, [Ada Lovelace](<../../figures/ada-lovelace.md>).
+- <!-- record:01190 --> **Sketch of The Analytical Engine** — 1843, public-domain, [Ada Lovelace](<../../figures/ada-lovelace.md>).
+- <!-- record:01958 --> **SL Lb Vucekee** — 1945, unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01096 --> **sleep** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00611 --> **smith** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00551 --> **soc.txt** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01904 --> **Social Choice Should Guide AI Alignment** — 2024, copyrighted, [Leon Trotsky](<../../figures/leon-trotsky.md>).
+- <!-- record:01641 --> **SONG** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://archive.org/details/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745>).
+- <!-- record:00614 --> **sources csac** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01986 --> **sources t** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01410 --> **Sparse Autoencoders Find Highly Interpretable Features in Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01435 --> **Sparse Autoencoders Trained on the Same Data Learn Different Features** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01454 --> **Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00961 --> **Special Message to the Congress on U.S. Policy in Southeast Asia | The American Presidency Project** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/7d30b930110f977d.txt>) [Source](<https://teachingamericanhistory.org/document/special-message-to-the-congress-on-u-s-policy-in-southeast-asia/>).
+- <!-- record:00946 --> **Special Message to the Congress: The American Promise | The American Presidency Project** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/7ad0604233b1bc0a.txt>) [Source](<https://www.presidency.ucsb.edu/documents/special-message-the-congress-the-american-promise>).
+- <!-- record:00770 --> **spiegel interview** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01015 --> **sPnUe)** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00732 --> **ST0PAGE-I7** — 1911, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/830f35b8f2933a27.txt>) [Source](<https://archive.org/details/grundlinienderph00hege>).
+- <!-- record:02179 --> **Stage** — copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:00769 --> **Stanford Encyclopedia of Philosophy** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01481 --> **STATUS: MISSING (paywalled). Only the headline and dek were fetched:** — 1990, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://www.scientificamerican.com/article/the-unusual-origin-of-the-polymeras/>).
+- <!-- record:00940 --> **STATUS: SECONDARY (encyclopedia). Excerpt of the passages read that bear on the bio checks (verbatim):** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01305 --> **Steps Toward Artificial Intelligence - - -Marvin Minsky** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01360 --> **Steps Toward Artificial Intelligence - - -Marvin Minsky** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://courses.csail.mit.edu/6.803/pdf/steps.pdf>).
+- <!-- record:01522 --> **Steven Shapin · Nobel Savage: Kary Mullis** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01749 --> **STOP** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://archive.org/download/jstor-2369948/2369948_djvu.txt>).
+- <!-- record:01777 --> **STOP** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://archive.org/details/jstor-27900737>).
+- <!-- record:01778 --> **STOP** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://archive.org/details/jstor-27900748>).
+- <!-- record:01779 --> **STOP** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://archive.org/details/jstor-27900724>).
+- <!-- record:01780 --> **STOP** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://archive.org/details/jstor-27900704>).
+- <!-- record:01169 --> **Strabo, Geography XIII.1.54 (eng3)** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng3.xml>).
+- <!-- record:01168 --> **Strabo, Geography XIII.1.54 (eng4)** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng4.xml>).
+- <!-- record:01158 --> **Strabo, Geography XIII.1.54 (grc2)** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/4fe034100deaf330.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml>).
+- <!-- record:01164 --> **Strabo, Geography XIII.1.57 (Assos, Hermias, Aristotle) (eng3)** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng3.xml>).
+- <!-- record:01160 --> **Strabo, Geography XIII.1.57 (Assos, Hermias, Aristotle) (grc2)** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/1b7f33796cf22e32.txt>) [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml>).
+- <!-- record:01702 --> **Study of do priori Pathometry. 225** — 1917, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:00870 --> **summary view 1774 philadelphia dunlap summaryviewofrig00jeff** — 1774, public-domain, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Read text](<../../../texts/public-domain/thomas-jefferson/93b74e8fd17f9d01.txt>) [Source](<https://archive.org/details/summaryviewofrig00jeff>).
+- <!-- record:00352 --> **suplementducomme00bayl** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:01803 --> **Supporting Information** — unclear, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:01696 --> **Surveillance and control** — unclear, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:00132 --> **Symposium** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:01974 --> **syUB** — 1925, public-domain, [John von Neumann](<../../figures/john-von-neumann.md>). [Read text](<../../../texts/public-domain/john-von-neumann/e3c706d83aa9875f.txt>).
+- <!-- record:02148 --> **Tagebücher 1914–1916 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:00943 --> **Teaching in Cotulla · Texas State University Special Collections and Archives · Digital Exhibits** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00935 --> **Telephone conversation # 7095, sound recording, LBJ and GEORGE WALLACE, 3/18/1965, 4:33PM** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00953 --> **Televised Remarks Announcing the Arrest of Members of the Ku Klux Klan. | The American Presidency Project** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/a0aadff7d30917b5.txt>).
+- <!-- record:02116 --> **text w le** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02085 --> **text w nb** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02105 --> **text w oc** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02078 --> **text w ph** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02079 --> **text w pi** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02112 --> **text w pr** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02096 --> **text w z** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:01744 --> **tfOTES ON SOME CASES OF MALARIA** — 1897, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01175 --> **That the most perfect being exists · Leibniz · Monadica** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00054 --> **The "Art" of Rhetoric** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:01678 --> **The Analyst** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01663 --> **The Analyst: a Discourse addressed to an Infidel Mathematician** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://www.maths.tcd.ie/pub/HistMath/People/Berkeley/Analyst/Analyst.html>).
+- <!-- record:00834 --> **The Avalon Project : President Jackson's Proclamation Regarding Nullification, December 10, 1832** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:01945 --> **The birth of quantum logic** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:02161 --> **The Blue and Brown Books – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:00412 --> **The Book of the Law** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://sacred-texts.com/oto/engccxx.htm>).
+- <!-- record:00383 --> **The Book of the Law: Liber AL vel Legis | Read Online** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://sacred-texts.com/oto/engccxx.htm>).
+- <!-- record:00398 --> **The Book of the Law: Liber AL vel Legis | Read Online** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://sacred-texts.com/oto/engccxx.htm>).
+- <!-- record:00522 --> **THE CHARACTER OF PHYSICAL LAW** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>). [Source](<https://www.ling.upenn.edu/~kroch/courses/lx550/readings/feynman1-4.pdf>).
+- <!-- record:01238 --> **The Civil War in France** — 1871, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/archive/marx/works/1871/civil-war-fra>).
+- <!-- record:01281 --> **The Concept of a General Education** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-4.html>).
+- <!-- record:01301 --> **The Concept of a General Education** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-5.html>).
+- <!-- record:00413 --> **THE CONFESSIONS OF** — 1929, public-domain, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Read text](<../../../texts/public-domain/aleister-crowley/6b5c6a7713fc0377.txt>) [Source](<https://archive.org/download/in.ernet.dli.2015.172571/2015.172571.The-Confessions-Of-Aleister-Crowley-vol-I_djvu.txt>).
+- <!-- record:00392 --> **The Confessions of Aleister Crowley** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/AleisterEdwardCrowley/Confessions.pdf>).
+- <!-- record:00660 --> **The Continuum Hypothesis (Stanford Encyclopedia of Philosophy)** — copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<https://doi.org/10.1007/s00605-025-02086-x>).
+- <!-- record:01181 --> **The Correspondence between Leibniz and Arnauld** — 1686, copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01513 --> **The eccentric scientist behind the ‘gold standard’ COVID-19 test | National Geographic** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:00569 --> **The Ephemera** — public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read text](<../../../texts/public-domain/benjamin-franklin/c0a8b0f444d2a58d.txt>).
+- <!-- record:00394 --> **THE EQUINOX OF THE GODS** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://www.tarrdaniel.com/documents/Thelemagick/publication/english/Equinox_of_Gods.html>).
+- <!-- record:00556 --> **The Final Hearing before the Privy Council Committee for Plant …** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00560 --> **The Final Hearing before the Privy Council Committee for Plant …** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00972 --> **The Gulf of Tonkin Incident, 40 Years Later** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01379 --> **The Hydra Effect: Emergent Self-repair in Language Model Computations** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01395 --> **The Hydra Effect: Emergent Self-repair in Language Model Computations** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00613 --> **The Kite Experiment, 19 October 1752** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01610 --> **THE LIBRARY** — 1730, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>). [Read text](<../../../texts/public-domain/isaac-newton/3b488f8c1b6ec5a7.txt>) [Source](<https://www.gutenberg.org/ebooks/33504>).
+- <!-- record:00866 --> **THE LIBRARY OF THE** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingsofthomas20jeff>).
+- <!-- record:00868 --> **THE LIBRARY OF THE** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingsofthomas19jeff_0>).
+- <!-- record:01629 --> **The Life and Work of Isaac Newton at a Glance The Newton Project** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://www.newtonproject.ox.ac.uk/his-life-and-work-at-a-glance>).
+- <!-- record:01414 --> **The Linear Representation Hypothesis and the Geometry of Large Language Models** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01956 --> **The Logic of Quantum Mechanics** — 1936, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01924 --> **The Mathematical Principles of Natural Philosophy (1729)/Axioms, or Laws of Motion** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01931 --> **The Mathematical Principles of Natural Philosophy (1729)/Book 1 - Section 2** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01926 --> **The Mathematical Principles of Natural Philosophy (1729)/Book 1/Section 1** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01637 --> **The Mathematical Principles of Natural Philosophy (1729)by Isaac Newton, translated by Andrew MotteRules of Reasoning in Philosophy** — 1729, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01677 --> **The Mathematical Principles of Natural Philosophy (1846)/Book 1** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01666 --> **The Mathematical Principles of Natural Philosophy (1846)/BookI-I** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01619 --> **The Mathematical Principles of Natural Philosophyby Isaac Newton, translated by Andrew MotteTitle Page** — 1729, public-domain, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01088 --> **The Monadology** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01356 --> **The Monadology** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00831 --> **The Moving Memorials to Elizabeth Jackson | Charleston County Public Library** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00819 --> **The Negro As A Soldier - Richmond National Battlefield Park (U.S. National Park Service)** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:01612 --> **The Newton Project** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01621 --> **The Newton Project** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01624 --> **The Newton Project** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>).
+- <!-- record:01668 --> **The Newton Project** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00254>).
+- <!-- record:00428 --> **The Nobel Prize in Chemistry 1911 - NobelPrize.org** — 1911, copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00427 --> **The Nobel Prize in Physics 1903 - NobelPrize.org** — 1903, copyrighted, [Marie Curie](<../../figures/marie-curie.md>).
+- <!-- record:00521 --> **The Non-Linear Representation Dilemma: Is Causal Abstraction Enough for Mechanistic Interpretability?** — copyrighted, [Richard Feynman](<../../figures/richard-feynman.md>).
+- <!-- record:01418 --> **The Non-Linear Representation Dilemma: Is Causal Abstraction Enough for Mechanistic Interpretability?** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00411 --> **THE OFFIC** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%202_djvu.txt>).
+- <!-- record:00393 --> **THE OFFICIAL es v OF THE А...** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%208_djvu.txt>).
+- <!-- record:01776 --> **The Philosophy of Logical Atomism** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>).
+- <!-- record:00954 --> **The President's Address to the Nation Announcing Steps To Limit the War in Vietnam and Reporting His Decision Not To Seek Reelection | The American Presidency Project** — 1968, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/f253af5c55d7bf9a.txt>) [Source](<https://www.presidency.ucsb.edu/documents/the-presidents-address-the-nation-announcing-steps-limit-the-war-vietnam-and-reporting-his>).
+- <!-- record:00956 --> **The President's News Conference | The American Presidency Project** — 1967, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/6b41f93149bea8bd.txt>).
+- <!-- record:00978 --> **The President's News Conference | The American Presidency Project** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:01781 --> **The Principles of Mathematics** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/7c8db069fcd8bd58.txt>) [Source](<https://people.umass.edu/klement/pom/>).
+- <!-- record:01178 --> **The Principles of Philosophy** — 1714, copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00597 --> **The Reply of Homo Trium Literarum** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00590 --> **The Reply of Homo Trium Literarum, 16 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00592 --> **The Reply of Homo Trium Literarum, 16 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0030>).
+- <!-- record:00608 --> **The Reply of Homo Trium Literarum, 16 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00395 --> **THE REVIEW OF SCIENTIFIC ILLUMINISM** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%207_djvu.txt>).
+- <!-- record:01758 --> **The Russell–Einstein Manifesto was issued in London on 9 July 1955.** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://catalog.hathitrust.org/Record/000484972>).
+- <!-- record:00827 --> **The Seminole Wars - Florida Department of State** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:01885 --> **The Theory of Moral Sentiments — Adam Smith** — public-domain, [Adam Smith](<../../figures/adam-smith.md>). [Read text](<../../../texts/public-domain/adam-smith/3cee88ab80f19ee0.txt>) [Source](<https://en.wikisource.org/wiki/The_Theory_of_Moral_Sentiments>).
+- <!-- record:01493 --> **The Urantia Book** — 2006, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20061101114454/http://www.karymullis.com/urantia.html>).
+- <!-- record:01514 --> **The Urantia Book** — 2006, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:00159 --> **The Works of Aristotle, Volume I (Oxford: Clarendon Press, 1928), ed. W. D. Ross** — 1928, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/bc5b84f778ece723.txt>) [Source](<https://en.wikisource.org/wiki/The_Works_of_Aristotle/Volume_1>).
+- <!-- record:01673 --> **The Works of George Berkeley** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://math.dartmouth.edu/~matc/Readers/HowManyAngels/Analyst/Analyst.html>).
+- <!-- record:00849 --> **THE WRITINGS** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingsofthomasj03jeff>).
+- <!-- record:00874 --> **THE WRITINGS** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingsofthom02jeff>).
+- <!-- record:00387 --> **Thelemagick Library - The Book of Thoth** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/AleisterCrowleyTheBookOfThoth/Aleister%20Crowley%20-%20The%20book%20of%20Thoth.pdf>).
+- <!-- record:01687 --> **theorem** — unclear, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:00702 --> **This book was digitized by Microsoft Corporation in** — 1910, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/d7f57a51bb19550f.txt>) [Source](<http://www.archive.org/details/cu31924097557171>).
+- <!-- record:01337 --> **This is a draft (10/22/04 11:28 PM) of part V of The Emotion Machine by Marvin Minsky** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01345 --> **This is a draft (10/22/04 11:28 PM) of part V of The Emotion Machine by Marvin Minsky** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb5.html>).
+- <!-- record:00871 --> **Tifs** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/cu31924027055668>).
+- <!-- record:01487 --> **Title (verbatim): Studies on polynucleotides. XCVI. Repair replications of short synthetic DNA's as catalyzed by DNA polymerases.** — 1971, copyrighted, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://pubmed.ncbi.nlm.nih.gov/4927950/>).
+- <!-- record:00148 --> **tlg0007.tlg047.tlg0007.tlg047.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00109 --> **tlg003.tlg0086.tlg003.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/7cfab591e4a3d46b.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00108 --> **tlg004.tlg0086.tlg004.1st1K-grc1.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/1578b86deb91f1a9.txt>).
+- <!-- record:00131 --> **tlg0059.tlg002.perseus-eng2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00123 --> **tlg0059.tlg002.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/acb1d311dd88fc5d.txt>).
+- <!-- record:00147 --> **tlg0059.tlg002.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/ca0a81e96e866bdb.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00119 --> **tlg0059.tlg004.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/066cac0641a9e4d9.txt>).
+- <!-- record:00144 --> **tlg0059.tlg004.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/f7e26d7d4126e46f.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00133 --> **tlg0059.tlg006.perseus-eng2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/235ba402c2d9b681.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00122 --> **tlg0059.tlg006.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/7cdd16b3569532fb.txt>).
+- <!-- record:00142 --> **tlg0059.tlg006.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/b1457d6fe4b3eed6.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00130 --> **tlg0059.tlg009.perseus-eng2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/859bd2b4927f8bf4.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00121 --> **tlg0059.tlg009.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/dd478408b39822cc.txt>).
+- <!-- record:00143 --> **tlg0059.tlg009.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/e0c75d9e5856bbb9.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00120 --> **tlg0059.tlg011.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/1729cca13036d723.txt>).
+- <!-- record:00140 --> **tlg0059.tlg011.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/02c018b6833b6c35.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00134 --> **tlg0059.tlg012.perseus-eng2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00124 --> **tlg0059.tlg012.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/66eb85ea975e020c.txt>).
+- <!-- record:00146 --> **tlg0059.tlg012.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/88adfe015464189a.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00126 --> **tlg0059.tlg023.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/4bb89a8348aabf3a.txt>).
+- <!-- record:00137 --> **tlg0059.tlg023.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/3077dca55b53cdb4.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00135 --> **tlg0059.tlg024.perseus-eng2** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00118 --> **tlg0059.tlg024.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/93cd135451e3ecad.txt>).
+- <!-- record:00145 --> **tlg0059.tlg024.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/709778fae0c38360.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00117 --> **tlg0059.tlg030.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/11b146277b239354.txt>).
+- <!-- record:00138 --> **tlg0059.tlg030.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/bc433e38c3d3432d.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00136 --> **tlg0059.tlg035.perseus-eng2** — unclear, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00125 --> **tlg0059.tlg035.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/84b2770b27c522fe.txt>).
+- <!-- record:00141 --> **tlg0059.tlg035.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/69e6b4c134488c83.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00116 --> **tlg0059.tlg036.perseus-grc2** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/fb35da4840ac856c.txt>).
+- <!-- record:00139 --> **tlg0059.tlg036.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/3a954e0e90b89b6f.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00100 --> **tlg007.tlg0086.tlg007.1st1K-grc1.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/66f1e45195feccef.txt>).
+- <!-- record:00103 --> **tlg009.tlg0086.tlg009.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/4fc07ad4775209f5.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00150 --> **tlg0099.tlg001.tlg0099.tlg001.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00064 --> **tlg010.tlg0086.tlg010.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/4c86c8f734876d2a.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00106 --> **tlg019.tlg0086.tlg019.1st1K-grc1.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/90d7a294101e6016.txt>).
+- <!-- record:00063 --> **tlg023.tlg0086.tlg023.1st1K-grc1.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/6e091698defd9b7d.txt>).
+- <!-- record:00071 --> **tlg025.tlg0086.tlg025.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/81df0f59585259ea.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00078 --> **tlg027.tlg0086.tlg027.1st1K-grc1.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/a11f81826502a623.txt>).
+- <!-- record:00102 --> **tlg029.tlg0086.tlg029.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00061 --> **tlg032.tlg0086.tlg032.1st1K-grc1.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/dde155c51b831b44.txt>).
+- <!-- record:00111 --> **tlg034.tlg0086.tlg034.digicorpus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/77faa8f5aab56847.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00075 --> **tlg034.tlg0086.tlg034.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/3bcb460e5ecb684a.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00098 --> **tlg035.tlg0086.tlg035.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/2098a515dae41d04.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00101 --> **tlg036.tlg0086.tlg036.1st1K-grc1.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/a5051033df741650.txt>).
+- <!-- record:00092 --> **tlg038.tlg0086.tlg038.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/fae178ee6be62223.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00115 --> **tlg039.tlg0086.tlg039.1st1K-grc1.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/41f68fcd6bad6800.txt>).
+- <!-- record:00093 --> **tlg045.tlg0086.tlg045.perseus-grc2.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/d1b072621bf2d854.txt>) [Source](<https://www.perseus.tufts.edu/>).
+- <!-- record:00074 --> **tlg046.tlg0086.tlg046.1st1K-grc1.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/eec7872b7ace751a.txt>).
+- <!-- record:00097 --> **tlg047.tlg0086.tlg047.1st1K-grc1.xml** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/6a8ce88399d63299.txt>).
+- <!-- record:01888 --> **tms 1790 sixth edition vol1 ia ocr** — 1790, public-domain, [Adam Smith](<../../figures/adam-smith.md>). [Read text](<../../../texts/public-domain/adam-smith/572e02c02210bf07.txt>) [Source](<https://archive.org/details/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1790_1>).
+- <!-- record:00587 --> **To Benjamin Franklin from David Finney, 27 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00584 --> **To Benjamin Franklin from Jan Ingenhousz, \[24 February 1774\] …** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0050>).
+- <!-- record:00602 --> **To Benjamin Franklin from Joshua Babcock, 15 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00598 --> **To Benjamin Franklin from Josiah Tucker, 24 February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00605 --> **To Benjamin Franklin from Josiah Tucker, \[21\] February 1774** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0048>).
+- <!-- record:00609 --> **To John Jay** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00342 --> **to make the world's books discoverable online.** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/3cd9e1f00ec47084.txt>).
+- <!-- record:00343 --> **to make the world's books discoverable online.** — unclear, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00804 --> **to make the world's books discoverable online.** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00853 --> **to make the world's books discoverable online.** — unclear, [Thomas Jefferson](<../../figures/thomas-jefferson.md>). [Source](<https://archive.org/details/writingsthomasj30statgoog>).
+- <!-- record:00993 --> **to make the world's books discoverable online.** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:00994 --> **to make the world's books discoverable online.** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01003 --> **to make the world's books discoverable online.** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01010 --> **to make the world's books discoverable online.** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/e2db6187438852c8.txt>).
+- <!-- record:01014 --> **to make the world's books discoverable online.** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01023 --> **to make the world's books discoverable online.** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/9d93a2ba7602066c.txt>).
+- <!-- record:00603 --> **To the Printer of the Public Advertiser.** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00567 --> **To Thomas Cushing** — 1774, public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00535 --> **today and tomorrow** — unclear, [Henry Ford](<../../figures/henry-ford.md>). [Source](<https://archive.org/stream/bwb_P9-CZT-093/bwb_P9-CZT-093_djvu.txt>).
+- <!-- record:00779 --> **Toggle the table of contents** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:00784 --> **Toggle the table of contents** — copyrighted, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01636 --> **TOiCrZ** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://archive.org/details/philosophiaenat00newt>).
+- <!-- record:00973 --> **Tonkin Gulf Resolution (1964) | National Archives** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00952 --> **Tonkin Gulf Resolution (H.J. Res. 1145), 7 August 1964 (enrolled text, National Archives transcription)** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/1dea9cb1d47598d8.txt>) [Source](<https://www.archives.gov/milestone-documents/tonkin-gulf-resolution>).
+- <!-- record:00076 --> **Topica** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/63cd02c256f782de.txt>).
+- <!-- record:00160 --> **Topica (Topics)** — 1928, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/5dc7a23d14b6985c.txt>) [Source](<https://classics.mit.edu/Aristotle/topics.mb.txt>).
+- <!-- record:01933 --> **Topics by Aristotle — Ancient Greek Text | Ancient Library** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01905 --> **Toward a Theory of Value in AI Alignment** — 2026, copyrighted, [Leon Trotsky](<../../figures/leon-trotsky.md>).
+- <!-- record:01452 --> **Towards Automated Circuit Discovery for Mechanistic Interpretability** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01423 --> **Towards Best Practices of Activation Patching in Language Models: Metrics and Methods** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01380 --> **Toy Models of Superposition** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01408 --> **Toy Models of Superposition** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:02089 --> **Tractatus Logico-Philosophicus** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:01390 --> **Transcoders Find Interpretable LLM Feature Circuits** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00481 --> **Transcription note: drop-cap letters of Part I are restored; a decorative script "Q" in headings was normalized to "Q". Long ſ retained.** — 1649, public-domain, [René Descartes](<../../figures/rene-descartes.md>). [Read text](<../../../texts/public-domain/rene-descartes/6e0fa23bce194698.txt>) [Source](<https://fr.wikisource.org/wiki/Les_Passions_de_l’âme/édition_de_1649/Première_partie>).
+- <!-- record:01443 --> **Transformer Feed-Forward Layers Are Key-Value Memories** — 2012, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01375 --> **transformer-circuits.pub 2021 framework index.html** — 2021, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01369 --> **transformer-circuits.pub 2023 monosemantic-features index.html** — 2023, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01371 --> **transformer-circuits.pub 2024 scaling-monosemanticity index.html** — 2024, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01372 --> **transformer-circuits.pub 2025 attribution-graphs biology.html** — 2025, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01368 --> **transformer-circuits.pub 2025 attribution-graphs methods.html** — 2025, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01370 --> **transformer-circuits.pub 2025 introspection index.html** — 2025, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00839 --> **Treaty with the Cherokee, 1835** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00828 --> **Treaty with the Creeks, 1814** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:02028 --> **Ts-201a1.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02014 --> **Ts-201a2.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02037 --> **Ts-207 \[so-called Lecture on Ethics\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjoner\]. Edited** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02024 --> **Ts-207.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02015 --> **Ts-212.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02152 --> **Ts-213 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02016 --> **Ts-213.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02083 --> **ts-213.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02129 --> **Ts-222 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02092 --> **ts-222.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02157 --> **Ts-223 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02121 --> **ts-223.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02165 --> **Ts-224 – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02097 --> **ts-224.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02151 --> **Ts-227a – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02082 --> **ts-227a.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02019 --> **Ts-310.txt** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:00977 --> **U.S. Senate: 404 Error Page** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:02170 --> **Über Gewißheit – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:00550 --> **uchi** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01789 --> **ulb-stunde-ohne-gott-1922** — 1922, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:01790 --> **ulb-teufel-und-seine-grossmutter-1922** — 1922, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:01707 --> **Ulteriori ricerche sul ciclo dei parassiti malarici umani nel corpo del zanzarone. Nota preliminare** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/652f233e2fe60001.txt>) [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5>).
+- <!-- record:01714 --> **Ulteriori ricerche sulla malaria. 4ª Nota preliminare** — 1899, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/599cd43c5ba8fe12.txt>) [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5>).
+- <!-- record:01424 --> **Understanding intermediate layers using linear classifier probes** — 1610, copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01479 --> **United States Patent (19)** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://patentimages.storage.googleapis.com/ec/14/bf/0a414f77b2d203/US4683195.pdf>).
+- <!-- record:01485 --> **United States Patent (19)** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://patentimages.storage.googleapis.com/cc/f0/3e/dc51b1fb4af2e6/US4683202.pdf>).
+- <!-- record:01476 --> **United States Patent (19) 11 Patent Number: 4,683,195** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://patentimages.storage.googleapis.com/ec/14/bf/0a414f77b2d203/US4683195.pdf>).
+- <!-- record:01475 --> **United States Patent (19) 11 Patent Number: 4,683,202** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://patentimages.storage.googleapis.com/cc/f0/3e/dc51b1fb4af2e6/US4683202.pdf>).
+- <!-- record:01967 --> **UNIVERSAL** — 1944, unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01764 --> **UNIVERSITY OF DELHI** — unclear, [Bertrand Russell](<../../figures/bertrand-russell.md>).
+- <!-- record:00701 --> **UNO' LIBRAE** — 1895, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:00566 --> **urces** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01335 --> **US3013467.txt** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:00497 --> **UT Back-in-Print Service** — 1908, public-domain, [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>). [Read text](<../../../texts/public-domain/desiderius-erasmus/8b322e72a75c9d19.txt>) [Source](<https://archive.org/details/ciceronianusorad00erasuoft>).
+- <!-- record:00531 --> **v2appf** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>).
+- <!-- record:00795 --> **Verified Public-Domain Extracts: Franklin–Hume Correspondence (Founders Online, National Archives)** — unclear, [David Hume](<../../figures/david-hume.md>). [Source](<https://founders.archives.gov/documents/Franklin/01-09-02-0066>).
+- <!-- record:00812 --> **Veto Message | The American Presidency Project** — public-domain, [Andrew Jackson](<../../figures/andrew-jackson.md>). [Read text](<../../../texts/public-domain/andrew-jackson/a7fcf16c95f0524d.txt>).
+- <!-- record:01545 --> **Viewpoint by Kary Mullis- Duesberg on AIDS** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:00178 --> **VITA SANCTI AURELII AUGUSTINI, HIPPONENSIS EPISCOPI** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/da30a3caf3507e53.txt>).
+- <!-- record:01953 --> **vN 1928 zur theorie der gesellschaftsspiele MathAnn100 GDZ** — 1928, public-domain, [John von Neumann](<../../figures/john-von-neumann.md>). [Read text](<../../../texts/public-domain/john-von-neumann/9fe32cf91a68bf40.txt>).
+- <!-- record:01961 --> **vN 1932 Grundlagen Springer GDZ PPN379400774** — 1932, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01978 --> **vN 1945 first draft of a report on the edvac archive org** — 1945, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:01954 --> **vN 1945 First Draft Report EDVAC archive org Smithsonian firstdraftofrepo00vonn** — 1945, unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00015 --> **vol11 rhetoric poetics** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00020 --> **vol12 fragments** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:01821 --> **Vom frühen Gottesdienst — Lou Andreas-Salomé** — 1913, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Source](<https://archive.org/details/imago219135>).
+- <!-- record:01802 --> **vom kunstaffekt 1899 400dpi.ocr** — 1899, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+- <!-- record:01799 --> **vom kunstaffekt 1899.ocr** — 1899, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/edff02aa31b56bc0.txt>).
+- <!-- record:01822 --> **Vom Kunstaffekt — Lou Andreas-Salomé** — 1899, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Source](<https://archive.org/details/dlibra.bibliotekaelblaska.pl.1899-05-27.6576439>).
+- <!-- record:00652 --> **vonPlato VCL2026 10 19 autocaptions** — 2026, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<https://www.youtube.com/watch?v=L7I57U4GSv8>).
+- <!-- record:01973 --> **VOt. UM f. ."8, NUMBER** — 1966, copyrighted, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00937 --> **Voteview | Plot Vote: 85th Congress \> Senate \> 73** — unclear, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00643 --> **vp-peano-philsci** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:02095 --> **w bbb** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02110 --> **w ppf** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02114 --> **w rfm 1** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02125 --> **w rfm 1 app 1** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02123 --> **w rfm 1 app 2** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02106 --> **w rfm 1 app 3** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02084 --> **w rfm 2** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02109 --> **w rfm 3** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02099 --> **w rfm 4** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02107 --> **w rfm 5** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02093 --> **w rfm 6** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02117 --> **w rfm 7** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02091 --> **w tlp** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02011 --> **Wagner Judenthum NZfM 1850 commons** — 1850, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>).
+- <!-- record:01257 --> **Ware und Geld - 1. Die Ware** — unclear, [Karl Marx](<../../figures/karl-marx.md>).
+- <!-- record:01825 --> **Was daraus folgt, daß es nicht die Frau gewesen ist, die den Vater totgeschlagen hat — Lou Andreas-Salomé** — 1928, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/dc9b0a58a6b0c4a8.txt>) [Source](<https://archive.org/details/Almanach_1928_k>).
+- <!-- record:01544 --> **wayback karymullis cdx** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>).
+- <!-- record:01915 --> **Werk** — unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00824 --> **What Happened on the Trail of Tears? (U.S. National Park Service)** — unclear, [Andrew Jackson](<../../figures/andrew-jackson.md>).
+- <!-- record:00677 --> **WHAT IS CANTOR'S CONTINUUM PROBLEM?** — 1947, copyrighted, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<https://www.i2m.univ-amu.fr/perso/lionel.nguyen/enseignement/16ThEns/DM.pdf>).
+- <!-- record:00649 --> **What is Gödel's Resultate Grundlagen?** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>). [Source](<http://hdl.handle.net/10138/628622>).
+- <!-- record:00647 --> **What is Gödel's Resultate Grundlagen? - University of Helsinki Research Portal** — unclear, [Kurt Gödel](<../../figures/kurt-godel.md>).
+- <!-- record:00520 --> **What is Science? – Richard Feynman** — unclear, [Richard Feynman](<../../figures/richard-feynman.md>). [Source](<https://feynman.com/science/what-is-science/>).
+- <!-- record:00401 --> **WHEEL AND — WHOA!** — unclear, [Aleister Crowley](<../../figures/aleister-crowley.md>). [Source](<https://archive.org/download/AleisterCrowleyTheBookOfThoth/Aleister%20Crowley%20-%20The%20book%20of%20Thoth.pdf>).
+- <!-- record:00887 --> **Wheeling, IlJ.:Lnois** — public-domain, [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>). [Source](<https://vault.fbi.gov/Martin%20Luther%20King%2C%20Jr>).
+- <!-- record:00766 --> **WHO IS NIETZSCHE'S** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>). [Source](<https://www.bard.edu/library/pdfs/archives/Heidegger-Who_is_Neitzsches_Zarathustra.pdf>).
+- <!-- record:00774 --> **WHO IS NIETZSCHE'S** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>). [Source](<https://www.bard.edu/library/pdfs/archives/Heidegger-Who_is_Neitzsches_Zarathustra.pdf>).
+- <!-- record:00786 --> **WHO IS NIETZSCHE'S** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01784 --> **Why I Am Not a Christian** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/c77e5131f734ef1a.txt>).
+- <!-- record:01320 --> **WHY PEOPLE THINK COMPUTERS CAN'T** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/ComputersCantThink.txt>).
+- <!-- record:01297 --> **Will Robots Inherit the Earth?** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/sciam.inherit.txt>).
+- <!-- record:02048 --> **Wittgenstein Nachlass Ms-114: X, Philosophische Grammatik (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?mo** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02043 --> **Wittgenstein Nachlass Ms-115: XI, Philosophische Bemerkungen (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02045 --> **Wittgenstein Nachlass Ms-139a \[so-called Lecture on Ethics\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02032 --> **Wittgenstein Nachlass Ms-141 \[early German version of the so-called Brown Book\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.n** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02036 --> **Wittgenstein Nachlass Ms-148 \[so-called C4\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjoner\].** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02031 --> **Wittgenstein Nachlass Ms-149 \[so-called C5, continuation of Ms-148\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02049 --> **Wittgenstein Nachlass Ms-150 \[so-called C6\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjoner\].** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02046 --> **Wittgenstein Nachlass Ms-152 \[so-called C8; source for Ms-115 (second part) and Ms-142\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://w** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02042 --> **Wittgenstein Nachlass Ms-153a: Anmerkungen \[source for MSS 110-112\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02047 --> **Wittgenstein Nachlass Ms-153b \[continuation of Ms-153a; source for MSS 112-113\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.n** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02039 --> **Wittgenstein Nachlass Ms-154 \[source for Ms-113\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjo** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02041 --> **Wittgenstein Nachlass Ms-155 \[source for MSS 111-112\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02035 --> **Wittgenstein Nachlass Ms-156a \[source for Ts-219 and Ms-114 (first part)\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/tran** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02040 --> **Wittgenstein Nachlass Ts-201a1: Notes on Logic (BRA) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjon** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02044 --> **Wittgenstein Nachlass Ts-201a2: Notes on Logic (BRA) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjon** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02033 --> **Wittgenstein Nachlass Ts-212 \[cuttings from TSS 208, 210, and 211\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/w** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02034 --> **Wittgenstein Nachlass Ts-213 \[so-called Big Typescript, based on TS 212\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/trans** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:02038 --> **Wittgenstein Nachlass Ts-310 \[so-called Brown Book, von Wright's copy\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transfo** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:01895 --> **WiUUUUt'J 3** — 1878, public-domain, [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>). [Read text](<../../../texts/public-domain/henry-morton-stanley/c72795a4d0226ab5.txt>) [Source](<http://archive.org/details/throughdarkconti1878stan1>).
+- <!-- record:01198 --> **Work: Brief an V. I. Sassulitsch, 8. März 1881** — 1881, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1881/03/sassulitsch.htm>).
+- <!-- record:01207 --> **Work: Briefwechsel Marx–Engels (MEW 28)** — 1852, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://marx-ebooks.github.io/MEW/28/ME28-128.html>).
+- <!-- record:01215 --> **Work: Briefwechsel Marx–Engels (MEW 30)** — 1862, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://marx-ebooks.github.io/MEW/30/ME30-257.html>).
+- <!-- record:01197 --> **Work: Briefwechsel Marx–Engels (MEW 31)** — 1867, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://marx-ebooks.github.io/MEW/31/ME31-323.html>).
+- <!-- record:01205 --> **Work: Briefwechsel Marx–Engels (MEW 31)** — 1864, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://marx-ebooks.github.io/MEW/31/ME31-009.html>).
+- <!-- record:01200 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I** — unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_741.htm>).
+- <!-- record:01202 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I** — 1873, public-domain, [Karl Marx](<../../figures/karl-marx.md>). [Read text](<../../../texts/public-domain/karl-marx/6cfb743106d76d02.txt>) [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_018.htm>).
+- <!-- record:01204 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I** — unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_245.htm>).
+- <!-- record:01210 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I** — unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_192.htm>).
+- <!-- record:01199 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. III (hg. Engels 1894)** — unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://web.archive.org/web/20160304204126id_/http://www.mlwerke.de/me/me25/me25_164.htm>).
+- <!-- record:01203 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850, public-domain, [Karl Marx](<../../figures/karl-marx.md>). [Read text](<../../../texts/public-domain/karl-marx/f191f1fb75c1daa1.txt>) [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_035.htm>).
+- <!-- record:01209 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850, public-domain, [Karl Marx](<../../figures/karl-marx.md>). [Read text](<../../../texts/public-domain/karl-marx/330447db31616719.txt>) [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_012.htm>).
+- <!-- record:01214 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850, public-domain, [Karl Marx](<../../figures/karl-marx.md>). [Read text](<../../../texts/public-domain/karl-marx/49d05f751b4e72ff.txt>) [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_095.htm>).
+- <!-- record:01217 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850, public-domain, [Karl Marx](<../../figures/karl-marx.md>). [Read text](<../../../texts/public-domain/karl-marx/c7dd83f4de9f2c59.txt>) [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_064.htm>).
+- <!-- record:00679 --> **Work: Encyclopaedia Logic (Enzyklopädie, Part I), §§ 79–82, English** — public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/e87b5b06ada1fdf8.txt>) [Source](<https://www.gutenberg.org/ebooks/55108>).
+- <!-- record:00682 --> **Work: Enzyklopädie der philosophischen Wissenschaften im Grundrisse (1830), complete** — 1830, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/c0bce0376d37225d.txt>).
+- <!-- record:00691 --> **Work: Enzyklopädie der philosophischen Wissenschaften im Grundrisse (1830), §§. 79–82** — 1830, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read text](<../../../texts/public-domain/g-w-f-hegel/5681970160da04c7.txt>).
+- <!-- record:01208 --> **Work: Manifest der Kommunistischen Partei** — 1872, public-domain, [Karl Marx](<../../figures/karl-marx.md>). [Read text](<../../../texts/public-domain/karl-marx/065a94c72388ad2f.txt>) [Source](<https://web.archive.org/web/20160304205820id_/http://www.mlwerke.de/me/me18/me18_095.htm>).
+- <!-- record:01212 --> **Work: Manifest der Kommunistischen Partei** — 1882, public-domain, [Karl Marx](<../../figures/karl-marx.md>). [Read text](<../../../texts/public-domain/karl-marx/c21eed7101cf7571.txt>) [Source](<https://web.archive.org/web/20160415141452id_/http://mlwerke.de/me/me19/me19_295.htm>).
+- <!-- record:01192 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/2-prolkomm.htm>).
+- <!-- record:01193 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/0-einleit.htm>).
+- <!-- record:01195 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/4-stelkomm.htm>).
+- <!-- record:01206 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/1-bourprol.htm>).
+- <!-- record:01211 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/3-sozkomm.htm>).
+- <!-- record:01194 --> **Work: Marx, Schriften/Briefe (MEW)** — 1870, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://marx-ebooks.github.io/MEW/32/ME32-665.html>).
+- <!-- record:01196 --> **Work: Marx, Schriften/Briefe (MEW)** — 1870, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://marx-ebooks.github.io/MEW/16/ME16-409.html>).
+- <!-- record:01201 --> **Work: Marx, Schriften/Briefe (MEW)** — 1865, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://marx-ebooks.github.io/MEW/16/ME16-025.html>).
+- <!-- record:01213 --> **Work: Marx, Schriften/Briefe (MEW)** — 1872, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://marx-ebooks.github.io/MEW/18/ME18-003.html>).
+- <!-- record:01216 --> **Work: Réponse à Vera Zassoulitch (lettre du 8 mars 1881)** — 1881, unclear, [Karl Marx](<../../figures/karl-marx.md>). [Source](<https://www.marxists.org/francais/marx/works/1881/03/km18810308.htm>).
+- <!-- record:00680 --> **Work: V. I. Lenin, Conspectus of Hegel's book The Science of Logic** — unclear, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Source](<https://www.marxists.org/archive/lenin/works/1914/cons-logic/index.htm>).
+- <!-- record:00695 --> **Work: V. I. Lenin, On the Question of Dialectics** — unclear, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Source](<https://www.marxists.org/archive/lenin/works/1915/misc/x02.htm>).
+- <!-- record:00685 --> **Work: В. И. Ленин, К вопросу о диалектике** — unclear, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Source](<https://leninism.su/works/68-tom-29/2033-k-voprosu-o-dialektike.html>).
+- <!-- record:00693 --> **Work: В. И. Ленин, Конспект книги Гегеля «Наука логики»** — unclear, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Source](<https://leninism.su/works/68-tom-29/2027-konspekt-knigi-gegelya-lnauka-logikir.html>).
+- <!-- record:00016 --> **WORKS OF ARISTOTLE** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00019 --> **WORKS OF ARISTOTLE** — unclear, [Aristotle](<../../figures/aristotle.md>).
+- <!-- record:00580 --> **Works of the late Doctor Benjamin Franklin/On the Slave Trade** — 1793, public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read text](<../../../texts/public-domain/benjamin-franklin/46a099c228e7eb3a.txt>).
+- <!-- record:01694 --> **World** — 2024, copyrighted, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01688 --> **World malaria** — 2025, copyrighted, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01064 --> **wp controversy** — copyrighted, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Source](<https://en.wikipedia.org/wiki/Leibniz%E2%80%93Newton_calculus_controversy>).
+- <!-- record:01367 --> **www.lesswrong.com posts AcKRB8wDpdaN6v6ru interpreting-gpt-the-logit-lens** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:02197 --> **X MAS AND NEW YEARS WISHES FOR ALL OF YOU: XAVIERA AND PHILIP** — 2020, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02184 --> **X-mas 2010 Newsletter Dear Friends** — 2010, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02202 --> **X-MAS 2014 AND NEW YEAR 2015** — 2014, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02186 --> **X-mas December 2008** — 2008, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02181 --> **XAVIERA HOLLANDER BRINGS THE VERY BEST OF ENGLISH THEATRE** — copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:02185 --> **Xaviera's Autumn Newsletter 2011** — 2011, copyrighted, [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+- <!-- record:00571 --> **ylvanian** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:02131 --> **Zettel – Wittgenstein’s Writings** — unclear, [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+- <!-- record:01699 --> **Zl 1 JJ** — 1917, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>).
+- <!-- record:01808 --> **Zum Typus Weib — Lou Andreas-Salomé** — 1914, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Source](<https://archive.org/details/imago319141>).
+- <!-- record:01975 --> **Zur Einführung der transfiniten Zahlen** — 1923, public-domain, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00539 --> **{{header** — 1926, public-domain, [Henry Ford](<../../figures/henry-ford.md>).
+- <!-- record:00634 --> **{{header** — public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:01299 --> **{{Short description|Abstract machine used in a formal logic and theoretical computer science}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Counter_machine&action=raw>).
+- <!-- record:01280 --> **{{Short description|Algorithm for supervised learning of binary classifiers}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Perceptron&action=raw>).
+- <!-- record:01265 --> **{{Short description|American computer scientist (1928–2016)}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Seymour_Papert&action=raw>).
+- <!-- record:01266 --> **{{Short description|American mathematician (1928–2023)}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Martin_Davis_%28mathematician%29&action=raw>).
+- <!-- record:01298 --> **{{Short description|American mathematician and logician (1897 – 1954)}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Emil_Leon_Post&action=raw>).
+- <!-- record:01328 --> **{{Short description|American psychologist (1928–1971)}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://web.archive.org/web/20140226061941/http://csis.pace.edu/~ctappert/srd2011/rosenblatt-congress.pdf>).
+- <!-- record:01283 --> **{{Short description|Artificial intelligence data structure}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Frame_(artificial_intelligence>).
+- <!-- record:01336 --> **{{Short description|Book by Marvin Minsky and Seymour Papert}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://web.archive.org/web/20230407120421/https://blogs.umass.edu/brain-wars/files/2016/03/rosenblatt-1957.pdf>).
+- <!-- record:01292 --> **{{Short description|Book by Marvin Minsky}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Society_of_Mind&action=raw>).
+- <!-- record:01272 --> **{{Short description|Deterministic model of computation}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Tag_system&action=raw>).
+- <!-- record:01288 --> **{{Short description|Neural-net machine}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Stochastic_Neural_Analog_Reinforcement_Calculator&action=raw>).
+- <!-- record:01277 --> **{{short description|Open problem on 3x+1 and x/2 functions}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Collatz_conjecture&action=raw>).
+- <!-- record:01270 --> **{{Short description|Optical imaging technique}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Confocal_microscopy&action=raw>).
+- <!-- record:01287 --> **{{short description|Period of reduced funding and interest in AI research}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=AI_winter&action=raw>).
+- <!-- record:01300 --> **{{Short description|Problem in Lie group theory}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Hilbert%27s_fifth_problem&action=raw>).
+- <!-- record:01267 --> **{{short description|Theorem in topology}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Borsuk%E2%80%93Ulam_theorem&action=raw>).
+- <!-- record:01274 --> **{{Short description|Type of Turing machine}}** — copyrighted, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://en.wikipedia.org/w/index.php?title=Universal_Turing_machine&action=raw>).
+- <!-- record:00266 --> **{{titulus2** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+- <!-- record:00570 --> **{{unsourced}}** — public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00715 --> **| 0 BIBHIOTHECA** — 1832, public-domain, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+- <!-- record:01957 --> **| ANNALS OF MATHEMATICS** — 1940, unclear, [John von Neumann](<../../figures/john-von-neumann.md>).
+- <!-- record:00790 --> **| WHO IS NIETZSCHE'S** — unclear, [Martin Heidegger](<../../figures/martin-heidegger.md>).
+- <!-- record:01307 --> **§3 From Pain to Suffering** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>).
+- <!-- record:01362 --> **§3 From Pain to Suffering** — unclear, [Marvin Minsky](<../../figures/marvin-minsky.md>). [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb3.html>).
+- <!-- record:01813 --> **»Anal« und »Sexual« — Lou Andreas-Salomé** — 1916, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/9a85c8d28593d11b.txt>) [Source](<https://commons.wikimedia.org/wiki/File:Imago_IV_1915-1916_Heft_5.djvu>).
+- <!-- record:00928 --> **“A Right to Vote”** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/83f743119df35589.txt>).
+- <!-- record:00920 --> **“A Very Complex Problem”** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/c323b9031be77c36.txt>).
+- <!-- record:00927 --> **“I Don’t Want to Be a Warmonger”** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/7e7bd1f2474eb89e.txt>).
+- <!-- record:00929 --> **“I Think He Ought to Be Institutionalized”** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/804dc9a9a9f4ada6.txt>).
+- <!-- record:00923 --> **“It’s a Mess”** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/0803ebeff0a0bafc.txt>).
+- <!-- record:00900 --> **“Landslide Lyndon” in the** — 2008, copyrighted, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+- <!-- record:00919 --> **“Likely That None of Them Were Burned”** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/66f5047afbed9690.txt>).
+- <!-- record:00922 --> **“Our National Honor’s at Stake”** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/c47fc4ba06eff540.txt>).
+- <!-- record:00931 --> **“The Biggest Damn Mess I Ever Saw”** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/cd00f2d6006d113b.txt>).
+- <!-- record:01536 --> **“The Medical Establishment vs. the Truth” — Kary Mullis, \*Penthouse\*, September 1998** — unclear, [Kary Mullis](<../../figures/kary-mullis.md>). [Source](<https://web.archive.org/web/20091015081723id_/http://www.virusmyth.com/aids/hiv/kmdancing.htm>).
+- <!-- record:00617 --> **“The Morals of Chess,” \[before 28 June 1779\]** — unclear, [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+- <!-- record:00924 --> **“The President Has This Authority”** — 1966, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/d3934259859a413d.txt>).
+- <!-- record:00926 --> **“We Found the Car”** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/9e8c9a5068324d15.txt>).
+- <!-- record:00918 --> **“We Got Three Kids Missing”** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/3c8e94963fd724f8.txt>).
+- <!-- record:00921 --> **“We Know Who They Are”** — 1965, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/55483bc812897b48.txt>).
+- <!-- record:00917 --> **“We’ll Find Some Central Theme”** — 1967, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/a8ab4473c7b65caa.txt>).
+- <!-- record:00914 --> **“You Can’t Talk About War Plans”** — 1964, public-domain, [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>). [Read text](<../../../texts/public-domain/lyndon-b-johnson/8c6725c4f3b8aa1f.txt>).
+- <!-- record:01019 --> **■r Aijss?^^2** — unclear, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+- <!-- record:01559 --> **源氏物語 第10帖 賢木 (sakaki)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/974ea70143a0d2ac.txt>).
+- <!-- record:01580 --> **源氏物語 第11帖 花散里 (hanachirusato)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/4d788864197fb4fd.txt>).
+- <!-- record:01599 --> **源氏物語 第12帖 須磨 (suma)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/b508481035c4c997.txt>).
+- <!-- record:01587 --> **源氏物語 第13帖 明石 (akashi)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/6438a208ca76edb0.txt>).
+- <!-- record:01562 --> **源氏物語 第14帖 澪標 (miotsukushi)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/9e252093b22c07bf.txt>).
+- <!-- record:01606 --> **源氏物語 第15帖 蓬生 (yomogiu)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/6eb4d6d0d33520dc.txt>).
+- <!-- record:01590 --> **源氏物語 第16帖 関屋 (sekiya)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/557a78fb0eb963e5.txt>).
+- <!-- record:01601 --> **源氏物語 第17帖 絵合 (eawase)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/e45df121f391790a.txt>).
+- <!-- record:01585 --> **源氏物語 第18帖 松風 (matsukaze)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/3a3fe235ad22574d.txt>).
+- <!-- record:01596 --> **源氏物語 第19帖 薄雲 (usugumo)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/96c4962517bb677a.txt>).
+- <!-- record:01555 --> **源氏物語 第1帖 桐壺 (kiritsubo)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/076db72c0144bd83.txt>).
+- <!-- record:01573 --> **源氏物語 第20帖 朝顔 (asagao)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/40d10bcb776cf41f.txt>).
+- <!-- record:01570 --> **源氏物語 第21帖 乙女 (otome)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/4430ee9b30ab867f.txt>).
+- <!-- record:01582 --> **源氏物語 第22帖 玉鬘 (tamakazura)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/f687ec3932dc1574.txt>).
+- <!-- record:01578 --> **源氏物語 第23帖 初音 (hatsune)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/44952d2319df7583.txt>).
+- <!-- record:01581 --> **源氏物語 第24帖 胡蝶 (kocho)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/678362382d85a7c5.txt>).
+- <!-- record:01569 --> **源氏物語 第25帖 蛍 (hotaru)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/6c2fe9da34adb0f7.txt>).
+- <!-- record:01563 --> **源氏物語 第26帖 常夏 (tokonatsu)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/af967696eba4862f.txt>).
+- <!-- record:01607 --> **源氏物語 第27帖 篝火 (kagaribi)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/ee85e46d237bc1d7.txt>).
+- <!-- record:01586 --> **源氏物語 第28帖 野分 (nowaki)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/804bcbe7bffd1e4c.txt>).
+- <!-- record:01589 --> **源氏物語 第29帖 行幸 (miyuki)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/9e1f3a84538a7b19.txt>).
+- <!-- record:01568 --> **源氏物語 第2帖 帚木 (hahakigi)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/35c34bd55e7f7edf.txt>).
+- <!-- record:01593 --> **源氏物語 第30帖 藤袴 (fujibakama)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/988ea3242a9410cf.txt>).
+- <!-- record:01591 --> **源氏物語 第31帖 真木柱 (makibashira)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/a54dc178686663ec.txt>).
+- <!-- record:01558 --> **源氏物語 第32帖 梅枝 (umegae)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/ec11d19e1427e048.txt>).
+- <!-- record:01564 --> **源氏物語 第33帖 藤裏葉 (fuji-no-uraba)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/27aecc73e3fc2e3b.txt>).
+- <!-- record:01597 --> **源氏物語 第34帖 若菜上 (wakana-jo)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/ecbfe4f160a09b05.txt>).
+- <!-- record:01561 --> **源氏物語 第35帖 若菜下 (wakana-ge)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/0723880455360712.txt>).
+- <!-- record:01566 --> **源氏物語 第36帖 柏木 (kashiwagi)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/590ea2a2d771fe51.txt>).
+- <!-- record:01574 --> **源氏物語 第37帖 横笛 (yokobue)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/a91b4da14eb95b86.txt>).
+- <!-- record:01605 --> **源氏物語 第38帖 鈴虫 (suzumushi)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/ecac614e88736f2c.txt>).
+- <!-- record:01579 --> **源氏物語 第39帖 夕霧 (yugiri)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/167d1c800cc087a3.txt>).
+- <!-- record:01577 --> **源氏物語 第3帖 空蝉 (utsusemi)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/3334dfe436e90413.txt>).
+- <!-- record:01592 --> **源氏物語 第40帖 御法 (minori)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/c38b201c8096ab30.txt>).
+- <!-- record:01565 --> **源氏物語 第41帖 幻 (maboroshi)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/ebb2f9a840990409.txt>).
+- <!-- record:01583 --> **源氏物語 第42帖 匂兵部卿 (nioumiya)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/b161a2383eaa1f11.txt>).
+- <!-- record:01557 --> **源氏物語 第43帖 紅梅 (kobai)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/7b6c817236cd74b4.txt>).
+- <!-- record:01571 --> **源氏物語 第44帖 竹河 (takekawa)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/66b639b0ae3f088c.txt>).
+- <!-- record:01560 --> **源氏物語 第45帖 橋姫 (hashihime)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/585154945450b25c.txt>).
+- <!-- record:01588 --> **源氏物語 第46帖 椎本 (shii-ga-moto)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/b0dba652eac0c0f3.txt>).
+- <!-- record:01584 --> **源氏物語 第47帖 総角 (agemaki)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/10fcdb35743a4980.txt>).
+- <!-- record:01594 --> **源氏物語 第48帖 早蕨 (sawarabi)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/e350a96546aee6a5.txt>).
+- <!-- record:01604 --> **源氏物語 第49帖 宿木 (yadorigi)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/2814886eef747cf1.txt>).
+- <!-- record:01567 --> **源氏物語 第4帖 夕顔 (yugao)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/8eb011fe1ee78187.txt>).
+- <!-- record:01600 --> **源氏物語 第50帖 東屋 (azumaya)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/184e558d0fbb33ed.txt>).
+- <!-- record:01556 --> **源氏物語 第51帖 浮舟 (ukifune)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/7d173afa114bb8fd.txt>).
+- <!-- record:01602 --> **源氏物語 第52帖 蜻蛉 (kagero)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/5c2b13168c055bd3.txt>).
+- <!-- record:01572 --> **源氏物語 第53帖 手習 (tenarai)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/270cb7153d7aabaf.txt>).
+- <!-- record:01608 --> **源氏物語 第54帖 夢浮橋 (yume-no-ukihashi)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/1fac059e7e94e0c5.txt>).
+- <!-- record:01576 --> **源氏物語 第5帖 若紫 (wakamurasaki)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/9d1d2d7f31b008ed.txt>).
+- <!-- record:01603 --> **源氏物語 第6帖 末摘花 (suetsumuhana)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/358155571e09c1aa.txt>).
+- <!-- record:01598 --> **源氏物語 第7帖 紅葉賀 (momiji-no-ga)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/506fe5a49c94105d.txt>).
+- <!-- record:01595 --> **源氏物語 第8帖 花宴 (hana-no-en)** — public-domain, [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>). [Read text](<../../../texts/public-domain/murasaki-shikibu/557d08cc9d9857cc.txt>).

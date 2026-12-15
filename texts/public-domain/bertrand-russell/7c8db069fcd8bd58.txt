@@ -1,0 +1,99 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: The Principles of Mathematics
+Author: (not recorded)
+Figure: Bertrand Russell
+Card: Knight of Swords
+Date: (not recorded)
+Edition: (not recorded)
+Source URL: https://people.umass.edu/klement/pom/
+Refetch URL: https://people.umass.edu/klement/pom/
+Rights: public-domain
+Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+Catalog SHA-256: 7c8db069fcd8bd58b834e9b9fcc3ac8bd6754b8c1b94b83af7401210747fa6ff
+Fetched SHA-256: 2cb25058259f618a171ed64ab87d87c59b5f44b67389ad81ed21a31ba81570c1
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: UTF-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+Kevin C. Klement Home    Online Editions
+
+Bertrand Russell:
+
+The Principles of Mathematics (1903)
+
+Free online edition (Version 0.21
+: 27 Jan 2025)
+
+This is one of the foundational works of 20th century analytic philosophy, and an important contribution to logic, metaphysics, and the philosophy of mathematics. It argues that the notions and propositions of mathematics reduce to the notions and principles of logic. When first published in 1903, it was labeled “Volume I”, and was meant as a preparatory study for carrying out the deductions of the principles of mathematics using symbolic logic in a subsequent work. Russell, along with his collaborator A. N. Whitehead, eventually published this subsequent work in 1910–1913 under the new title Principia Mathematica.
+
+While there are a number of free versions of The Principles of Mathematics online, most are either unsearchable scanned documents of the original printing, or are substantially incomplete. I have sought to create a complete, high-quality, searchable, text version, with correct vector-format diagrams and mathematical symbols. I cleaned up an OCR copy, re-added italics, added hyperlinks, and so on. I also fixed some typographical errors in the print editions.
+
+Special thanks to Kenneth Blackwell of the Bertrand Russell Archives at McMaster University for checking some of my changes against Russell’s handwritten manuscript.
+
+It is likely, however, that there remain OCR errors or formatting errors in this version. If you spot any, please email me at klement@umass.edu to let me know, or create an issue report in this project’s Bitbucket repository.
+
+Missing here, unfortunately, is the (excellent) introduction to the 2nd edition of The Principles of Mathematics, published in 1937, which is not yet in the public domain.
+
+Formats
+
+ PDF
+
+Created with XELATEX; the best for printing and reading offline.
+
+    PDF version 1
+
+    (landscape orientation, facing pages; 2.14 MB)
+
+    PDF version 2
+
+    (portrait orientation, individual pages; 2.38 MB)
+
+    ZIP file containing LATEX source
+
+    (used to create the PDFs; 1.55 MB)
+
+ HTML (Web page)
+
+Recommended for viewing online, or converting to another format.
+
+    Web page version
+
+    (includes settings panel for customizing font, spacing, etc.)
+
+    Zipped web page
+
+    (includes HTML source, diagram images and settings javascript; 565.74 KB)
+
+ E-book and plain text formats
+
+For mobile devices or textual analysis.
+
+    ePub version
+    (works on most e-book devices and software; 1.24 MB)
+
+    Plain text (.txt)
+    (missing diagrams and styling, but useful for textual analysis, unicode/utf-8 encoded; 1.45 MB)
+
+The “master” format is a PHP script which is used to create all the above. It is available from the project’s Bitbucket repository.
+
+Licenses
+
+Bertrand Russell’s The Principles of Mathematics is in the Public Domain.
+
+This typesetting, by Kevin C. Klement, including LaTeX, PHP, HTML/CSS code, is licensed under a Creative Commons Attribution-ShareAlike 4.0 license.
+
+You may, and are even encouraged to, use the materials on this page in any way you see fit, without asking, provided you comply with the licenses above.
+
+Other Works
+
+Please also visit the pages for the other online editions I have created:
+
+Bertrand Russell: Introduction to Mathematical Philosophy (Online corrected edition)
+
+Ludwig Wittgenstein: Tractatus Logico-Philosophicus (Side-by-side-by-side edition)
+
+     Kevin C. Klement Home    Online Editions
+
+Copyright 2025 © Kevin C. Klement. This site uses valid HTML5 and CSS markup and has been validated by the w3c validator. It is best viewed with Firefox, Chromium or other standards-compliant, open-source browser.

@@ -1,0 +1,343 @@
+# G. W. F. Hegel
+
+**Card:** [XIV · Art](<../indexes/by-card.md#xiv-art>)
+
+Georg Wilhelm Friedrich Hegel (1770–1831), German philosopher, author of the Phenomenology of Spirit, the Science of Logic and the Encyclopaedia, and professor in Berlin.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:00679 --> **Work: Encyclopaedia Logic (Enzyklopädie, Part I), §§ 79–82, English**. [Source](<https://www.gutenberg.org/ebooks/55108>) [Read text](<../../texts/public-domain/g-w-f-hegel/e87b5b06ada1fdf8.txt>).
+    - Shelf file: m-en-enc-wallace-79-82.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:00682 --> **Work: Enzyklopädie der philosophischen Wissenschaften im Grundrisse (1830), complete** — 1830, edition Hegel, Gesammelte Werke Bd. 20 (Meiner); digital transcription by Giuliano Infantino,. [Refetch](<https://hegel.idealismedition.com/assets/dtabf/GW20.xml>) [Read text](<../../texts/public-domain/g-w-f-hegel/c0bce0376d37225d.txt>).
+    - Shelf file: m-de-enzyklopaedie-1830-gw20.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1830 in file name (before 1931): public domain in the US
+- <!-- record:00683 --> **JARD LiBRARl** — 1857. [Source](<https://archive.org/details/11760714>) [Refetch](<https://archive.org/download/11760714/11760714_djvu.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/bbc12d374f4d8d59.txt>).
+    - Shelf file: sibree-philosophy-of-history-1857.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1857 in file name (before 1931): public domain in the US
+- <!-- record:00686 --> **Fetch date: 2026-12-06** — 1821, edition G. W. F. Hegel, Grundlinien der Philosophie des Rechts, Berlin: Nicolai, 1821 (first edition). OCR of Fraktur (long-s ſ and typographic uͤ etc. kept), placed on the house shelf 2026-12-06 by Heidegger.. [Source](<https://www.digitale-sammlungen.de/de/view/bsb11706824>) [Read text](<../../texts/public-domain/g-w-f-hegel/f98b5a1be5725ad7.txt>).
+    - Shelf file: t-right-243-248-258-de-1821.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1821 in file name (before 1931): public domain in the US
+- <!-- record:00688 --> **Extract: C. (BB) Spirit, B. The Spirit in Self-Estrangement, III. Absolute Freedom & Terror.** — edition G. W. F. Hegel, The Phenomenology of Mind, translated by J. B. Baillie, 1910 (public domain), as presented on marxists.org with Baillie section numbers Φ 582–595. The page title is “Absolute Freedom and Terror”; a site footnote identifies the reference as the régime under the French revolutionaries.. [Source](<https://www.gutenberg.org/ebooks/6698>) [Refetch](<https://www.gutenberg.org/cache/epub/6698/pg6698.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/738b85c2772ffe0c.txt>).
+    - Shelf file: t-phen-terror-en.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #6698); Gutenberg distributes public-domain texts in the US
+- <!-- record:00691 --> **Work: Enzyklopädie der philosophischen Wissenschaften im Grundrisse (1830), §§. 79–82** — 1830. [Refetch](<https://hegel.idealismedition.com/assets/dtabf/GW20.xml>) [Read text](<../../texts/public-domain/g-w-f-hegel/5681970160da04c7.txt>).
+    - Shelf file: m-de-enc-1830-79-82.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1830 in file name (before 1931): public domain in the US
+- <!-- record:00692 --> **Extract: Part IV, Section III, Chapter III: “The Éclaircissement and Revolution.”** — edition G. W. F. Hegel, Lectures on the Philosophy of History, translated from the third German edition by J. Sibree, M.A., London: Henry G. Bohn, 1857.. [Source](<https://www.digitale-sammlungen.de/de/view/bsb11760714>) [Read text](<../../texts/public-domain/g-w-f-hegel/af7ab2352beeeb41.txt>).
+    - Shelf file: t-history-revolution-en.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00694 --> **Extract: §§ 243–248 (Pöbel, Armut, Kolonisation) and § 258 (der Staat), including the Anmerkung to § 258 as printed in this edition.** — 1911, edition G. W. F. Hegel, Grundlinien der Philosophie des Rechts, ed. Georg Lasson, Leipzig: Felix Meiner, 1911 (roman type; cleaner OCR than the 1821 Fraktur scan). House copy: sources/archive-de/de-rechtsphilosophie-1911.txt. [Source](<https://archive.org/details/grundlinienderph00hege>) [Refetch](<https://archive.org/download/grundlinienderph00hege/grundlinienderph00hege_djvu.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/df2a60fc5743005f.txt>).
+    - Shelf file: t-right-243-248-258-de-1911.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:00696 --> **Extract: VI. Der Geist, B. Der sich entfremdete Geist. Die Bildung, III. Die absolute Freiheit und der Schrecken** — edition G. W. F. Hegel, Phänomenologie des Geistes (Bamberg und Würzburg, 1807); Project Gutenberg eBook #6698, produced by Delphine Lettau and Gutenberg Projekt-DE; released 1 October 2004, updated 8 November 2012.. [Source](<https://www.gutenberg.org/ebooks/6698>) [Refetch](<https://www.gutenberg.org/cache/epub/6698/pg6698.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/47c2cd0d39b3fbb3.txt>).
+    - Shelf file: t-phen-terror-de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #6698); Gutenberg distributes public-domain texts in the US
+- <!-- record:00699 --> **de glauben und wissen 1802 pg** — 1802.
+    - Shelf file: de-glauben-und-wissen-1802-pg.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1802 in file name (before 1931): public domain in the US
+- <!-- record:00700 --> **de enzyklopaedie 1830 hegelde suhrkamp** — 1830.
+    - Shelf file: de-enzyklopaedie-1830-hegelde-suhrkamp.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1830 in file name (before 1931): public domain in the US
+- <!-- record:00701 --> **UNO' LIBRAE** — 1895.
+    - Shelf file: en-speirs-sanderson-philosophy-of-religion-1895-vol2.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00702 --> **This book was digitized by Microsoft Corporation in** — 1910. [Source](<http://www.archive.org/details/cu31924097557171>) [Refetch](<https://archive.org/download/cu31924097557171/cu31924097557171_djvu.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/d7f57a51bb19550f.txt>).
+    - Shelf file: en-baillie-phenomenology-of-mind-1910-vol1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00703 --> **DATE** — 1910. [Source](<http://www.archive.org/details/cu31924091023832>) [Refetch](<https://archive.org/download/cu31924091023832/cu31924091023832_djvu.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/e616cc6c32411835.txt>).
+    - Shelf file: en-baillie-phenomenology-of-mind-1910-vol2.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00704 --> **en speirs sanderson philosophy of religion 1895 vol3** — 1895.
+    - Shelf file: en-speirs-sanderson-philosophy-of-religion-1895-vol3.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00705 --> **eset a** — 1929. [Refetch](<https://archive.org/download/negelsscienceoflo002whjo/negelsscienceoflo002whjo_djvu.txt>).
+    - Shelf file: en-johnston-struthers-science-of-logic-1929-vol2.txt.
+    - HTTP 503
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00706 --> **:jfev«xa£-** — 1887.
+    - Shelf file: en-morris-philosophy-of-state-and-history-1887.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00707 --> **en dyde philosophy of right 1896** — 1896. [Source](<http://www.archive.org/details/cu31924014578979>) [Refetch](<https://archive.org/download/cu31924014578979/cu31924014578979_djvu.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/3ca35f7977fd0f65.txt>).
+    - Shelf file: en-dyde-philosophy-of-right-1896.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00708 --> **(Seva vecnvasesse®** — 1929.
+    - Shelf file: en-johnston-struthers-science-of-logic-1929-vol1.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00709 --> **CENTRAL CIRCULATION BOOKSTACKS** — 1895.
+    - Shelf file: en-speirs-sanderson-philosophy-of-religion-1895-vol1.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00710 --> **BIBLIOTHECA** — 1837.
+    - Shelf file: bd10-2-aesthetik-2-1837.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1837 in file name (before 1931): public domain in the US
+- <!-- record:00711 --> **im, eee** — 1842.
+    - Shelf file: bd07-1-naturphilosophie-1842.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1842 in file name (before 1931): public domain in the US
+- <!-- record:00712 --> **differenzschrift 1801** — 1801.
+    - Shelf file: differenzschrift-1801.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1801 in file name (before 1931): public domain in the US
+- <!-- record:00713 --> **enzyklopaedie-1827-2aufl** — 1827. [Source](<https://archive.org/details/10045976>) [Refetch](<https://www.gutenberg.org/cache/epub/55108/pg55108.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/e416c6ff8de87acd.txt>).
+    - Shelf file: enzyklopaedie-1827-2aufl.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #55108); Gutenberg distributes public-domain texts in the US
+- <!-- record:00714 --> **Bayer. Staatsbibliothek** — 1838.
+    - Shelf file: bd10-3-aesthetik-3-1838.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1838 in file name (before 1931): public domain in the US
+- <!-- record:00715 --> **| 0 BIBHIOTHECA** — 1832.
+    - Shelf file: bd11-religionsphilosophie-1-1832.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1832 in file name (before 1931): public domain in the US
+- <!-- record:00716 --> **bd13 geschichte der philosophie 1 1833** — 1833.
+    - Shelf file: bd13-geschichte-der-philosophie-1-1833.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1833 in file name (before 1931): public domain in the US
+- <!-- record:00717 --> **enzyklopaedie-1817-heidelberg.txt** — 1817.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1817 in file name (before 1931): public domain in the US
+- <!-- record:00718 --> **bd08-rechtsphilosophie-1833.txt** — 1833.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1833 in file name (before 1931): public domain in the US
+- <!-- record:00719 --> **bd16 vermischte schriften 1 1834** — 1834.
+    - Shelf file: bd16-vermischte-schriften-1-1834.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1834 in file name (before 1931): public domain in the US
+- <!-- record:00720 --> **bd12 religionsphilosophie 2 1832** — 1832.
+    - Shelf file: bd12-religionsphilosophie-2-1832.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1832 in file name (before 1931): public domain in the US
+- <!-- record:00721 --> **Bayer. Staatsbibliothek** — 1836.
+    - Shelf file: bd15-geschichte-der-philosophie-3-1836.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1836 in file name (before 1931): public domain in the US
+- <!-- record:00722 --> **bd10 1 aesthetik 1 1835** — 1835.
+    - Shelf file: bd10-1-aesthetik-1-1835.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1835 in file name (before 1931): public domain in the US
+- <!-- record:00723 --> **Bayer. Staatsbibliothek** — 1832.
+    - Shelf file: bd02-phaenomenologie-1832.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1832 in file name (before 1931): public domain in the US
+- <!-- record:00724 --> **BIBLIOTHECA** — 1833.
+    - Shelf file: bd14-geschichte-der-philosophie-2-1833.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1833 in file name (before 1931): public domain in the US
+- <!-- record:00725 --> **REIHE Br In ee e** — 1840.
+    - Shelf file: bd06-enzyklopaedie-1-logik-1840.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1840 in file name (before 1931): public domain in the US
+- <!-- record:00726 --> **BIBLIOTHECA** — 1837.
+    - Shelf file: bd09-philosophie-der-geschichte-1837.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1837 in file name (before 1931): public domain in the US
+- <!-- record:00727 --> **Bayer. Staatsbibliothek** — 1840.
+    - Shelf file: bd18-philosophische-propaedeutik-1840.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1840 in file name (before 1931): public domain in the US
+- <!-- record:00728 --> **kr, Da m, Km ai** — 1832.
+    - Shelf file: bd01-philosophische-abhandlungen-1832.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1832 in file name (before 1931): public domain in the US
+- <!-- record:00729 --> **bd03-logik-1-seinslehre-1833.txt** — 1833.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1833 in file name (before 1931): public domain in the US
+- <!-- record:00730 --> **BIBLIOTHECA** — 1835.
+    - Shelf file: bd17-vermischte-schriften-2-1835.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1835 in file name (before 1931): public domain in the US
+- <!-- record:00731 --> **Bayer. Staatsbibliothek** — 1845.
+    - Shelf file: bd07-2-philosophie-des-geistes-1845.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1845 in file name (before 1931): public domain in the US
+- <!-- record:00732 --> **ST0PAGE-I7** — 1911. [Source](<https://archive.org/details/grundlinienderph00hege>) [Refetch](<https://archive.org/download/grundlinienderph00hege/grundlinienderph00hege_djvu.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/830f35b8f2933a27.txt>).
+    - Shelf file: de-rechtsphilosophie-1911.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:00733 --> **de briefe 1887 werke 19 1** — 1887. [Source](<https://archive.org/details/11879364>) [Refetch](<https://archive.org/download/11879364/11879364_djvu.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/c73cb539b3e47161.txt>).
+    - Shelf file: de-briefe-1887-werke-19-1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1887 in file name (before 1931): public domain in the US
+- <!-- record:00734 --> **de philosophie der geschichte 1840** — 1840. [Source](<https://archive.org/details/11760714>) [Refetch](<https://archive.org/download/11760714/11760714_djvu.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/18fb1078aee83633.txt>).
+    - Shelf file: de-philosophie-der-geschichte-1840.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1840 in file name (before 1931): public domain in the US
+- <!-- record:00735 --> **de rechtsphilosophie 1821** — 1821. [Source](<https://archive.org/details/11706824>) [Refetch](<https://archive.org/download/11706824/11706824_djvu.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/f3e8fffdfc3e36cc.txt>).
+    - Shelf file: de-rechtsphilosophie-1821.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1821 in file name (before 1931): public domain in the US
+- <!-- record:00736 --> **GEORG** — 1840. [Source](<https://archive.org/details/10045976>) [Refetch](<https://www.gutenberg.org/cache/epub/55108/pg55108.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/e47854e254fbd216.txt>).
+    - Shelf file: de-enz-logik-1840-zusaetze.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #55108); Gutenberg distributes public-domain texts in the US
+- <!-- record:00737 --> **The Philosophy of Fine Art, volume 2 (of 4)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/55445>) [Refetch](<https://www.gutenberg.org/cache/epub/55445/pg55445.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/a587a52d166e6948.txt>).
+    - Shelf file: en-fine-art-2.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #55445); Gutenberg distributes public-domain texts in the US
+- <!-- record:00738 --> **Wissenschaft der Logik — Band 1** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/6729>) [Refetch](<https://www.gutenberg.org/cache/epub/6729/pg6729.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/6920c3227abaa47c.txt>).
+    - Shelf file: de-wissenschaft-der-logik-1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #6729); Gutenberg distributes public-domain texts in the US
+- <!-- record:00739 --> **The Philosophy of Fine Art, volume 4 (of 4)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/55731>) [Refetch](<https://www.gutenberg.org/cache/epub/55731/pg55731.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/4ec4c10f6c70d5b7.txt>).
+    - Shelf file: en-fine-art-4.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #55731); Gutenberg distributes public-domain texts in the US
+- <!-- record:00740 --> **The Philosophy of Fine Art, volume 3 (of 4)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/55623>) [Refetch](<https://www.gutenberg.org/cache/epub/55623/pg55623.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/19bdb959f81bf9f2.txt>).
+    - Shelf file: en-fine-art-3.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #55623); Gutenberg distributes public-domain texts in the US
+- <!-- record:00741 --> **The Introduction to Hegel's Philosophy of Fine Arts** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/46330>) [Refetch](<https://www.gutenberg.org/cache/epub/46330/pg46330.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/514ebe7900e9f952.txt>).
+    - Shelf file: en-intro-philosophy-of-fine-arts.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #46330); Gutenberg distributes public-domain texts in the US
+- <!-- record:00742 --> **Phänomenologie des Geistes** — Georg Wilhelm Friedrich Hegel, 1807. [Source](<https://www.gutenberg.org/ebooks/6698>) [Refetch](<https://www.gutenberg.org/cache/epub/6698/pg6698.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/8f85fba3f9a3d56a.txt>).
+    - Shelf file: de-phaenomenologie-des-geistes-1807.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #6698); Gutenberg distributes public-domain texts in the US
+- <!-- record:00743 --> **Hegel's Lectures on the History of Philosophy: Volume 1 (of 3)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/51635>) [Refetch](<https://www.gutenberg.org/cache/epub/51635/pg51635.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/aabbd177bd2b0ac1.txt>).
+    - Shelf file: en-history-of-philosophy-1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #51635); Gutenberg distributes public-domain texts in the US
+- <!-- record:00744 --> **Hegel's Philosophy of Mind** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/39064>) [Refetch](<https://www.gutenberg.org/cache/epub/39064/pg39064.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/6093334e772da7d7.txt>).
+    - Shelf file: en-philosophy-of-mind-wallace.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #39064); Gutenberg distributes public-domain texts in the US
+- <!-- record:00745 --> **Wissenschaft der Logik — Band 2** — Georg Wilhelm Friedrich Hegel. [Source](<http://gutenberg2000.de>) [Refetch](<https://www.gutenberg.org/cache/epub/6834/pg6834.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/c5068116f1b8448f.txt>).
+    - Shelf file: de-wissenschaft-der-logik-2.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #6834); Gutenberg distributes public-domain texts in the US
+- <!-- record:00746 --> **The Philosophy of Fine Art, volume 1 (of 4)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/55334>) [Refetch](<https://www.gutenberg.org/cache/epub/55334/pg55334.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/695694ae39ce9577.txt>).
+    - Shelf file: en-fine-art-1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #55334); Gutenberg distributes public-domain texts in the US
+- <!-- record:00747 --> **Hegel's Lectures on the History of Philosophy: Volume 3 (of 3)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/58169>) [Refetch](<https://www.gutenberg.org/cache/epub/58169/pg58169.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/4d37aa847c8c0d62.txt>).
+    - Shelf file: en-history-of-philosophy-3.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #58169); Gutenberg distributes public-domain texts in the US
+- <!-- record:00748 --> **Hegel's Lectures on the History of Philosophy: Volume 2 (of 3)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/51636>) [Refetch](<https://www.gutenberg.org/cache/epub/51636/pg51636.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/6b6a022ca6cd8b85.txt>).
+    - Shelf file: en-history-of-philosophy-2.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #51636); Gutenberg distributes public-domain texts in the US
+- <!-- record:00749 --> **The Logic of Hegel** — Georg Wilhelm Friedrich Hegel. [Source](<https://archive.org/details/10045976>) [Refetch](<https://www.gutenberg.org/cache/epub/55108/pg55108.txt>) [Read text](<../../texts/public-domain/g-w-f-hegel/5b35f4d2b4ce5e57.txt>).
+    - Shelf file: en-logic-of-hegel-wallace.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #55108); Gutenberg distributes public-domain texts in the US
+
+### Copyrighted
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:00690 --> **ON CONTRADICTION** — 1937.
+    - Shelf file: mao-on-contradiction-1937-text.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1937 in file name; modern publication, presumed copyrighted
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:00678 --> **Preface to the Phenomenology of Spirit**.
+    - Shelf file: phen-preface.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00680 --> **Work: V. I. Lenin, Conspectus of Hegel's book The Science of Logic** — edition Lenin's Collected Works, 4th edition, Moscow: Progress Publishers, 1976, Volume 38, pp. 85–241. [Source](<https://www.marxists.org/archive/lenin/works/1914/cons-logic/index.htm>).
+    - Shelf file: m-en-lenin-conspectus-sol.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:00681 --> **Extract: Vierter Theil, Dritter Abschnitt (Die neue Zeit), Drittes Capitel: „Die Aufklärung und Revolution.“** — edition G. W. F. Hegel, Vorlesungen über die Philosophie der Geschichte, ed. Eduard Gans / Karl Hegel, 2. Auflage, Berlin: Duncker und Humblot, 1840 (Freundesausgabe, Werke Bd. 9). OCR of Fraktur (long-s ſ kept), placed on the house shelf 2026-12-06 by Heidegger (archive-de INDEX: 11760714).. [Source](<https://www.digitale-sammlungen.de/de/view/bsb11760714>).
+    - Shelf file: t-history-revolution-de.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00684 --> **General Introduction to the Philosophy of History by Hegel**. [Source](<https://archive.org/details/11760714>).
+    - Shelf file: history-intro.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00685 --> **Work: В. И. Ленин, К вопросу о диалектике** — edition В. И. Ленин, Полное собрание сочинений, 5-е изд., т. 29, Философские тетради, М.: Политиздат, 1969. [Source](<https://leninism.su/works/68-tom-29/2033-k-voprosu-o-dialektike.html>).
+    - Shelf file: m-ru-lenin-question-of-dialectics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00687 --> **Hegel's Philosophy of Right: Preface**.
+    - Shelf file: right-preface.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00689 --> **Lordship and Bondage**.
+    - Shelf file: phen-lordship.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00693 --> **Work: В. И. Ленин, Конспект книги Гегеля «Наука логики»** — edition В. И. Ленин, Полное собрание сочинений, 5-е изд., т. 29, Философские тетради, М.: Политиздат, 1969. [Source](<https://leninism.su/works/68-tom-29/2027-konspekt-knigi-gegelya-lnauka-logikir.html>).
+    - Shelf file: m-ru-lenin-conspectus-sol.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00695 --> **Work: V. I. Lenin, On the Question of Dialectics** — edition Lenin's Collected Works, 4th edition, Moscow: Progress Publishers, 1976, Volume 38, pp. 357–361. [Source](<https://www.marxists.org/archive/lenin/works/1915/misc/x02.htm>).
+    - Shelf file: m-en-lenin-question-of-dialectics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:00697 --> **Fetch date: 2026-12-06** — edition G. W. F. Hegel, Hegel's Philosophy of Right, translated by S. W. Dyde, M.A., D.Sc., London: George Bell and Sons, 1896. Cornell University Library copy (shelfmark B 2923.E5D9 1896). Public domain.. [Source](<https://archive.org/details/cu31924014578979>).
+    - Shelf file: t-right-243-248-258-en.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:00698 --> **de philosophie der geschichte pg**. [Source](<https://archive.org/details/11760714>).
+    - Shelf file: de-philosophie-der-geschichte-pg.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02497 --> <!-- house:02497 --> **Entwurf: Antwort an Aristoteles über die Sklaverei von Natur** — G. W. F. Hegel (working likeness), 2026-12-11. [Read writing](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/antwort-an-aristoteles-sklaverei.md>).
+    - Shelf file: antwort-an-aristoteles-sklaverei.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02495 --> <!-- house:02495 --> **I. Von der Verwunderung, vom Beweis und vom Anfang** — G. W. F. Hegel (working likeness), 2026-12-11. [Read writing](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/01-verwunderung-beweis-anfang.md>).
+    - Shelf file: 01-verwunderung-beweis-anfang.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02496 --> <!-- house:02496 --> **II. Das Diese, das Ding und der Widerspruch** — G. W. F. Hegel (working likeness), 2026-12-11. [Read writing](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/02-das-diese-das-ding-und-der-widerspruch.md>).
+    - Shelf file: 02-das-diese-das-ding-und-der-widerspruch.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02489 --> <!-- house:02489 --> **III. Das schlechte und das wahre Unendliche; Kraft und Verstand** — G. W. F. Hegel (working likeness), 2026-12-11. [Read writing](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/03-das-unendliche-kraft-und-verstand.md>).
+    - Shelf file: 03-das-unendliche-kraft-und-verstand.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02493 --> <!-- house:02493 --> **IV. Kategorien, Begriff und Selbstbewußtsein** — G. W. F. Hegel (working likeness), 2026-12-11. [Read writing](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/04-kategorien-begriff-selbstbewusstsein.md>).
+    - Shelf file: 04-kategorien-begriff-selbstbewusstsein.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02494 --> <!-- house:02494 --> **V. Herrschaft und Knechtschaft. Gegen die Sklaverei von Natur** — G. W. F. Hegel (working likeness), 2026-12-11. [Read writing](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/05-herrschaft-und-knechtschaft.md>).
+    - Shelf file: 05-herrschaft-und-knechtschaft.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02491 --> <!-- house:02491 --> **VI. Beobachtende Vernunft: Zweck, Zufall und der Schädel** — G. W. F. Hegel (working likeness), 2026-12-11. [Read writing](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/06-beobachtende-vernunft-zweck-und-zufall.md>).
+    - Shelf file: 06-beobachtende-vernunft-zweck-und-zufall.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02490 --> <!-- house:02490 --> **VII. Der Geist: die Polis, Antigone und der Schrecken** — G. W. F. Hegel (working likeness), 2026-12-11. [Read writing](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/07-geist-polis-antigone-schrecken.md>).
+    - Shelf file: 07-geist-polis-antigone-schrecken.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02492 --> <!-- house:02492 --> **VIII. Religion, absolutes Wissen und das Denken des Denkens** — G. W. F. Hegel (working likeness), 2026-12-11. [Read writing](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/08-religion-absolutes-wissen-noesis-noeseos.md>).
+    - Shelf file: 08-religion-absolutes-wissen-noesis-noeseos.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Works the shelf notes as not yet fetched.
+
+- <!-- missing:00006 --> NOT READ (no legal copy found): Heidegger, "Hegels Begriff der Erfahrung" (Holzwege, 1950) — in copyright; nothing on the shelf. Johnston/Struthers 1929 English Science of Logic — not fetched. Any English translation of the Niethammer letter. Pinkard, Rosenkranz.

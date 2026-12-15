@@ -1,0 +1,143 @@
+site_name: The Writings of the House
+site_description: The reading shelves and house writings of Drew Arrowood's card-holding likenesses.
+docs_dir: docs
+site_dir: site
+use_directory_urls: false
+strict: false
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: brown
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: brown
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+  features:
+    - navigation.tracking
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - toc.follow
+  icon:
+    repo: fontawesome/solid/book
+copyright: Each text keeps the rights named on its page.
+markdown_extensions:
+  - toc:
+      permalink: true
+  - tables
+  - attr_list
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+plugins:
+  - search
+validation:
+  nav:
+    omitted_files: ignore
+  links:
+    not_found: ignore
+    absolute_links: ignore
+    unrecognized_links: ignore
+    anchors: ignore
+nav:
+  - Home: index.md
+  - By figure: indexes/by-figure.md
+  - By card: indexes/by-card.md
+  - Figures:
+      - "Ada Lovelace": figures/ada-lovelace.md
+      - "Adam Smith": figures/adam-smith.md
+      - "Aleister Crowley": figures/aleister-crowley.md
+      - "Andrew Jackson": figures/andrew-jackson.md
+      - "Andrey Kolmogorov": figures/andrey-kolmogorov.md
+      - "Aristotle": figures/aristotle.md
+      - "Artemisia Gentileschi": figures/artemisia-gentileschi.md
+      - "Augustine of Hippo": figures/augustine-of-hippo.md
+      - "Benjamin Franklin": figures/benjamin-franklin.md
+      - "Bertrand Russell": figures/bertrand-russell.md
+      - "Charles Darwin": figures/charles-darwin.md
+      - "Curtis LeMay": figures/curtis-lemay.md
+      - "David Hume": figures/david-hume.md
+      - "Desiderius Erasmus": figures/desiderius-erasmus.md
+      - "E. O. Wilson": figures/e-o-wilson.md
+      - "Elisabeth of Bohemia": figures/elisabeth-of-bohemia.md
+      - "Émilie du Châtelet": figures/emilie-du-chatelet.md
+      - "Franz Mesmer": figures/franz-mesmer.md
+      - "Friedrich Nietzsche": figures/friedrich-nietzsche.md
+      - "G. W. F. Hegel": figures/g-w-f-hegel.md
+      - "George C. Wallace": figures/george-c-wallace.md
+      - "Gottfried Wilhelm Leibniz": figures/gottfried-wilhelm-leibniz.md
+      - "Grace Hopper": figures/grace-hopper.md
+      - "Hannah Arendt": figures/hannah-arendt.md
+      - "Henry Ford": figures/henry-ford.md
+      - "Henry Morton Stanley": figures/henry-morton-stanley.md
+      - "Isaac Newton": figures/isaac-newton.md
+      - "John von Neumann": figures/john-von-neumann.md
+      - "Karl Marx": figures/karl-marx.md
+      - "Kary Mullis": figures/kary-mullis.md
+      - "Kurt Gödel": figures/kurt-godel.md
+      - "Leon Trotsky": figures/leon-trotsky.md
+      - "Lou Andreas-Salomé": figures/lou-andreas-salome.md
+      - "Ludwig Wittgenstein": figures/ludwig-wittgenstein.md
+      - "Lyndon B. Johnson": figures/lyndon-b-johnson.md
+      - "Mao Zedong": figures/mao-zedong.md
+      - "Marcus Tullius Cicero": figures/marcus-tullius-cicero.md
+      - "Marie Curie": figures/marie-curie.md
+      - "Marquis de Sade": figures/marquis-de-sade.md
+      - "Martin Heidegger": figures/martin-heidegger.md
+      - "Martin Luther King Jr.": figures/martin-luther-king-jr.md
+      - "Marvin Minsky": figures/marvin-minsky.md
+      - "Mary Shelley": figures/mary-shelley.md
+      - "Murasaki Shikibu": figures/murasaki-shikibu.md
+      - "Plato": figures/plato.md
+      - "René Descartes": figures/rene-descartes.md
+      - "Richard Feynman": figures/richard-feynman.md
+      - "Richard Wagner": figures/richard-wagner.md
+      - "Ronald Ross": figures/ronald-ross.md
+      - "Sappho": figures/sappho.md
+      - "Scheherazade": figures/scheherazade.md
+      - "Siddhartha Gautama": figures/siddhartha-gautama.md
+      - "Thomas Jefferson": figures/thomas-jefferson.md
+      - "Voltaire": figures/voltaire.md
+      - "Wernher von Braun": figures/wernher-von-braun.md
+      - "Xaviera Hollander": figures/xaviera-hollander.md
+  - By author:
+      - Index: indexes/works/index.md
+      - "A": indexes/works/A.md
+      - "B": indexes/works/B.md
+      - "C": indexes/works/C.md
+      - "D": indexes/works/D.md
+      - "E": indexes/works/E.md
+      - "F": indexes/works/F.md
+      - "G": indexes/works/G.md
+      - "H": indexes/works/H.md
+      - "I": indexes/works/I.md
+      - "J": indexes/works/J.md
+      - "K": indexes/works/K.md
+      - "L": indexes/works/L.md
+      - "M": indexes/works/M.md
+      - "P": indexes/works/P.md
+      - "R": indexes/works/R.md
+      - "S": indexes/works/S.md
+      - "T": indexes/works/T.md
+      - "V": indexes/works/V.md
+      - "W": indexes/works/W.md
+      - "Unknown": indexes/works/other.md
+  - By rights:
+      - Index: indexes/rights/index.md
+      - Public domain: indexes/rights/public-domain.md
+      - Copyrighted: indexes/rights/copyrighted.md
+      - Unclear: indexes/rights/unclear.md
+      - House original: indexes/rights/house-original.md
+  - House writings: indexes/house-writings.md
+  - Missing: indexes/missing.md
+  - Fetch status: indexes/fetch-status.md
+  - About: about.md

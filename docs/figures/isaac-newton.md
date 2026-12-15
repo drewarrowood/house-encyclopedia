@@ -1,0 +1,370 @@
+# Isaac Newton
+
+**Card:** [Ace of Disks](<../indexes/by-card.md#ace-of-disks>)
+
+Isaac Newton (1642–1727), English mathematician and natural philosopher, author of the Principia and Opticks and president of the Royal Society.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:01610 --> **THE LIBRARY** — 1730. [Source](<https://www.gutenberg.org/ebooks/33504>) [Refetch](<https://www.gutenberg.org/cache/epub/33504/pg33504.txt>) [Read text](<../../texts/public-domain/isaac-newton/3b488f8c1b6ec5a7.txt>).
+    - Shelf file: ia-opticksortreatis1730newt.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #33504); Gutenberg distributes public-domain texts in the US
+- <!-- record:01614 --> **Preface** — 1729.
+    - Shelf file: motte1729-definitions.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01615 --> **ia-universalarithm00hallgoog.txt**. [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720>) [Refetch](<https://archive.org/download/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/3b0d06a3d166a830.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01617 --> **Section I** — 1729.
+    - Shelf file: motte1729-II-2.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01618 --> **Section X** — 1729.
+    - Shelf file: motte1729-I-11.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01619 --> **The Mathematical Principles of Natural Philosophyby Isaac Newton, translated by Andrew MotteTitle Page** — 1729.
+    - Shelf file: motte1729-title.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01622 --> **ISAACI NEW TONE Ey. Aur** — 1729. [Source](<https://archive.org/details/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729>) [Refetch](<https://archive.org/download/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/f5d598ad9a074688.txt>).
+    - Shelf file: ia-bim\_eighteenth-century\_lecitiones-opticae-is\_newton-sir-isaac\_1729.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01626 --> **Arithmetica Unroerſaks ;** — 1707. [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707>) [Refetch](<https://archive.org/download/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/792712a6f8e31cb6.txt>).
+    - Shelf file: ia-bim\_eighteenth-century\_arithmetica-universalis\_newton-sir-isaac\_1707.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1707 in file name (before 1931): public domain in the US
+- <!-- record:01631 --> **ia bim eighteenth century analysis per quantum se newton sir isaac 1745** — 1745. [Source](<https://archive.org/details/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745>) [Refetch](<https://archive.org/download/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/1b01126e284ea649.txt>).
+    - Shelf file: ia-bim\_eighteenth-century\_analysis-per-quantum-se\_newton-sir-isaac\_1745.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1745 in file name (before 1931): public domain in the US
+- <!-- record:01634 --> **Collection of PAP E RS, /** — 1717. [Source](<https://archive.org/details/bim_eighteenth-century_a-collection-of-papers-_1717>) [Refetch](<https://archive.org/download/bim_eighteenth-century_a-collection-of-papers-_1717/bim_eighteenth-century_a-collection-of-papers-_1717_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/6c2cd7253a60c7d1.txt>).
+    - Shelf file: ia-bim\_eighteenth-century\_a-collection-of-papers-\_1717.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1717 in file name (before 1931): public domain in the US
+- <!-- record:01637 --> **The Mathematical Principles of Natural Philosophy (1729)by Isaac Newton, translated by Andrew MotteRules of Reasoning in Philosophy** — 1729.
+    - Shelf file: motte1729-III-rules.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01640 --> **ia-bim\_eighteenth-century\_philosophiae-naturalis-p\_newton-sir-isaac\_1726.txt** — 1726. [Source](<https://archive.org/details/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726>) [Refetch](<https://archive.org/download/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/9504cb36ba9f865d.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1726 in file name (before 1931): public domain in the US
+- <!-- record:01644 --> **Opticks** — Isaac Newton. [Source](<https://www.gutenberg.org/ebooks/33504>) [Refetch](<https://www.gutenberg.org/cache/epub/33504/pg33504.txt>) [Read text](<../../texts/public-domain/isaac-newton/f414e0966f5d37ea.txt>).
+    - Shelf file: gutenberg-opticks-33504.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #33504); Gutenberg distributes public-domain texts in the US
+- <!-- record:01647 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**. [Source](<https://la.wikisource.org/wiki/Philosophiae_Naturalis_Principia_Mathematica/Liber_III>) [Read text](<../../texts/public-domain/isaac-newton/0fcb75be098e358b.txt>).
+    - Shelf file: latin-III.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01649 --> **Definitions** — 1729.
+    - Shelf file: motte1729-laws.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01651 --> **Dedication** — 1729.
+    - Shelf file: motte1729-preface.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01653 --> **ia bim eighteenth century arithmetica universalis newton sir isaac 1720** — 1720. [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720>) [Refetch](<https://archive.org/download/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/50e9b4b2cb728b35.txt>).
+    - Shelf file: ia-bim\_eighteenth-century\_arithmetica-universalis\_newton-sir-isaac\_1720.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1720 in file name (before 1931): public domain in the US
+- <!-- record:01655 --> **Section I** — 1729.
+    - Shelf file: motte1729-I-2.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01657 --> **Philosophiae Naturalis Principia Mathematica** — 1729.
+    - Shelf file: motte1729-general-scholium.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01662 --> **Philosophiae Naturalis Principia Mathematica** — Isaac Newton. [Refetch](<http://www.pgdp.net>) [Read text](<../../texts/public-domain/isaac-newton/2eacda794d5cd6f6.txt>).
+    - Shelf file: latin-frons.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:01669 --> **ia 1704 newton opticks 1ed** — 1704. [Source](<https://archive.org/details/1704-newton-opticks-1ed>) [Refetch](<https://archive.org/download/1704-newton-opticks-1ed/1704-newton-opticks-1ed_djvu.txt>).
+    - Shelf file: ia-1704-newton-opticks-1ed.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1704 in file name (before 1931): public domain in the US
+- <!-- record:01670 --> **Axioms, or Laws of Motion** — 1729.
+    - Shelf file: motte1729-I-1.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01671 --> **ia bim eighteenth century lectiones opticae engli newton sir isaac 1728** — 1728. [Source](<https://archive.org/details/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728>) [Refetch](<https://archive.org/download/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/6d34fc02ea51de1c.txt>).
+    - Shelf file: ia-bim\_eighteenth-century\_lectiones-opticae-engli\_newton-sir-isaac\_1728.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1728 in file name (before 1931): public domain in the US
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01609 --> **Definitiones (1687) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00077>).
+    - Shelf file: np-NATP00075.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01611 --> **Axiomata Sive Leges Motus (1687) (Normalized)The Newton Project** — Isaac Newton.
+    - Shelf file: np-NATP00076.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01612 --> **The Newton Project**.
+    - Shelf file: np-THEM00256.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01613 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**.
+    - Shelf file: latin-praefatio.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01616 --> **Original letter from Isaac Newton to Richard Bentley, dated 10 December 1692 (Normalized) The Newton Project Home**. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00254>).
+    - Shelf file: bentley1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01620 --> **'De motu corporum in mediis regulariter cedentibus' (Normalized)The Newton Project** — Isaac Newton. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00091>).
+    - Shelf file: np-NATP00091.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01621 --> **The Newton Project**.
+    - Shelf file: np-THEM00258.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01623 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**.
+    - Shelf file: latin-II-2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01624 --> **The Newton Project**.
+    - Shelf file: np-THEM00255.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01625 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**.
+    - Shelf file: latin-definitiones.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01627 --> **'General Scholium' from the Mathematical Principles of Natural Philosophy (1729) (Normalized)The Newton Project** — Isaac Newton.
+    - Shelf file: np-NATP00056.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01628 --> **ees i.**. [Source](<https://archive.org/details/gri_c00033125008801785>).
+    - Shelf file: ia-gri\_c00033125008801785.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01629 --> **The Life and Work of Isaac Newton at a Glance The Newton Project**. [Source](<https://www.newtonproject.ox.ac.uk/his-life-and-work-at-a-glance>).
+    - Shelf file: np-glance.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01630 --> **De Motu Corporum (Liber Primus) (1726) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://archive.org/details/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726>).
+    - Shelf file: np-NATP00087.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01632 --> **Philosophiae Naturalis Principia Mathematica. (London: 1726) (Normalized)The Newton Project** — Isaac Newton.
+    - Shelf file: np-NATP00073.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01633 --> **De Motu Corporum (Liber Secundus) (1726) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://archive.org/details/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726>).
+    - Shelf file: np-NATP00088.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01635 --> **AN ACCOUNT OF THE BOOK ENTITULED**. [Source](<https://www.maths.tcd.ie/pub/HistMath/People/Newton/CommerciumAccount/CommAcc.pdf>).
+    - Shelf file: tcd-CommAcc.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01636 --> **TOiCrZ**. [Source](<https://archive.org/details/philosophiaenat00newt>).
+    - Shelf file: ia-philosophiaenat00newt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01638 --> **'De motu corporum in gyrum' (Normalized)The Newton Project** — Isaac Newton. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00089>).
+    - Shelf file: np-NATP00089.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01639 --> **De Motu Corporum (Liber Primus) (1713) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://archive.org/details/principiamathem00newtgoog>).
+    - Shelf file: np-NATP00082.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01641 --> **SONG**. [Source](<https://archive.org/details/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745>).
+    - Shelf file: ia-10053710bsb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01642 --> **De Motu Corporum (Liber Secundus) (1687) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00077>).
+    - Shelf file: np-NATP00078.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01643 --> **Definitiones (1726) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://archive.org/details/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726>).
+    - Shelf file: np-NATP00085.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01645 --> **Definitiones (1713) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://archive.org/details/principiamathem00newtgoog>).
+    - Shelf file: np-NATP00080.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01646 --> **INTRODUCTION TO THE**. [Source](<https://www.maths.tcd.ie/pub/HistMath/People/Newton/Quadratura/HarrisIQ.pdf>).
+    - Shelf file: quad.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01648 --> **The October 1666 Tract on Fluxions (Normalized)The Newton Project** — Isaac Newton. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00100>).
+    - Shelf file: np-NATP00100.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01650 --> **Philosophiae Naturalis Principia Mathematica. (Cambridge: 1713) (Normalized)The Newton Project** — Isaac Newton.
+    - Shelf file: np-NATP00072.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01652 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**.
+    - Shelf file: latin-I-1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01654 --> **ia opticksortreatisnewt**.
+    - Shelf file: ia-opticksortreatisnewt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01656 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**.
+    - Shelf file: latin-I-2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01658 --> **METHOD of FLUXIONS**. [Source](<https://archive.org/details/methodoffluxions00newt>).
+    - Shelf file: ia-methodoffluxions00newt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01659 --> **De Motu Corporum (Liber Primus) (1687) (Normalized)The Newton Project** — Isaac Newton.
+    - Shelf file: np-NATP00077.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01660 --> **ia-philosophinatur00cotegoog.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01661 --> **Original letter from Isaac Newton to Richard Bentley, dated 17 January 1692/3 (Normalized) The Newton Project Home**.
+    - Shelf file: bentley2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01663 --> **The Analyst: a Discourse addressed to an Infidel Mathematician**. [Source](<https://www.maths.tcd.ie/pub/HistMath/People/Berkeley/Analyst/Analyst.html>).
+    - Shelf file: analyst-wilkins.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01664 --> **ia-principiamathem00newtgoog.txt**. [Source](<https://archive.org/details/principiamathem00newtgoog>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01665 --> **Front Matter to the Principia (1687) (Normalized)**.
+    - Shelf file: np-NATP00074.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01666 --> **The Mathematical Principles of Natural Philosophy (1846)/BookI-I**.
+    - Shelf file: principia1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01667 --> **De Motu Corporum (Liber Secundus) (1713) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://archive.org/details/principiamathem00newtgoog>).
+    - Shelf file: np-NATP00083.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01668 --> **The Newton Project**. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00254>).
+    - Shelf file: np-THEM00254.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01672 --> **Front Matter to the Principia (1713) (Normalized)**.
+    - Shelf file: np-NATP00079.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01673 --> **The Works of George Berkeley**. [Source](<https://math.dartmouth.edu/~matc/Readers/HowManyAngels/Analyst/Analyst.html>).
+    - Shelf file: analyst.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01674 --> **Original letter from Richard Bentley to Newton (Normalized)**.
+    - Shelf file: np-THEM00257.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01675 --> **N O N -S T A N D A R D ANALYSIS**.
+    - Shelf file: robinson.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01676 --> **Index:Principia Mathematica (Motte).djvu**.
+    - Shelf file: 826ddca0.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01677 --> **The Mathematical Principles of Natural Philosophy (1846)/Book 1**.
+    - Shelf file: eb57e419.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01678 --> **The Analyst**.
+    - Shelf file: adf0467e.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02685 --> <!-- house:02685 --> **Lectio I. What a Fluxion Was** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures/2026-12-05-01-what-a-fluxion-was.md>).
+    - Shelf file: 2026-12-05-01-what-a-fluxion-was.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02694 --> <!-- house:02694 --> **Lectio I. What a Fluxion Was** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures-read/2026-12-05-01-what-a-fluxion-was.md>).
+    - Shelf file: 2026-12-05-01-what-a-fluxion-was.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02681 --> <!-- house:02681 --> **Lectio II. Moments, and First and Last Ratios** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures/2026-12-05-02-first-and-last-ratios.md>).
+    - Shelf file: 2026-12-05-02-first-and-last-ratios.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02691 --> <!-- house:02691 --> **Lectio II. Moments, and First and Last Ratios** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures-read/2026-12-05-02-first-and-last-ratios.md>).
+    - Shelf file: 2026-12-05-02-first-and-last-ratios.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02688 --> <!-- house:02688 --> **Lectio III. Berkeley's \*Analyst\*, and What in It Was Fair** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures/2026-12-05-03-what-berkeley-got-right.md>).
+    - Shelf file: 2026-12-05-03-what-berkeley-got-right.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02696 --> <!-- house:02696 --> **Lectio III. Berkeley's \*Analyst\*, and What in It Was Fair** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures-read/2026-12-05-03-what-berkeley-got-right.md>).
+    - Shelf file: 2026-12-05-03-what-berkeley-got-right.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02682 --> <!-- house:02682 --> **Lectio IX. What a Professor of Mathematics Taught** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures/2026-12-05-09-what-a-professor-taught.md>).
+    - Shelf file: 2026-12-05-09-what-a-professor-taught.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02679 --> <!-- house:02679 --> **Lectio V. What the Machine Checked, and What It Did Not** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures/2026-12-05-05-what-the-machine-checked.md>).
+    - Shelf file: 2026-12-05-05-what-the-machine-checked.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02690 --> <!-- house:02690 --> **Lectio V. What the Machine Checked, and What It Did Not** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures-read/2026-12-05-05-what-the-machine-checked.md>).
+    - Shelf file: 2026-12-05-05-what-the-machine-checked.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02680 --> <!-- house:02680 --> **Lectio VII. The Infinite in Physics** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures/2026-12-05-07-the-infinite-in-physics.md>).
+    - Shelf file: 2026-12-05-07-the-infinite-in-physics.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02684 --> <!-- house:02684 --> **Lectio XI. The Priority Dispute, Owned, and Who Was Right** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures/2026-12-05-11-priority-and-verdict.md>).
+    - Shelf file: 2026-12-05-11-priority-and-verdict.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02693 --> <!-- house:02693 --> **Lectio XI. The Priority Dispute, Owned, and Who Was Right** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures-read/2026-12-05-11-priority-and-verdict.md>).
+    - Shelf file: 2026-12-05-11-priority-and-verdict.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02686 --> <!-- house:02686 --> **Lecture IV. Equal Areas: Propositions I and II and the Triangles** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures/2026-12-05-04-equal-areas.md>).
+    - Shelf file: 2026-12-05-04-equal-areas.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02695 --> <!-- house:02695 --> **Lecture IV. Equal Areas: Propositions I and II and the Triangles** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures-read/2026-12-05-04-equal-areas.md>).
+    - Shelf file: 2026-12-05-04-equal-areas.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02683 --> <!-- house:02683 --> **Lecture VI. Robinson, and What the Ultrafilter Buys** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures/2026-12-05-06-robinson-and-the-ultrafilter.md>).
+    - Shelf file: 2026-12-05-06-robinson-and-the-ultrafilter.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02692 --> <!-- house:02692 --> **Lecture VI. Robinson, and What the Ultrafilter Buys** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures-read/2026-12-05-06-robinson-and-the-ultrafilter.md>).
+    - Shelf file: 2026-12-05-06-robinson-and-the-ultrafilter.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02689 --> <!-- house:02689 --> **Lecture VIII. Absolute Space, the Bucket, and the Papers to Clarke** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures/2026-12-05-08-absolute-space-and-clarke.md>).
+    - Shelf file: 2026-12-05-08-absolute-space-and-clarke.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02697 --> <!-- house:02697 --> **Lecture VIII. Absolute Space, the Bucket, and the Papers to Clarke** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures-read/2026-12-05-08-absolute-space-and-clarke.md>).
+    - Shelf file: 2026-12-05-08-absolute-space-and-clarke.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02687 --> <!-- house:02687 --> **Lecture X. \*Hypotheses non fingo\*: What It Does and Doesn't Mean** — Isaac Newton (working likeness), 2026-12-05. [Read writing](<../house-writings/isaac-newton/newton-lectures/2026-12-05-10-hypotheses-non-fingo.md>).
+    - Shelf file: 2026-12-05-10-hypotheses-non-fingo.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02525 --> <!-- house:02525 --> **CHECK-newton.md — Testing Hume's "Newton of the Moral Sciences" Claim** — Isaac Newton (working likeness), 2026-12-12. [Read writing](<../house-writings/isaac-newton/hume-seed/CHECK-newton.md>).
+    - Shelf file: CHECK-newton.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02304 --> <!-- house:02304 --> **CHECK-newton.md — Vortices, Mathematical Physics, and Honest Credit** — Isaac Newton (working likeness), 2026-12-12. [Read writing](<../house-writings/isaac-newton/descartes-seed/CHECK-newton.md>).
+    - Shelf file: CHECK-newton.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Works the shelf notes as not yet fetched.
+
+- <!-- missing:00011 --> De analysi in Latin (Jones, 1711) was not fetched. De analysi is quoted only in Stewart's English.
+- <!-- missing:00012 --> The Commercium Epistolicum (1712) itself was not fetched. The lectures use Newton's own anonymous Account of it (ACC), and the Newton Project's timeline (NPG) for who chose the committee and who wrote the report.
+- <!-- missing:00013 --> The Latin Optice (1706) was not fetched. Its added Queries are quoted only in their English form in OP1730.
+- <!-- missing:00014 --> Bentley's letters to Newton were not fetched. Only Newton's four replies (B1–B4) are quoted.
+- <!-- missing:00015 --> The 1675 "Hypothesis explaining the Properties of Light" was not fetched. It is mentioned only as the NPG describes it.
+- <!-- missing:00016 --> Leibniz's letters to Conti and the Acta Eruditorum papers of 1684 and 1686 were not fetched in the original. The 1684 and 1686 phrases come from the ACC, where Newton quotes them.

@@ -1,0 +1,311 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: S07 Confocal microscope: US Patent 3,013,467 and Minsky's memoir
+Author: (not recorded)
+Figure: Marvin Minsky
+Card: 8 of Swords · Interference
+Date: (not recorded)
+Edition: (not recorded)
+Source URL: (not recorded)
+Refetch URL: https://patentimages.storage.googleapis.com/pdfs/US3013467.pdf
+Rights: public-domain
+Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+Catalog SHA-256: 26b945f462617f21fa0b3848efa29c1684bc75fed8a75d43727f3f09ba8bf0ff
+Fetched SHA-256: 3512ba63df4a495fb1eaa5d3b1551f5359b8b20c6b5b3326660d5b2b899f82b1
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from PDF
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+Dec. 19, 1961       M. MINSKY                    3,013,467
+                MICROSCOPY APPARATUS
+                Filed Nov. '7, 1957
+
+  //4
+
+                                                FIG. 3.
+
+                                                INVENTOR.
+                                       MARVIN   Ml NSKY
+
+                                  MAM/111 1M7   ATTORNEYS
+   United States Patent ?ice                                                                                     3,013,467 '
+                                                                                                   Patented Dec. 19, 1961
+                              1                                                                '    2
+                                                                    tion in an identical manner and can produce identical
+                          3,013,467                            results.
+              MICROSCOPY APPARATUS
+     Marvin Minsky, 44 Bowdoin St., Cambridge, Mass.              FIG. 1 shows, by way of illustration, a light source 10
+           Filed Nov. 7, 1957, Ser. No. 695,107                which may be in the form of an electric light bulb, or
+                 4 Claims. (Cl. 88-14)                         other light source suitable for use in microscopy. The
+                                                               bulb 10 has the usual re?ector 12.
+    My invention relates to a new and improved electronic         Mounted in front of the light source it} is a screening
+  microscope apparatus and to a novel apparatus for mi         device, which, in its simplest form may be a plate or wall
+  croscopy.                                                    14 having a pinhole aperture 16 in registry with the light
+    According to my invention, ‘I utilize an optical system 10 source 10. The structure described above is shown for
+ including a means for producing a point source of light.           clarity of illustration, it being understood that any suit
+ Light from this point source is focused upon a specimen      able means for producing light from a point source may
+ to be enlarged to illuminate‘ a point observation ?eld in    be utilized according to the invention. It is desirable,
+ cluded in the specimen. The illuminated point is then        however, to obtain the closest possible approximation of
+ focused as an image of the point upon a pinhole aperture, 15 a point source of light, the power of resolution of the
+  and the light intensity of the image measured by a photo    microscope depending upon the degree to which a geo
+ sensitive device. »While the optical system remains ?xed,    metric point can be approximated.
+ means are provided to move the specimen in a selected          The “double focusing” system in this embodiment of
+ pattern across the focal point of illumination so that a     the invention is provided by a pair of objective lenses l8
+ selected area of the specimen traverses ‘and is examined by  and 20. The lens 18 focuses the light emanating from the
+ the point of light. This scanning pattern traversed by      pinhole aperture 16 upon the specimen 22 to produce an
+ the specimen is reproduced by an identical scanning pat     illuminated point on said specimen, and the lens 20 focuses
+ tern or raster upon a display device, such as a cathode ray this illuminated specimen point upon a second pinhole
+ tube, to which is also fed the signal from the photo        aperture 26.
+ sensitive device. The raster area greatly exceeds the se 25    The objective lens 18 is shown as a symmetric double;
+ lected area of the specimen. As a result, an image of the   convex lens (but may be any simple or complex focusing
+ second specimen area is reproduced on a highly enlarged     device) located between the plate or wall 14 and the
+ scale in the raster of the cathode ray tube.                specimen 22. The second lens 20 is of similar shape and
+   An object of the invention is to provide a microscope     is located on the opposite side of the specimen 22, be
+ system in which simple objectives may be used, at the 30 tween said specimen and a second plate or wall 24. The
+ same time resulting in a resolving power unattainable in          plate or wall 24 contains a pinhole aperture 26 which is
+ conventional microscopic apparatus and by conventional            in alignment with the aperture 16 of plate 14.
+ microscopy methods.                                                 Located behind the plate or wall 24-, in registry with
+    Another object of the invention is the provision of a          the pinhole aperture 26, is a photo-sensitive device 28,
+ microscopic optical system capable of rejecting all scat          which may be a photo-electric cell.      The device 28 is
+ tered light except that emanating from the central focal          capable of measuring the intensity of the light passing
+ point, i.e. the illuminated point of the specimen. Such           through the pinhole aperture 26.
+ high selectivity of light reduces blurring, increases etiec         The point source of light A, produced at the pinhole
+ tive resolution, and permits unusually clear examination          aperture 16 becomes a divergent beam indicated by the
+ of thick and scattered specimens.                       .
+                                                                   extreme rays B, B in the path of which the lens 18 is
+   A further object of the invention is the provision of      located. In passing through the lens 18, the divergent
+a microscopic optical system which permits the use of         beam becomes a convergent beam indicated by the ex
+new and simpli?ed techniques in the application of vari-.     treme rays C, C, this beam converging to its focal point
+able aperture stops and optical contrast methods.             D. Expressed in different terms, the lens 18 produces an
+   Additional objects and advantages of the invention will 45 axial cone of- light B, B having an apex ‘D. The apex or
+be apparent in the course of the following speci?cation       focal point D, approximates a point of light, depending
+when taken in conjunction with the accompanying draw          upon the size of the light source 16. The part" of the
+ings, in which:                                               specimen 22 to be examined is located at this focal point
+   FIG. 1 is a diagrammatic view of an optical system             D, so that there is produced a point of illumination on the
+arranged in accordance with my invention;                      50 desired part of the specimen 22.                       _
+   FIG. 2 is an elevational view of the apparatus utilized          The illuminated point D of specimen 22 becomes a
+in scanning the specimen, portions of said apparatus be           divergent beam de?ned by extreme rays E, E, which passes
+ing broken away to reveal inner construction, and the      through the second objective lens 20 to become a con
+electrical components being shown diagrammatically; and,   vergent beam de?ned by extreme rays F, F. The beam
+   FIG. 3 is a diagrammatic view of a modi?ed form of 55 F, F converges to a focal point G, which may be regarded
+optical system in accordance with my invention.            as the apex of the axial cone of light F, F. The pinhole
+  In its broad aspects, the invention herein comprises two aperture 26 of plate 24 is located at this focal point G, and
+novel systems: (1) the optical system, which may be               the light passing through the aperture 26 is received by the
+designated as a “double focusing” system illuminating a
+                                                                  photo-electric cell 28 and converted to an electrical cur
+point on the specimen and for reproducing an image of        rent which is fed to the cathode ray tube. The intensity of
+an illuminated point of the specimen at a pinhole aper
+ture; and (2) the mechanical-electrical system for moving     the point of light D on the specimen 22 is therefore repro
+the specimen in a scanning pattern to traverse the focal     duced as a light spot of the same relative intensity on the
+point of illumination and to produce a synchronized, iden    cathode ray tube, as described hereinafter.
+tical scanning pattern on the display device. This sec 65       Under the heading “Stage Scanning System” below, I
+ond system may be termed a “stage scanning” system.          shall describe means for scanning an area of the specimen
+For clarity, each of these systems will be separately dis    with the point of illumination D. This is accomplished
+cussed.                                                      by moving the specimen 22 relative to the light spot D
+                                                             in a designated scanning pattern, all other portions of the
+             Double focusing optical system
+                                                          70 optical system remaining ?xed and immovable. Means are
+   FIGS. 1 ‘and 3 respectively show two embodiments of       also provided for producing an identical scanning pat
+the optical system of the microscope both of which func      tern or raster on the cathode ray tube, so that a point
+                                                        3,018,467
+                             3                                                                   4
+by-point image of the scanned specimen area is repro                 can be used to investigate an extended specimen. This
+duced on the cathode ray raster.
+                                                                     is in marked contrast to the use of conventional systems
+  The optical axis of the system shown in FIG. 1 is rep»             which require special techniques and equipment to in~
+resented by the line 0 A. The pinhole apertures 16 and               vestigate a large area.
+26, and the centers of lenses 18 and 20, all lie upon                  Speci?cally, in conventional techniques the contrast sys
+the optical axis 0 A. Thus, the point source of light A,             tem is to operate in exactly the same manner simultancd
+and the specimen point of illumination D both originate              ously in all points of the ?eld of view wherein optical
+on the optical axis 0 A, while the point image G tenni            conditions vary markedly. This often requires great pre
+nates on the optical axis. It will therefore be observed          cision and in many systems necessitates the use of special
+that all of the light rays accepted by the photo-electric cell 10 stops situated at inconvenient and often inaccessible lo
+28 must pass through the specimen 22 at point D on the            cations of the optical system. Illustrative of the advan~
+optical axis, and pass again through the optical axis at             tages realized by the present system are the facility for
+point G. Light scatterend from points other than the                 dark ?eld microscopy. For example, in the system illus
+point of specimen illumination D is rejected from the                trated in FIG. 1, dark ?eld investigation may be achieved
+optical system to an extent never heretofore realized. 15            by placing an appropriately shaped stop anywhere be
+Such scattered rays may pass through and be refracted        tween the pinhole aperture 16 and the objective 18 and
+by lens 20, but will not be directed to the pinhole aper     a complementary aperture at a corresponding position be
+ture. Rather, the defracted rays will strike the body of     tween the objective 20 and the pinhole aperture 26.
+plate 24, and be rejected from the optical system. Such         Those skilled in the art will appreciate that the optical
+rays can reenter the optical system only by again being 20 system of my invention has the property that every plane
+scattered, and the possibility of their being scattered      across the optical axis is a potential pure aperture stop,
+along a line through point D on the optical axis 0 A is      whereas in a conventional system, there are never more
+exceedingly remote. The second pinhole aperture 26           than a very few such locations. Now in a conventional
+increases the optical resolution of the system by its action system, if it is desired to introduce special purpose aper
+of squaring the intensity pattern distribution of the im     ture stops, such as are used for phase-contrast or dark
+age diffraction.   It can be shown that this results in a            ?eld microscopy, it is required that said special purpose
+sharpened central diffraction zone with reduced high order            stops be introduced in one of the very few pure aperture
+zones.                                                               plane locations, and this imposes severe requirements of
+   This high degree of selectivity afforded by the optical            precision on the manufacture of the stops, and in some
+system results in a minimum of blurring, increase in sig              cases results in inconvenient or impossible requirements
+nal-to-noise ratio, increase in effective resolution, and the         on the lens designs. If more than a few different stops
+possibility of high resolution light microscopy through               are required, then there are simply not enough such loca
+unusually thick and highly-scattered specimens.                       tions in a conventional microscopic system for place
+   It will also be apparent to those skilled in the art that          ment of the stops. In the system of this invention, it is
+the double focusing feature of the optical system enables       35    possible to provide for any number of stops by simply
+ the use of extremely simple lenses as compared to the                lengthening the distance between the elements of the sys
+ usual microscopic objectives.     In conventional micro              tem. This results in an instrument of unprecedented ?exi
+ scopy, each lens is required to bring into focus simultane   bility and convenience.
+ ously every point in the ?eld of view. Such a require           Because of the fact that the optical system is identical
+ ment has never been fully realized when the ?eld of view 40 for each point of the ?eld of view being scanned, this
+ comprises an area. In the optical system of the instant      system is especially well suited for making quantitative
+ invention, however, the lenses are merely required to bring  studies of the optical properties of the specimen. In a
+ the light originating at a single point on the optical axis  conventional system, the optical properties of the system
+ into focus at another point on the optical axis. The lens    may vary from point to point of the ?eld of view. This
+ design is thus relatively simple and the lenses need only 45 makes it necessary to calibrate separately the optical prop
+ be corrected for spherical abberation and possibly for       erties of the microscope for many points of the ?eld of
+ longitudinal chromatic abberation. The usual micro           view, if accurate measurements are to be made. In my
+ scope lens corrections for coma, astigmatism, curvature of   system, the identical system is used at each point of the
+ ?eld, ?eld distortion, and lateral chromatic abberation          specimen, making point-to-point calibration unnecessary.
+ may be dispensed with.                                        50 Still other advantages will occur to those skilled in the art.
+    Because of the simple design of the lenses, microscopic          FIG. 3 shows a modi?ed arrangement of the optical
+ objectives for the optical system may be constructed with        system in which a single objective 11 is used, instead of
+ considerably higher relative apertures and with higher re        the two objectives 18 and 20. In this arrangement, the
+ solving power than has hitherto been attainable. The             specimen 22 is mounted upon the re?ective surface of a
+ lenses can be made of larger size than conventional micro 55 mirror 15. A beam-splitting plate 17 is interposed between
+ scope lenses with greater working distances.                     the collimating plate or wall 14 and the lens 11. The
+    Since the entire ?eld of view of the optical system con       re?ective surface of the beam~splitting plate 17 faces the
+ stitutes a single point, the system has the novel advan          lens 11, while the transparent surface of plate 17 faces
+ tage of affording a potential aperture stop location at          the pinhole aperture 16.
+ every position along the optical axis. Thus a continu 60            The light re?ected from bulb 10 by re?ector 12 is
+ ously variable aperture stop can be provided by merely            colimated by the pinhole aperture 16 of plate 14 to pro
+ moving an annulus of ?xed size along the optical axis.           vide the point source of light A. The divergent beam B,
+ This eliminates the necessity of using an annulus of ad           B passes through the beam splitting plate 17 and then
+ justable size, in the nature of an iris diaphragm, such as is     through lens '11, becoming convergent beam C, C. The
+ utilized in conventional systems, and allows for continu 65 focal point D of the beam C, C is located on the specimen
+ ous variation in the effective aperture of the annulus with       22, and becomes the divergent beam E, E which is re
+  out interruption of work.                                        ?ected from the mirror 15 back through the lens 11.
+    Many of the techniques for microscopic investigation           Lens 11 forms the convergent beam F, F which is re
+  may be materially simpli?ed in accordance with the pres          ?ected perpendicularly from the beam-splitting plate 17
+ ent invention, as will occur to those skilled in the art. In 70 as indicated by beams F’, F’ which converge to their focal
+ that the present system involves the use of only one set of           point G at the pinhole aperture 26 of plate 24. The photo
+ rays, that is the rays passing through any one point on               electric cell 28 is located in alignment with the aperture
+  the optic axis, it is possible to produce complex contrast           26 to measure the intensity of the light passing there
+  effects with comparatively simple equipment. Any con                 through.
+  trast techniques which will work on the very small region 75           While the beam-splitting plate is positioned at a 45°
+                                                             3,018,467
+  angle to the vertical in order to re?ect the beam F’, F’
+                                                                                                  6
+                                                                     light at any particular part of the scanned specimen area
+  perpendicularly to the beam B, B it may still be con~              is reproduced by the cathode ray spot at the correspond
+  sidered that the ultimate focal point or image point G is          ing position on the raster 82, and‘a highly magni?ed
+  located on the optical axis of the system, and the pinhole         image of the specimen area is thereby reproduced on the
+  aperture 26 operates as previously described to prevent            cathode ray tube.                       _
+  scattered rays not originating at point D from being re               In the “stage-scanning” system described, there is no
+  ceived by the photoelectric cell 28.                               necessity that the plane of the specimen being examined
+                    Stage scanning system                            be perpendicular to the optical axis of the instrument or
+                                                                     to the mount. In fact, the motion of scanning may be
+    FIG. 2 shows the structure for producing the “stage 10 made to include a component along or parallel to the
+  scanning,” in which the specimen 22 is moved in a scan   optical axis, limited only to the working distance of the
+  ning pattern relative to the optical system. While the   objectives. This is a feature not found in conventional
+  invention herein contemplates the use of many and varied           microscopes.
+  types of scanning patterns, the simplest and most conven             The scanning structure should also include adjustment
+  ient form appears to be the usual form of oscilloscope
+  raster composed of parallel horizontal lines. The struc         1.5 means for selecting an area of the specimen to be
+                                                                     scanned. Such adjustment means may be of any type
+  ture shown in FIG. 2 is therefore illustrated as a preferred       suitable to move the frame 40 vertically and horizontally.
+  embodiment capable of producing a scanning pattern of              One such means is shown in FIG. 2, as including a verti
+  the point of light on the specimen which corresponds to            cal adjustment member 94 and a horizontal adjustment
+  this raster. That is to say, the specimen is moved rapidly        member 96, both mounted on a ?at base 98.
+  in both a horizontal and vertical direction in such a                The vertical adjustment member 94 is in the form of
+  manner that it traverses the light beam focal point in            an elongated horizontal member 100 having at one end
+  synchronization with the oscilloscope raster.                     a pointed depending leg 102 resting upon the base 98,
+    In FIG. 2, the specimen 22 is shown mounted on a        and an adjusting screw 104 turnably mounted at the
+ tuning fork 30 or other plate or member capable of vi 25 other end. The adjusting screw 104 has a pointed end
+ brating at an ascertained frequency upon being excited.    106 which engages the base 98. The bottom end of
+ The tuning fork 30 is suspended at its nodes from depend   frame leg 44 is shaped to receive a ball 108 which is
+ ing arms 36, 38 of a frame 40‘. The frame 40‘ is L-shaped  mounted to roll along a slot 110 in the top surface of
+ as shown, having terminal legs 42, 44. An electromagnet    the horizontal member 100. .The screw 104 may be
+ 46 is ?xedly mounted on frame 40, adjacent to and above 30 turned in either direction to raise or lower its adjacent
+ the center of the tuning fork, 30, the electromagnet 46    end of the horizontal member 100 and thereby to raise
+ being connected by leads 48, 501 to an oscillator 52.      or lower the frame 40.
+   The electromagnet 46 is operable under the in?uence        The horizontal adjustment member 96 includes a link
+ of the oscillator 52 to excite the metal plate 30 at its   112 which is pivoted at its lower end to a ?xed base ex
+ natural frequency causing the specimen 22 to vibrate in a  tension 1-14 by pivot 116. The top end of the link 112
+ vertical direction. However excitation of the plate 30 at          is connected to the bottom of frame leg 42 by pivot 118.
+ the natural frequency is not essential and in some instances The link 112 has a central perpendicular arm 120 in
+ it may be desirable to adjust the frequency of excitation.   which an adjusting screw 122 is vertically mounted. The
+    A second electromagnet 54 is mounted on the frame 40,     bottom pointed end of screw 122 rests upon the base 98.
+ as on the frame leg 44 shown in FIG. 2, closely proxi 40 Turning of the screw 122 upwardly or downwardly in
+ mate to, and facing one end of the plate 30‘. The energizing the arm 120 will cause the link 112 to pivot angularly,
+ circuit for this electromagnet 54 is fed through a saw-tooth       which pivoting movement causes horizontal movement
+ oscillator 56 by leads 58 and 60. The saw-tooth oscillator         of the frame 40. This horizontal movement of frame
+ 56 functions to reciprocate the entire plate 30' horizontally,     40 is permitted by the rolling movement of ball 108 in
+ this horizontal movement combining with the vertical               the slot 110.
+ vibratory movement of plate 38 to produce a scanning                 The term “light” in this description and in the appended
+ pattern over a selected area of the specimen 22. This              claims is intended to be broadly construed since my
+ scanned area is indicated schematically and on an en               device may employ ultra-violet light, provided, of course,
+ larged scale as numeral 22a in FIG. 2. The horizontal     that appropriate objective lenses capable of focusing such
+motion of plate 30 is dampened by the action of viscous 50 radiation upon an irradiated point of the specimen are
+damping material 32 which lines the areas of the depend    employed. In this manner it is contemplated that the
+ing frame arms 36 and 38 upon which the member 30‘ is              present invention may be used to examine an internal
+suspended.                                                         portion of a specimen which is opaque to visible radiation.
+   The energizing circuit between the oscillator 52 and         While preferred embodiments of the invention have
+electromagnet 46 is connected by leads 70, 72 in parallel 55 been shown and described herein, it is obvious that nu
+to the vertical input terminals 62, 64 of an oscilloscope    merous additions, changes and omissions may be made
+66 having a cathode ray tube ‘68. Similarly, the ener        in these embodiments without departing from the spirit
+gizing circuit for the electromagnet ‘54 is connected in   and scope of the invention as defined by the claims.
+parallel to the horizontal input terminals 74, 76 of oscil   What I claim is:
+loscope 66 by leads 78, 80. There is thus produced on 60     1. In a picture-producing device including means for
+the face of cathode ray tube 68 a raster 82, the vertical          focusing a beam of radiation on a specimen, a radiation
+and horizontal components of which are synchronized                detector adapted to receive said beam of radiation after
+to the vertical and horizontal movement of the specimen            the latter impinges on said specimen and to produce an
+22. The vertical and horizontal scanning amplitudes of             output proportional to the intensity of radiation thus
+the cathode ray tube raster can be made very much 65 received, means for tracing images on a raster pattern
+greater than the corresponding scanning amplitudes of       having mutually transverse tracing components, and means
+the illuminated point ?eld, as may be appreciated by        connecting said image-tracing means to receive the out~
+comparing the dimensions of raster 82 with those of the     put of said radiation detector to reproduce images propor
+specimen area =22a. This results in great magni?cation      tional in intensity to the output of said radiation detector,
+of the specimen area when an image thereof is reproduced 70 a support for said specimen, means mounting said speci
+within the boundaries of the raster.v                       men support for movement in two mutually transverse
+  To supply the signal to the raster 82, the leads 84, 86   directions, a pair of means each adapted to vibrate said
+of the photo-electric cell 28 are connected through an      specimen support in a separate one of said mutually
+ampli?er 88 to the terminals 90, 92 of the cathode ray      transverse directions for scanning said beam of radiation
+tube grid circuit. Thus, the intensity of the point of 75 over an area of said specimen, means connecting one of
+                                                        3,013,467
+                             7                                                                    8
+said vibrating means for synchronization with one of                and the other of said vibrating means to said vertical
+said tracing components and the other of said vibrating             input in a manner to synchronize the scanning vibrations
+means for synchronization with the other of said tracing            of said specimen support with the raster pattern of said
+components to synchronize the scanning vibrations of                oscilloscope, and electrical driving means adapted to drive
+said specimen support with said raster pattern.                     said vibrating means at frequencies high enough to pro
+   2. A picture-producing device comprising a support for           duce a sustained image of the scanned area of said speci
+a specimen, means for focusing a beam of radiation on               men on said oscilloscope.
+said specimen, a radiation detector adapted to receive                4. A picture-producing device comprising a support for
+said beam of radiation after the latter impinges on said            a specimen, means for focusing a beam of radiation on
+specimen and to produce an electrical output proportional 10 said specimen, a radiation detector adapted to receive said
+to the intensity of radiation thus received, an oscilloscope        beam of radiation after the latter impinges on said speci
+having horizontal and vertical inputs, means connecting             men and to produce an electrical output proportional to
+said oscilloscope to the output of said radiation detector          the intensity of radiation thus received, an oscilloscope
+to reproduce images proportional in intensity to the out            having horizontal and vertical inputs, means connecting
+put of said radiation detector, means mounting said spe             said oscilloscope to the output of said radiation detector to
+cimen support for movement in two mutually transverse               reproduce images proportional in intensity to the output
+directions, a pair of electrically driven means each adapted        of said radiation detector, means mounting said specimen
+to vibrate said specimen support in a separate one of said          support for movement in two mutually transverse direc
+mutually transverse directions for scanning said beam of            tions, said specimen support being fabricated of a mag
+radiation over an area of said specimen, means connecting           netically susceptible material, a pair of electromagnets
+one of said vibrating means to said horizontal input and            each positioned to vibrate said specimen support in a sep
+the other of said vibrating means to said vertical input            arate one of said mutually transverse directions for scan
+in a manner to synchronize the scanning vibrations of               ning said beam of radiation over an area of said speci
+said specimen support with the raster pattern of said os            men, means connecting one of said electromagnets to said
+                                                                    horizontal input and the other of said electromagnets to
+cilloscope.                                                         said vertical input in a manner to synchronize the scan
+   3. A picture-producing device comprising a support for
+a specimen, means for focusing a beam of radiation on       ning vibrations of said specimen support with the raster
+said specimen, a radiation detector adapted to receive said pattern of said oscilloscope, and electrical oscillator means
+beam of radiation after the latter impinges on said speci   connected to drive said electromagnets and capable of
+men and to produce an electrical output proportional to 30 frequencies high enough to produce a sustained image of
+the intensity of radiation thus received, an oscilloscope   the scanned area of said specimen on said oscilloscope.
+having horizontal and vertical inputs, means connecting              References Cited in the ?le of this patent
+said oscilloscope to the output of said radiation detector                UNITED STATES PATENTS
+to reproduce images proportional in intensity to the output
+of said radiation detector, means mounting said specimen      2,158,391      Wise ________________ __ May 16, 1939
+ support for movement in two mutually transverse direc                2,257,774      Von Ardenne ___________ __ Oct. 7, 1941
+ tions, a pair of electrically driven means each adapted to           2,661,902      Wolff et a1 _____________ __ Dec. 8, 1953
+ vibrate said specimen support in a separate one of said              2,731,202      Pike _________________ __ Jan. 17, 1956
+ mutually transverse directions for scanning said beam of             2,775,159      Frommer ____________ __ Dec. 25, 1956
+ radiation over an area of said specimen, means connect        40     2,791,697      Dell __________________ __ May 7, 1957
+ ing one of said vibrating means to said horizontal input             2,847,162      Meyer _______________ __ Aug. 12, 1958

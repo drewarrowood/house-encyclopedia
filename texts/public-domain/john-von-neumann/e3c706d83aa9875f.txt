@@ -1,0 +1,56 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: syUB
+Author: (not recorded)
+Figure: John von Neumann
+Card: 10 of Swords · Ruin
+Date: 1925
+Edition: (not recorded)
+Source URL: (not recorded)
+Refetch URL: http://resolver.sub.uni-goettingen.de/purl?PPN243919689_0154
+Rights: public-domain
+Rights basis: publication year 1925 in file name (before 1931): public domain in the US
+Catalog SHA-256: e3c706d83aa9875f72129fa488eb29eee67b54dfcbe06a74a321d2bf8f55379e
+Fetched SHA-256: 7e67387c7126fbbb7f132420231389b81912255506784c09c9a3ba789cb2e95e
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: UTF-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+Göttinger Digitalisierungszentrum
+                GDZ
+
+                    search
+                    Suchen
+
+        search
+        Suchen
+
+In allen Dokumenten
+
+In der Sammlung: Mathematica
+
+Durchsuche
+
+Metadaten
+
+Volltext
+
+Metadaten und Volltext
+
+                Erweiterte Suche
+
+                close
+                Schließen
+
+            DE
+
+        |
+
+            EN
+
+                    Impressum
+
+                    Datenschutz
+
+                    Feedback

@@ -1,0 +1,153 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: Philosophiae Naturalis Principia Mathematica
+Author: Isaac Newton
+Figure: Isaac Newton
+Card: Ace of Disks
+Date: (not recorded)
+Edition: (not recorded)
+Source URL: (not recorded)
+Refetch URL: http://www.pgdp.net
+Rights: public-domain
+Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+Catalog SHA-256: 2eacda794d5cd6f61d80ba1132abf03563198d13ed1cf62db93e5d2a2b4b47c0
+Fetched SHA-256: e82ebf406fda4f366faf91d9fdfd08b2b0f76848b5b7515892bd15774e318b4c
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: UTF-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+51,526 titles preserved for the world!
+
+2 in Dec 2026 — 55 in Nov 2026 — More...
+
+Blog · Wiki · Forums · Help
+
+Username:  Password:  
+ · Register
+
+last changed Saturday, April 29, 2023
+
+News
+
+Temporary reduction of pages per volunteer per day in P1 and P2
+
+Because of the current Project Gutenberg outage, clearances of new projects has stopped. Consequently, we have decided to limit the number of P1 or P2 pages per volunteer from 60 to 25. This change will help ensure we keep pages in the round.
+
+We will revisit this limit once Project Gutenberg returns and our Project Managers are again able to add new projects.
+
+Please try our Walkthrough for a preview of the steps involved when proofreading on this site.
+
+Site Concept
+
+Distributed Proofreaders provides a web-based method to ease the conversion of Public Domain books into e-books. By dividing the workload into individual pages, many volunteers can work on a book at the same time, which significantly speeds up the creation process.
+
+During proofreading, volunteers are presented with a scanned page image and the corresponding OCR text on a single web page. This allows the text to be easily compared to the image, proofread, and sent back to the site. A second volunteer is then presented with the first volunteer's work and the same page image, verifies and corrects the work as necessary, and submits it back to the site. The book then similarly progresses through a third proofreading round and two formatting rounds using the same web interface.
+
+Once all the pages have completed these steps, a post-processor carefully assembles them into an e-book, optionally makes it available to interested parties for 'smooth reading', and submits it to the Project Gutenberg archive.
+
+How You Can Help
+
+Register with the site as a volunteer
+and/or
+
+Donate to the Distributed Proofreaders Foundation.
+
+Registered volunteers may contribute to Distributed Proofreaders in several ways including proofreading, "smooth reading" pre-released e-books to check for errors, managing projects, providing content, or even helping develop improvements to the site. Volunteers may also join other members of our community in our forums to discuss these and many other topics.
+
+Volunteering at Distributed Proofreaders
+
+It's easy to volunteer at Distributed Proofreaders. Simply register as a volunteer. Once you've confirmed your registration by e-mail, you'll receive an introductory e-mail with basic instructions on how to log in and use the site. Then, you're ready to sign in and start learning to proofread or visit the smooth reading page to pick an e-book to read! Wherever you go, you'll find lots of information to help you get started.
+
+There is no commitment expected on this site beyond the understanding that you do your best. Spend as much or as little time as you like. We encourage you to proofread at least a page a day and/or smooth read a book as often as your time allows, but it's entirely up to you.
+
+We hope you will join us in our mission of "preserving the literary history of the world in a freely available form for everyone to use."
+
+We are unable to provide certification for any purpose that would require Distributed Proofreaders to track the number of hours spent volunteering, or to provide verification of a user's identity beyond that provided by their email address, or to certify that the volunteer personally performed the work. For these reasons, we cannot provide certification for court-ordered community service, programs operated by federal, state, or municipal governments, etc. For more information, please see this page.
+
+Current Progress
+
+★
+51,526 in Completed
+
+These books have been processed through our site and posted to the Project Gutenberg archive.
+
+★
+2,396 In Progress
+
+These books are undergoing their final checks before being assembled into a completed e-book.
+
+★
+637 in Proofreading
+
+These books are currently being processed through our site; sign in and start helping!
+
+Our community of proofreaders, project managers, developers, etc. is composed entirely of volunteers.
+
+390 active users in the past twenty-four hours.
+
+688 active users in the past 7 days.
+
+1,260 active users in the past 30 days.
+
+Questions or comments? Please contact us at dphelp@pgdp.net.
+
+Set language:
+Browser defaultDeutsch (German) - de_DE
+English - en_US
+français (French) - fr_FR
+
+Thank you for supporting DP! You can also support the site by making a donation to the non-profit Distributed Proofreaders Foundation.
+
+Donate
+
+        
+
+Recently Completed Titles
+
+Corografia portugueza e descripçam topografica do famoso reyno de Portugal (vol. I), António Carvalho da Costa (Portuguese)
+PG #80012
+
+Works of Samuel Johnson, LL.D., v.9 : Journey to the Hebrides. Tales of the Imagination. Prayers & Sermons {R} {No P2}, Samuel Johnson (English)
+PG #80007
+
+Die Todtenhand : Fortsetzung des Graf von Monte Christo von Alexander Dumas {Fraktur} 1866 (Band 1 von 4), Le Prince, F. (German)
+PG #80004
+
+The birds of America, vol. 1 (of 7), Audubon, John James (English)
+PG #80000
+
+Louis XIV, Bertrand, Louis (French)
+PG #79999
+
+De l'origine du langage, Renan, Ernest (French)
+PG #79998
+
+The emancipation of women and its probable consequences, Crepaz, Adele (English)
+PG #79996
+
+More Completed Titles...
+
+Recently Begun
+
+Georgina Hammond, vol. III [1849], Daniel, Elizabeth (English)
+
+Glasgow memorials, Renwick, Robert (English)
+
+Sháhnáma [Vol. 2 of 9], Firdausí (English)
+
+More Recently Begun Titles...
+
+About DP
+
+Code of Conduct · Privacy Policy
+
+Mission
+
+Distributed Proofreaders is dedicated to the preservation of written works that are in the Public Domain in the United States by converting them into high-quality, freely available digital transcriptions. This is accomplished through the efforts of a supportive community of volunteers. Distributed Proofreaders follows the principles of the American Library Association Freedom to Read statement.
+
+History
+
+Distributed Proofreaders was founded in 2000 by Charles Franks to support the digitization of Public Domain books. Originally conceived to assist Project Gutenberg (PG), Distributed Proofreaders (DP) is now the main source of PG e-books. In 2002, Distributed Proofreaders became an official PG site. In May 2006, Distributed Proofreaders became a separate legal entity and continues to maintain a strong relationship with PG.
+
+©Distributed Proofreaders · Page built at 2026-12-14 20:10 EST in 0.418s · Credits · Report a Bug

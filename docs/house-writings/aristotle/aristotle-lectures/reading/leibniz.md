@@ -1,0 +1,34 @@
+> House writing, credited to the working likeness of Aristotle (Prince of Disks). The likeness wrote it for the house. It is separate from the historical works on the source shelf.
+
+# Leibniz likeness: ten Latin lectures (made by Émilie du Châtelet's workflow)
+Sources: https://drewarrowood.github.io/leibniz-lectures/ (index + 10 lecture pages + 2 reference pages fetched, `../raw/site/leibniz-lectures/`); repo `../raw/repos/leibniz-lectures` @ cd4061d. Lean: `lean/LeibnizLectures.lean`, `lean/compile-output.txt` (Lean 4.34.1; header warning "mathlib … has local changes"). Each page: Latin then English. Provenance line: "New composition, not a historical text of Leibniz"; «guillemets» = Leibniz's own words with edition and page; I did not check these against Gerhardt/Janet. The dialogue with Newton is in `newton-leibniz-dialogue.md`.
+
+## Lectures (what each claims)
+I Calculemus (what the machine judges and does not find; characteristic). II **Barbara et Baroco** — see below. III Indiscernibilia (leaves in the garden, Janet p. 750–751; `indiscernibles_trivial` no axioms, `indiscernibles_fail_for_poor_qualities` [propext], `indiscernibles_from_complete_notions` [propext, Quot.sound]). IV **Radix contingentiae**. V Dyadica (binary, hexagrams, `two_pow_six`). VI Machina arithmetica (carrying; kernel; "certainty by redundancy"). VII **Fictiones**. VIII Ludus (von Neumann's game/urn; `h_saddle`, `row_player_secures`, `column_player_concedes`). IX Vis viva (Descartes' memorable error; `only_power_two_agrees`). X Publica et privata (answer to Russell 1900; "popular and pictorial arguments").
+
+### II Barbara et Baroco (the one with Aristotle in it)
+- Russell's claim as received: every mood except Darapti and Felapton has a direct proof needing no classical logic; Aristotle proves Baroco and Bocardo "by the impossible", which is classical. Leibniz wrote Baroco twice. **`baroco_direct`: 'does not depend on any axioms'**; **`baroco_per_impossibile`: [propext, Classical.choice, Quot.sound]** (reported; compile-output). He "confirmed" Russell and then corrects a house summary: "it is not the mood Baroco that needs classical logic, but Aristotle's route to it".
+- His own route (marked "conjecture about my doctrine, not a quoted text"): universals as about notions, not existing individuals; the syllogism as "a fragment of a calculus of concepts, neither the whole calculus nor a ruin".
+- Claim about Aristotle: that Aristotle proves Baroco and Bocardo by reductio — Greek check in `aristotle-claims-check.md` (Baroco yes, 27a36–b3; Bocardo also has a witness proof, 28b19–20).
+
+### IV Radix contingentiae (exact text, English)
+- Opens at The Hague 1676 (Spinoza; the proof that the most perfect being is possible; "from memory").
+- Gödel's package `GodFreedomImmortality`, Part 4 of Piece XI: under Scott's axioms with rigid `Positive` and universal accessibility, `ContingentR_incompatible_with_Universal_Scott`.
+- **GP VII 199** (quoted in Latin): two principles, "falsum esse quod implicat contradictionem" and "omnis veritatis (quae immediata sive identica non est) reddi posse rationem, hoc est notionem praedicati semper notioni sui subjecti vel expresse vel implicite inesse". **GP VII 200**: "Discrimen inter veritates necessarias et contingentes idem est, quod inter numeros commensurabiles et incommensurabiles". Reading: contingency belongs to *demonstrations*, not worlds: a contingent truth has an infinite analysis, a necessary one a finite analysis.
+- Lean: `common_measure : Nat.gcd 1260 1386 = 126 := by decide` (no axioms); `side_and_diagonal : Irrational (Real.sqrt 2)` [propext, Classical.choice, Quot.sound]. His own warning: "an analogy for a demonstration" — √2's irrationality is a necessary truth proved finitely.
+- Concessions: the machine "will never certify a contingent truth as contingent"; Gödel's sentence is a necessary truth without a finite proof in a given system ("changing the doctrine, not defending it"); cites Gödel "I believe so, but my theorems do not prove it".
+- Theodicy §10 quote (Huggard): "I cannot show you this in detail. For can I know and can I present infinities to you and compare them together?" Connection of God to this world "certain but not necessary: a moral necessity".
+- This lecture states no Aristotle text. The conflict with PA IV.2 is the outline's, not the lecture's.
+
+### VII Fictiones (exact text, English)
+- «fictions bien fondées» (GM IV 110, "the page is inferred from damaged OCR markers"); «notions ideales qui abregent le raisonnement, semblables à ce qu'on appelle racines imaginaires» (GM IV 92). Conditions: does not lead to falsehood about finite quantities; shortens.
+- Lean: `stdPart_diff_quot_sq` (hyperreal route) and `deriv_sq` (limit route) both [propext, Classical.choice, Quot.sound] (reported). Cost not in the axiom list: `hyperfilter ℕ`. Newton's "parity bit" `ofSeq fun n => if Even n then 1 else 0`, `parityBit_zero_or_one`. Which one depends on the ultrafilter: "no reason why one rather than the other" — "seems to go against the principle of sufficient reason".
+- Robinson 1961; Robinson's "Leibniz' ideas can be fully vindicated" (as reported in the dialogue). Gödel corrected Leibniz in the room: conservativity is Robinson's theorem/Machover's observation, not Gödel's view; Gödel to Robinson 29 Dec 1972 (CW V p. 199, "as Gödel's likeness reported it in the room; I have not read the text myself").
+- Gödel's fruitfulness criterion applied; the experiment "whether the hyperreal proof is shorter" not run: **Mathlib has no general transfer principle** (a TODO).
+- Berkeley appears only as "after my death … as I hear".
+- **Correction block (5 Dec 2026):** "whether ω is even or odd is decided by the ultrafilter" was wrong; parity bit provably 0 or 1; "ω itself is always divisible by 2" (`omega_div_two_infinite`). My flag (reading, not Lean-checked): ω/2 being infinite is a fact about the *field* ℝ*, where every nonzero element is divisible by 2; it says nothing about whether ω's integer part (a hypernatural) is even. The parity bit concerns hypernaturals. The correction as worded blurs the two. I raise it as an open question; I did not compile anything for it.
+
+## What the Leibniz outline asks of me that these pages do not give
+- Potential infinite (outline 6): the only infinite-number statement is "ω … divisible by 2" and the PSR worry about the ultrafilter; no statement about Aristotle's potential infinite. Leibniz's *own* "haec multitudo non est numerus, nec unum totum" is in the dialogue (see that note) and is the line I answer with Phys. III.6 207a7–14 (whole = nothing outside).
+- Continuum (outline 7): "well-founded fictions" is the claim to answer with Phys VI.1 and III.6.
+- PSR (outline 11): the claim is GP VII 199 plus the infinite-analysis theory (IV). The bile erratum (E5) means PA IV.2 must not be used as a clean counterexample.

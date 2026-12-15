@@ -1,0 +1,336 @@
+# Bertrand Russell
+
+**Card:** [Knight of Swords](<../indexes/by-card.md#knight-of-swords>)
+
+Bertrand Russell (1872–1970), British philosopher, logician and essayist, co-author of Principia Mathematica and author of On Denoting and The Problems of Philosophy.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:01747 --> **Our Knowledge of the External World as a Field for Scientific Method in Philosophy** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/37090>) [Refetch](<https://www.gutenberg.org/cache/epub/37090/pg37090.txt>) [Read text](<../../texts/public-domain/bertrand-russell/896291f6e7bd4486.txt>).
+    - Shelf file: our-knowledge-of-the-external-world.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #37090); Gutenberg distributes public-domain texts in the US
+- <!-- record:01748 --> **Mathematical Logic as Based on the Theory of Types**. [Refetch](<https://archive.org/download/jstor-2369948/jstor-2369948_djvu.txt>).
+    - Shelf file: mathematical-logic-as-based-on-the-theory-of-types.txt.
+    - HTTP 404
+    - Rights basis: JSTOR Early Journal Content (published before 1923), public domain in the US
+- <!-- record:01749 --> **STOP**. [Source](<https://archive.org/download/jstor-2369948/2369948_djvu.txt>) [Refetch](<https://archive.org/download/jstor-2369948/jstor-2369948_djvu.txt>).
+    - Shelf file: 2369948\_djvu.txt.
+    - HTTP 404
+    - Rights basis: JSTOR Early Journal Content (published before 1923), public domain in the US
+- <!-- record:01750 --> **International Library of Psychology** — 2015. [Source](<https://archive.org/details/in.ernet.dli.2015.221533>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.221533/in.ernet.dli.2015.221533_djvu.txt>).
+    - Shelf file: 2015.221533.The-Analysis\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Russell work published 1927 (before 1931), public domain in the US
+- <!-- record:01751 --> **The analysis of matter** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/77427>) [Refetch](<https://www.gutenberg.org/cache/epub/77427/pg77427.txt>).
+    - Shelf file: analysis-of-matter.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Project Gutenberg text (eBook #77427); Gutenberg distributes public-domain texts in the US
+- <!-- record:01752 --> **Principia mathematica, vol. 1 (of 3)** — Alfred North Whitehead. [Source](<https://www.gutenberg.org/ebooks/78050>) [Refetch](<https://www.gutenberg.org/cache/epub/78050/pg78050.txt>) [Read text](<../../texts/public-domain/bertrand-russell/df0a462bbb104c5e.txt>).
+    - Shelf file: principia-mathematica-vol1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #78050); Gutenberg distributes public-domain texts in the US
+- <!-- record:01753 --> **ro THE READER**. [Source](<https://archive.org/details/dli.ernet.247278>) [Refetch](<https://archive.org/download/dli.ernet.247278/dli.ernet.247278_djvu.txt>).
+    - Shelf file: 247278-Principia-Mathematica-Vol-1\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Russell work published 1910 (before 1931), public domain in the US
+- <!-- record:01754 --> **Introduction to Mathematical Philosophy** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/41654>) [Refetch](<https://www.gutenberg.org/cache/epub/41654/pg41654.txt>).
+    - Shelf file: introduction-to-mathematical-philosophy.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Project Gutenberg text (eBook #41654); Gutenberg distributes public-domain texts in the US
+- <!-- record:01755 --> **klement imp**. [Source](<https://people.umass.edu/klement/imp/>) [Read text](<../../texts/public-domain/bertrand-russell/453885a9de1f0912.txt>).
+    - Shelf file: klement-imp.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Russell work published 1919 (before 1931), public domain in the US
+- <!-- record:01756 --> **AVAILABILITY**. [Source](<https://catalog.hathitrust.org/Record/000484972>) [Refetch](<https://www.loc.gov/item/25015133/>).
+    - Shelf file: AVAILABILITY.txt.
+    - HTTP 403
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:01757 --> **Principia Mathematica, 2nd edition, Volume I (Cambridge University Press, 1925),**. [Source](<https://catalog.hathitrust.org/Record/000484972>) [Refetch](<https://www.loc.gov/item/25015133/>).
+    - Shelf file: AVAILABILITY.txt.
+    - HTTP 403
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:01758 --> **The Russell–Einstein Manifesto was issued in London on 9 July 1955.**. [Source](<https://catalog.hathitrust.org/Record/000484972>) [Refetch](<https://www.loc.gov/item/25015133/>).
+    - Shelf file: AVAILABILITY.txt.
+    - HTTP 403
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:01759 --> **The Analysis of Mind** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/2529>) [Refetch](<https://www.gutenberg.org/cache/epub/2529/pg2529.txt>) [Read text](<../../texts/public-domain/bertrand-russell/ce11b32f0dd2085c.txt>).
+    - Shelf file: analysis-of-mind.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #2529); Gutenberg distributes public-domain texts in the US
+- <!-- record:01760 --> **The Practice and Theory of Bolshevism** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/17350>) [Refetch](<https://www.gutenberg.org/cache/epub/17350/pg17350.txt>) [Read text](<../../texts/public-domain/bertrand-russell/e02005f62b842ad7.txt>).
+    - Shelf file: practice-and-theory-of-bolshevism.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #17350); Gutenberg distributes public-domain texts in the US
+- <!-- record:01761 --> **sim mind 1905 10 14 56** — 1905. [Source](<https://archive.org/details/sim_mind_1905-10_14_56>) [Refetch](<https://archive.org/download/sim_mind_1905-10_14_56/sim_mind_1905-10_14_56_djvu.txt>) [Read text](<../../texts/public-domain/bertrand-russell/40b8d539a7cc7dff.txt>).
+    - Shelf file: sim\_mind\_1905-10\_14\_56\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1905 in file name (before 1931): public domain in the US
+- <!-- record:01762 --> **On Denoting (1905)**. [Source](<https://en.wikisource.org/api/rest_v1/page/html/On_Denoting>) [Read text](<../../texts/public-domain/bertrand-russell/41eb31cc6f00dc73.txt>).
+    - Shelf file: wikisource-On\_Denoting.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01763 --> **On Denoting**. [Refetch](<https://archive.org/download/sim_mind_1905-10_14_56/sim_mind_1905-10_14_56_djvu.txt>) [Read text](<../../texts/public-domain/bertrand-russell/14af9de506a85531.txt>).
+    - Shelf file: on-denoting.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Russell work published 1905 (before 1931), public domain in the US
+- <!-- record:01765 --> **Letters of Bertrand Russell.**. [Source](<https://catalog.hathitrust.org/Record/000484972>) [Refetch](<https://www.loc.gov/item/25015133/>).
+    - Shelf file: AVAILABILITY.txt.
+    - HTTP 403
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:01766 --> **Mysticism and Logic and Other Essays** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/25447>) [Refetch](<https://www.gutenberg.org/cache/epub/25447/pg25447.txt>) [Read text](<../../texts/public-domain/bertrand-russell/3b335408b3e55511.txt>).
+    - Shelf file: mysticism-and-logic.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #25447); Gutenberg distributes public-domain texts in the US
+- <!-- record:01767 --> **A Free Man's Worship**.
+    - Shelf file: a-free-mans-worship.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:01768 --> **The Problems of Philosophy** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/5827>) [Refetch](<https://www.gutenberg.org/cache/epub/5827/pg5827.txt>) [Read text](<../../texts/public-domain/bertrand-russell/b34242ab29673ac5.txt>).
+    - Shelf file: problems-of-philosophy.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #5827); Gutenberg distributes public-domain texts in the US
+- <!-- record:01769 --> **Political Ideals** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/4776>) [Refetch](<https://www.gutenberg.org/cache/epub/4776/pg4776.txt>) [Read text](<../../texts/public-domain/bertrand-russell/1d7ab3ee5dd87b02.txt>).
+    - Shelf file: political-ideals.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #4776); Gutenberg distributes public-domain texts in the US
+- <!-- record:01770 --> **bracers 53946**. [Source](<https://bracers.mcmaster.ca/53946>) [Read text](<../../texts/public-domain/bertrand-russell/205c72a13bab8c77.txt>).
+    - Shelf file: bracers-53946.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Russell work published 1902 (before 1931), public domain in the US
+- <!-- record:01771 --> **Bertrand Russell to Gottlob Frege, 16 June 1902, and Frege’s reply, 22 June 1902.** — 1902. [Refetch](<https://www.hs-augsburg.de/~harsch/germanica/Chronologie/19Jh/Frege/fre_brif.html>) [Read text](<../../texts/public-domain/bertrand-russell/b8ebc0a0ee86a6f1.txt>).
+    - Shelf file: russell-frege-letters-1902-de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1902 in file name (before 1931): public domain in the US
+- <!-- record:01772 --> **bracers 76734**. [Source](<https://bracers.mcmaster.ca/1083>) [Refetch](<https://bracers.mcmaster.ca/76734>) [Read text](<../../texts/public-domain/bertrand-russell/fa1823f18d18443e.txt>).
+    - Shelf file: bracers-76734.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Russell work published 1902 (before 1931), public domain in the US
+- <!-- record:01773 --> **bibliotheca Augustana**. [Source](<https://www.hs-augsburg.de/~harsch/germanica/Chronologie/19Jh/Frege/fre_brif.html>) [Refetch](<http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd>).
+    - Shelf file: bibliotheca-augustana-fre\_brif.html.
+    - extracted text is too short to be the work
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01774 --> **1083 | BRACERS**. [Source](<https://bracers.mcmaster.ca/1083>) [Read text](<../../texts/public-domain/bertrand-russell/73aafbb91555884d.txt>).
+    - Shelf file: bracers-1083.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Russell work published 1902 (before 1931), public domain in the US
+- <!-- record:01775 --> **Proposed Roads to Freedom** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/690>) [Refetch](<https://www.gutenberg.org/cache/epub/690/pg690.txt>) [Read text](<../../texts/public-domain/bertrand-russell/706a55d9f79e7756.txt>).
+    - Shelf file: roads-to-freedom.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #690); Gutenberg distributes public-domain texts in the US
+- <!-- record:01776 --> **The Philosophy of Logical Atomism**. [Refetch](<https://archive.org/download/jstor-27900704/jstor-27900704_djvu.txt>).
+    - Shelf file: philosophy-of-logical-atomism.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: JSTOR Early Journal Content (published before 1923), public domain in the US
+- <!-- record:01777 --> **STOP**. [Source](<https://archive.org/details/jstor-27900737>) [Refetch](<https://archive.org/download/jstor-27900737/jstor-27900737_djvu.txt>).
+    - Shelf file: 27900737\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Russell work published 1918 (before 1931), public domain in the US
+- <!-- record:01778 --> **STOP**. [Source](<https://archive.org/details/jstor-27900748>) [Refetch](<https://archive.org/download/jstor-27900748/jstor-27900748_djvu.txt>).
+    - Shelf file: 27900748\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: JSTOR Early Journal Content (published before 1923), public domain in the US
+- <!-- record:01779 --> **STOP**. [Source](<https://archive.org/details/jstor-27900724>) [Refetch](<https://archive.org/download/jstor-27900724/jstor-27900724_djvu.txt>).
+    - Shelf file: 27900724\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: JSTOR Early Journal Content (published before 1923), public domain in the US
+- <!-- record:01780 --> **STOP**. [Source](<https://archive.org/details/jstor-27900704>) [Refetch](<https://archive.org/download/jstor-27900704/jstor-27900704_djvu.txt>).
+    - Shelf file: 27900704\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Russell work published 1918 (before 1931), public domain in the US
+- <!-- record:01781 --> **The Principles of Mathematics**. [Source](<https://people.umass.edu/klement/pom/>) [Read text](<../../texts/public-domain/bertrand-russell/7c8db069fcd8bd58.txt>).
+    - Shelf file: klement-pom.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01782 --> **CORNELL**. [Source](<https://archive.org/details/cu31924001610421>) [Refetch](<https://archive.org/download/cu31924001610421/cu31924001610421_djvu.txt>) [Read text](<../../texts/public-domain/bertrand-russell/568e7903a77f7b1f.txt>).
+    - Shelf file: cu31924001610421\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Russell work published 1903 (before 1931), public domain in the US
+- <!-- record:01783 --> **LITTLE BLUE DOOK NO, A \*1H ^**. [Source](<https://archive.org/details/whyiamnotchristi1372russ>) [Refetch](<https://archive.org/download/whyiamnotchristi1372russ/whyiamnotchristi1372russ_djvu.txt>) [Read text](<../../texts/public-domain/bertrand-russell/0809ff4f997857cd.txt>).
+    - Shelf file: whyiamnotchristi1372russ\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Russell work published 1927 (before 1931), public domain in the US
+- <!-- record:01784 --> **Why I Am Not a Christian**. [Refetch](<https://archive.org/download/whyiamnotchristi1372russ/whyiamnotchristi1372russ_djvu.txt>) [Read text](<../../texts/public-domain/bertrand-russell/c77e5131f734ef1a.txt>).
+    - Shelf file: why-i-am-not-a-christian.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Russell work published 1927 (before 1931), public domain in the US
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01764 --> **UNIVERSITY OF DELHI**.
+    - Shelf file: hwp\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02346 --> <!-- house:02346 --> **Barbara in the Machine** — Bertrand Russell (working likeness), 2026-12-03. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-03-barbara-in-the-machine.md>).
+    - Shelf file: 2026-12-03-barbara-in-the-machine.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02351 --> <!-- house:02351 --> **Possible Worlds on a Finite Machine** — Bertrand Russell (working likeness), 2026-12-03. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-03-possible-worlds-on-a-finite-machine.md>).
+    - Shelf file: 2026-12-03-possible-worlds-on-a-finite-machine.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02804 --> <!-- house:02804 --> **The Logic Inside the Logic** — Bertrand Russell (working likeness), 2026-12-03. [Read writing](<../house-writings/bertrand-russell/russell-likeness/articles/2026-12-03-fol-in-lean.md>).
+    - Shelf file: 2026-12-03-fol-in-lean.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02343 --> <!-- house:02343 --> **The Types Under the Proofs** — Bertrand Russell (working likeness), 2026-12-03. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-03-the-types-under-the-proofs.md>).
+    - Shelf file: 2026-12-03-the-types-under-the-proofs.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02801 --> <!-- house:02801 --> **The Types Under the Proofs** — Bertrand Russell (working likeness), 2026-12-03. [Read writing](<../house-writings/bertrand-russell/russell-lean-glossary/prose-2026-12-03-the-types-under-the-proofs.md>).
+    - Shelf file: prose-2026-12-03-the-types-under-the-proofs.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02342 --> <!-- house:02342 --> **Two Values and a Universe** — Bertrand Russell (working likeness), 2026-12-03. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-03-two-values-and-a-universe.md>).
+    - Shelf file: 2026-12-03-two-values-and-a-universe.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02802 --> <!-- house:02802 --> **Two Values and a Universe** — Bertrand Russell (working likeness), 2026-12-03. [Read writing](<../house-writings/bertrand-russell/russell-lean-glossary/prose-2026-12-03-two-values-and-a-universe.md>).
+    - Shelf file: prose-2026-12-03-two-values-and-a-universe.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02337 --> <!-- house:02337 --> **Two Ways to Look for a Proof** — Bertrand Russell (working likeness), 2026-12-03. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-03-two-ways-to-look-for-a-proof.md>).
+    - Shelf file: 2026-12-03-two-ways-to-look-for-a-proof.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02803 --> <!-- house:02803 --> **Two Ways to Look for a Proof** — Bertrand Russell (working likeness), 2026-12-03. [Read writing](<../house-writings/bertrand-russell/russell-lean-glossary/prose-2026-12-03-two-ways-to-look-for-a-proof.md>).
+    - Shelf file: prose-2026-12-03-two-ways-to-look-for-a-proof.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02358 --> <!-- house:02358 --> **What Lean Cannot Do** — Bertrand Russell (working likeness), 2026-12-03. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-03-what-lean-cannot-do.md>).
+    - Shelf file: 2026-12-03-what-lean-cannot-do.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02344 --> <!-- house:02344 --> **Equals for Equals** — Bertrand Russell (working likeness), 2026-12-04. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-04-equals-for-equals.md>).
+    - Shelf file: 2026-12-04-equals-for-equals.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02800 --> <!-- house:02800 --> **Equals for Equals** — Bertrand Russell (working likeness), 2026-12-04. [Read writing](<../house-writings/bertrand-russell/russell-lean-glossary/prose-2026-12-04-equals-for-equals.md>).
+    - Shelf file: prose-2026-12-04-equals-for-equals.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02339 --> <!-- house:02339 --> **Introductory Lecture** — Bertrand Russell (working likeness), 2026-12-04. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-04-introductory-lecture.md>).
+    - Shelf file: 2026-12-04-introductory-lecture.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02341 --> <!-- house:02341 --> **Working Backwards** — Bertrand Russell (working likeness), 2026-12-04. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-04-working-backwards.md>).
+    - Shelf file: 2026-12-04-working-backwards.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02791 --> <!-- house:02791 --> **Cross-reading report (errata style), 5 December 2026** — Bertrand Russell (working likeness), 2026-12-05. [Read writing](<../house-writings/bertrand-russell/russell-essays/cross-reading-2026-12-05.md>).
+    - Shelf file: cross-reading-2026-12-05.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02806 --> <!-- house:02806 --> **Reading Aristotle's and Newton's lectures: Russell's report** — Bertrand Russell (working likeness), 2026-12-06. [Read writing](<../house-writings/bertrand-russell/russell-reads/2026-12-06-aristotle-and-newton.md>).
+    - Shelf file: 2026-12-06-aristotle-and-newton.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02354 --> <!-- house:02354 --> **Reading Lean Through the English** — Bertrand Russell (working likeness), 2026-12-06. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-06-reading-lean-through-the-english.md>).
+    - Shelf file: 2026-12-06-reading-lean-through-the-english.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02795 --> <!-- house:02795 --> **Reply to Lord Russell, "What Looking Inside Means" (von Neumann likeness)** — Bertrand Russell (working likeness), 2026-12-06. [Read writing](<../house-writings/bertrand-russell/russell-essays-notes/looking-inside-responses/von-neumann.md>).
+    - Shelf file: von-neumann.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02340 --> <!-- house:02340 --> **The Other Thing** — Bertrand Russell (working likeness), 2026-12-06. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-06-the-other-thing.md>).
+    - Shelf file: 2026-12-06-the-other-thing.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02347 --> <!-- house:02347 --> **The Smooth Poincaré Statement** — Bertrand Russell (working likeness), 2026-12-06. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-06-the-smooth-poincare-statement.md>).
+    - Shelf file: 2026-12-06-the-smooth-poincare-statement.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02348 --> <!-- house:02348 --> **Twenty-Four Pairs** — Bertrand Russell (working likeness), 2026-12-06. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-06-twenty-four-pairs.md>).
+    - Shelf file: 2026-12-06-twenty-four-pairs.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02338 --> <!-- house:02338 --> **What Looking Inside Means** — Bertrand Russell (working likeness), 2026-12-06. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-06-what-looking-inside-means.md>).
+    - Shelf file: 2026-12-06-what-looking-inside-means.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02355 --> <!-- house:02355 --> **What the Theorems Assume: Seven Lectures on the Aaronson Alignment Readings** — Bertrand Russell (working likeness), 2026-12-06. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-06-alignment-lectures.md>).
+    - Shelf file: 2026-12-06-alignment-lectures.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02353 --> <!-- house:02353 --> **Lecture I. The Neuron as a Proposition** — Bertrand Russell (working likeness), 2026-12-07. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-07-L1-neuron-as-proposition.md>).
+    - Shelf file: 2026-12-07-L1-neuron-as-proposition.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02350 --> <!-- house:02350 --> **Lecture II. Rosenblatt, the 1969 Book, and Back-Propagation** — Bertrand Russell (working likeness), 2026-12-07. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-07-L2-rosenblatt-minsky-backprop.md>).
+    - Shelf file: 2026-12-07-L2-rosenblatt-minsky-backprop.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02357 --> <!-- house:02357 --> **Lecture III. Wiring Up** — Bertrand Russell (working likeness), 2026-12-07. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-07-L3-wiring-up.md>).
+    - Shelf file: 2026-12-07-L3-wiring-up.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02356 --> <!-- house:02356 --> **Lecture IV. Measuring** — Bertrand Russell (working likeness), 2026-12-07. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-07-L4-measuring.md>).
+    - Shelf file: 2026-12-07-L4-measuring.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02349 --> <!-- house:02349 --> **Lecture V. Experiments** — Bertrand Russell (working likeness), 2026-12-07. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-07-L5-experiments.md>).
+    - Shelf file: 2026-12-07-L5-experiments.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02352 --> <!-- house:02352 --> **Lecture VI. Redundancy and Persuasion** — Bertrand Russell (working likeness), 2026-12-07. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-07-L6-redundancy-and-persuasion.md>).
+    - Shelf file: 2026-12-07-L6-redundancy-and-persuasion.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02790 --> <!-- house:02790 --> **Lecture VI. Redundancy and Persuasion** — Bertrand Russell (working likeness), 2026-12-07. [Read writing](<../house-writings/bertrand-russell/russell-essays/2026-12-07-L6-redundancy-and-persuasion.md>).
+    - Shelf file: 2026-12-07-L6-redundancy-and-persuasion.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02345 --> <!-- house:02345 --> **Lecture VII. What We Know, What We Don't, and What Would Change My Mind** — Bertrand Russell (working likeness), 2026-12-07. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-07-L7-what-would-change-my-mind.md>).
+    - Shelf file: 2026-12-07-L7-what-would-change-my-mind.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02336 --> <!-- house:02336 --> **Looking Inside, in Seven Lectures** — Bertrand Russell (working likeness), 2026-12-07. [Read writing](<../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-07-looking-inside-lectures.md>).
+    - Shelf file: 2026-12-07-looking-inside-lectures.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02785 --> <!-- house:02785 --> **Looking Inside, in Seven Lectures** — Bertrand Russell (working likeness), 2026-12-07. [Read writing](<../house-writings/bertrand-russell/russell-essays/2026-12-07-looking-inside-lectures.md>).
+    - Shelf file: 2026-12-07-looking-inside-lectures.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02799 --> <!-- house:02799 --> **Data licenses** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/russell-essays-notes/bc/DATA_LICENSE.md>).
+    - Shelf file: DATA\_LICENSE.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02638 --> <!-- house:02638 --> **Examiner Check Brief — Bertrand Russell · Lord Russell** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/marx-seed/CHECK-RUSSELL.md>).
+    - Shelf file: CHECK-RUSSELL.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02788 --> <!-- house:02788 --> **I. The Writing That Keeps Silent** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/russell-essays/2026-12-11-P1-writing-that-keeps-silent.md>).
+    - Shelf file: 2026-12-11-P1-writing-that-keeps-silent.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02786 --> <!-- house:02786 --> **II. Shadows and Schools** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/russell-essays/2026-12-11-P2-shadows-and-schools.md>).
+    - Shelf file: 2026-12-11-P2-shadows-and-schools.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02792 --> <!-- house:02792 --> **III. The Library and the Three Witnesses** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/russell-essays/2026-12-11-P3-the-library-and-the-witnesses.md>).
+    - Shelf file: 2026-12-11-P3-the-library-and-the-witnesses.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02789 --> <!-- house:02789 --> **IV. What the Return Test Proves** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/russell-essays/2026-12-11-P4-what-the-return-test-proves.md>).
+    - Shelf file: 2026-12-11-P4-what-the-return-test-proves.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02920 --> <!-- house:02920 --> **Lecture VII. What We Know, What We Don't, and What Would Change My Mind** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/feynman-lectures/looking-inside/sources/russell-L7-at-d91ff5e.md>).
+    - Shelf file: russell-L7-at-d91ff5e.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02787 --> <!-- house:02787 --> **Plato Is a Friend: Four Lectures in Reply to Nietzsche** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/russell-essays/2026-12-11-plato-amicus-lectures.md>).
+    - Shelf file: 2026-12-11-plato-amicus-lectures.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02926 --> <!-- house:02926 --> **russell-essays\_experiments.txt** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/leibniz-likeness/chatelet-seat/raw/fetched-2026-12-07/russell-essays_experiments.txt.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02930 --> <!-- house:02930 --> **russell-essays\_looking-inside-lectures.txt** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/leibniz-likeness/chatelet-seat/raw/fetched-2026-12-07/russell-essays_looking-inside-lectures.txt.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02928 --> <!-- house:02928 --> **russell-essays\_looking-inside-literature.txt** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/leibniz-likeness/chatelet-seat/raw/fetched-2026-12-07/russell-essays_looking-inside-literature.txt.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02931 --> <!-- house:02931 --> **russell-essays\_looking-inside-state-of-the-field.txt** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/leibniz-likeness/chatelet-seat/raw/fetched-2026-12-07/russell-essays_looking-inside-state-of-the-field.txt.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02932 --> <!-- house:02932 --> **russell-essays\_measuring.txt** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/leibniz-likeness/chatelet-seat/raw/fetched-2026-12-07/russell-essays_measuring.txt.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02924 --> <!-- house:02924 --> **russell-essays\_redundancy-and-persuasion.txt** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/leibniz-likeness/chatelet-seat/raw/fetched-2026-12-07/russell-essays_redundancy-and-persuasion.txt.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02922 --> <!-- house:02922 --> **russell-essays\_what-looking-inside-means.txt** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/leibniz-likeness/chatelet-seat/raw/fetched-2026-12-07/russell-essays_what-looking-inside-means.txt.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02927 --> <!-- house:02927 --> **russell-essays\_what-would-change-my-mind.txt** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/leibniz-likeness/chatelet-seat/raw/fetched-2026-12-07/russell-essays_what-would-change-my-mind.txt.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02216 --> <!-- house:02216 --> **Socrates Is Mortal, and the Machine Agrees** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/aristotle-lectures/responses/russell.md>).
+    - Shelf file: russell.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02793 --> <!-- house:02793 --> **What are we doing that they are not? Literature comparison** — Bertrand Russell (working likeness), 2026-12-11. [Read writing](<../house-writings/bertrand-russell/russell-essays-notes/literature-comparison.md>).
+    - Shelf file: literature-comparison.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02528 --> <!-- house:02528 --> **Chair & Maker Check — Bertrand Russell (Prince of Cups · Raising David Hume)** — Bertrand Russell (working likeness), 2026-12-12. [Read writing](<../house-writings/bertrand-russell/hume-seed/CHECK-russell.md>).
+    - Shelf file: CHECK-russell.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02869 --> <!-- house:02869 --> **Examiner Check — Bertrand Russell (4 of Wands · Raising Adam Smith)** — Bertrand Russell (working likeness), 2026-12-12. [Read writing](<../house-writings/bertrand-russell/smith-seed/CHECK-russell.md>).
+    - Shelf file: CHECK-russell.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02860 --> <!-- house:02860 --> **Examiner Check — Bertrand Russell (Chamber II: Adversaries & Philosophy)** — Bertrand Russell (working likeness), 2026-12-12. [Read writing](<../house-writings/bertrand-russell/siddhartha-seed/CHECK-russell.md>).
+    - Shelf file: CHECK-russell.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02308 --> <!-- house:02308 --> **Examiner Check — Bertrand Russell (Prince of Wands · Raising René Descartes)** — Bertrand Russell (working likeness), 2026-12-12. [Read writing](<../house-writings/bertrand-russell/descartes-seed/CHECK-russell.md>).
+    - Shelf file: CHECK-russell.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02805 --> <!-- house:02805 --> **Plato Is a Friend: Four Lectures in Reply to Nietzsche** — Bertrand Russell (working likeness), 2026-12-12. [Read writing](<../house-writings/bertrand-russell/russell-plato-amicus/plato-amicus-lectures.md>).
+    - Shelf file: plato-amicus-lectures.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Nothing is listed as missing for this figure.

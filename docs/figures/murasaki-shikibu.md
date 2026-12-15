@@ -1,0 +1,266 @@
+# Murasaki Shikibu
+
+**Card:** [4 of Cups · Luxury](<../indexes/by-card.md#4-of-cups-luxury>)
+
+Murasaki Shikibu (fl. c.973–c.1014), Heian court lady-in-waiting and author of The Tale of Genji, her diary and a poetry collection.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:01550 --> **murasaki-nikki-shibuya-ja.txt**. [Source](<https://ja.wikisource.org/wiki/紫式部日記_(渋谷栄一校訂>).
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01551 --> **murasaki-shu-nichibunken-ja.txt**. [Source](<https://lapis.nichibun.ac.jp/waka/waka_i120.html>) [Read text](<../../texts/public-domain/murasaki-shikibu/0c759b76444c9693.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01552 --> **murasaki-nikki-gunsho-ruiju-ja.txt**. [Source](<https://ja.wikisource.org/wiki/紫式部日記_(群書類從>).
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01553 --> **murasaki-shu-shibuya-jissen-ja.txt**. [Source](<http://www.sainet.or.jp/~eshibuya/text56.html>) [Read text](<../../texts/public-domain/murasaki-shikibu/8340b856ee72b6e3.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01554 --> **Diaries of Court Ladies of Old Japan (Sarashina, Murasaki Shikibu, Izumi Shikibu)** — 1920. [Source](<https://archive.org/details/diariesofcourtla00omorrich>) [Refetch](<https://archive.org/download/diariesofcourtla00omorrich/diariesofcourtla00omorrich_djvu.txt>) [Read text](<../../texts/public-domain/murasaki-shikibu/2ad5c4509b9693c0.txt>).
+    - Shelf file: diaries-of-court-ladies-omori-doi-1920-en.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01555 --> **源氏物語 第1帖 桐壺 (kiritsubo)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/桐壺>) [Read text](<../../texts/public-domain/murasaki-shikibu/076db72c0144bd83.txt>).
+    - Shelf file: 01-kiritsubo.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01556 --> **源氏物語 第51帖 浮舟 (ukifune)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/浮舟>) [Read text](<../../texts/public-domain/murasaki-shikibu/7d173afa114bb8fd.txt>).
+    - Shelf file: 51-ukifune.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01557 --> **源氏物語 第43帖 紅梅 (kobai)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/紅梅>) [Read text](<../../texts/public-domain/murasaki-shikibu/7b6c817236cd74b4.txt>).
+    - Shelf file: 43-kobai.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01558 --> **源氏物語 第32帖 梅枝 (umegae)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/梅枝>) [Read text](<../../texts/public-domain/murasaki-shikibu/ec11d19e1427e048.txt>).
+    - Shelf file: 32-umegae.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01559 --> **源氏物語 第10帖 賢木 (sakaki)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/賢木>) [Read text](<../../texts/public-domain/murasaki-shikibu/974ea70143a0d2ac.txt>).
+    - Shelf file: 10-sakaki.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01560 --> **源氏物語 第45帖 橋姫 (hashihime)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/橋姫>) [Read text](<../../texts/public-domain/murasaki-shikibu/585154945450b25c.txt>).
+    - Shelf file: 45-hashihime.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01561 --> **源氏物語 第35帖 若菜下 (wakana-ge)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/若菜下>) [Read text](<../../texts/public-domain/murasaki-shikibu/0723880455360712.txt>).
+    - Shelf file: 35-wakana-ge.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01562 --> **源氏物語 第14帖 澪標 (miotsukushi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/澪標>) [Read text](<../../texts/public-domain/murasaki-shikibu/9e252093b22c07bf.txt>).
+    - Shelf file: 14-miotsukushi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01563 --> **源氏物語 第26帖 常夏 (tokonatsu)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/常夏>) [Read text](<../../texts/public-domain/murasaki-shikibu/af967696eba4862f.txt>).
+    - Shelf file: 26-tokonatsu.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01564 --> **源氏物語 第33帖 藤裏葉 (fuji-no-uraba)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/藤裏葉>) [Read text](<../../texts/public-domain/murasaki-shikibu/27aecc73e3fc2e3b.txt>).
+    - Shelf file: 33-fuji-no-uraba.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01565 --> **源氏物語 第41帖 幻 (maboroshi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/幻>) [Read text](<../../texts/public-domain/murasaki-shikibu/ebb2f9a840990409.txt>).
+    - Shelf file: 41-maboroshi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01566 --> **源氏物語 第36帖 柏木 (kashiwagi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/柏木>) [Read text](<../../texts/public-domain/murasaki-shikibu/590ea2a2d771fe51.txt>).
+    - Shelf file: 36-kashiwagi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01567 --> **源氏物語 第4帖 夕顔 (yugao)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/夕顔>) [Read text](<../../texts/public-domain/murasaki-shikibu/8eb011fe1ee78187.txt>).
+    - Shelf file: 04-yugao.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01568 --> **源氏物語 第2帖 帚木 (hahakigi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/帚木>) [Read text](<../../texts/public-domain/murasaki-shikibu/35c34bd55e7f7edf.txt>).
+    - Shelf file: 02-hahakigi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01569 --> **源氏物語 第25帖 蛍 (hotaru)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/蛍>) [Read text](<../../texts/public-domain/murasaki-shikibu/6c2fe9da34adb0f7.txt>).
+    - Shelf file: 25-hotaru.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01570 --> **源氏物語 第21帖 乙女 (otome)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/乙女>) [Read text](<../../texts/public-domain/murasaki-shikibu/4430ee9b30ab867f.txt>).
+    - Shelf file: 21-otome.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01571 --> **源氏物語 第44帖 竹河 (takekawa)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/竹河>) [Read text](<../../texts/public-domain/murasaki-shikibu/66b639b0ae3f088c.txt>).
+    - Shelf file: 44-takekawa.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01572 --> **源氏物語 第53帖 手習 (tenarai)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/手習>) [Read text](<../../texts/public-domain/murasaki-shikibu/270cb7153d7aabaf.txt>).
+    - Shelf file: 53-tenarai.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01573 --> **源氏物語 第20帖 朝顔 (asagao)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/朝顔>) [Read text](<../../texts/public-domain/murasaki-shikibu/40d10bcb776cf41f.txt>).
+    - Shelf file: 20-asagao.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01574 --> **源氏物語 第37帖 横笛 (yokobue)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/横笛>) [Read text](<../../texts/public-domain/murasaki-shikibu/a91b4da14eb95b86.txt>).
+    - Shelf file: 37-yokobue.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01575 --> **09-aoi.txt**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/葵>) [Read text](<../../texts/public-domain/murasaki-shikibu/d5161c055115a45e.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01576 --> **源氏物語 第5帖 若紫 (wakamurasaki)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/若紫>) [Read text](<../../texts/public-domain/murasaki-shikibu/9d1d2d7f31b008ed.txt>).
+    - Shelf file: 05-wakamurasaki.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01577 --> **源氏物語 第3帖 空蝉 (utsusemi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/空蝉>) [Read text](<../../texts/public-domain/murasaki-shikibu/3334dfe436e90413.txt>).
+    - Shelf file: 03-utsusemi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01578 --> **源氏物語 第23帖 初音 (hatsune)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/初音>) [Read text](<../../texts/public-domain/murasaki-shikibu/44952d2319df7583.txt>).
+    - Shelf file: 23-hatsune.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01579 --> **源氏物語 第39帖 夕霧 (yugiri)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/夕霧>) [Read text](<../../texts/public-domain/murasaki-shikibu/167d1c800cc087a3.txt>).
+    - Shelf file: 39-yugiri.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01580 --> **源氏物語 第11帖 花散里 (hanachirusato)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/花散里>) [Read text](<../../texts/public-domain/murasaki-shikibu/4d788864197fb4fd.txt>).
+    - Shelf file: 11-hanachirusato.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01581 --> **源氏物語 第24帖 胡蝶 (kocho)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/胡蝶>) [Read text](<../../texts/public-domain/murasaki-shikibu/678362382d85a7c5.txt>).
+    - Shelf file: 24-kocho.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01582 --> **源氏物語 第22帖 玉鬘 (tamakazura)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/玉鬘>) [Read text](<../../texts/public-domain/murasaki-shikibu/f687ec3932dc1574.txt>).
+    - Shelf file: 22-tamakazura.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01583 --> **源氏物語 第42帖 匂兵部卿 (nioumiya)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/匂兵部卿>) [Read text](<../../texts/public-domain/murasaki-shikibu/b161a2383eaa1f11.txt>).
+    - Shelf file: 42-nioumiya.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01584 --> **源氏物語 第47帖 総角 (agemaki)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/総角>) [Read text](<../../texts/public-domain/murasaki-shikibu/10fcdb35743a4980.txt>).
+    - Shelf file: 47-agemaki.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01585 --> **源氏物語 第18帖 松風 (matsukaze)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/松風>) [Read text](<../../texts/public-domain/murasaki-shikibu/3a3fe235ad22574d.txt>).
+    - Shelf file: 18-matsukaze.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01586 --> **源氏物語 第28帖 野分 (nowaki)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/野分>) [Read text](<../../texts/public-domain/murasaki-shikibu/804bcbe7bffd1e4c.txt>).
+    - Shelf file: 28-nowaki.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01587 --> **源氏物語 第13帖 明石 (akashi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/明石>) [Read text](<../../texts/public-domain/murasaki-shikibu/6438a208ca76edb0.txt>).
+    - Shelf file: 13-akashi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01588 --> **源氏物語 第46帖 椎本 (shii-ga-moto)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/椎本>) [Read text](<../../texts/public-domain/murasaki-shikibu/b0dba652eac0c0f3.txt>).
+    - Shelf file: 46-shii-ga-moto.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01589 --> **源氏物語 第29帖 行幸 (miyuki)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/行幸>) [Read text](<../../texts/public-domain/murasaki-shikibu/9e1f3a84538a7b19.txt>).
+    - Shelf file: 29-miyuki.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01590 --> **源氏物語 第16帖 関屋 (sekiya)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/関屋>) [Read text](<../../texts/public-domain/murasaki-shikibu/557a78fb0eb963e5.txt>).
+    - Shelf file: 16-sekiya.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01591 --> **源氏物語 第31帖 真木柱 (makibashira)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/真木柱>) [Read text](<../../texts/public-domain/murasaki-shikibu/a54dc178686663ec.txt>).
+    - Shelf file: 31-makibashira.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01592 --> **源氏物語 第40帖 御法 (minori)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/御法>) [Read text](<../../texts/public-domain/murasaki-shikibu/c38b201c8096ab30.txt>).
+    - Shelf file: 40-minori.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01593 --> **源氏物語 第30帖 藤袴 (fujibakama)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/藤袴>) [Read text](<../../texts/public-domain/murasaki-shikibu/988ea3242a9410cf.txt>).
+    - Shelf file: 30-fujibakama.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01594 --> **源氏物語 第48帖 早蕨 (sawarabi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/早蕨>) [Read text](<../../texts/public-domain/murasaki-shikibu/e350a96546aee6a5.txt>).
+    - Shelf file: 48-sawarabi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01595 --> **源氏物語 第8帖 花宴 (hana-no-en)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/花宴>) [Read text](<../../texts/public-domain/murasaki-shikibu/557d08cc9d9857cc.txt>).
+    - Shelf file: 08-hana-no-en.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01596 --> **源氏物語 第19帖 薄雲 (usugumo)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/薄雲>) [Read text](<../../texts/public-domain/murasaki-shikibu/96c4962517bb677a.txt>).
+    - Shelf file: 19-usugumo.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01597 --> **源氏物語 第34帖 若菜上 (wakana-jo)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/若菜上>) [Read text](<../../texts/public-domain/murasaki-shikibu/ecbfe4f160a09b05.txt>).
+    - Shelf file: 34-wakana-jo.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01598 --> **源氏物語 第7帖 紅葉賀 (momiji-no-ga)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/紅葉賀>) [Read text](<../../texts/public-domain/murasaki-shikibu/506fe5a49c94105d.txt>).
+    - Shelf file: 07-momiji-no-ga.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01599 --> **源氏物語 第12帖 須磨 (suma)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/須磨>) [Read text](<../../texts/public-domain/murasaki-shikibu/b508481035c4c997.txt>).
+    - Shelf file: 12-suma.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01600 --> **源氏物語 第50帖 東屋 (azumaya)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/東屋>) [Read text](<../../texts/public-domain/murasaki-shikibu/184e558d0fbb33ed.txt>).
+    - Shelf file: 50-azumaya.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01601 --> **源氏物語 第17帖 絵合 (eawase)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/絵合>) [Read text](<../../texts/public-domain/murasaki-shikibu/e45df121f391790a.txt>).
+    - Shelf file: 17-eawase.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01602 --> **源氏物語 第52帖 蜻蛉 (kagero)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/蜻蛉>) [Read text](<../../texts/public-domain/murasaki-shikibu/5c2b13168c055bd3.txt>).
+    - Shelf file: 52-kagero.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01603 --> **源氏物語 第6帖 末摘花 (suetsumuhana)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/末摘花>) [Read text](<../../texts/public-domain/murasaki-shikibu/358155571e09c1aa.txt>).
+    - Shelf file: 06-suetsumuhana.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01604 --> **源氏物語 第49帖 宿木 (yadorigi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/宿木>) [Read text](<../../texts/public-domain/murasaki-shikibu/2814886eef747cf1.txt>).
+    - Shelf file: 49-yadorigi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01605 --> **源氏物語 第38帖 鈴虫 (suzumushi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/鈴虫>) [Read text](<../../texts/public-domain/murasaki-shikibu/ecac614e88736f2c.txt>).
+    - Shelf file: 38-suzumushi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01606 --> **源氏物語 第15帖 蓬生 (yomogiu)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/蓬生>) [Read text](<../../texts/public-domain/murasaki-shikibu/6eb4d6d0d33520dc.txt>).
+    - Shelf file: 15-yomogiu.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01607 --> **源氏物語 第27帖 篝火 (kagaribi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/篝火>) [Read text](<../../texts/public-domain/murasaki-shikibu/ee85e46d237bc1d7.txt>).
+    - Shelf file: 27-kagaribi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01608 --> **源氏物語 第54帖 夢浮橋 (yume-no-ukihashi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/夢浮橋>) [Read text](<../../texts/public-domain/murasaki-shikibu/1fac059e7e94e0c5.txt>).
+    - Shelf file: 54-yume-no-ukihashi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02677 --> <!-- house:02677 --> **Examiner Check — Anaïs Nin (6 of Cups · Pleasure)** — Murasaki Shikibu (working likeness), 2026-12-12. [Read writing](<../house-writings/murasaki-shikibu/murasaki-seed/CHECK-nin.md>).
+    - Shelf file: CHECK-nin.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02676 --> <!-- house:02676 --> **Seed Brief — Murasaki Shikibu (紫式部) · 4 of Cups · Luxury** — Murasaki Shikibu (working likeness), 2026-12-12. [Read writing](<../house-writings/murasaki-shikibu/murasaki-seed/SEED.md>).
+    - Shelf file: SEED.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02675 --> <!-- house:02675 --> **Verified Verbatim Segments & Errata — 4 of Cups · Luxury: Murasaki Shikibu (紫式部)** — Murasaki Shikibu (working likeness), 2026-12-12. [Read writing](<../house-writings/murasaki-shikibu/murasaki-seed/VERIFIED.md>).
+    - Shelf file: VERIFIED.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Works the shelf notes as not yet fetched.
+
+- <!-- missing:00101 --> Vols. 5–6 (The Lady of the Boat, 1932; The Bridge of Dreams, 1933) remain under US copyright until 2028/2029. Do not fetch or republish.
+- <!-- missing:00102 --> US Public Domain ($0, Internet Archive), covers only chapters 1–17 (Kiritsubo–Eawase) in Victorian prose; unfetched as unnecessary beside the full Classical Japanese text.
+- <!-- missing:00103 --> Kawachibon (河内本) and Beppon (別本) variant collations of Genji: not found in search, book unchecked (not needed for first seating; note Aobyōshibon base whenever quoting).
+- <!-- missing:00104 --> Murasaki Shikibu Shū Yōmei Bunko MS (陽明文庫本 / Kohon-kei): not found in open text search, book unchecked (Jissen Women's University MS / Teika-bon is on disk).
+- <!-- missing:00105 --> Primary anchor (NOT YET FETCHED — locate in Murasaki Shikibu Nikki once fetched): She recounts listening as a child while her father, Fujiwara no Tametoki (a zuryō-class scholar of Chinese letters), taught her brother Nobunori the Chinese classics (Shiji / Records of the Grand Historian), grasping passages faster than her brother until Tametoki lamented that she had not been born a boy. Later at c
+- <!-- missing:00106 --> Structure (NOT YET FETCHED — verify chapter texts once fetched): The final ten chapters (Hashihime, ch. 45, through Yume no Ukihashi, ch. 54) leave the capital's splendour after Genji is gone and move to Uji: the retired Eighth Prince, Ōigimi's refusal of marriage and slow death (Agemaki, ch. 47), Naka no Kimi's vulnerable position in the capital, and Ukifune caught between Kaoru and Niou — choosi

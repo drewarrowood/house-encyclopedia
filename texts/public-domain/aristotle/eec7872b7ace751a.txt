@@ -1,0 +1,144 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: Ἀνέμων θέσεις καὶ προσηγορίαι
+Author: (not recorded)
+Figure: Aristotle
+Card: Prince of Disks
+Date: (not recorded)
+Edition: (not recorded)
+Source URL: (not recorded)
+Refetch URL: https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg046/tlg0086.tlg046.1st1K-grc1.xml
+Rights: public-domain
+Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+Catalog SHA-256: eec7872b7ace751a9c481bdff8f6633834bd58f39d6d472abc2ce41ee5050d01
+Fetched SHA-256: eec7872b7ace751a9c481bdff8f6633834bd58f39d6d472abc2ce41ee5050d01
+SHA-256 match: yes
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8
+Note: Fetched bytes match the catalog SHA-256.
+END PROVENANCE
+Ἀνέμων θέσεις καὶ προσηγορίαι
+                Aristotle
+                Immanuel Bekker
+                Center for Hellenic Studies
+
+                    Published original versions of the electronic texts
+                    Open Greek and Latin
+                    Gregory Crane
+                    Leonard Muellner
+                    Bruce Robertson
+
+                    Lucy Parr
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Hillary Cheney
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Evie Edmundson
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Claudia Filos
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Carlos R. Gutiérrez-Rueda
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Catharine Haldeman
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Kelly Hamilton
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Matthew L Hokom
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Devin Lawson
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Zijun Liao
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Sean Mao
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Halle Richardson
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Adam Rosengarten
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Will Shao
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Stuti Shelat
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Mel Ashton Trump
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Landon Van Berkum
+                    Center for Hellenic Studies
+                    Digital conversion and editing
+
+                    Lisa M. Cerrato
+                    Perseus Digital Library
+                    Digital editor
+
+Open Greek and Latin
+tlg0086.tlg046.1st1K-grc1.xml
+
+Available under a Creative Commons Attribution-ShareAlike 4.0 International License
+
+                        Aristotelis Opera
+                        Aristotle
+                        Immanuel Bekker
+
+                            Oxford University Press
+                            Oxford
+                            6
+                            1837
+
+                    Internet Archive
+
+Lace v. 0.6.21 copyright 2013-2020, Bruce Robertson, Dept. of Classics, Mount Allison University. Developed through the support of the NBIF.
+
+The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture
+
+This pointer pattern extracts section.
+
+                Greek
+                Latin
+
+            EpiDoc and CTS review.
+
+ΒΟΡΡΑΣ. Οὗτος ἐν μὲν Μαλλῷ Παγρεύς· πνεῖ γὰρ ἀπὸ κρημνῶν μεγάλων καὶ ὁρῶν διπλῶν παρʼ ἄλληλα κειμένων, ἃ καλεῖται Παγρικά. Ἐν δὲ Καύνῳ Μέσης. Ἐν δὲ Ῥόδῳ Καυνίας· πνεῖ γὰρ ἀπὸ Καύνου, ἐνοχλῶν τὸν λιμένα αὐτῶν τὸν ἀκανίαν. Ἐν δὲ Ὀλβίᾳ τῆ κατὰ Μύγαλον τῆς Παμφυλίας Γαυρεύς· πνεῖ γὰρ ἀπὸ νήσου ἣ καλεῖται Γαυρίς. Τινὲς δὲ αὐτὸν βορρᾶν οἴονται εἶναι, ἐν οἶς καὶ Λυρναντεῖς οἱ κατὰ Φασηλίδα. Καικίας. Οὗτος ἐν μὲν Λέσβῳ καλεῖται Θηβάνας· πνεῖ γὰρ ἀπὸ Θήβης πεδίου τοῦ ὑπὲρ τὸν Ἐλαιατικὸν κόλπον τῆς Μυσίας, ἐνοχλεῖ δὲ τὸν Μιτυληναίων λιμένα, μάλιστα δὲ τὸν Μαλόεντα· παρὰ δὲ αἰκαυνίαις, ὃν ἄλλοι βορρᾶν οἴονται εἶναι.  Ἁπηλιώτης. Οὗτος ἐν μὲν Τριπόλει τῆς Φνονίκης Ποταμεὺς καλεῖται, πνεῖ δὲ ἐκ πεδίου ὁμοίου ἅλωνι μεγάλη, περιεχομένου ὑπό τε τοῦ Λιβάνου καὶ τοῦ Βἀπύρου ὅρους· παρὸ καὶ Ποταμεὺς καλεῖται. Ἐνοχλεῖ δὲ τὸ Ποσειδώνειον.
+
+Ἐν δὲ τῷ Ἰσσικῷ κόλπῳ καὶ περὶ Ῥωσσὸν Συριάνδος· πνεῖ δὲ ἀπὸ τῶν Συρίων πυλῶν, ἃς διέστηκεν ὅ τε Ταῦρος καὶ Ταυρόσια ὄρη. Ἐν δὲ τῷ Τριπολιτικῷ κόλπῳ Μαρσεύς, ἀπὸ Μάρσου κώμης. Ἐν δὲ Προκοννήσῳ καὶ ἐν Τέῳ καὶ ἐν Κρήτῃ καὶ Εὐβοίᾳ καὶ Κυρήνῃ Ἑλλησποντίας.
+
+Μάλιστα δὲ ἐνοχλεῖ τόν τε τῆς Εὐβοίας Καφηρέα καὶ τὸν Κυρηναῖον λιμένα, καλούμενον δὲ Ἀπολλωνίαν· πνεῖ δὲ ἀφʼ Ἑλλησπόντου. Ἐν δὲ Σινώπῃ  Βερεκυντίας ἀπὸ τῶν κατὰ Φρυγίαν τόπων πνέων. Ἐν δὲ Σικελίᾳ Καταπορθμίας, πνέων  ἀπὸ τοῦ πορθμοῦ. Τινὲς δὲ αὐτὸν Καικίαν οἴονται εἶναι, Θηβάναν προσαγορεύοντες.
+
+Εὖρος. Οὖτος ἐν μὲν Αἰγαῖς τας κατὰ Συρίαν Σκοπελεὺς καλεῖται ἀπὸ τοῦ Ῥωσίων σκοπέλου, ἐν δὲ Κυρήνη Καρβας ἀπὸ τῶν Καρβανῶν τῶν κατὰ Φοινίκην· διὸ καὶ τὸν αὐτὸν Φοινικίαν καλοῦσί τινες. Εἰσὶ δὲ οἳ καὶ Ἀπηλιώτην νομίζουσιν εἶναι. 
+
+Ὀρθόνοτος. Τοῦτον οἱ μὲν Εὖρον, οἱ δὲ Ἀμνέα προσαγορεύουσιν. Νότος δὲ ὁμοίως παρὰ πᾶσι καλεῖται· τὸ δὲ ὄνομα διὰ τὸ νοσώδη εἶναι· ἔξω δὲ κάτομβρον, κατʼ ἀμφότερα δὲ νότον. Λευκόνοτος ὁμοίως· τὸ δὲ ὄνομα ἀπὸ τοῦ συμβαίνοντος· λευκαίνεται γὰρ. . . .
+
+Δίψ, Καὶ οὗτος τὸ ὄνομα ἀπὸ Λιβύης, ὅθεν πνεῖ. Ζέφυρος. Καὶ οὗτος τόδε τὸ ὄνομα διὰ τὸ ἀφʼ ἑσπέρας πνεῖν. Ἡ δὲ ἑσπέρα . . . Ἰάπυξ. Οὗτος ἐν Τάραντι Σκυλητῖνος ἀπὸ χωρίου Σκυλαντίμου. Κατὰ δὲ οραλεοντο Φρυγίας. Ὑπὸ δέ τινων Φαραγγίτης· πνεῖ γὰρ ἔκ τινος φάραγγος τῶν κατὰ τὸ Πηγαῖον.
+
+Παρὰ πολλοῖς δὲ Ἀργέστης. Θρᾳκίας κατὰ μὲν Θρᾴκην Στρυμονίας (πνεῖ γὰρ ἀπὸ τοῦ Στρυμόνος ποταμοῦ), κατὰ δὲ τὴν Μεγαρικὴν Σκίρρων ἀπὸ τῶν Σκιρρωνίδων πετρῶν, ἐν δὲ Ἰταλίᾳ καὶ Σικελίᾳ Κίρκας διὰ τὸ πνεῖν ἀπὸ τοῦ Κιρκαίου.
+
+Ἐν δὲ Εὐβοίᾳ καὶ Λέσβῳ Ὀλυμπίας, τὸ δὲ ὄνομα ἀπὸ τοῦ Πιερικοῦ Ὀλύμπου· ὀχλεῖ δὲ Πυρραίους. Ὑπογέγραφα δέ σοι καὶ τὰς θέσεις αὐτῶν, ὡς κεῖνται καὶ πνέουσιν, ὑπογράψας τὸν τῆς γῆς κύκλον, ἵνα καὶ πρὸ ὀφθαλμῶν σοι τεθῶσιν.

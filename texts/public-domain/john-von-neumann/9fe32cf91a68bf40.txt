@@ -1,0 +1,56 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: vN 1928 zur theorie der gesellschaftsspiele MathAnn100 GDZ
+Author: (not recorded)
+Figure: John von Neumann
+Card: 10 of Swords · Ruin
+Date: 1928
+Edition: (not recorded)
+Source URL: (not recorded)
+Refetch URL: http://resolver.sub.uni-goettingen.de/purl?PPN235181684_0100
+Rights: public-domain
+Rights basis: publication year 1928 in file name (before 1931): public domain in the US
+Catalog SHA-256: 9fe32cf91a68bf4096f1da829299ebbdcb4c0ef0a8d1257b72cf578a0735aa22
+Fetched SHA-256: 474e11d3c53713916c6c5fd0fb1a1588252133e584e55ec49140e389ceb02474
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: UTF-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+Göttinger Digitalisierungszentrum
+                GDZ
+
+                    search
+                    Suchen
+
+        search
+        Suchen
+
+In allen Dokumenten
+
+In der Sammlung: Mathematica
+
+Durchsuche
+
+Metadaten
+
+Volltext
+
+Metadaten und Volltext
+
+                Erweiterte Suche
+
+                close
+                Schließen
+
+            DE
+
+        |
+
+            EN
+
+                    Impressum
+
+                    Datenschutz
+
+                    Feedback

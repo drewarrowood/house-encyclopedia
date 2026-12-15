@@ -1,0 +1,209 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: “We Know Who They Are”
+Author: (not recorded)
+Figure: Lyndon B. Johnson
+Card: 4 of Disks · Power
+Date: 1965
+Edition: (not recorded)
+Source URL: (not recorded)
+Refetch URL: http://prde.upress.virginia.edu/conversations/4005118
+Rights: public-domain
+Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+Catalog SHA-256: 55483bc812897b4875f997e2f4ec6b0700db7359ddcbe5de1577236416d5fb6f
+Fetched SHA-256: 6504173ff299fb5a173c039bc8c96d0aa349cd0744f1178fb5c0bd3c934ec941
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+Title: My playlist
+                  1
+
+Type: HTML
+
+Description:
+                  This playlist is created using html elements.
+
+Lyndon B. Johnson and J. Edgar Hoover on 26 March 1965
+
+Search
+
+Roosevelt
+
+ Introduction
+
+Transcripts
+
+Kennedy
+
+ Introduction
+
+Transcripts
+
+Johnson
+
+ Introduction
+
+Transcripts
+
+Nixon
+
+ Introduction
+
+Transcripts
+
+Reagan
+
+ Introduction
+
+Transcripts
+
+Lyndon B. Johnson and J. Edgar Hoover on 26 March 1965
+
+Administration: Johnson
+
+Place: Mansion
+
+Date: Friday, 26 March 1965
+
+Time: 8:10 am
+
+Series: Johnson and Civil Rights vol. 2
+
+Duration: 3:32
+
+Previous
+                                  Recording Next Recording
+
+Transcript
+
+Edited by Kent B. Germany, with Kieran K. Matthews and Marc J. Selverstone
+
+After the march from Selma to Montgomery had ended the day before, Viola Liuzzo, a wife and mother of five children from Detroit, Michigan, used her car to ferry marchers between Montgomery and Selma. A young black man, 19-year-old Leroy Jerome Moton, was her passenger on 25 March 1965. On U.S. Highway 80, a car with four Ku Klux Klan members, including FBI informant Gary Thomas Rowe, gave chase, pulled alongside Liuzzo, and opened fire. Liuzzo died quickly. Moton
+				survived by pretending to be dead and was able eventually to alert others to the attack.
+
+In this morning telephone call, FBI director J. Edgar Hoover passed along to President Johnson some information he had received during the night. Because of their informant, the FBI expected to make arrests soon. President Johnson asked Hoover to clarify what an informant was and how they were connected to the Bureau. In his response, Hoover divulged how much money the FBI paid an informant for information that led to the discovery of the bodies of James Chaney, Michael
+				“Mickey” Schwerner, and Andrew Goodman in the 1964 Mississippi Burning case.
+
+Recording starts after conversation has begun.
+
+J. Edgar Hoover
+
+—to have one of our men [Gary Thomas Rowe Jr.] in the car.[note 1] The Presidential Recordings Program revised the following section of text in 2021 for inclusion in The LBJ Telephone Tapes, a project produced by the Miller Center in partnership with the Lyndon B. Johnson Presidential Library to commemorate the library's 50th anniversary. Fortunately, he, of course, had no gun and did no shooting. But he has identified the two men who had guns and who fired guns.[note 2] The FBI informant was Gary Thomas Rowe Jr., a controversial figure who was later sued by the Liuzzo family for his role in the murder. I think there were about 10 or 12 shots fired into the car in which this woman [Viola Liuzzo] was.[note 3] Viola Liuzzo was a civil rights activist from Michigan who was murdered on 25 March 1965 by members of the Ku Klux Klan after the Selma to Montgomery marches in Alabama.
+
+President Johnson
+
+Six-shooter or shotgun?
+
+Hoover
+
+I think they’re revolvers.
+
+President Johnson
+
+Mm-hmm, mm-hmm.
+
+Hoover
+
+And they discussed after it was over that if the woman died, that they were going to throw the guns into the blast furnace where they work, in those steel mills down there. And that’s what we’re laying for now, to head off these individuals when they come to work this morning and shake them down. If we are lucky enough to find a gun on them, that’ll be the big break in the case.
+
+President Johnson
+
+Mm-hmm.
+
+Hoover
+
+But in any event, whether we find the gun or not, we know who they are, and then we’ll bring them in and shake them down in interrogation.
+
+President Johnson
+
+Mm-hmm. Thank you so much, Edgar. As usual, you’re right on top of it. And this is 8:15 now, and you call me and make them get through to me. I checked last night about one [o’clock], and they gave me the full information, and I’ve just heard a little while ago about this fellow [Anthony James “Jim” Liuzzo Sr.] calling me.[note 4] Anthony James “Jim” Liuzzo Sr., Viola’s widower, had tried calling President Johnson. The President would speak to him later today (Conversation WH6503-14-7168). I didn’t know anything about it, and I think I’ll call him.  [Hoover acknowledges.]
+         You see no reason why I shouldn’t, do you?
+
+Hoover
+
+I see no reason why you shouldn’t. As the radio said, he was very angry, because they wouldn’t put him through to you last night.  [President Johnson acknowledges.]
+         I don’t see any reason why he shouldn’t have been expecting to be put through. He could’ve called the Department of Justice or the FBI [Federal Bureau of Investigation], anyone there. I don’t know whether anybody’s on duty in the Department [of Justice] at night, but we’re on duty 24 hours a day there.
+
+President Johnson
+
+Yes. I talked there several times. Agent Swanson was very helpful to me.[note 5] Agent Swanson’s full name was not identified by the editors. The Society of Former Special Agents of the Federal Bureau of Investigation’s history, Society of Former Special Agents of the Federal Bureau of Investigation, Inc. (Paducah, KY: Turner, 1998), list two possible Swansons in service at the time of this call: Roland D. Swanson (1963–1985) and Harold C. “Hal” Swanson (1951–1979).
+
+Hoover
+
+Yes, yeah. There—We always have one or two men on duty all the time so that if anything does break, they can . . . at once alert me, and I was alerted during the morning to make certain. I’ve talked with [Joseph A.] Sullivan, who was inspector in charge down there, to immediately move in and take hold of this case.[note 6] Joseph Sullivan, a major case inspector for the FBI, had also been the lead investigator of the Mississippi Burning investigation in the summer of 1964, along with special agent in charge Roy K. Moore from the Jackson, Mississippi, bureau. He’s been on the march from Selma to Montgomery. But this thing has now broken, and he is over there by this time and has taken charge of it. We’ve got the informant in the office, and we’re talking to him, because he’s scared to death, naturally, because he fears for his life. But—
+
+President Johnson
+
+What is an infiltrator and a[n] informant? You hire someone, and they join the [Ku Klux] Klan, and keep . . . ?
+
+Hoover
+
+We generally go to someone who is in the Klan and persuade him to work for the government.  [President Johnson acknowledges.]
+         We pay him for it. Sometimes they demand a pretty high price, and other times they don’t. Now, for instance, in those three bodies we found in Mississippi, we had to pay 30,000 dollars for that.[note 7] The FBI claimed to have paid $30,000 to two informants for disclosing the location of the bodies. The identities of these two individuals have not been released by the FBI, but there is strong speculation that one of the informants was a member of the Mississippi Highway Patrol. Cartha “Deke” DeLoach contended that the other person was a local minister. He suggested that they were both men and implied that both were members of the local Ku Klux Klan. Jerry Mitchell, whose reporting for the Jackson Clarion-Ledger helped reopen the prosecution of several cold civil rights cases in Mississippi, wrote that the highway patrolman, known as Mr. X, was Maynard King of Philadelphia. FBI inspector Joseph Sullivan did not believe King was a “klucker.” According to Mitchell, Patrolman King passed along information to the FBI from the other informant, probably a Klansman named Pete Jordan, who knew about the location from discussions with Herman Tucker, a Klansman later convicted for driving the tractor that buried James Chaney, Michael Schwerner, and Andrew Goodman. Mitchell also suggested that the FBI did not pay these informants, and that the agency circulated the story about the payments after getting intelligence on the bodies as a way to help create confusion in the local Klan. Cartha “Deke” DeLoach, Hoover’s FBI: The Inside Story by Hoover’s Trusted Lieutenant (Washington, DC: Regnery, 1995), 185–87; Jerry Mitchell, “Documents Identify Whistle-blower: Who Told Where Bodies of Slain Trio Were Buried?,” Jackson Clarion-Ledger, 3 December 2007; Jerry Mitchell, “Mr. X: ‘Unsung Hero’ in Slaying of Three Men,” Jackson Clarion-Ledger, 12 June 2005.
+
+				Five seconds excised by the National Archives and Records Administration as classified information.
+
+Hoover
+
+—and who gave us the identity . . . gave us the place where the bodies were found.[note 8] The bodies of James Chaney, Michael Schwerner, and Andrew Goodman had been buried beneath the dam of a new pond at the Old Jolly Farm owned by Olen Burrage, a local entrepreneur. Because the earthen dam was over 500 feet long and over 20 feet high, the FBI had to hire the Hyde Construction Company to bring in heavy excavation equipment to assist in the digging. DeLoach, Hoover’s FBI, 188. And then after we found the bodies, we ascertained the identity of one man and from him, we broke him down, and he gave us the identities of the other 19, two of whom confessed.
+
+President Johnson
+
+Mm-hmm.
+
+Hoover
+
+Now, this man that we have now, this informant—he’s not a regular agent of the Bureau—but he’s one of these people that we put in just like we do into the Communist Party, and so forth, so they’ll keep us informed. And fortunately, he happened to be in on this thing last night, otherwise we’d be looking for a needle in a haystack.
+
+President Johnson
+
+Mm-hmm. That’s wonderful, Edgar. Thank you so much.
+
+Hoover
+
+All right indeed, Mr. President.
+
+President Johnson
+
+Fine. Bye.
+
+Hoover
+
+Thank you.[note 9] End of 2021 revisions.
+
+Cite as
+
+ “Lyndon B. Johnson and J. Edgar Hoover on 26 March 1965,” Conversation WH6503-13-7162, Presidential Recordings Digital Edition [Lyndon B. Johnson and Civil Rights, vol. 2, ed. Kent B. Germany] (Charlottesville: University of Virginia Press, 2014–). URL: http://prde.upress.virginia.edu/conversations/4005118
+
+ Read privacy policy
+
+ Report a
+                              bug or error
+
+ISBN 978-0-8139-3717-5
+
+Rotunda was created for the publication of original digital scholarship
+                          along with newly digitized critical and documentary editions in the
+                          humanities and social sciences. The collection combines the originality,
+                          intellectual rigor, and scholarly value of traditional peer-reviewed
+                          university press publishing with thoughtful technological innovation
+                          designed for scholars and students.
+
+The Miller Center is a nonpartisan affiliate of the University of
+                          Virginia that specializes in presidential scholarship, public policy, and
+                          political history and strives to apply the lessons of history to the
+                          nation’s most pressing contemporary governance challenges.
+
+Rotunda editions were established by generous grants from the Andrew W.
+                          Mellon Foundation and the President’s Office of the University of
+                          Virginia
+
+The Miller Center’s Presidential Recordings Program is funded in part by
+                          the National Historical Publications and Records Commission
+
+Copyright 2024 by the Rector and Visitors of the University of
+                            Virginia. All rights reserved
+
+User: nobody

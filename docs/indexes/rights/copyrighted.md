@@ -1,0 +1,1416 @@
+# Copyrighted
+
+Citation and source link only. Full text is not in this repository.
+
+- <!-- record:00166 --> **02-IMP\_Saggi\_Artemisia.indd 78** — 2011. Shelf: [Artemisia Gentileschi](<../../figures/artemisia-gentileschi.md>).
+    - Shelf file: solinas-2011.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern scholarship (Francesco Solinas essay, 2011); folder name fetched-pd is not evidence of public domain
+- <!-- record:00358 --> **Augustine of Hippo - Wikipedia**. [Source](<https://en.wikipedia.org/wiki/Augustine_of_Hippo>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: aug\_wiki.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:00420 --> **Marie Curie – Biographical - NobelPrize.org** — 1903. [Source](<https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1903\_phys\_biographical.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00421 --> **Marie Curie – Facts - NobelPrize.org** — 1911. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1911\_chem\_facts.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00422 --> **Marie Curie – Biographical - NobelPrize.org** — 1911. [Source](<https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/biographical/>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1911\_chem\_biographical.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00423 --> **Marie Curie – Nobel Lecture - NobelPrize.org** — 1911. [Source](<https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1911\_chem\_lecture.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00424 --> **Award ceremony speech - NobelPrize.org** — 1911. [Source](<https://www.nobelprize.org/prizes/chemistry/1911/ceremony-speech/>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1911\_chem\_ceremony\_speech.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00425 --> **Nobel Prize in Physics 1903 - Presentation Speech - NobelPrize.org** — 1903. [Source](<https://www.nobelprize.org/prizes/physics/1903/ceremony-speech/>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1903\_phys\_ceremony\_speech.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00426 --> **Marie Curie – Facts - NobelPrize.org** — 1903. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1903\_phys\_facts.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00427 --> **The Nobel Prize in Physics 1903 - NobelPrize.org** — 1903. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1903\_phys\_prize\_summary.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00428 --> **The Nobel Prize in Chemistry 1911 - NobelPrize.org** — 1911. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1911\_chem\_summary.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00438 --> **Marie Curie - The Radium Institute (1919-1934)**. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: aip\_radinst2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00441 --> **Marie Curie - Tragedy and Adjustment (1906-1910)**. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: aip\_trag1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00442 --> **Marie Curie - Polish Girlhood (1867-1891)**. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: aip\_polgirl2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00443 --> **Marie and Pierre Curie and the discovery of polonium and radium - NobelPrize.org** — 1996. [Source](<https://www.nobelprize.org/prizes/chemistry/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: nobel\_froman\_polonium\_radium\_1996.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00444 --> **Marie Curie - The Radium Institute (1919-1934)**. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: aip\_war\_duty.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00445 --> **Marie Curie - Polish Girlhood (1867-1891)**. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: aip\_polgirl1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00446 --> **Marie Curie - Scandal and Recovery (1910-1913)**. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: aip\_scandal2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00447 --> **Marie Curie - A Student in Paris (1891-1897)**. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: aip\_student\_paris.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00449 --> **Marie Curie - Scandal and Recovery (1910-1913)**. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: aip\_scandal1b.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00451 --> **Marie Curie - Scandal and Recovery (1910-1913)**. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: aip\_scandal1\_text.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00453 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1996. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: nobel\_froman\_polonium\_radium\_1996.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1996 in file name; modern publication, presumed copyrighted
+- <!-- record:00455 --> **Marie Curie - Scandal and Recovery (1910-1913)**. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: aip\_scandal1\_text.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00458 --> **Marie Curie - Site Map**. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: aip\_sitemap.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00462 --> **Marie Curie - Scandal and Recovery (1910-1913)**. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: aip\_scandal2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00518 --> **Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers**. Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: arxiv-2501.17727.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00521 --> **The Non-Linear Representation Dilemma: Is Causal Abstraction Enough for Mechanistic Interpretability?**. Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: arxiv-2507.08802.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00524 --> **Designing and Interpreting Probes with Control Tasks** — 1909. Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: arxiv-1909.03368.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00536 --> **nlrb 14 346 ford 1939** — 1939. [Source](<https://babel.hathitrust.org/cgi/ssd?id=mdp.39015073776257;seq=360>). Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: nlrb-14-346-ford-1939.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1939 in file name; modern publication, presumed copyrighted
+- <!-- record:00538 --> **nlrb 4 621 ford 1937** — 1937. [Source](<https://babel.hathitrust.org/cgi/ssd?id=mdp.39015030088226;seq=635>). Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: nlrb-4-621-ford-1937.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1937 in file name; modern publication, presumed copyrighted
+- <!-- record:00621 --> **Early Journal Content on JSTOR, Free to Anyone in the World**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: maritime.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00635 --> **Can Mathematics be Proved Consistent? : Gödel's** — 2020. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: vp2020.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00637 --> **\[2609.36279v5\] Proofs Without Nominals: Gödel's Ontological Argument, its Shallow Embedding, and the Open Questions of the Monatshefte Notes**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: arxiv-2609.36279v5-abs.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00640 --> **Kurt Gödels theologische Notizen** — 2026. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: lethen-theologische-notizen-2026.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:00644 --> **INTERNATIONALE TAGUNG** — 2026. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: bbaw-goedel-gott-teufel-2026-programm.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:00646 --> **Content from https://link.springer.com/article/10.1007/s00605-025-02083-0** — 2025. [Source](<https://doi.org/10.1007/s00605-025-02083-0>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: vp-modal-monatshefte2025.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00648 --> **Kurt Gödel, ›Gott‹ und ›Teufel‹ – Berlin-Brandenburgische Akademie der Wissenschaften** — 2026. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: bbaw-goedel-gott-teufel-2026-page.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:00650 --> **Proofs Without Nominals: Gödel’s Ontological Argument, its Shallow Embedding, and the Open Questions of the Monatshefte Notes**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: arxiv-2609.36279v5.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00651 --> **Kurt Gödel \> Gödel’s Documents (Stanford Encyclopedia of Philosophy/Fall 2026 Edition)** — 2026. [Source](<https://plato.stanford.edu/archives/fall2026/entries/goedel/documents.html>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: sep-goedel-documents-fall2026.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00652 --> **vonPlato VCL2026 10 19 autocaptions** — 2026. [Source](<https://www.youtube.com/watch?v=L7I57U4GSv8>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: vonPlato\_VCL2026-10-19\_autocaptions.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:00653 --> **Kurt Gödel. 28 April 1906-14 January 1978** — 1980. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: kreisel1980.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00656 --> **Rectangular axioms, perfect set properties and** — 2008. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: blt-2008-rectangular.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2008 in file name; modern publication, presumed copyrighted
+- <!-- record:00657 --> **Rätsel um verlorenen Gödel-Beweis gelöst - Künstliche Intelligenz - derStandard.at › Wissenschaft** — 2026. [Source](<https://www.derstandard.at/story/3000000344396/raetsel-um-verlorenen-goedel-beweis-geloest>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: derstandard-2026-10-19-goedel-beweis.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:00658 --> **Deciphering Gödel** — 2026. [Source](<https://aitp-conference.org/2026/slides/JvP.pdf>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: vonPlato\_AITP2026\_Deciphering\_Goedel.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:00660 --> **The Continuum Hypothesis (Stanford Encyclopedia of Philosophy)**. [Source](<https://doi.org/10.1007/s00605-025-02086-x>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: sep-ch.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00661 --> **Can Mathematics be Proved Consistent? : Gödel's** — 2020. [Source](<https://helda.helsinki.fi/server/api/core/bitstreams/bb83777c-35a8-4cc6-b8a4-25695888b056/content>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: vonPlato2020\_CanMathBeProvedConsistent.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00663 --> **kanamori 2007 godel and set theory BSL13** — 2007. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: kanamori-2007-godel-and-set-theory-BSL13.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00669 --> **International Conference** — 2026. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: vienna-circle-2026-programm.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:00671 --> **Russell's mathematical logic** — 1944. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: russell1944-paulson.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1944 in file name; modern publication, presumed copyrighted
+- <!-- record:00672 --> **REVIEWS OF MODERN PHYSICS VOLUME 21, NUM HER 3 JULY, 1949** — 1949. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: rmp1949-kurtgoedel.de.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1949 in file name; modern publication, presumed copyrighted
+- <!-- record:00674 --> **A REMARK ABOUT THE RELATIONSHIP** — 1949. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: remark1949-lse.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1949 in file name; modern publication, presumed copyrighted
+- <!-- record:00675 --> **MA THEMA TICS: K. GODEL** — 1938. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: godel-1938-pnas.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1938 in file name; modern publication, presumed copyrighted
+- <!-- record:00676 --> **On Formally Undecidable** — 1931. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: godel1931-uc.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1931 in file name; modern publication, presumed copyrighted
+- <!-- record:00677 --> **WHAT IS CANTOR'S CONTINUUM PROBLEM?** — 1947. [Source](<https://www.i2m.univ-amu.fr/perso/lionel.nguyen/enseignement/16ThEns/DM.pdf>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: godel1947-amm-amu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1947 in file name; modern publication, presumed copyrighted
+- <!-- record:00690 --> **ON CONTRADICTION** — 1937. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: mao-on-contradiction-1937-text.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1937 in file name; modern publication, presumed copyrighted
+- <!-- record:00754 --> **arXiv Query: search\_query=&id\_list=2410.10135&start=0&max\_results=10**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: arxiv-2410.10135.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00756 --> **arXiv Query: search\_query=&id\_list=2507.04719&start=0&max\_results=10**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: arxiv-2507.04719.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00757 --> **arXiv Query: search\_query=&id\_list=2403.18120&start=0&max\_results=10**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: arxiv-2403.18120.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00758 --> **arXiv Query: search\_query=&id\_list=2406.01940&start=0&max\_results=10**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: arxiv-2406.01940.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00759 --> **arXiv Query: search\_query=&id\_list=2302.12433&start=0&max\_results=10**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: arxiv-2302.12433.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00761 --> **arXiv Query: search\_query=&id\_list=2511.03108&start=0&max\_results=10**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: arxiv-2511.03108.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00762 --> **arXiv Query: search\_query=&id\_list=2406.07222&start=0&max\_results=10**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: arxiv-2406.07222.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00764 --> **arXiv Query: search\_query=&id\_list=2109.00110&start=0&max\_results=10**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: arxiv-2109.00110.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00765 --> **arXiv Query: search\_query=&id\_list=2205.12615&start=0&max\_results=10**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: arxiv-2205.12615.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00767 --> **mdpi death of god**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: mdpi-death-of-god.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00768 --> **Bibliography of Martin Heidegger’s Writings** — 2020. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: polt-bibliography-2020.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2020 in file name; modern publication, presumed copyrighted
+- <!-- record:00769 --> **Stanford Encyclopedia of Philosophy**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: sep-nietzsche.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00777 --> **EINE VERLÄSSLICHE AUSGABE** — 2021. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: klostermann-HGA-catalog-2021.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2021 in file name; modern publication, presumed copyrighted
+- <!-- record:00779 --> **Toggle the table of contents**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: wiki-black-notebooks.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:00781 --> **Heidegger and Nietzsche**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: wiki-h-and-n.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:00782 --> **Page image: https://plato.stanford.edu/symbols/sep-man-red.png**. [Source](<https://plato.stanford.edu/entries/heidegger/>). Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: sep-heidegger.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00784 --> **Toggle the table of contents**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: wiki-heidegger.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:00788 --> **Heidegger’s Nietzsche and The Origin of the** — 2022. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: elkayam-JSP-2022.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2022 in file name; modern publication, presumed copyrighted
+- <!-- record:00792 --> **Computer Oral History Collection, 1969-1973, 1977** — 1969. [Source](<https://www.si.edu/media/NMAH/NMAH-AC0196_hopp690107.pdf>). Shelf: [Grace Hopper](<../../figures/grace-hopper.md>).
+    - Shelf file: hopper-1969-smithsonian-oral-history.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1969 in file name; modern publication, presumed copyrighted
+- <!-- record:00820 --> **Augustus C. Buell Fraudulent Historian**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: hamilton\_buell.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00836 --> **Augustus C. Buell Fraudulent Historian**. [Source](<https://www2.hsp.org/collections/files/pmhb_article_0.pdf>). Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: hamilton\_l.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00890 --> **A-C1-Counterexample-to-the-Entropy-Conjecture-September-25-2026** — 2026. Shelf: [Andrey Kolmogorov](<../../figures/andrey-kolmogorov.md>).
+    - Shelf file: openai-math-preprints-2026-11-05.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:00891 --> **ALSO: https://www.tshaonline.org/handbook/entries/johnson-lyndon-baines (Lewis L. Gould)** — 1948. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: tsha-stevenson-1948.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1948 in file name; modern publication, presumed copyrighted
+- <!-- record:00899 --> **Martin Luther King Jr., "Beyond Vietnam -- A Time to Break Silence", delivered 4 April 1967, Riverside Church, New York** — 1967. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: king-1967-04-04-beyond-vietnam\_americanrhetoric.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00900 --> **“Landslide Lyndon” in the** — 2008. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: barrett\_jackson\_list\_2008.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2008 in file name; modern publication, presumed copyrighted
+- <!-- record:00901 --> **101. Justice Black and the 1948 Texas Democratic Senate Primary** — 1948. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: vladeck\_justice\_black\_1948.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1948 in file name; modern publication, presumed copyrighted
+- <!-- record:00933 --> **Further Antedating of "Credibility Gap"** — 2004. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: ads-l\_antedating\_2004.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2004 in file name; modern publication, presumed copyrighted
+- <!-- record:00934 --> **Headline: TEXAS BALLOT WRIT IS STAYED BY BLACK; Democratic Nominee Fight Left to High Court as Ban Keeping Johnson Off Ticket Is Lifted** — 1948. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: nyt-1948-black-stay.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1948 in file name; modern publication, presumed copyrighted
+- <!-- record:00936 --> **lbj pre1957 civil rights votes** — 1957. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: lbj\_pre1957\_civil\_rights\_votes.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1957 in file name; modern publication, presumed copyrighted
+- <!-- record:01030 --> **N. 250 ii. allgemeiner und gelehrter briefwechsel 1701–1702 415**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: LAA-I20B.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01031 --> **G O T T F R I E D W I L H E L M**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: LAA-I20A.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01032 --> **G O T T F R I E D W I L H E L M**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: LAA-I19A.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01033 --> **INHALTSVERZEICHNIS**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: II2\_A.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01034 --> **Gottfried Wilhelm Leibniz**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: LAA-I14.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01035 --> **GOTTFRIED WILHELM LEIBNIZ**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: A\_VI\_3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01036 --> **N. 211 FRAGMENTA QUINQUE DE CONTENTO ET CONTINUO 1003**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: VI4b1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01037 --> **A 1. SCIENTIA GENERALIS. CHARACTERISTICA.**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: VI4a1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01038 --> **A VI,6 retrodigitalisiert - Version 2018.10.23**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: A\_VI\_6.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01039 --> **376 ii. allgemeiner und gelehrter briefwechsel 1700–1701 N. 185**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: LAA-I19B.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01040 --> **GOTTFRIED WILHELM LEIBNIZ**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: A\_VI\_1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01041 --> **N. 306 DISCOURS DE METAPHYSIQUE 1529**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: VI4b2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01042 --> **I. LEIPZIG UND MAINZ 1663 − März 1672**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: II1\_B.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01043 --> **SACHVERZEICHNIS**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: VI4verz.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01044 --> **N. 307 DE VOLUNTATE DEI PARTICULARI REJICIENDA CONTRA MALEBRANCHIUM1589**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: VI4b3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01045 --> **G O T T F R I E D W I L H E L M L E I B N I Z**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: II1\_A.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01046 --> **N. 421 DE RELIGIONE MAGNORUM VIRORUM 2469**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: VI4c2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01047 --> **G O T T F R I E D W I L H E L M L E I B N I Z**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: II4.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01048 --> **G O T T F R I E D W I L H E L M**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: vi4pur.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01049 --> **C 1. PHILOSOPHIA NATURALIS**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: VI4c1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01050 --> **HANNOVER 1695 − 1700**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: II3\_B.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01051 --> **GOTTFRIED WILHELM LEIBNIZ**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: A\_VI\_2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01052 --> **N. 122 REGULA INVENIENDI 509**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: VI4a2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01053 --> **I. HANNOVER 1686 − Oktober 1687**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: II2\_B.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01054 --> **G O T T F R I E D W I L H E L M L E I B N I Z**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: II3\_A.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01064 --> **wp controversy**. [Source](<https://en.wikipedia.org/wiki/Leibniz%E2%80%93Newton_calculus_controversy>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: wp\_controversy.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01077 --> **lt binary webfetch excerpt**. [Source](<https://www.leibniz-translations.com/binary>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: lt\_binary\_webfetch\_excerpt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern translation (Lloyd Strickland, leibniz-translations.com)
+- <!-- record:01176 --> **binary**. [Source](<https://www.leibniz-translations.com/binary>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: binary.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern translation (Lloyd Strickland, leibniz-translations.com)
+- <!-- record:01177 --> **Principles of Nature and Grace** — 1714. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: leibniz1714a.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01178 --> **The Principles of Philosophy** — 1714. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: leibniz1714b.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01179 --> **New Essays on Human Understanding** — 1705. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: leibniz1705book2\_1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01180 --> **New Essays on Human Understanding** — 1705. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: leibniz1705book1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01181 --> **The Correspondence between Leibniz and Arnauld** — 1686. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: leibniz1686a\_1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01182 --> **Exchange of papers between Leibniz and Clarke** — 1715. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: leibniz1715.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01183 --> **Meditations on Knowledge, Truth and Ideas** — 1684. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: leibniz1684.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01184 --> **Discourse on Metaphysics** — 1686. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: leibniz1686d.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01187 --> **JID:YHMAT AID:2946 /FLA** — 2017. Shelf: [Ada Lovelace](<../../figures/ada-lovelace.md>).
+    - Shelf file: hollings-martin-rice-2017-hm44.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2017 in file name; modern publication, presumed copyrighted
+- <!-- record:01265 --> **{{Short description|American computer scientist (1928–2016)}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Seymour_Papert&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Seymour\_Papert.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01266 --> **{{Short description|American mathematician (1928–2023)}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Martin_Davis_%28mathematician%29&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Martin\_Davis\_mathematician.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01267 --> **{{short description|Theorem in topology}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Borsuk%E2%80%93Ulam_theorem&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Borsuk-Ulam\_theorem.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01269 --> **ARTICLE** — 2016. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: csail-2016-go.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2016 in file name; modern publication, presumed copyrighted
+- <!-- record:01270 --> **{{Short description|Optical imaging technique}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Confocal_microscopy&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Confocal\_microscopy.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01271 --> **An Interview with** — 1989. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: norberg-1989-oh179.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1989 in file name; modern publication, presumed copyrighted
+- <!-- record:01272 --> **{{Short description|Deterministic model of computation}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Tag_system&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Tag\_system.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01274 --> **{{Short description|Type of Turing machine}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Universal_Turing_machine&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Universal\_Turing\_machine.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01277 --> **{{short description|Open problem on 3x+1 and x/2 functions}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Collatz_conjecture&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Collatz\_conjecture.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01278 --> **Ilya Sutskever** — 2012. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: csail-2012-hinton.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2012 in file name; modern publication, presumed copyrighted
+- <!-- record:01280 --> **{{Short description|Algorithm for supervised learning of binary classifiers}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Perceptron&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Perceptron.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01283 --> **{{Short description|Artificial intelligence data structure}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Frame_(artificial_intelligence>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Frame\_artificial\_intelligence.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01287 --> **{{short description|Period of reduced funding and interest in AI research}}**. [Source](<https://en.wikipedia.org/w/index.php?title=AI_winter&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-AI\_winter.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01288 --> **{{Short description|Neural-net machine}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Stochastic_Neural_Analog_Reinforcement_Calculator&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-SNARC-full.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01292 --> **{{Short description|Book by Marvin Minsky}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Society_of_Mind&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Society\_of\_Mind.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01293 --> **==Kakutani's theorem on 2-spheres==**. [Source](<https://en.wikipedia.org/w/index.php?title=Kakutani%27s_theorem_%28geometry%29&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Kakutanis\_theorem\_geometry.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01296 --> **Publication No.: 9438** — 1954. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: minsky-phd-1954.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1954 in file name; modern publication, presumed copyrighted
+- <!-- record:01298 --> **{{Short description|American mathematician and logician (1897 – 1954)}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Emil_Leon_Post&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Emil\_Leon\_Post.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01299 --> **{{Short description|Abstract machine used in a formal logic and theoretical computer science}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Counter_machine&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Counter\_machine.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01300 --> **{{Short description|Problem in Lie group theory}}**. [Source](<https://en.wikipedia.org/w/index.php?title=Hilbert%27s_fifth_problem&action=raw>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-Hilberts\_fifth\_problem.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01310 --> **Minsky-Papert 1971 Progress Report** — 1971. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: PR1971.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1971 in file name; modern publication, presumed copyrighted
+- <!-- record:01315 --> **Marvin Minsky and Seymour Papen** — 1969. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: Minsky-1969-ch0.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1969 in file name; modern publication, presumed copyrighted
+- <!-- record:01321 --> **Marvin L. Minsky and Seymour A. Papert** — 2017. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: bottou-2017.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2017 in file name; modern publication, presumed copyrighted
+- <!-- record:01324 --> **Artificial Forms of Life**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mdpi-artificial-forms.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01328 --> **{{Short description|American psychologist (1928–1971)}}**. [Source](<https://web.archive.org/web/20140226061941/http://csis.pace.edu/~ctappert/srd2011/rosenblatt-congress.pdf>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-rosenblatt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01336 --> **{{Short description|Book by Marvin Minsky and Seymour Papert}}**. [Source](<https://web.archive.org/web/20230407120421/https://blogs.umass.edu/brain-wars/files/2016/03/rosenblatt-1957.pdf>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: wiki-perceptrons-book.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01349 --> **A PROPOSAL FOR THE DARTMOUTH SUMMER RESEARCH PROJECT ON ARTIFICIAL INTELLIGENCE**. [Source](<https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: dartmouth.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01359 --> **Minsky-Papert 1971 Progress Report** — 1971. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/PR1971.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: PR1971.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1971 in file name; modern publication, presumed copyrighted
+- <!-- record:01364 --> **Artificial Forms of Life**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mdpi-artificial-forms.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01366 --> **distill.pub 2020 circuits zoom-in** — 2020. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: distill.pub\_2020\_circuits\_zoom-in\_.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01367 --> **www.lesswrong.com posts AcKRB8wDpdaN6v6ru interpreting-gpt-the-logit-lens**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: www.lesswrong.com\_posts\_AcKRB8wDpdaN6v6ru\_interpreting-gpt-the-logit-lens.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01368 --> **transformer-circuits.pub 2025 attribution-graphs methods.html** — 2025. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: transformer-circuits.pub\_2025\_attribution-graphs\_methods.html.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01369 --> **transformer-circuits.pub 2023 monosemantic-features index.html** — 2023. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: transformer-circuits.pub\_2023\_monosemantic-features\_index.html.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01370 --> **transformer-circuits.pub 2025 introspection index.html** — 2025. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: transformer-circuits.pub\_2025\_introspection\_index.html.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01371 --> **transformer-circuits.pub 2024 scaling-monosemanticity index.html** — 2024. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: transformer-circuits.pub\_2024\_scaling-monosemanticity\_index.html.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01372 --> **transformer-circuits.pub 2025 attribution-graphs biology.html** — 2025. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: transformer-circuits.pub\_2025\_attribution-graphs\_biology.html.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01373 --> **nanda-pragmatic-vision**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: nanda-pragmatic-vision.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01374 --> **gdm-negative-results-saes**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: gdm-negative-results-saes.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01375 --> **transformer-circuits.pub 2021 framework index.html** — 2021. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: transformer-circuits.pub\_2021\_framework\_index.html.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01376 --> **How to use and interpret activation patching**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: heimersheim.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01377 --> **Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: makelov.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01378 --> **Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: hase.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01379 --> **The Hydra Effect: Emergent Self-repair in Language Model Computations**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: hydra.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01380 --> **Toy Models of Superposition**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: toy\_model.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01381 --> **Massive Activations in Large Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: massive.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01382 --> **In-context Learning and Induction Heads**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: induction.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01383 --> **\[2501.16615\] Sparse Autoencoders Trained on the Same Data Learn Different Features**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2501.16615.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01384 --> **\[2402.17762\] Massive Activations in Large Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2402.17762.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01385 --> **In-context Learning and Induction Heads**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2209.11895.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01386 --> **\[2202.05262\] Locating and Editing Factual Associations in GPT**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2202.05262.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01387 --> **\[2402.15390\] Explorations of Self-Repair in Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2402.15390.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01388 --> **Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2210.13382.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01389 --> **\[2309.00941\] Emergent Linear Representations in World Models of Self-Supervised Sequence Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2309.00941.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01390 --> **Transcoders Find Interpretable LLM Feature Circuits**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2406.11944.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01391 --> **Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2301.04213.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01392 --> **Causal Abstractions of Neural Networks**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2106.02997.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01393 --> **\[2311.03658\] The Linear Representation Hypothesis and the Geometry of Large Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2311.03658.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01394 --> **\[2307.15771\] The Hydra Effect: Emergent Self-repair in Language Model Computations**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2307.15771.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01395 --> **The Hydra Effect: Emergent Self-repair in Language Model Computations**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2307.15771.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01396 --> **\[2311.17030\] Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2311.17030.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01397 --> **\[2012.14913\] Transformer Feed-Forward Layers Are Key-Value Memories** — 2012. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2012.14913.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01398 --> **\[2211.00593\] Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2211.00593.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01399 --> **\[2502.16681\] Are Sparse Autoencoders Useful? A Case Study in Sparse Probing**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2502.16681.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01400 --> **\[2507.08802\] The Non-Linear Representation Dilemma: Is Causal Abstraction Enough for Mechanistic Interpretability?**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2507.08802.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01401 --> **\[2102.12452\] Probing Classifiers: Promises, Shortcomings, and Advances**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2102.12452.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01402 --> **\[2406.11944\] Transcoders Find Interpretable LLM Feature Circuits**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2406.11944.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01403 --> **\[2106.02997\] Causal Abstractions of Neural Networks**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2106.02997.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01404 --> **\[2501.17727\] Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2501.17727.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01405 --> **Locating and Editing Factual Associations in GPT**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2202.05262.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01406 --> **How to use and interpret activation patching**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2404.15255.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01407 --> **Designing and Interpreting Probes with Control Tasks** — 1909. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 1909.03368.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01408 --> **Toy Models of Superposition**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2209.10652.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01409 --> **\[1909.03368\] Designing and Interpreting Probes with Control Tasks** — 1909. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_1909.03368.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01410 --> **Sparse Autoencoders Find Highly Interpretable Features in Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2309.08600.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01411 --> **Efficient Streaming Language Models with Attention Sinks**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2309.17453.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01412 --> **Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2501.17727.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01413 --> **Probing Classifiers: Promises, Shortcomings, and Advances**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2102.12452.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01414 --> **The Linear Representation Hypothesis and the Geometry of Large Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2311.03658.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01415 --> **\[2209.11895\] In-context Learning and Induction Heads**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2209.11895.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01416 --> **\[2303.08112\] Eliciting Latent Predictions from Transformers with the Tuned Lens**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2303.08112.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01417 --> **\[2403.19647\] Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2403.19647.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01418 --> **The Non-Linear Representation Dilemma: Is Causal Abstraction Enough for Mechanistic Interpretability?**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2507.08802.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01419 --> **Emergent Linear Representations in World Models of Self-Supervised Sequence Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2309.00941.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01420 --> **\[1703.01365\] Axiomatic Attribution for Deep Networks** — 1703. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_1703.01365.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01421 --> **\[2006.00995\] Amnesic Probing: Behavioral Explanation with Amnesic Counterfactuals** — 2006. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2006.00995.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01422 --> **\[2404.15255\] How to use and interpret activation patching**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2404.15255.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01423 --> **Towards Best Practices of Activation Patching in Language Models: Metrics and Methods**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2309.16042.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01424 --> **Understanding intermediate layers using linear classifier probes** — 1610. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 1610.01644.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01425 --> **Finding Neurons in a Haystack: Case Studies with Sparse Probing**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2305.01610.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01426 --> **Explorations of Self-Repair in Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2402.15390.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01427 --> **Amnesic Probing: Behavioral Explanation with Amnesic Counterfactuals** — 2006. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2006.00995.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01428 --> **Massive Activations in Large Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2402.17762.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01429 --> **\[2209.10652\] Toy Models of Superposition**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2209.10652.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01430 --> **Causal Mediation Analysis for Interpreting Neural NLP: The Case of Gender Bias** — 2004. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2004.12265.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01431 --> **\[2305.01610\] Finding Neurons in a Haystack: Case Studies with Sparse Probing**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2305.01610.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01432 --> **\[2309.08600\] Sparse Autoencoders Find Highly Interpretable Features in Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2309.08600.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01433 --> **Axiomatic Attribution for Deep Networks** — 1703. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 1703.01365.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01434 --> **\[1610.01644\] Understanding intermediate layers using linear classifier probes** — 1610. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_1610.01644.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01435 --> **Sparse Autoencoders Trained on the Same Data Learn Different Features**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2501.16615.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01436 --> **\[2309.16042\] Towards Best Practices of Activation Patching in Language Models: Metrics and Methods**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2309.16042.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01437 --> **Eliciting Latent Predictions from Transformers with the Tuned Lens**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2303.08112.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01438 --> **Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2311.17030.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01439 --> **\[2309.17453\] Efficient Streaming Language Models with Attention Sinks**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2309.17453.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01440 --> **\[2104.07143\] An Interpretability Illusion for BERT**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2104.07143.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01441 --> **Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines?**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2602.14111.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01442 --> **\[2004.12265\] Causal Mediation Analysis for Interpreting Neural NLP: The Case of Gender Bias** — 2004. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2004.12265.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01443 --> **Transformer Feed-Forward Layers Are Key-Value Memories** — 2012. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2012.14913.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01444 --> **\[2602.14111\] Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines?**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2602.14111.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01445 --> **\[2301.04213\] Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2301.04213.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01446 --> **\[1810.03292\] Sanity Checks for Saliency Maps** — 1810. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_1810.03292.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01447 --> **\[2304.14997\] Towards Automated Circuit Discovery for Mechanistic Interpretability**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2304.14997.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01448 --> **An Interpretability Illusion for BERT**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2104.07143.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01449 --> **Are Sparse Autoencoders Useful? A Case Study in Sparse Probing**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2502.16681.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01450 --> **\[2210.13382\] Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: abs\_2210.13382.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01451 --> **Sanity Checks for Saliency Maps** — 1810. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 1810.03292.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01452 --> **Towards Automated Circuit Discovery for Mechanistic Interpretability**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2304.14997.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01453 --> **Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2211.00593.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01454 --> **Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: 2403.19647.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01455 --> **Marvin L. Minsky and Seymour A. Papert** — 2017. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S10-bottou-foreword-2017-perceptrons-reissue.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2017 in file name; modern publication, presumed copyrighted
+- <!-- record:01457 --> **S18 Minsky's Princeton dissertation (title page, read from the page images)** — 1953. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S18-princeton-dissertation-1953-54-title-page-reading.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1953 in file name; modern publication, presumed copyrighted
+- <!-- record:01460 --> **S19 Minsky, 'Form and Content in Computer Science' (1970 ACM Turing Lecture), header** — 1970. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S19-turing-lecture-1970-header.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1970 in file name; modern publication, presumed copyrighted
+- <!-- record:01461 --> **S16 MIT News, obituary of Marvin Minsky, January 25, 2016** — 2016. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S16-mit-news-obituary-2016-extract.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2016 in file name; modern publication, presumed copyrighted
+- <!-- record:01464 --> **S15 SECONDARY / TERTIARY extracts. Not primary. Each claim here must be checked against a primary before Minsky relies on it.**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S15-secondary-extracts-wikipedia-yuxi.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01466 --> **A PROPOSAL FOR THE DARTMOUTH SUMMER RESEARCH PROJECT ON ARTIFICIAL INTELLIGENCE** — 1955. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S04-dartmouth-proposal-1955.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01467 --> **Abstract (verbatim):** — 1996. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S14-olazaran-1996-abstract.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1996 in file name; modern publication, presumed copyrighted
+- <!-- record:01468 --> **Enzymatic amplification of beta-globin genomic sequences and restriction site analysis for diagnosis of sickle cell anemia.** — 1985. [Source](<https://pubmed.ncbi.nlm.nih.gov/2999980/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: saiki\_1985\_abstract.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1985 in file name; modern publication, presumed copyrighted
+- <!-- record:01469 --> **Abstract** — 1968. [Source](<https://www.nature.com/articles/218663b0>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nature\_1968\_time\_reversal\_abstract.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01470 --> **cshl 1986 excerpt** — 1986. [Source](<https://symposium.cshlp.org/content/51/263>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: cshl\_1986\_excerpt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1986 in file name; modern publication, presumed copyrighted
+- <!-- record:01471 --> **Retargeting pre-existing human antibodies to a bacterial pathogen with an alpha-Gal conjugated aptamer - PMC** — 2015. [Source](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4469262/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: kristian\_2015\_pmc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2015 in file name; modern publication, presumed copyrighted
+- <!-- record:01472 --> **kristian 2015 jmolmed PMC4469262** — 2015. [Source](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4469262/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: kristian\_2015\_jmolmed\_PMC4469262.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2015 in file name; modern publication, presumed copyrighted
+- <!-- record:01473 --> **Nobel Voices Video History Project, 2000-2001** — 2000. [Source](<https://mads.si.edu/mads/id/NMAH-AC0771_mullis>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: interview\_smithsonian\_nobelvoices\_2000.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2000 in file name; modern publication, presumed copyrighted
+- <!-- record:01474 --> **Navigate to:**. [Source](<https://www.nobelprize.org/prizes/chemistry/1993/mullis/biographical/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nobel\_autobiography.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01477 --> **Navigate to:** — 2005. [Source](<https://www.nobelprize.org/prizes/chemistry/1993/mullis/interview/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: interview\_nobel\_2005\_lindau.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01478 --> **genetica 1995 abstract** — 1995. [Source](<https://link.springer.com/article/10.1007/BF01435010>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: genetica\_1995\_abstract.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01480 --> **Navigate to:** — 1993. [Source](<https://www.nobelprize.org/prizes/chemistry/1993/mullis/lecture/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nobel\_lecture\_1993.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01481 --> **STATUS: MISSING (paywalled). Only the headline and dek were fetched:** — 1990. [Source](<https://www.scientificamerican.com/article/the-unusual-origin-of-the-polymeras/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: sciam\_1990\_dek\_only.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1990 in file name; modern publication, presumed copyrighted
+- <!-- record:01482 --> **CURRICULUM VITAE** — 2009. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: cv\_2009\_karymullis.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01487 --> **Title (verbatim): Studies on polynucleotides. XCVI. Repair replications of short synthetic DNA's as catalyzed by DNA polymerases.** — 1971. [Source](<https://pubmed.ncbi.nlm.nih.gov/4927950/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: kleppe\_1971\_meta.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1971 in file name; modern publication, presumed copyrighted
+- <!-- record:01491 --> **carlson 1985 meta** — 1985. [Source](<https://www.nature.com/articles/318419a0>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: carlson\_1985\_meta.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01492 --> **martin nature 1994 meta** — 1994. [Source](<https://www.nature.com/articles/371097b0>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: martin\_nature\_1994\_meta.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01493 --> **The Urantia Book** — 2006. [Source](<https://web.archive.org/web/20061101114454/http://www.karymullis.com/urantia.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: urantia\_2006.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2006 in file name; modern publication, presumed copyrighted
+- <!-- record:01494 --> **Kary Mullis -- science** — 2002. [Source](<https://web.archive.org/web/20020804025919/http://www.karymullis.com:80/science.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: science\_2002.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01495 --> **Polymerase Chain Reaction (PCR)** — 2002. [Source](<https://web.archive.org/web/20020608192313/http://www.karymullis.com:80/pcr.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: pcr\_2002.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01496 --> **Dr. Kary Banks Mullis** — 2026. [Source](<https://web.archive.org/web/20261124234150/https://www.karymullis.com/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: home\_2026.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:01497 --> **Recommended reading** — 2002. [Source](<https://web.archive.org/web/20020608185259/http://www.karymullis.com:80/book.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: book\_2002.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01498 --> **Dr. Kary Banks Mullis** — 2009. [Source](<https://web.archive.org/web/20090621000249/http://www.karymullis.com:80/lectures.shtml>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: lectures\_2009.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01499 --> **Kary Mullis' biography** — 2002. [Source](<https://web.archive.org/web/20020608185823/http://www.karymullis.com:80/bio.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: bio\_2002.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01500 --> **Dr. Kary Banks Mullis** — 2009. [Source](<https://web.archive.org/web/20090621000323/http://www.karymullis.com:80/pcr.shtml>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: pcr\_2009.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01501 --> **Kary Mullis -- early days** — 2002. [Source](<https://web.archive.org/web/20020804003328/http://www.karymullis.com:80/early.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: early\_2002.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01502 --> **1993 Nobel Prize in Chemistry** — 2002. [Source](<https://web.archive.org/web/20020608191119/http://www.karymullis.com:80/nobel.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nobel\_2002.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01504 --> **Dr. Kary Banks Mullis** — 2009. [Source](<https://web.archive.org/web/20090621000328/http://www.karymullis.com:80/science.shtml>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: science\_2009.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01506 --> **Nobel dude** — 2000. [Source](<https://www.salon.com/2000/03/29/mullis/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: salon\_2000.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2000 in file name; modern publication, presumed copyrighted
+- <!-- record:01507 --> **DANCING NAKED IN THE MIND FIELD | Kirkus Reviews**. [Source](<https://www.kirkusreviews.com/book-reviews/kary-mullis/dancign-naked-in-the-mind-field/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: kirkus.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01514 --> **The Urantia Book** — 2006. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: urantia\_2006.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2006 in file name; modern publication, presumed copyrighted
+- <!-- record:01515 --> **Nobel dude - Salon.com** — 2000. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: salon\_2000.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2000 in file name; modern publication, presumed copyrighted
+- <!-- record:01516 --> **Kary Mullis' biography** — 2002. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: bio\_2002.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01517 --> **1993 Nobel Prize in Chemistry** — 2002. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nobel\_2002.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01519 --> **Dr. Kary Banks Mullis** — 2009. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: lectures\_2009.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01520 --> **Kary Mullis -- science** — 2002. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: science\_2002.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01523 --> **Dr. Kary Banks Mullis** — 2009. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: pcr\_2009.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01524 --> **Dr. Kary Banks Mullis** — 2009. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: science\_2009.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01525 --> **Polymerase Chain Reaction (PCR)** — 2002. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: pcr\_2002.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01526 --> **Recommended reading** — 2002. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: book\_2002.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01529 --> **DANCING NAKED IN THE MIND FIELD | Kirkus Reviews**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: kirkus.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01533 --> **Kary Mullis -- early days** — 2002. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: early\_2002.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01547 --> **David Jay Brown interview with Kary Mullis, 22 September 2003** — 2003. [Source](<https://karymullis.com/pdf/kmullis-interview.pdf>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: david-jay-brown-2003.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2003 in file name; modern publication, presumed copyrighted
+- <!-- record:01688 --> **World malaria** — 2025. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: wmr-2025.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2025 in file name; modern publication, presumed copyrighted
+- <!-- record:01690 --> **National Center for Vector Borne Disease Control** — 2025. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ncvbdc-statewise-annual-2025.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2025 in file name; modern publication, presumed copyrighted
+- <!-- record:01691 --> **India** — 2024. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: who-india-profile-2024.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2024 in file name; modern publication, presumed copyrighted
+- <!-- record:01692 --> **DIRECTORATE OF NATIONAL VECTOR BORNE DISEASES CONTROL PROGRAMME, 22 SHAM NATH MARG, DELHI-110054** — 2024. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ncvbdc-malaria-annual-report-2024.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2024 in file name; modern publication, presumed copyrighted
+- <!-- record:01694 --> **World** — 2024. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: wmr-2024.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2024 in file name; modern publication, presumed copyrighted
+- <!-- record:01695 --> **Republic of India** — 2025. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: who-india-profile-2025.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2025 in file name; modern publication, presumed copyrighted
+- <!-- record:01697 --> **Malaria Journal** — 2004. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: smith-mckenzie-2004-malaria-journal.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2004 in file name; modern publication, presumed copyrighted
+- <!-- record:01703 --> **Review** — 2012. [Source](<https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1002588>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: smith-et-al-2012-plos-pathogens.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2012 in file name; modern publication, presumed copyrighted
+- <!-- record:01746 --> **DHRUBAJYOTI CHTTOPADHYAY** — 2015. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: 2015-chattopadhyay-kishori-mohan-bandyopadhyay.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2015 in file name; modern publication, presumed copyrighted
+- <!-- record:01804 --> **BENCHMARK • OPEN ACCESS You may also like** — 2026. Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: ballad-llm-agents-2026.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:01850 --> **License: CC BY-SA (Dickinson College Commentaries)**. [Source](<https://dcc.dickinson.edu/sappho-preface>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: preface.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern edition released under CC BY-SA (not public domain)
+- <!-- record:01851 --> **License: CC BY-SA (Dickinson College Commentaries)**. [Source](<https://dcc.dickinson.edu/sappho-introduction>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: introduction.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern edition released under CC BY-SA (not public domain)
+- <!-- record:01852 --> **brothers poem**. [Source](<https://dcc.dickinson.edu/sappho/brothers-poem>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: brothers\_poem.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern edition released under CC BY-SA (not public domain)
+- <!-- record:01853 --> **fr16 annis via wikipedia**. [Source](<https://en.wikipedia.org/wiki/Sappho_16>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: fr16\_annis\_via\_wikipedia.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01854 --> **fr31 via wikipedia**. [Source](<https://en.wikipedia.org/wiki/Sappho_31>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: fr31\_via\_wikipedia.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01855 --> **fr58 tithonus janko via wikipedia**. [Source](<https://en.wikipedia.org/wiki/Tithonus_poem>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: fr58\_tithonus\_janko\_via\_wikipedia.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01904 --> **Social Choice Should Guide AI Alignment** — 2024. Shelf: [Leon Trotsky](<../../figures/leon-trotsky.md>).
+    - Shelf file: 14-conitzer-social-choice-2024.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2024 in file name; modern publication, presumed copyrighted
+- <!-- record:01905 --> **Toward a Theory of Value in AI Alignment** — 2026. Shelf: [Leon Trotsky](<../../figures/leon-trotsky.md>).
+    - Shelf file: 14-smart-theory-of-value-2026.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:01906 --> **Page image: https://assets.claude.com/3c056c7e35be469488122bc6ebc455a862c3e144.jpg** — 2026. [Source](<https://www.anthropic.com/constitution>). Shelf: [Leon Trotsky](<../../figures/leon-trotsky.md>).
+    - Shelf file: 15-claude-constitution-2026.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:01919 --> **S V E N S K A** — 1950. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: charney\_fjortoft\_vonneumann\_1950\_tellus.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1950 in file name; modern publication, presumed copyrighted
+- <!-- record:01922 --> **IMPARTING IIIS MUTHEMATICAL INSIGHT TO STUDENTS, VON NEUMANN FILLS BLACKBOARD WITH SYMBOLS AS HE OUTLINES 'THE SOLUTION OF A PROULEM** — 1957. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: blair\_1957\_life\_passing\_of\_a\_great\_mind.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1957 in file name; modern publication, presumed copyrighted
+- <!-- record:01947 --> **Bohmian Non-commutative Dynamics:**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: arxiv\_bohm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01950 --> **birkhoff1958** — 1958. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: birkhoff1958.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1958 in file name; modern publication, presumed copyrighted
+- <!-- record:01956 --> **The Logic of Quantum Mechanics** — 1936. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: BvN\_1936\_logic\_of\_quantum\_mechanics\_archive-org\_TheLogicOfQuantumMechanics1936.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01961 --> **vN 1932 Grundlagen Springer GDZ PPN379400774** — 1932. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1932\_Grundlagen\_Springer\_GDZ\_PPN379400774.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01965 --> **92 9MA THE MA TICS: J. v. NE UMANN PR;OC. N. A. S.** — 1936. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1936\_continuous\_geometry\_PNAS22\_92\_PMC1076712\_prior-browser-fetch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1936 in file name; modern publication, presumed copyrighted
+- <!-- record:01968 --> **J. von Neumann’s views on** — 2003. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: Redei\_2003\_Losinj\_talk.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2003 in file name; modern publication, presumed copyrighted
+- <!-- record:01969 --> **Projection-algebras and Quantum Logic**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: arXiv\_2402.07042\_projection-algebras-and-quantum-logic.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01971 --> **Page image: https://ebin.pub/img/is-logic-empirical.jpg** — 1968. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: putnam\_1968\_is\_logic\_empirical\_ebin.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1968 in file name; modern publication, presumed copyrighted
+- <!-- record:01972 --> **Grete Hermann: An early contributor to quantum theory**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: herzenberg\_arxiv\_0812.3986\_grete\_hermann.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01973 --> **VOt. UM f. ."8, NUMBER** — 1966. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: bell\_1966\_rmp38\_447\_unicamp\_copy.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1966 in file name; modern publication, presumed copyrighted
+- <!-- record:01978 --> **vN 1945 first draft of a report on the edvac archive org** — 1945. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1945\_first\_draft\_of\_a\_report\_on\_the\_edvac\_archive\_org.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1945 in file name; modern publication, presumed copyrighted
+- <!-- record:01980 --> **S U 2 NIEDERSÄCHSISCHE STAATS- UND** — 1932. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1932\_mathematische\_grundlagen\_der\_quantenmechanik\_springer\_gdz.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01982 --> **9MA THE MA TICS: J. v. NE UMANN** — 1936. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: pnas-1936-continuous-geometry.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1936 in file name; modern publication, presumed copyrighted
+- <!-- record:01983 --> **REVIEWS** — 1966. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: bell\_1966\_rmp38\_447\_hidden\_variables.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1966 in file name; modern publication, presumed copyrighted
+- <!-- record:01984 --> **Continuous geometry - Wikipedia**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: wikipedia\_continuous\_geometry.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:02051 --> **LIBRARY** — 1971. [Source](<https://archive.org/download/tractatuslogicop1971witt/tractatuslogicop1971witt_djvu.txt>). Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: tractatuslogicop1971witt\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1971 in file name; modern publication, presumed copyrighted
+- <!-- record:02175 --> **Child No More: A Memoir — Google Books official preview pages**. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: Child\_No\_More\_GoogleBooks\_preview\_pages.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02176 --> **Andalucia Travel Guide: English theater in Marbella**. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: English-theatre\_in\_Andalucia.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02177 --> **Archive | Search surinenglish**. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: tapas\_surenglish.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02178 --> **"I want to put Marbella on the map for cultural events". Surin... http://www.surinenglish.com/20081210/whattodo/want-marbe...**. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: Surinenglish\_Dec08.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02179 --> **Stage**. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: TOA26\_Westerbork.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02180 --> **OCR of Tortonto-star-sept06.pdf (image PDF; tesseract 5)**. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: Tortonto-star-sept06.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02181 --> **XAVIERA HOLLANDER BRINGS THE VERY BEST OF ENGLISH THEATRE**. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: MARBELLAS\_COm\_1\_.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02182 --> **OCR of newsday.pdf (image PDF; tesseract 5)**. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: newsday.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02183 --> **14 Festival Award Winners Announced During the 2008 Philadelphia** — 2008. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 14\_Festival\_Award\_Winners\_Announced\_During\_the\_2008\_Philadelphia\_Independent.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02184 --> **X-mas 2010 Newsletter Dear Friends** — 2010. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 102-x-mas-2010-newsletter-dear-friends.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02185 --> **Xaviera's Autumn Newsletter 2011** — 2011. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 103-xaviera-s-autumn-newsletter-2011.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02186 --> **X-mas December 2008** — 2008. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 112-x-mas-december-2008.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02187 --> **Newsletter July 2008** — 2008. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 114-newsletter-july-2008.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02188 --> **Newsletter October 2012** — 2012. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 119-newsletter-october-2012.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02189 --> **Newsletter - June 2016** — 2016. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 157-newsletter-june-2016.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02190 --> **Newsletter August 2016** — 2016. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 158-newsletter-august-2016.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02191 --> **Newsletter October 2016** — 2016. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 159-newsletter-october-2016.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02192 --> **Newsletter February 2017** — 2017. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 162-newsletter-february-2017.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02193 --> **Newsletter - New Year 2019** — 2019. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 173-newsletter-new-year-2019.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02194 --> **Newsletter 2020** — 2020. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 175-newsletter-2020.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02195 --> **Newsletter July 2020** — 2020. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 183-newsletter-june-2020.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02196 --> **Newsletter September 2020** — 2020. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 187-newsletter-september-2020.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02197 --> **X MAS AND NEW YEARS WISHES FOR ALL OF YOU: XAVIERA AND PHILIP** — 2020. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 189-xmas-new-year-2020.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02198 --> **Newsletter - 78th Birthday** — 2021. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 190-newsletter-birthday-2021.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02199 --> **Angel of Death - Press Release** — 2025. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 217-press-release-june-2025.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02200 --> **Persberight - Juni 2025** — 2025. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 218-persberight-juni-2025.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02201 --> **Nieuwsbrief - Juni 2025** — 2025. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 219-nieuwsbrief-juni-2025.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02202 --> **X-MAS 2014 AND NEW YEAR 2015** — 2014. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: 96-x-mas-2014-and-new-year-2015.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis
+- <!-- record:02203 --> **Newsletter - Boeklancering september 2026**. Shelf: [Xaviera Hollander](<../../figures/xaviera-hollander.md>).
+    - Shelf file: newsletter.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern publication by Xaviera Hollander (d. living author) or press; no public-domain basis

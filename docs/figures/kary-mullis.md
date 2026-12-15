@@ -1,0 +1,356 @@
+# Kary Mullis
+
+**Card:** [6 of Swords · Science](<../indexes/by-card.md#6-of-swords-science>)
+
+Kary Mullis (1944–2019), American biochemist who conceived the polymerase chain reaction and shared the 1993 Nobel Prize in Chemistry.
+
+## Source shelf
+
+### Copyrighted
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01468 --> **Enzymatic amplification of beta-globin genomic sequences and restriction site analysis for diagnosis of sickle cell anemia.** — 1985. [Source](<https://pubmed.ncbi.nlm.nih.gov/2999980/>).
+    - Shelf file: saiki\_1985\_abstract.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1985 in file name; modern publication, presumed copyrighted
+- <!-- record:01469 --> **Abstract** — 1968. [Source](<https://www.nature.com/articles/218663b0>).
+    - Shelf file: nature\_1968\_time\_reversal\_abstract.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01470 --> **cshl 1986 excerpt** — 1986. [Source](<https://symposium.cshlp.org/content/51/263>).
+    - Shelf file: cshl\_1986\_excerpt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1986 in file name; modern publication, presumed copyrighted
+- <!-- record:01471 --> **Retargeting pre-existing human antibodies to a bacterial pathogen with an alpha-Gal conjugated aptamer - PMC** — 2015. [Source](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4469262/>).
+    - Shelf file: kristian\_2015\_pmc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2015 in file name; modern publication, presumed copyrighted
+- <!-- record:01472 --> **kristian 2015 jmolmed PMC4469262** — 2015. [Source](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4469262/>).
+    - Shelf file: kristian\_2015\_jmolmed\_PMC4469262.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2015 in file name; modern publication, presumed copyrighted
+- <!-- record:01473 --> **Nobel Voices Video History Project, 2000-2001** — 2000. [Source](<https://mads.si.edu/mads/id/NMAH-AC0771_mullis>).
+    - Shelf file: interview\_smithsonian\_nobelvoices\_2000.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2000 in file name; modern publication, presumed copyrighted
+- <!-- record:01474 --> **Navigate to:**. [Source](<https://www.nobelprize.org/prizes/chemistry/1993/mullis/biographical/>).
+    - Shelf file: nobel\_autobiography.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01477 --> **Navigate to:** — 2005. [Source](<https://www.nobelprize.org/prizes/chemistry/1993/mullis/interview/>).
+    - Shelf file: interview\_nobel\_2005\_lindau.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01478 --> **genetica 1995 abstract** — 1995. [Source](<https://link.springer.com/article/10.1007/BF01435010>).
+    - Shelf file: genetica\_1995\_abstract.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01480 --> **Navigate to:** — 1993. [Source](<https://www.nobelprize.org/prizes/chemistry/1993/mullis/lecture/>).
+    - Shelf file: nobel\_lecture\_1993.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01481 --> **STATUS: MISSING (paywalled). Only the headline and dek were fetched:** — 1990. [Source](<https://www.scientificamerican.com/article/the-unusual-origin-of-the-polymeras/>).
+    - Shelf file: sciam\_1990\_dek\_only.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1990 in file name; modern publication, presumed copyrighted
+- <!-- record:01482 --> **CURRICULUM VITAE** — 2009.
+    - Shelf file: cv\_2009\_karymullis.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01487 --> **Title (verbatim): Studies on polynucleotides. XCVI. Repair replications of short synthetic DNA's as catalyzed by DNA polymerases.** — 1971. [Source](<https://pubmed.ncbi.nlm.nih.gov/4927950/>).
+    - Shelf file: kleppe\_1971\_meta.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1971 in file name; modern publication, presumed copyrighted
+- <!-- record:01491 --> **carlson 1985 meta** — 1985. [Source](<https://www.nature.com/articles/318419a0>).
+    - Shelf file: carlson\_1985\_meta.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01492 --> **martin nature 1994 meta** — 1994. [Source](<https://www.nature.com/articles/371097b0>).
+    - Shelf file: martin\_nature\_1994\_meta.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01493 --> **The Urantia Book** — 2006. [Source](<https://web.archive.org/web/20061101114454/http://www.karymullis.com/urantia.html>).
+    - Shelf file: urantia\_2006.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2006 in file name; modern publication, presumed copyrighted
+- <!-- record:01494 --> **Kary Mullis -- science** — 2002. [Source](<https://web.archive.org/web/20020804025919/http://www.karymullis.com:80/science.html>).
+    - Shelf file: science\_2002.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01495 --> **Polymerase Chain Reaction (PCR)** — 2002. [Source](<https://web.archive.org/web/20020608192313/http://www.karymullis.com:80/pcr.html>).
+    - Shelf file: pcr\_2002.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01496 --> **Dr. Kary Banks Mullis** — 2026. [Source](<https://web.archive.org/web/20261124234150/https://www.karymullis.com/>).
+    - Shelf file: home\_2026.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+- <!-- record:01497 --> **Recommended reading** — 2002. [Source](<https://web.archive.org/web/20020608185259/http://www.karymullis.com:80/book.html>).
+    - Shelf file: book\_2002.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01498 --> **Dr. Kary Banks Mullis** — 2009. [Source](<https://web.archive.org/web/20090621000249/http://www.karymullis.com:80/lectures.shtml>).
+    - Shelf file: lectures\_2009.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01499 --> **Kary Mullis' biography** — 2002. [Source](<https://web.archive.org/web/20020608185823/http://www.karymullis.com:80/bio.html>).
+    - Shelf file: bio\_2002.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01500 --> **Dr. Kary Banks Mullis** — 2009. [Source](<https://web.archive.org/web/20090621000323/http://www.karymullis.com:80/pcr.shtml>).
+    - Shelf file: pcr\_2009.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01501 --> **Kary Mullis -- early days** — 2002. [Source](<https://web.archive.org/web/20020804003328/http://www.karymullis.com:80/early.html>).
+    - Shelf file: early\_2002.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01502 --> **1993 Nobel Prize in Chemistry** — 2002. [Source](<https://web.archive.org/web/20020608191119/http://www.karymullis.com:80/nobel.html>).
+    - Shelf file: nobel\_2002.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01504 --> **Dr. Kary Banks Mullis** — 2009. [Source](<https://web.archive.org/web/20090621000328/http://www.karymullis.com:80/science.shtml>).
+    - Shelf file: science\_2009.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01506 --> **Nobel dude** — 2000. [Source](<https://www.salon.com/2000/03/29/mullis/>).
+    - Shelf file: salon\_2000.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2000 in file name; modern publication, presumed copyrighted
+- <!-- record:01507 --> **DANCING NAKED IN THE MIND FIELD | Kirkus Reviews**. [Source](<https://www.kirkusreviews.com/book-reviews/kary-mullis/dancign-naked-in-the-mind-field/>).
+    - Shelf file: kirkus.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01514 --> **The Urantia Book** — 2006.
+    - Shelf file: urantia\_2006.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2006 in file name; modern publication, presumed copyrighted
+- <!-- record:01515 --> **Nobel dude - Salon.com** — 2000.
+    - Shelf file: salon\_2000.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2000 in file name; modern publication, presumed copyrighted
+- <!-- record:01516 --> **Kary Mullis' biography** — 2002.
+    - Shelf file: bio\_2002.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01517 --> **1993 Nobel Prize in Chemistry** — 2002.
+    - Shelf file: nobel\_2002.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01519 --> **Dr. Kary Banks Mullis** — 2009.
+    - Shelf file: lectures\_2009.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01520 --> **Kary Mullis -- science** — 2002.
+    - Shelf file: science\_2002.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01523 --> **Dr. Kary Banks Mullis** — 2009.
+    - Shelf file: pcr\_2009.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01524 --> **Dr. Kary Banks Mullis** — 2009.
+    - Shelf file: science\_2009.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2009 in file name; modern publication, presumed copyrighted
+- <!-- record:01525 --> **Polymerase Chain Reaction (PCR)** — 2002.
+    - Shelf file: pcr\_2002.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01526 --> **Recommended reading** — 2002.
+    - Shelf file: book\_2002.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01529 --> **DANCING NAKED IN THE MIND FIELD | Kirkus Reviews**.
+    - Shelf file: kirkus.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01533 --> **Kary Mullis -- early days** — 2002.
+    - Shelf file: early\_2002.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2002 in file name; modern publication, presumed copyrighted
+- <!-- record:01547 --> **David Jay Brown interview with Kary Mullis, 22 September 2003** — 2003. [Source](<https://karymullis.com/pdf/kmullis-interview.pdf>).
+    - Shelf file: david-jay-brown-2003.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2003 in file name; modern publication, presumed copyrighted
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01475 --> **United States Patent (19) 11 Patent Number: 4,683,202**. [Source](<https://patentimages.storage.googleapis.com/cc/f0/3e/dc51b1fb4af2e6/US4683202.pdf>).
+    - Shelf file: pat\_4683202.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01476 --> **United States Patent (19) 11 Patent Number: 4,683,195**. [Source](<https://patentimages.storage.googleapis.com/ec/14/bf/0a414f77b2d203/US4683195.pdf>).
+    - Shelf file: pat\_4683195.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01479 --> **United States Patent (19)**. [Source](<https://patentimages.storage.googleapis.com/ec/14/bf/0a414f77b2d203/US4683195.pdf>).
+    - Shelf file: pat\_4683195\_patentimages.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01483 --> **Page image: https://alumni.berkeley.edu/wp-content/uploads/2019/12/Mullis4.png**. [Source](<https://alumni.berkeley.edu/california-magazine/winter-2019/intolerable-genius-berkeleys-most-controversial-nobel-laureate/>).
+    - Shelf file: calalumni\_secondhand.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01484 --> **DANCING**. [Source](<https://www.gbv.de/dms/goettingen/238375161.pdf>).
+    - Shelf file: toc\_gbv.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01485 --> **United States Patent (19)**. [Source](<https://patentimages.storage.googleapis.com/cc/f0/3e/dc51b1fb4af2e6/US4683202.pdf>).
+    - Shelf file: pat\_4683202\_patentimages.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01486 --> **Page image: https://www.ausdoc.com.au/wp-content/uploads/2024/02/Mullis\_Kary-1.jpg**. [Source](<https://www.ausdoc.com.au/news/the-dark-side-of-the-maverick-scientist-behind-a-medical-revolution/>).
+    - Shelf file: ausdoc\_secondhand.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01488 --> **Also listed (not fetched): https://www.virusmyth.com/aids/hiv/kmforeword.htm**. [Source](<https://www.duesberg.com/viewpoints/kintro.html>).
+    - Shelf file: duesberg\_foreword\_excerpt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01489 --> **Dancing Naked in the Mind Field**. [Source](<https://archive.nytimes.com/www.nytimes.com/books/first/m/mullis-mind.html>).
+    - Shelf file: nyt\_first\_chapter\_excerpt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01490 --> **AIDS and GLOBAL WARMING**.
+    - Shelf file: mullis\_On\_AIDS\_and\_Global\_Warming.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01503 --> **Dr. Kary Banks Mullis**. [Source](<https://web.archive.org/web/20241107003139/https://karymullis.com/books.html>).
+    - Shelf file: books.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01505 --> **Dr. Kary Banks Mullis**. [Source](<https://web.archive.org/web/20241106232142/https://karymullis.com/biography.html>).
+    - Shelf file: biography.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01508 --> **After the 'Eureka,' a Nobelist Drops Out**. [Source](<https://archive.nytimes.com/www.nytimes.com/library/national/science/091598sci-mullis.html>).
+    - Shelf file: nyt\_wade.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01509 --> **Photograph by Jim Wilson, The New York Times/Redux**. [Source](<https://www.nationalgeographic.com/science/article/the-eccentric-scientist-behind-the-gold-standard-covid-19-pcr-test>).
+    - Shelf file: natgeo.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01510 --> **shapin lrb**. [Source](<https://www.lrb.co.uk/the-paper/v21/n13/steven-shapin/nobel-savage>).
+    - Shelf file: shapin\_lrb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01511 --> **BL Lac identified as a Radio Source | Nature**.
+    - Shelf file: nat\_218663a0.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01512 --> **Dr. Kary Banks Mullis**.
+    - Shelf file: biography.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01513 --> **The eccentric scientist behind the ‘gold standard’ COVID-19 test | National Geographic**.
+    - Shelf file: natgeo.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01518 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t**.
+    - Shelf file: nobel\_bio.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01521 --> **Cosmological Significance of Time Reversal | Nature**.
+    - Shelf file: nat\_218663b0.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01522 --> **Steven Shapin · Nobel Savage: Kary Mullis**.
+    - Shelf file: shapin\_lrb.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01527 --> **Dr. Kary Banks Mullis**.
+    - Shelf file: books.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01528 --> **Dancing Naked in the Mind Field**.
+    - Shelf file: \_nyt\_raw.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01530 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t**.
+    - Shelf file: nobel\_interview.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01531 --> **After the 'Eureka,' a Nobelist Drops Out**.
+    - Shelf file: nyt\_wade.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01532 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t**.
+    - Shelf file: nobel\_lecture.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01534 --> **Kary Mullis, foreword to Peter H. Duesberg, \*Inventing the AIDS Virus\* (Regnery, 1996)**. [Source](<https://www.duesberg.com/viewpoints/kintro.html>).
+    - Shelf file: foreword-inventing-the-aids-virus.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01535 --> **CURRICULUM VITAE**. [Source](<https://karymullis.com/pdf/karymullis-cv.pdf>).
+    - Shelf file: karymullis-cv.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01536 --> **“The Medical Establishment vs. the Truth” — Kary Mullis, \*Penthouse\*, September 1998**. [Source](<https://web.archive.org/web/20091015081723id_/http://www.virusmyth.com/aids/hiv/kmdancing.htm>).
+    - Shelf file: medical-establishment-vs-the-truth.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01537 --> **Kary Mullis, “The benefits of science” / “Thoughts About Science” (November 2000)**. [Source](<https://web.archive.org/web/20020804025919id_/http://www.karymullis.com:80/science.html>).
+    - Shelf file: benefits-of-science.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01538 --> **Kary Mullis, “Thoughts about books” (25 July 2006)**. [Source](<https://web.archive.org/web/20090704173311id_/http://www.karymullis.com:80/pdf/thoughts-books.pdf>).
+    - Shelf file: thoughts-about-books.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01539 --> **Kary Mullis, “Advice to Young Scientists” (on karymullis.com, 2009 site)**. [Source](<https://web.archive.org/web/20090621000328id_/http://www.karymullis.com:80/science.shtml>).
+    - Shelf file: advice-to-young-scientists.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01540 --> **Kary Mullis, “The History of Disease” (website essay, 2009)**. [Source](<https://web.archive.org/web/20090530012533id_/http://www.karymullis.com:80/new/pdf/history-of-disease-2009.pdf>).
+    - Shelf file: history-of-disease.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01541 --> **Kary Mullis, “AIDS and Global Warming” (website essay)**. [Source](<http://www.karymullis.com/pdf/On_AIDS_and_Global_Warming.pdf>).
+    - Shelf file: on-aids-and-global-warming.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01542 --> **\[\["timestamp","original","statuscode","mimetype","length"\],**.
+    - Shelf file: wayback-duesberg-kintro-cdx.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01543 --> **20091015081723 http://www.virusmyth.com/aids/hiv/kmdancing.htm 200 text/html 14681**.
+    - Shelf file: wayback-virusmyth-dancing-cdx.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01544 --> **wayback karymullis cdx**.
+    - Shelf file: wayback-karymullis-cdx.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01545 --> **Viewpoint by Kary Mullis- Duesberg on AIDS**.
+    - Shelf file: duesberg-kintro.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01546 --> **20091015080103 http://www.virusmyth.com/aids/hiv/kmforeword.htm 200 text/html 4008**.
+    - Shelf file: wayback-virusmyth-foreword-cdx.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01548 --> **Julia Puppe, “Groundbreaking discoveries of the past and the future” (profile/interview posted on karymullis.com)**. [Source](<https://web.archive.org/web/20090530012538id_/http://www.karymullis.com:80/new/pdf/jpuppe.pdf>).
+    - Shelf file: julia-puppe.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01549 --> **Questions from Maria Vasilescu (Q&A posted on karymullis.com)**. [Source](<https://web.archive.org/web/20090424032613id_/http://www.karymullis.com:80/new/pdf/qa-vasilescu.pdf>).
+    - Shelf file: qa-vasilescu.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+
+## House writings
+
+No house writings are cataloged for this likeness.
+
+## Missing
+
+Works the shelf notes as not yet fetched.
+
+- <!-- missing:00134 --> Kwok, Mack, Mullis, Poiesz, Ehrlich, Blair, Friedman-Kien, Sninsky, J Virol 61(5):1690–1694 (May 1987), DOI 10.1128/JVI.61.5.1690-1694.1987 — J Virol 1987 as cited
+- <!-- missing:00135 --> Winkler, Mullis, Barnett, Stroynowski, Yanofsky, PNAS 79(7):2181–2185 (Apr 1982), DOI 10.1073/pnas.79.7.2181 — PNAS 1982 as cited

@@ -1,0 +1,662 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: Reprinted from the British Medical Journal, July 1st, 1899,
+Author: (not recorded)
+Figure: Ronald Ross
+Card: 8 of Cups · Indolence
+Date: 1899
+Edition: (not recorded)
+Source URL: (not recorded)
+Refetch URL: https://archive.org/download/b30473895/b30473895_djvu.txt
+Rights: public-domain
+Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+Catalog SHA-256: 178a1d51de77b2fa5956b9fa88f96d267f5ff263fd46ae950bd2dda6ac7763e7
+Fetched SHA-256: 178a1d51de77b2fa5956b9fa88f96d267f5ff263fd46ae950bd2dda6ac7763e7
+SHA-256 match: yes
+Fetch date: 2026-12-15
+Stored form: plain text
+Encoding: utf-8
+Note: Fetched bytes match the catalog SHA-256.
+END PROVENANCE
+Reprinted  from  the  British  Medical  Journal,  July  1st,  1899,
+
+INAUGURAL  LECTURE
+
+ON
+
+THE  POSSIBILITY  OF  EXTIRPATING  MALARIA
+FROM  CERTAIN  LOCALITIES  BY  A
+NEW  METHOD.
+
+By  Major  RONALD  ROSS,  D.P.H.,  M.R.C.S.,
+Lecturer  in  Tropical  Medicine,  University  College,  Liverpool.
+
+I  cannot  help  feeling  that  the  Liverpool  School  of  Tropical
+Medicine  has  been  founded  at  a  most  opportune  moment — at
+a  moment  when  science  has  at  last  opened  the  way  for  an  im¬
+portant  and  interesting  adventure— an  adventure  which  is
+well  within  our  power  at  least  to  attempt  if  not  to  succeed
+in  :  I  refer  to  the  experimental  trial  of  a  new  method,  indi¬
+cated  by  recent  discoveries,  for  the  extirpation  of  malaria  from
+certain  limited  areas.
+
+That  malaria  can  often  be  removed  by  artificial  means  has
+long  been  proved  by  actual  experience.  It  is  a  familiar  fact—
+which  I  need  not  dwell  upon— that  the  disease  often  disappears
+as  the  result  of  drainage  and  cultivation.  *We  have  many  ex¬
+amples  of  this  in  Europe  and  America,  and,  indeed,  in  Eng¬
+land  itself,  where  tracts  formerly  malarious  have  now  become
+quite  or  comparatively  salubrious.
+
+Unfortunately,  however,  there  are  many  malarious  localities
+which  we  cannot  drain  and  cultivate  without  a  degree  of  ex¬
+pense  which  it  is  impossible  to  incur  ;  while  there  are  others,
+as  I  have  myself  experienced,  where  the  most  virulent
+malaria  remains  in  spite  of  both  cultivation  and  drainage.
+While,  therefore,  such  successful  examples  as  1  have
+alluded  to  entitle  us  to  admit  the  possibility  of  extirpation  in
+some  cases,  we  are  forced  to  add  that  drainage  is  neither  a
+sure  nor  always  a  practicable  mode  of  dealing  with  the
+disease.
+
+As  a  matter  of  fact,  the  efficacy  of  drainage  of  the  soil  as
+regards  malaria  is  merely  the  expression  of  a  very  familiar
+law  :  that  this  disease,  like  many  others,  is  connected  in  some
+way  with  humidity  ;  when  we  remove  humidity  we  often  re¬
+move  malaria.  But,  nevertheless,  drainage  must  be  looked
+upon  as  being  only  an  empirical  and  somewhat  gross  measure
+which  has  been  employed  by  mankind  in  the  absence  of  any
+more  precise  method  of  extirpation.  For  instance,  in  sweep¬
+ing  away  all  the  superfluous  waters  of  a  given  area,  it  is
+possible  that  we  reduce  its  malaria  only  because  we  have  hap¬
+pened  to  remove  together  with  those  waters  some  small  pond
+or  puddle  which  was  all  the  time  the  true  source  of  the  dis¬
+ease,  and  which,  had  we  been  able  to  detect  it  before  we
+could  have  removed  at  a  hundredth  part  of  the  cost.  Fortu¬
+nately,  we  may  now  ask  with  some  hope  of  receivin0,  an
+answer  whether  science  cannot  put  us  in  possession  of  a  more
+accurate  means  of  detecting  the  precise  focus  of  malaria  in
+such  localities,  and,  after  detection,  of  removing  it.
+
+Unhappily,  our  efforts  to  obtain  a  more  scientific  frontier  of
+defence  against  this  disease  have  always  hitherto  been
+defeated  by  our  ignorance  as  to  the  exact  manner  in  which  the
+infection  is  produced.  For  many  years,  indeed,  we  have
+t  i  ,  malarial  fever  is  due  to  certain  minute  parasites
+of  the  blood ;  but  how  and  where  these  parasites  live  in
+external  Nature,  and  how  and  where  they  effect  an  entrance
+into  our  bodies  we  have  not  been  able  until  lately  to  discover
+Hence,  in  formulating  our  epidemiology  of  the  disease  we
+were  compelled  to  fall  back  upon  mere  conjectures.  Knowing
+little  more  than  the  fact  that  malaria  adheres  to  certain
+tracts  of  country,  especially  to  humid  tracts,  we  assumed  that
+the  germs  exist  at  large  in  the  soil,  air,  or  water  of  such
+
+places  ;  that  they  'propagate  themselves  in  these  elements  ;
+that  they  are  carried  by  winds  from  one  spot  to  another ;  that
+they  rise  in  mists  and  exhalations  from  the  soil ;  that  they
+infect  us  through  the  air  we  breathe  or  the  water  which  we
+drink.  On  what  facts  were  such  notions  founded  ?  on  what
+exact  reasoning  ?  on  what  precise  experiments  P  On  none  at
+all.  Vague  conjectures,  personal  impressions,  imperfect  evi¬
+dence,  were  the  data  on  which  we  were  forced  to  rely— we  had
+none  better.  The  parasites  of  malaria,  so  easily  detected  in
+the  blood  of  patients,  could  nowhere  be  found  in  external
+Nature;  we  had  questioned  the  winds  and  waters  vainly  for
+them ;  we  therefore  remained  ignorant  of  how  they  attack  us,
+and  lived  without  defences  against  our  invisible  enemy.
+
+As  in  many  other  branches  of  science,  so  in  respect  to
+malaria,  the  experimental  method  of  research  now  compels  us
+to  abandon  notions  based  on  less  trustworthy  modes  of  in¬
+inquiry.  In  place  of  our  former  theories  we  now  possess  a
+clear  knowledge  of  how  and  where  the  parasites  of  malaria
+live  in  external  Nature,  and  how  and  where  they  enter  us.
+They  do  not  float  free  in  the  air  or  water,  as  we  supposed ;  they
+do  not  rise  in  mists  and  exhalations  from  the  soil ;  they  live
+encased  in  the  bodies  of  mosquitos,  from  which  they  pass  into
+our  blood  at  the  moment  when  the  insect  inflicts  her  bite
+upon  us.
+
+It  is  unnecessary  to  dwell  at  greater  length  on  this  new
+discovery  than  will  suffice  to  convince  you  of  its  authenticity.
+The  mosquito  theory  of  malaria  has  been  urged  by  several
+writers,  during  apparently  the  last  hundred  years  -among
+others,  more  recently,  by  Laveran  and  Koch ;  and  I
+may  add,  it  is  held  by  some  barbarous  tribes  who  have  only
+too  great  an  experience  of  the  disease.  But  the  idea  did  not
+obtain  scientific  form  until  Dr.  Patrick  Manson  expounded  his
+famous  theory,  based  on  certain  recondite  changes  in  the
+parasite,  that  this  organism  requires  a  suctorial  insect  for  its
+further  development.  This  induction— which  I  hold  to  be  one
+of  the  profoundest  and  most  important  inductions  in  science —
+not  only  gave  substance;to  what  was  previously  littlebut  hypo¬
+thesis,  but  showed  exactly  how  the  subject  was  to  be  attacked  by
+the  experimental  method.  Manson  published  his  views  in  1894,
+and  I  began  the  required  experiments  in  1895.  In  August’
+
+1 S97 ,  I  first  succeeded  in  cultivating  the  parasites  of  malaria
+in  two  species  of  mosquito ;  and  by  August,  1898,  the  develop¬
+ment  of  one  of  the  parasites  of  birds  in  the  mosquito  had  been
+worked  out,  and  healthy  birds  had  been  infected  by  the  bites
+of  infected  insects — thus  completing  the  life-cycle  of  these
+organisms.
+
+In  scientific  work,  however,  before  any  new  observation  is
+accredited  it  must  be  confirmed  and  accepted  by  men  of
+recognised  scientific  standing.  I  should  therefore  mention
+that  my  labours  were  repeated  and  confirmed  last  December
+by  Dr.  Daniels  of  the  Malaria  Commission,  who  was  sent  to
+me  to  Calcutta  by  the  Royal  Society  and  the  Colonial  Office1  •
+by  Professors  Grassi,  Bignami,  and  Bastianelli,  of  Rome2;
+and  later  by  Dr.  Koch®.  Valuable  details  have  been  added  by
+these  observers  and  by  Dr.  MacCallum  in  America ;  and
+the  whole  researches  are  now  accepted  by  those  distinguished
+men  of  science:  Dr.  Manson4,  Professor  Ray  Lankester,  Dr.
+Laveran5,  and  M.  Metchnikoff,  and  have  formed  the  subject
+of  admirable  memoirs  by  Dr.  Nuttall8  and  Dr.  Mesnil7.  All
+these  gentlemen  constitute  a  jury  from  whose  opinion  it  is
+impossible  to  appeal ;  and  the  public  may  therefore  safely
+accept  their  verdict.
+
+Hence,  instead  of  our  vague  surmises  of  yesterday  regarding
+malaria  we  have  now  a  large  body  of  exact  observations  to
+depend  upon  for  our  facts.  We  can  follow  the  actual  parasites
+which  cause  the  disease  step  by  step  in  their  development  in
+the  mosquito,  and  we  can  detect  them  in  that  gland  of  the
+insect  which  secretes  the  irritating  poison  injected  into  us
+
+o
+
+when  she  bites  us.  Finally,  we  can  infect  any  number  of
+healthy  birds  by  allowing  infected  mosquitos  to  bite  them  ;
+and  I  have  heard  that  the  Italian  observers  have  succeeded  in
+infecting  healthy  persons  in  the  same  manner.  The  research
+is  therefore  practically  complete.
+
+That  these  parasites  should  be  able  to  transfer  them¬
+selves  from  a  man  to  a  mosquito  and  back  again  may
+however  be  looked  upon  as  being  too  wonderful  for  credence.
+As  a  matter  of  fact,  it  is  nothing  exceptional.  We  have  long
+recognised  that  many  parasitic  animals  require  for  their  com¬
+plete  development  to  live  in  two  hosts.  Thus,  for  a  few  out  of
+many  known  instances,  thocommon  tapeworm,  Taenia  solium,
+passes  its  earlifS  stage  in  swine,  and  then  goes  on,  when
+swine’s  flesh  containing  it  is  eaten,  to  its  adult  stage  in
+human  beings.  Trichina  spiralis  has  a  similar  history.
+Filaria  nocturna  and  Filaria  medinensis  divide  their  life  be¬
+tween  men  and  mosquitos,  and  men  and  Cyclops  quadricornis
+respectively.  So  with  the  parasites  of  malaria,  man  is  the
+intermediate  host,  and  the  mosquito  is  the  definitive  host,  as
+it  is  called  ;  and  there  is  nothing  extraordinary  in  these  facts
+except  that  the  instance  is  the  first  of  a  unicellular  animal
+behaving  in  this  manner.8
+
+Similarly  the  fact  that  the  infection  of  malaria  is  produced
+by  the  bite  of  an  Arthropod  is  not  without  analogy.  We  know
+of  two  important  diseases  of  cattle— namely,  Texas  cattle  fever
+and  tsetse  fly  disease— which  are  inoculated,  the  first  by  the
+bite  of  a  cattle  tick,  Boophilus  bovis,  the  second  by  the  bite
+of  the  tsetse  fly,Glossina  morsitans.
+
+It  is  now  necessary  to  touch  for  a  moment  on  some  objec¬
+tions  to  the  mosquito  theory  of  malaria  which  one  occasionally
+hears  of.  It  is  sometimes  said  that  malaria  exists  in  places
+where  there  are  no  mosquitos,  and  that  people  who  have  not
+been  bitten  by  mos  quitos  get  malarial  fever,  and  the  converse.
+All  I  can  say  is  that  no  cases  of  the  sort  have  yet  been
+substantiated  by  adequate  inquiry,  and  that  the  proof  of
+the  theory  is  now  so  absolute  that  we  are  justified  in  being
+very  sceptical  regarding  casual  statements  of  this  kind.
+I  have  often  been  told  that  no  mosquitos  exist  in  such  and
+such  places,  but  have  nevertheless  easily  found  them  there
+by  looking  carefully  for  them.  Then,  again,  it  must  be
+remembered  that  certain  species  of  gnats  may  possibly
+convey  the  disease — which  will  probably  explain  the  former
+prevalence  of  malaria  in  England.  Lastly,  it  must  always
+be  remembered  that  when  we  speak  of  malaria  being  pro¬
+duced  by  mosquitos  we  refer  only  to  malarial  fever,  and  not
+to  other  kinds  of  fever ;  and,  more  than  that,  we  refer  only
+to  the  first  infection.  Persons  once  infected  with  malaria
+are  subject  to  relapses,  which  have  nothing  to  do  with
+mosquitos.
+
+Such  then  are  the  new  facts  which  science  has  placed  at
+our  disposal.  It  remains  to  ask  whether  they  are  likely  to
+help  us  in  the  prevention  of  malaria,  and  if  so,  how  ?
+
+Many  of  those  who  accept  the  mosquito  theory  have
+emphasised  the  value  of  individual  precautions  against  the
+bites  of  the  insects;  I  fear  it  must  be  said  that  such
+precautions  will  not  help  us  much.  A  few  intelligent  people
+may  perhaps  escape  infection  by  the  scrupulous  use  of
+punkahs,  mosquito-nets,  and  so  on,  and  I  certainly  think
+that  a  good  deal  can  be  done  in  this  line;  but  it  is  idle  to
+suppose  that  entire  populations  of  malarious  areas,  often
+barbarous  or  semi-barbarous  people,  will  ever  trouble  them¬
+selves  to  adopt  such  methods  of  defence.  We  must  seek
+some  more  practical  means.
+
+There  seems  to  me  to  be  a  distinct  possibility  of  our  being
+able  to  check,  perhaps  even  to  extirpate,  malaria  in  some
+localities  by  the  extermination  of  those  species  of  mosquito
+which  carry  the  disease  in  that  locality.  Let  me  explain  my
+reasons  for  holding  this  view.
+
+In  the  first  place,  although  we  are  not  yet  quite  certain
+regarding  some  details  of  the  subject — such,  for  instance,
+as  whether  malaria  is  produced  only  by  the  bites  of  the  insects
+and  how  the  parasite  is  handed  on  from  mosquito  to  mosquito
+—we  may  still,  I  consider,  rest  assured  of  one  thing,  namely,
+that  the  existence  of  the  definitive  host  of  the  parasite,  the
+mosquito,  is  absolutely  necessary  to  the  existence  of  the
+parasite  itself,  and  therefore  to  that  of  the  disease.  We  do
+not  gather  this  from  direct  experiment ;  we  gather  it  from
+our  knowledge  of  animal  life  in  general  and  of  parasitic  life  in
+particular.  I  have  already  said  that  the  parasites  of  malaria,
+
+like  tapeworms  and  some  other  parasites,  require  two  hosts
+for  their  development.  We  are  justified  then  in  supposing
+that  if  one  of  these  hosts  (the  mosquitos  in  the  case  of
+malaria)  be  exterminated,  the  parasite  also  must  cease  to
+exist.  The  common  tapeworm  lives  alternately  in  swine
+and  human  beings  ;  if  we  could  ordain  the  general  destruction
+of  swine  in  a  locality,  the  tapeworm  would  disappear.  The  me¬
+chanism  of  all  these  creatures  is  so  accurately  adjusted  to  their
+conditions  of  life  that  we  cannot  conceive  them  as  continuing  to
+exist  if  those  conditions  be  abruptly  altered.  The  parasites  of
+malaria  reach  maturity  in  certain  species  of  mosquito;  if
+those  species  perish,  the  parasites  of  malaria  must  perish  with
+
+them.  .
+
+Admitting  this,  the  practical  question  still  remains.  Is  it
+at  all  possible  to  exterminate  the  malaria-bearing  species  of
+mosquito  ?  Anything  like  general  extermination  is,  of  course,
+quite  impossible ;  but  it  may  prove  possible  to  get  rid  of
+certain  species  from  the  more  civilised  malarious  areas,  such
+as  towns,  cantonments,  and  plantations.  Let  me  try  to
+explain  how.  .  ,
+
+Needless  to  say  we  can  never  hope  to  exterminate  them  by
+catching  and  killing  them  individually.  But  fortunately  there
+is  a  very  vulnerable  stage  in  their  career,  before  they  reach
+their  winged  condition  ;  that  is,  when  they  are  water  insects
+— the  little  wriggling  larvae  found  in  pots  and  tubs  of  water,
+and  in  stagnant  puddles.  These  larvifi  take  about  a  week  to
+mature  in  the  water.  When  mature  they  rise  to  the  surface
+and  become  the  adult  winged  insect,  and  fly  away.  The
+females  feed  on  men,  cattle  or  birds,  and  can  live  for  weeks  or
+even  months,  laying  eggs  a  few  days  after  each  meal.  Now  it
+is  hopeless  to  attempt  their  destruction  when  they  are  winged,
+but  our  knowledge  of  their  life-history  leads  us  to  suppose
+that  if  we  could  make  arrangements  to  empty  out  once  a  week
+all  the  tubs  of  water,  the  ditches,  puddles,  and  wells  within  a
+given  area,  we  should  be  able  to  exterminate  the  larva}  within
+that  area,  at  least  fora  time— and  therefore  also  we  should  be
+able  to  exterminate,  at  least  to  a  great  extent,  the  adult  mos¬
+quitos.3
+
+I  know,  from  my  own  experiences  in  India,  that  private
+houses  may  often  be  kept  comparatively  free  of  mosquitos
+simply  by  banishing  stagnant  water  from  the  premises.  But
+a  public  measure  of  the  same  kind  would  be  much  more  diffi¬
+cult.  In  many  large  native  towns  in  the  tropics,  for  instance,
+the  pots,  tubs,  cisterns,  wells,  drains, _  ditches,  ponds,  and
+puddles  are  so  innumerable  that  I  fear  it  would  prove  a  hope¬
+less  task,  even  to  the  most  efficient  municipality,  to  deal  with
+all  of  these  once  a  week.  The  case  might  be  different,  how¬
+ever,  were  we  called  upon  to  deal  only  with  certain  species  of
+mosquito— say,  for  example,  with  mosquitos  which  do  not
+breed  in  these  innumerable  pots  and  tubs  of  water,  but  which
+confine  themselves  to  a  few  small  puddles  of  a  certain  descrip¬
+tion,  which  can  be  easily  found  and  filled  up.  Here  we  might
+hope  to  do  something.
+
+Fortunately,  in  order  to  extirpate  malaria,  it  will  not  be
+necessary  to  declare  war  against  all  mosquitos  in  general.  We
+already  know  for  a  fact  that  only  certain  species  can  carry  the
+disease.  If  it  prove  to  be  the  case,  as  I  think  it  may  prove,
+that  these  particular  species  can  breed  only  in  a  few  isolated
+collections  of  water,  then  we  may  expect  to  find  ourselves  in
+possession  of  a  cheap  and  effective  means  of  extirpating
+malaria,  at  least  from  the  more  civilised  and  therefore  the
+more  important  areas.
+
+According  to  my  observations  in  India  the  commoner  kinds
+of  mosquito  there  belong  to  two  genera  of  the  zoological
+family  of  the  Culicidse — namely,  genus  Culex  and  genus  Ano¬
+pheles.  The  commonest  species,  those  which  swarm  in  almost
+all  Indian  towns  and  villages,  appear  to  belong  to  genus
+Culex.  They  are  distinguished  zoologically  by  the  females
+possessing  short  palpi,  and  more  popularly  by  generally  hav¬
+ing  plain  unspotted  wings,  and  by  sitting  against  Walls  with
+their  bodies  hanging  downward.  They  seem  often  to  bite
+birds  as  well  as  men.  Their  legs  and  bodies  may  be  variously
+striped  (brindled  mosquitos)  or  unstriped  (grey  mosquitos).
+Their  eggs  are  laid  on  water  ;  their  larvae  or  grubs,  so  far  as  I
+have  observed,  float  head  downward  when  resting  on  the  sur¬
+face  of  the  water ;  and  are  generally  able  to  breed  in  pots  and
+tubs  of  water,  cisterns,  wells,  and  drains— that  is,  they  seem
+to  prefer  artificial  collections  of  water  such  as  these  to  natural
+collections,  such  as  rainwater,  puddles,  and  ponds.  It  is
+
+3
+
+owinf  to  this  fact  that  they  are  found  in  such  large  numbers
+Indian  towns  and  houses,  and,  indeed,  the  commoner
+
+BRITISH
+
+CtUex.  piptens  /o )  .  .  'ifce-.  Common  Gnat,  or  Mosquito.
+
+Ill  iliuia.il  tuwua  anui  '*UI»DVU|  "**“) - -  — -
+
+snecies  may  be  described  as  domestic  mosquitos  in  the  same
+sen=e  as  we  call  the  common  housefly  =  Musca  domestica.
+Cursory  observers,  when  they  mention  mosquitos,  generally
+
+talk  of  this  genus.  „  ,
+
+Mosquitos  of  the  other  genus,  Anopheles,  are  very  different,
+and  may  be  called  rural  mosquitos.  So  far  as  I  have  been
+able  to  observe,  their  larvae  are  scarcely  ever  to  be  found  in
+vessels  and  other  artificial  collections  of  water,  but  only  m
+natural  ponds  and  puddles;  hence  they  are  not  so  common
+in  towns  as  genus  Culex,  while  they  may  often  be  veiy
+plentiful  in  villages
+and  plantations.  To
+find  the  adults  I  used
+to  search  stables  and
+cattle  byres.  The
+genus  is  distinguished
+from  Culex  by  possess¬
+ing  long  palpi  in  the
+female.  The  wings
+are  generally  spotted
+on  the  anterior  edge.
+
+The  body  is  shaped
+somewhat  like  that  of
+the  humming  bird
+moth,  and  when  the
+insects  sit  on  a  wall
+the  body  projects  out¬
+ward.  They  bite  cattle
+as  well  as  men,  but  I
+could  not  easily  per¬
+suade  them  to  bite
+birds.  Their  eggs  can
+be  affixed  to  hard  sur¬
+faces.  The  larvre  do
+not  float  head  down¬
+wards  like  those  of
+Culex,  but  float  flat  on
+the  surface  of  the
+water  like  sticks,  an
+important  difference-
+due  to  the  absence  of
+a  breathing  tube  in
+Anopheles — which  en¬
+ables  us  to  distingu  sh
+the  grubs  at  a  glance,
+and  therefore  the  pools
+in  which  they  breed.
+
+While  I  have  always
+been  able  to  obtain  the
+larvee  of  Culex  with¬
+out  difficulty  —  since
+they  occur  in  numer¬
+ous  vessels  and  drains
+holding  water — I  have
+generally  found  i  u  hard
+to  get  those  of  Ano¬
+pheles.  For  example,
+in  an  area  of  several
+square  miles  in  Secun-
+derabad,  although
+adult  Anopheles10  were
+very  common,  we
+could  find  the  larvae
+only  in  a  single  small
+puddle  ;  and  I  experi¬
+enced  the  same  thing  in  Calcutta,  where  they  occurred  in  a
+pond,  and  in  Nowgong,  Assam,  where  they  were  found  in  an
+old  boat  full  of  earth ;  while  in  Naxalbari,  in  the  Darjeeling
+Terai,  a  very  malarious  place,  although  there  were  swarms
+of  Anopheles,  I  could  not  find  their  grubs  at  all.  _
+
+The  reason  for  the  scarcity  of  the  breeding-pools  of
+Anopheles  appears  to  be  that  the  puddles  (a)  must  be  large
+enough  to  be  permanent  for  a  few  days  to  allow  the  larvae  to
+mature  ;  (6)  must  not  be  so  large  as  to  contain  minnows
+(which  devour  the  larvae  with  avidity)  ;  and  (c)  must  not  be
+liable  to  be  scoured  out  by  every  shower  of  rain.  In  India
+minnows  are  found  in  almost  all  collections  of  water  on  the
+
+ground,  such  as  running  water,  lakes,  large  ponds,  tanks,  and
+ricefields,  often  down  to  the  smallest  pools  of  rainwater;
+while  puddles  which  are  too  high-placed  or  isolated  for  fish
+are  apt  to  dry  up  during  fine  weather,  or  to  be  scoured  out
+when  there  is  rain.  In  short,  the  grubs  of  puddle-breeding
+mosquitos,  as  we  may  call  them,  are  subject  to  so  many
+dangers  that  I  suppose  few  haunts  can  afford  them  the
+requisite  shelter.  T
+
+I  give  these  facts  as  I  found  them  in  India;  but  should
+add  that  my  studies  of  mosquitos  were  far  from  being  formal
+enough  to  cover  all  the  various  species.
+
+To  return,  then,  to  our  original  question— if  I  were  asked
+
+whether  it  was  possi-
+
+MOSQUITOES
+
+Jbtophetes  ma&dipenn&s  (<%)■  shoring  efayat&t pa/pe  i/r /estates.
+
+British  mosquitos  (Culex  and  Anopheles).  From  a  d;i  vin?  by  Mr.  Ernest  Austen,
+Dipterist 'to  the  British  Museum,  Natural  History  Department.
+
+ble  to  exterminate
+mosquitos,  I  should
+reply  in  the  negative
+in  respect  to  Culex,
+while  I  should  think
+it  probably  possible
+to  exterminate  Ano¬
+pheles  in  certain  local¬
+ities.  The  haunts  of
+Culex  appear  to  be  too
+common  to  be  obliter¬
+ated  ;  those  of  Ano¬
+pheles  rare  enough  to
+be  dealt  with  by  local
+agencies.
+
+I  will  now  direct
+your  attention  to  a
+very  important  point —
+the  significance  of
+which  you  will  readily
+be  able  to  appreciate.
+There  are  many  rea¬
+sons  for  thinking  that
+human  malaria  is  not
+conveyed  by  genus
+Culex,  which  I  think
+cannot  be  extermi¬
+nated,  but  may  be  con¬
+veyed  by  genus  Ano¬
+pheles,  which  I  think
+can  be  exterminated.
+
+During  several  years
+in  India  I  endeavoured
+to  cultivate  human
+malaria  in  many  spe¬
+cies  of  mosquito.  I
+tried  many  species  of
+Culex,  including  the
+commonest  ones ;  all
+the  experiments  failed.
+I  also  tried  five  kinds
+of  Anopheles.  Three
+of  these  failed,  but,  on
+the  contrary,  two  sue-
+
+ppprjprl
+
+Unfortunately  these
+successful  experi¬
+ments  were  the  first  I
+performed,  and  I  was
+suddenly  moved  to
+another  station  just  as
+I  had  reached  success  ;
+so  that  I  cannot  give
+precise  names  to  the
+Nevertheless  I  know  for
+
+two  species  of  mosquito  employed.  ,  ,,  ,
+
+certain  that  both  belonged  to  the  genus  Anopheles,  and  that
+
+Ba-tianelli  have  also  succeeded
+in  cultivating  the  germs  of  human  malaria  in  mosquitos  in
+Italv  and  it  is  a  fact  well  worthy  of  attention  that  the
+species  of  mosquito  with  which  they  have !  ^cceeded  !s  a  tl Inrd
+snecies  of  Anopheles,  namely,  according  to  Giassi,  Anopneits
+clavieer  (Fabr)  Hence  the  three  species  of  mosquito  which  we
+are  fure  can' carry  human  malaria  all  belong  to  genus
+
+Anopheles.  Compare  Grassi12.  AT„ncratin(7flnlpx  or
+
+But  there  are  more  general  reasons  for  exonerating  Cu  e  ,
+
+4
+
+indeed  all  mosquitos  which  breed  chit  fly  in  artificial  collec¬
+tions  of  water,  from  producing  malaria.  Such  mosquitos
+necessarily  abound  in  proximity  to  man— that  is,  in  towns
+and  houses;  whereas  malaria  is  notoriously  rather  a  disease
+of  the  open  country,  and  even  of  uninhabited  country,  thus
+coinciding  better  with  the  distribution  of  Anopheles.  Again,
+malaria  is  connec*ed  with  rainfall,  just  as  Anopheles  appear  to
+be  ;  while  Culex  depend  for  their  existence  rather  on  artificial
+irrigation,  drains,  and  wells,  and  are  often  more  prevalent  in
+the  dry  than  in  the  wet  season.  Lastly,  we  know  that  roa'aria
+can  often  be  removed  by  drainage  of  the  soil ;  we  can  under¬
+stand  this  on  the  theory  that  the  disease  is  produced  by
+Anopheles  or  other  mosquitos  which  breed  in  puddles  on  the
+ground,  but  not  on  the  supposition  that  it  is  produced  by
+insects  which  breed  in  vessels  of  water.  Thus,  whether  the
+dangerous  mosquitos  are  confined  to  genus  Anopheles  or  not,  the
+inference  still  remains  that  they  are  at  any  rate  puddle¬
+breeding  mosquitos,  and  not  pot-breeding  ones — that  is,  that
+we  may  hope  to  be  able  to  exterminate  them  in  the  more
+populous  and  civilised  areas.
+
+A  strong  argument  to  the  same  effect  may  be  adduced  from
+the  general  laws  of  distribution  of  malaria.  The  disease  is
+never  uniformly  distributed  even  in  small  areas.  Isolated
+spots,  individual  plantations  or  barracks  or  villages,  even
+single  houses,  are  often  known  to  be  more  malarious  than
+their  surroundings.  This  argues  not  only  that  malaria  is  not
+due  to  the  common  mosquitos  which  are  found  almost  every¬
+where,  but  that  it  is  caused  by  mosquitos  which  have  a  dis¬
+tribution  similar  to  that  of  the  disease  whose  haunts  are  also
+comparatively  rare  and  isolated.
+
+Before  concluding,  I  must  add  some  statements  having  a
+practical  bearing.  («)  We  can  detect  the  dangerous  species
+of  mosquitos  in  a  given  locality  by  a  perfectly  certain  method,
+namely,  by  ascertaining  according  to  Manson’s  induction
+whether  the  parasites  of  malaria  will  live  in  them  or  not.
+(6)  We  can  detect  their  breeding  grounds  by  searching  for
+their  larvae.  If  the  dangerous  mosquitos  prove  to  be  confined
+to  genus  Anopheles,  the  problem  will  be  much  simplified,  and
+it  will  be  advisable  to  declare  war  against  the  whole  genus.
+The  larvae  of  this  genus  can  be  distinguished  by  any  intel¬
+ligent  European  by  the  fact  that  they  float  flat  on  the  surface
+of  the  water,  and  the  adults  can  be  generally  distinguished  by
+their  having  spotted  wings,  (e)  In  order  to  obliterate  pools
+which  breed  dangerous  mosquitos,  they  must  be  filled  up  or
+drained  away.  As  I  have  said,  mosquitos  scarcely  ever  breed
+in  large  bodies  of  water,  because  these  contain  fish.  To  kill
+larvae  in  wells,  some  appropriate  drug  must  be  sought  for,
+
+but  I  think  it  unlikely  that  malaria-bearing  insects  often  in¬
+habit  wells.
+
+To  conclude,  then :  It  will  be  observed  that  the  practica¬
+bility  of  eradicating  malaria  in  a  locality  by  the  extermina¬
+tion  of  the  dangerous  mosquitos  in  it  depends  on  a  single
+question — Do  these  mosquitos  breed  in  spots  sufficiently
+isolated  and  rare  to  be  dealt  with  by  public  measures  of  re¬
+pression  ?  I  am  afraid  that  it  is  impossible  to  give  a  final
+answer  to  this  question  as  yet;  we  do  not  yet  know  all  the
+dangerous  species  of  mosquito,  much  less  are  we  acquainted
+with  all  their  habits.  But  I  have  addressed  you  at  such
+length  on  this  subject  to-night  because  I  am  inclined  towards
+giving  an  answer  in  the  affirmative  to  the  question.  At  any
+rate,  in  view  of  the  mischief  wrought  by  the  disease  in  warm
+countries,  I  certainly  think  that  we  should  make  every  effort
+to  ascertain  whether  or  not  we  can  give  an  affirmative  answer
+to  it.
+
+For  a  concrete  example,  suppose  we  were  to  discover  by
+accurate  investigation  that  all  the  malaria  in  a  large  town —
+say  on  the  coast  of  Africa— arises  from  a  few  small  puddles
+which  can  be  obliterated  at  the  expense  of  a  pound  or  two,
+would  not  this  discovery  repay  our  exertions  P  and,  further,  if
+we  could  next  extend  our  operations  to  other  towns  —  to
+numerous  towns— in  the  tropics,  should  we  not  be  more  than
+repaid  for  our  exertions  P  At  all  events,  the  question  can  be
+decided  only  by  experiment ;  and  the  experiment  is  well  worth
+making.
+
+Notes  and  References.
+
+1  Daniels,  Proceedings  of  the  Royal  Socieiy,  vol.  lxiv.  2  Grassi,  Biguami,
+and  Bastianelli.  Atti  d.  R.  Accad.  dei  Lined ,  etc.,  Dec.  22nd,  1S98.  3  Koch,
+Deut.  med.  Woch.,  1899,  No.  5.  4  Manson,  British  Medical  Journal,  Sept.
+24th.  1S98.  5  Laveran,  Bull,  de  V Accad.  de  Med.,  Jan.  31st,  1899.  6  Nuttall,  Cent,
+f.  Bakt.,  etc.,  Band  xxv,  1S99.  1  Mesnil,  Rev.  Gin.  des  Sciences,  March  30th,
+
+April  isth,  1899.  8 1  should  add,  however,  that  the  parasites  o£  malaria
+are  probably  capable  of  passing  from  mosquito  to  mosquito,  as  well  as
+between  mosquitos  and  men.  s  Mosquitos  seldom  fly  far,  and  if  we
+observe  them  anywhere  in  large  numbers  ive  may  be  sure  that  their
+breeding-ground  is  not  distant.  Hence  the  extermination  of  larvae  within
+a  given  area  will  generally  imply  also  the  extermination  of  the  adults.
+10  Of  the  small  light  brown  malaria-bearing  species  mentioned  further
+on.  11  One  was  a  large  dark  brown  species,  and  the  other  a  small  light
+brown  one;  both  had  spotted  wings  and  the  general  characters  of
+Anopheles  They  had  been  fed  on  a  patient  containing  crescents,  vide  Ross,
+British  Medical  Journal,  December  iStli,  1897,  and  February  28th,  1S9S.
+The  “grey  mosquito”  (of  Culex— probably  C.  pipiens)  referred  to  in  this
+paper  as  showing  “pigmented  cells”  after  having  been  caught  biting  a
+case  of  tertian,  had  probably  become  infected  from  previously  biting  a
+bird  with  Proteosoma  Grassii  (Labbe).  1  failed  subsequently  in  cultivating
+tertian  in  this  species,  but  succeeded  in  cultivating  P.  Grassi  in  it.  My
+negative  experiments  with  Culex  were  tried  with  all  kinds  of  malaria.
+12  Grassi,  Atti  d.  B.  Accrfd.  dei  Lined,  etc.,  vol,  vii,  1898.
+
+WEI.LCOME  INSTITUTE
+
+LIBRARY
+
+Coll.
+
+|  wei.VIOmec
+
+Coll.
+
+No.
+
+[  psm
+
+GsX  SIO
+
+<5  4  1

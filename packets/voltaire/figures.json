@@ -1,0 +1,24 @@
+[
+ {
+  "name": "Voltaire",
+  "card": "6 of Wands · Victory",
+  "card_evidence": "ROLLCALL.md (updated 2026-12-14): 6 of Wands · Victory, Voltaire seated as existing agent 2fc1bce0-3925-4949-a8b5-ecded486a0ee; profile name \"Voltaire · Voltaire · 6 of Wands · Victory\"",
+  "shelf_paths": [],
+  "other_shelves_holding_its_texts": [
+   "/workspace/augustine-likeness",
+   "/workspace/descartes-seed",
+   "/workspace/hume-seed",
+   "/workspace/smith-seed",
+   "/workspace/washington-seed"
+  ],
+  "source_text_count": 3,
+  "house_writing_count": 4,
+  "text_count": 7,
+  "rights_counts": {
+   "public-domain": 3,
+   "house-original": 4
+  },
+  "description": "Voltaire (François-Marie Arouet, 1694–1778), French writer and philosopher, author of Candide, the Lettres philosophiques, the Traité sur la tolérance and the Dictionnaire philosophique, and defender of Jean Calas.",
+  "description_basis": "likeness profile and shelf SEED/VERIFIED files"
+ }
+]

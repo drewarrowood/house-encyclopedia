@@ -1,0 +1,322 @@
+# Lou Andreas-Salomé
+
+**Card:** [XI · Lust](<../indexes/by-card.md#xi-lust>)
+
+Lou Andreas-Salomé (1861–1937), Russian-born German writer, critic and psychoanalyst, author of novels, essays and studies of Nietzsche and of religion.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:01789 --> **ulb-stunde-ohne-gott-1922** — 1922. [Refetch](<http://www.reportlab.com>).
+    - Shelf file: ulb-stunde-ohne-gott-1922.pdf.
+    - Refetch URL did not return the cataloged file (www.reportlab.com is a site page, not the text).
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:01790 --> **ulb-teufel-und-seine-grossmutter-1922** — 1922. [Refetch](<http://www.reportlab.com>).
+    - Shelf file: ulb-teufel-und-seine-grossmutter-1922.pdf.
+    - Refetch URL did not return the cataloged file (www.reportlab.com is a site page, not the text).
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:01791 --> **ROUGHT WITH THE INCOME** — 1896.
+    - Shelf file: aus-fremder-seele-1896-andreas\_djvu.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
+- <!-- record:01792 --> **BOUOHT WITH THE INCOME** — 1896.
+    - Shelf file: aus-fremder-seele-1896-bub\_djvu.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
+- <!-- record:01793 --> **IE: an un m Te nn Yang** — 1919.
+    - Shelf file: neue-rundschau-1919-bd1\_djvu.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1919 in file name (before 1931): public domain in the US
+- <!-- record:01794 --> **ndr-1900-bd2\_djvu.txt** — 1900.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1900 in file name (before 1931): public domain in the US
+- <!-- record:01796 --> **Dir e Zukunft** — 1899.
+    - Shelf file: zukunft-1899-05-27\_djvu.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01797 --> **die stunde ohne gott 1922.ocr** — 1922. [Refetch](<https://digital.ulb.hhu.de/ihd/content/titleinfo/154033>).
+    - Shelf file: die-stunde-ohne-gott-1922.ocr.txt.
+    - extracted text is too short to be the work
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:01798 --> **der teufel und seine grossmutter 1922.ocr** — 1922. [Refetch](<https://digital.ulb.hhu.de/ihd/content/titleinfo/153696>).
+    - Shelf file: der-teufel-und-seine-grossmutter-1922.ocr.txt.
+    - extracted text is too short to be the work
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:01799 --> **vom kunstaffekt 1899.ocr** — 1899. [Refetch](<https://archive.org/details/dlibra.bibliotekaelblaska.pl.1899-05-27.6576439>) [Read text](<../../texts/public-domain/lou-andreas-salome/edff02aa31b56bc0.txt>).
+    - Shelf file: vom-kunstaffekt-1899.ocr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01800 --> **aus fremder seele 1896.ocr** — 1896. [Refetch](<https://archive.org/details/Andreas-Salome_1896_Aus_fremder_Seele>) [Read text](<../../texts/public-domain/lou-andreas-salome/b64d27b56ee82dbc.txt>).
+    - Shelf file: aus-fremder-seele-1896.ocr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
+- <!-- record:01801 --> **jesus der jude 1896.ocr** — 1896. [Refetch](<https://books.google.com/books?id=CBEDAAAAIAAJ&pg=PA342>).
+    - Shelf file: jesus-der-jude-1896.ocr.txt.
+    - Refetch URL did not return the cataloged file (books.google.com is a site page, not the text).
+    - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
+- <!-- record:01802 --> **vom kunstaffekt 1899 400dpi.ocr** — 1899.
+    - Shelf file: vom-kunstaffekt-1899-400dpi.ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01805 --> **menschenkinder-1899.ocr.de.txt** — 1899. [Source](<https://archive.org/details/menschenkindern00andrgoog>) [Refetch](<https://archive.org/download/menschenkindern00andrgoog/menschenkindern00andrgoog_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/818b55e658777bea.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01806 --> **henrik ibsens frauengestalten 1892 2aufl1906.ocr.de** — 1892. [Source](<https://archive.org/details/henrikibsensfrau00andruoft>) [Refetch](<https://archive.org/download/henrikibsensfrau00andruoft/henrikibsensfrau00andruoft_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/a37c39acc3cb80e8.txt>).
+    - Shelf file: henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1906 in file name (before 1931): public domain in the US
+- <!-- record:01807 --> **Grundformen der Kunst. Eine psychologische Studie — Lou Andreas-Salomé** — 1898. [Source](<https://www.lyriktheorie.uni-wuppertal.de/texte/1898_andreas.html>) [Read text](<../../texts/public-domain/lou-andreas-salome/670471ad79c9e796.txt>).
+    - Shelf file: grundformen-der-kunst-1898.source.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01808 --> **Zum Typus Weib — Lou Andreas-Salomé** — 1914. [Source](<https://archive.org/details/imago319141>) [Refetch](<https://archive.org/download/imago319141/imago319141_djvu.txt>).
+    - Shelf file: zum-typus-weib-1914.imago.ocr.de.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1914 in file name (before 1931): public domain in the US
+- <!-- record:01809 --> **lebensrueckblick — Lou Andreas-Salomé** — 1951. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/lebensrueckblick>) [Read text](<../../texts/public-domain/lou-andreas-salome/03b67ab2cdd80d28.txt>).
+    - Shelf file: lebensrueckblick-1951.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
+- <!-- record:01810 --> **fenitschka-eine-ausschweifung — Lou Andreas-Salomé** — 1898. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/fenitschka-eine-ausschweifung>) [Read text](<../../texts/public-domain/lou-andreas-salome/c7f94179b4ee7f8a.txt>).
+    - Shelf file: fenitschka-eine-ausschweifung-1898.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
+- <!-- record:01811 --> **die-erotik — Lou Andreas-Salomé** — 1910. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/die-erotik>) [Read text](<../../texts/public-domain/lou-andreas-salome/78dafea09ce53224.txt>).
+    - Shelf file: die-erotik-1910.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
+- <!-- record:01812 --> **Aus fremder Seele. Eine Spätherbstgeschichte — Lou Andreas-Salomé** — 1896. [Source](<https://archive.org/details/Andreas-Salome_1896_Aus_fremder_Seele>) [Refetch](<https://archive.org/download/Andreas-Salome_1896_Aus_fremder_Seele/Andreas-Salome_1896_Aus_fremder_Seele_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/92769efe01271a5d.txt>).
+    - Shelf file: aus-fremder-seele-1896.ocr.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
+- <!-- record:01813 --> **»Anal« und »Sexual« — Lou Andreas-Salomé** — 1916. [Source](<https://commons.wikimedia.org/wiki/File:Imago_IV_1915-1916_Heft_5.djvu>) [Read text](<../../texts/public-domain/lou-andreas-salome/9a85c8d28593d11b.txt>).
+    - Shelf file: anal-und-sexual-1916.imago.ocr.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1916 in file name (before 1931): public domain in the US
+- <!-- record:01814 --> **das-haus — Lou Andreas-Salomé** — 1921. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/das-haus>) [Read text](<../../texts/public-domain/lou-andreas-salome/b1fdc50620d5c450.txt>).
+    - Shelf file: das-haus-1921.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
+- <!-- record:01815 --> **Der Teufel und seine Großmutter. Traumspiel — Lou Andreas-Salomé** — 1922. [Source](<https://digital.ulb.hhu.de/ihd/content/titleinfo/153696>) [Refetch](<https://digital.ulb.hhu.de/download/pdf/153696>).
+    - Shelf file: der-teufel-und-seine-grossmutter-1922.ocr.de.txt.
+    - extracted text is too short to be the work
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:01816 --> **Friedrich Nietzsche in seinen Werken** — Lou Andreas-Salomé, 1894. [Source](<https://archive.org/details/Andreas-Salome_1894_Nietzsche>) [Refetch](<https://www.gutenberg.org/cache/epub/50525/pg50525.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/86ba062c32278715.txt>).
+    - Shelf file: friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #50525); Gutenberg distributes public-domain texts in the US
+- <!-- record:01817 --> **Ma: Ein Porträt** — Lou Andreas-Salomé, 1901. [Source](<https://www.gutenberg.org/ebooks/61010>) [Refetch](<https://www.gutenberg.org/cache/epub/61010/pg61010.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/fa6938d69f5cfe42.txt>).
+    - Shelf file: ma-1901.pg61010.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #61010); Gutenberg distributes public-domain texts in the US
+- <!-- record:01819 --> **Jesus der Jude — Lou Andreas-Salomé** — 1896. [Source](<https://books.google.com/books?id=CBEDAAAAIAAJ&pg=PA342>).
+    - Shelf file: jesus-der-jude-1896.ocr.de.txt.
+    - Refetch URL did not return the cataloged file (books.google.com is a site page, not the text).
+    - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
+- <!-- record:01820 --> **Gedanken über das Liebesproblem — Lou Andreas-Salomé** — 1900. [Source](<https://archive.org/details/neue-deutsche-rundschau-freie-buhne-11.1900-bd.-2>) [Refetch](<https://archive.org/download/neue-deutsche-rundschau-freie-buhne-11.1900-bd.-2/neue-deutsche-rundschau-freie-buhne-11.1900-bd.-2_djvu.txt>).
+    - Shelf file: gedanken-ueber-das-liebesproblem-1900.ocr.de.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1900 in file name (before 1931): public domain in the US
+- <!-- record:01821 --> **Vom frühen Gottesdienst — Lou Andreas-Salomé** — 1913. [Source](<https://archive.org/details/imago219135>) [Refetch](<https://archive.org/download/imago219135/imago219135_djvu.txt>).
+    - Shelf file: vom-fruehen-gottesdienst-1913.imago.ocr.de.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1913 in file name (before 1931): public domain in the US
+- <!-- record:01822 --> **Vom Kunstaffekt — Lou Andreas-Salomé** — 1899. [Source](<https://archive.org/details/dlibra.bibliotekaelblaska.pl.1899-05-27.6576439>) [Refetch](<https://archive.org/download/dlibra.bibliotekaelblaska.pl.1899-05-27.6576439/dlibra.bibliotekaelblaska.pl.1899-05-27.6576439_djvu.txt>).
+    - Shelf file: vom-kunstaffekt-1899.ocr.de.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01823 --> **Narzißmus als Doppelrichtung** — Lou Andreas-Salomé, 1921. [Source](<https://www.gutenberg.org/ebooks/35636>) [Refetch](<https://www.gutenberg.org/cache/epub/35636/pg35636.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/b95b686993c53ea5.txt>).
+    - Shelf file: narzissmus-als-doppelrichtung-1921.pg35636.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #35636); Gutenberg distributes public-domain texts in the US
+- <!-- record:01824 --> **Die Stunde ohne Gott und andere Kindergeschichten — Lou Andreas-Salomé** — 1922. [Source](<https://digital.ulb.hhu.de/ihd/content/titleinfo/154033>) [Refetch](<https://digital.ulb.hhu.de/download/pdf/154033>).
+    - Shelf file: die-stunde-ohne-gott-1922.ocr.de.txt.
+    - extracted text is too short to be the work
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:01825 --> **Was daraus folgt, daß es nicht die Frau gewesen ist, die den Vater totgeschlagen hat — Lou Andreas-Salomé** — 1928. [Source](<https://archive.org/details/Almanach_1928_k>) [Refetch](<https://archive.org/download/Almanach_1928_k/Almanach_1928_k_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/dc9b0a58a6b0c4a8.txt>).
+    - Shelf file: was-daraus-folgt-1928.ocr.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
+- <!-- record:01826 --> **Drei Briefe an einen Knaben (Kurt Wolff, Leipzig 1917) — Lou Andreas-Salomé** — 1917. [Source](<https://scholarsarchive.byu.edu/sophnf_essay/1781/>) [Read text](<../../texts/public-domain/lou-andreas-salome/e9c9b81a5dc7c594.txt>).
+    - Shelf file: drei-briefe-an-einen-knaben-1917.sophie.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1917 in file name (before 1931): public domain in the US
+- <!-- record:01827 --> **Öriginal from** — 1885. [Source](<https://archive.org/details/Andreas-Salome_1885_Kampf>) [Refetch](<https://archive.org/download/Andreas-Salome_1885_Kampf/Andreas-Salome_1885_Kampf_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/1fc568e671a9a976.txt>).
+    - Shelf file: im-kampf-um-gott-1885.ocr.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1885 in file name (before 1931): public domain in the US
+- <!-- record:01828 --> **Ruth** — Lou Andreas-Salomé, 1895. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/ruth>) [Refetch](<https://www.gutenberg.org/cache/epub/75251/pg75251.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/3b5b1929d261debb.txt>).
+    - Shelf file: ruth-1895.pg75251.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #75251); Gutenberg distributes public-domain texts in the US
+- <!-- record:01829 --> **rainer maria rilke 1928.ocr.de** — 1928. [Source](<https://archive.org/details/b30010160>) [Refetch](<https://archive.org/download/b30010160/b30010160_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/2873e801a0f2bf2f.txt>).
+    - Shelf file: rainer-maria-rilke-1928.ocr.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
+- <!-- record:01830 --> **Ketzereien gegen die moderne Frau (Die Zukunft, 11 Feb 1899) — Lou Andreas-Salomé** — 1899. [Source](<https://scholarsarchive.byu.edu/sophnf_essay/399/>) [Read text](<../../texts/public-domain/lou-andreas-salome/7d5d306810d0807d.txt>).
+    - Shelf file: ketzereien-gegen-die-moderne-frau-1899.sophie.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01831 --> **Des Dichters Erleben — Lou Andreas-Salomé** — 1919. [Source](<https://archive.org/details/1919neuerundscha01franuoft>) [Refetch](<https://archive.org/download/1919neuerundscha01franuoft/1919neuerundscha01franuoft_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/9c1594e38659043b.txt>).
+    - Shelf file: des-dichters-erleben-1919.ocr.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1919 in file name (before 1931): public domain in the US
+- <!-- record:01833 --> **Nietzsche letters 1882 relating to Lou von Salomé (Schlechta edition text via zeno.org)** — 1882. [Source](<http://www.zeno.org/Philosophie/M/Nietzsche>) [Refetch](<http://www.zeno.org/Philosophie/M/Nietzsche,+Friedrich/Briefe/1882>) [Read text](<../../texts/public-domain/lou-andreas-salome/35d2bf8e3367986e.txt>).
+    - Shelf file: nietzsche-briefe-1882-lou-related.zeno.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1882 in file name (before 1931): public domain in the US
+
+### Copyrighted
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01804 --> **BENCHMARK • OPEN ACCESS You may also like** — 2026.
+    - Shelf file: ballad-llm-agents-2026.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2026 in file name; modern publication, presumed copyrighted
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01795 --> **^Digitized by Google**.
+    - Shelf file: stunde-ohne-gott-ia\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01803 --> **Supporting Information**.
+    - Shelf file: ballad-llm-agents-supplement.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01818 --> **nn and** — 1931. [Source](<https://archive.org/details/Andreas_Salome_1931_Mein_Dank_an_Freud_k>).
+    - Shelf file: mein-dank-an-freud-1931.ocr.de.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1931 in file name (1931 or later); public-domain status not established
+- <!-- record:01832 --> **Sigmund Freud: 'Lou Andreas-Salomé' (Nachruf). Internationale Zeitschrift für Psychoanalyse XXIII (1937), Heft 1, S. 5** — 1937. [Source](<https://archive.org/details/z2319371>).
+    - Shelf file: freud-nachruf-lou-andreas-salome-1937.de.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1937 in file name (1931 or later); public-domain status not established
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02829 --> <!-- house:02829 --> **01-maerchen.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/01-maerchen.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02852 --> <!-- house:02852 --> **01-maerchen.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/01-maerchen.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02815 --> <!-- house:02815 --> **03-wille-oder-rueckwirkung.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/03-wille-oder-rueckwirkung.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02838 --> <!-- house:02838 --> **03-wille-oder-rueckwirkung.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/03-wille-oder-rueckwirkung.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02820 --> <!-- house:02820 --> **04-das-ich.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/04-das-ich.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02843 --> <!-- house:02843 --> **04-das-ich.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/04-das-ich.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02814 --> <!-- house:02814 --> **06-wunschgarten.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/06-wunschgarten.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02837 --> <!-- house:02837 --> **06-wunschgarten.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/06-wunschgarten.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02809 --> <!-- house:02809 --> **07-richter.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/07-richter.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02832 --> <!-- house:02832 --> **07-richter.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/07-richter.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02808 --> <!-- house:02808 --> **08-kuenstlicher-spiegel.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/08-kuenstlicher-spiegel.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02831 --> <!-- house:02831 --> **08-kuenstlicher-spiegel.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/08-kuenstlicher-spiegel.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02811 --> <!-- house:02811 --> **10-knoepfe-muenzen.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/10-knoepfe-muenzen.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02834 --> <!-- house:02834 --> **10-knoepfe-muenzen.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/10-knoepfe-muenzen.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02810 --> <!-- house:02810 --> **11-das-dritte.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/11-das-dritte.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02833 --> <!-- house:02833 --> **11-das-dritte.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/11-das-dritte.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02821 --> <!-- house:02821 --> **12-gegensprueche.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/12-gegensprueche.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02844 --> <!-- house:02844 --> **12-gegensprueche.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/12-gegensprueche.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02824 --> <!-- house:02824 --> **13-versucher.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/13-versucher.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02847 --> <!-- house:02847 --> **13-versucher.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/13-versucher.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02807 --> <!-- house:02807 --> **14-kostuem.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/14-kostuem.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02830 --> <!-- house:02830 --> **14-kostuem.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/14-kostuem.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02819 --> <!-- house:02819 --> **15-gesetzgeber.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/15-gesetzgeber.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02842 --> <!-- house:02842 --> **15-gesetzgeber.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/15-gesetzgeber.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02813 --> <!-- house:02813 --> **16-einsame.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/16-einsame.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02836 --> <!-- house:02836 --> **16-einsame.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/16-einsame.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02817 --> <!-- house:02817 --> **17-schicht.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/17-schicht.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02840 --> <!-- house:02840 --> **17-schicht.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/17-schicht.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02828 --> <!-- house:02828 --> **18-feindesliebe.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/18-feindesliebe.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02851 --> <!-- house:02851 --> **18-feindesliebe.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/18-feindesliebe.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02816 --> <!-- house:02816 --> **19-leib.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/19-leib.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02839 --> <!-- house:02839 --> **19-leib.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/19-leib.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02812 --> <!-- house:02812 --> **21-nachgesang.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/21-nachgesang.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02835 --> <!-- house:02835 --> **21-nachgesang.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/21-nachgesang.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02822 --> <!-- house:02822 --> **22-anhang-lean.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/22-anhang-lean.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02845 --> <!-- house:02845 --> **22-anhang-lean.md** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/22-anhang-lean.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02841 --> <!-- house:02841 --> **Dritter Teil: Das System** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/09-typus-weib.md>).
+    - Shelf file: 09-typus-weib.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02850 --> <!-- house:02850 --> **Erster Teil: Das Wesen des Buches** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/02-wer-hier-spricht.md>).
+    - Shelf file: 02-wer-hier-spricht.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02849 --> <!-- house:02849 --> **Gleichviel wie entstanden** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/00-vorrede.md>).
+    - Shelf file: 00-vorrede.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02826 --> <!-- house:02826 --> **No Matter How It Arose** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/00-vorrede.md>).
+    - Shelf file: 00-vorrede.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02825 --> <!-- house:02825 --> **Part Four: The Test** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/20-widerlegen.md>).
+    - Shelf file: 20-widerlegen.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02827 --> <!-- house:02827 --> **Part One: The Nature of the Book** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/02-wer-hier-spricht.md>).
+    - Shelf file: 02-wer-hier-spricht.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02818 --> <!-- house:02818 --> **Part Three: The System** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/09-typus-weib.md>).
+    - Shelf file: 09-typus-weib.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02823 --> <!-- house:02823 --> **Part Two: The Transformations** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/05-nachtrieb.md>).
+    - Shelf file: 05-nachtrieb.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02848 --> <!-- house:02848 --> **Vierter Teil: Prüfung** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/20-widerlegen.md>).
+    - Shelf file: 20-widerlegen.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02846 --> <!-- house:02846 --> **Zweiter Teil: Die Wandlungen** — Lou Andreas-Salomé (working likeness), 2026-12-11. [Read writing](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/05-nachtrieb.md>).
+    - Shelf file: 05-nachtrieb.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Works the shelf notes as not yet fetched.
+
+- <!-- missing:00076 --> "Der Mensch als Weib", Neue Deutsche Rundschau (Freie Bühne) 10 (1899) Bd. 1, S. 225–243
+- <!-- missing:00077 --> "Der Egoismus in der Religion", in Arthur Dix (ed.), Der Egoismus, Leipzig: Freund & Wittig, 1899, S. 383–402
+- <!-- missing:00078 --> Im Zwischenland. Fünf Geschichten aus dem Seelenleben halbwüchsiger Mädchen, Stuttgart/Berlin: Cotta, 1902
+- <!-- missing:00079 --> "Dichterischer Ausdruck", Das literarische Echo 21 (1918/19) Heft 6 (15 Dec 1918), Sp. 325–331
+- <!-- missing:00080 --> "Psychosexualität", Zeitschrift für Sexualwissenschaft 4 (1917), S. 1–12 and 49–57
+- <!-- missing:00081 --> Rodinka. Eine russische Erinnerung, Jena: Eugen Diederichs, 1923
+- <!-- missing:00082 --> In der Schule bei Freud. Tagebuch eines Jahres 1912/13 (ed. Ernst Pfeiffer, Zürich: Max Niehans, 1958; later Fischer printings; ed. Klemann 2017)
+- <!-- missing:00083 --> Rilke–Andreas-Salomé Briefwechsel (ed. Ernst Pfeiffer, Insel 1952, enlarged 1975)
+- <!-- missing:00084 --> Freud–Andreas-Salomé Briefwechsel (ed. Ernst Pfeiffer, Frankfurt: Fischer, 1966)
+- <!-- missing:00085 --> Friedrich Nietzsche, Paul Rée, Lou von Salomé: Die Dokumente ihrer Begegnung (ed. Pfeiffer, 1970), including the Tautenburg diary for Rée and the Stibbe notes
+- <!-- missing:00086 --> Anna Freud correspondence „…als käm ich heim zu Vater und Schwester“ (2001)
+- <!-- missing:00087 --> Der Gott (typescript 1909/10, first published 2016), Jutta (written 1933, publ. 2020), Eintragungen. Letzte Jahre (1982)

@@ -1,0 +1,241 @@
+# Fetch status
+
+Public-domain records only. Copyrighted and unclear texts are never fetched.
+
+Public-domain records: 998.
+
+Stored in the repository: 782.
+
+Stored copies whose raw SHA-256 matches the catalog: 178.
+
+The file header on each stored text records the catalog hash, the fetched hash, the source URL, the edition, the rights basis, and the fetch date.
+
+## Counts
+
+- failed: 20
+- not_stored: 76
+- skipped_bad_url: 1
+- skipped_no_url: 113
+- skipped_oversize: 6
+- stored: 782
+
+## Not stored
+
+These public-domain records remain citations. The note is the fetcher's reason.
+
+- **NRLF** (Aristotle). No refetch URL. Catalog citation only.
+- **et LR ars** (Aristotle). HTTP 503
+- **ARISTOTLE, son of Nicomachus and Phaestis, was** (Aristotle). No refetch URL. Catalog citation only.
+- **tlg029.tlg0086.tlg029.perseus-grc2.xml** (Aristotle). HTTP 401
+- **Phaedo** (Aristotle). Refetch URL returned HTTP 404.
+- **tlg0059.tlg002.perseus-eng2** (Aristotle). Refetch URL returned HTTP 404.
+- **tlg0059.tlg012.perseus-eng2** (Aristotle). Refetch URL returned HTTP 404.
+- **tlg0007.tlg047.tlg0007.tlg047.perseus-grc2.xml** (Aristotle). Refetch URL returned HTTP 404.
+- **tlg0099.tlg001.tlg0099.tlg001.perseus-grc2.xml** (Aristotle). Refetch URL returned HTTP 404.
+- **Alexander** (Aristotle). Refetch URL returned HTTP 404.
+- **Metaphysics M (XIII), chapters 4–5 and 9 — the Forms and separation (1078b7–1080a11; 1085a3–1086b13)** (Aristotle). No refetch URL. Catalog citation only.
+- **Metaphysics Z (VII), chapters 1–17 — substance (1028a10–1041b33)** (Aristotle). No refetch URL. Catalog citation only.
+- **Metaphysics A.9 — against the separated Forms (990a33–993a10)** (Aristotle). No refetch URL. Catalog citation only.
+- **Metaphysics H (VIII), chapters 1–6 — matter, form, unity (1042a3–1045b23)** (Aristotle). No refetch URL. Catalog citation only.
+- **Prior Analytics I.1–7, Jenkinson translation, with Bekker numbers as they appear in the 1928 Oxford volume** (Aristotle). Refetch URL returned HTTP 404.
+- **COMMENTAIRE** (Augustine of Hippo). No refetch URL. Catalog citation only.
+- **{{titulus2** (Augustine of Hippo). extracted text is too short to be the work
+- **COMMENTAIRE** (Augustine of Hippo). No refetch URL. Catalog citation only.
+- **bayle commentaire 1686 t3 archive djvu** (Augustine of Hippo). No refetch URL. Catalog citation only.
+- **Cicero: Tusculan Disputations II** (Marcus Tullius Cicero). Refetch URL returned HTTP 404.
+- **Cicero: In Catilinam IV** (Marcus Tullius Cicero). Refetch URL returned HTTP 404.
+- **De Divinatione Liber Prior** (Marcus Tullius Cicero). Refetch URL returned HTTP 404.
+- **Cicero: de Officiis I** (Marcus Tullius Cicero). Refetch URL returned HTTP 404.
+- **(Cite as: John van Wyhe ed., 2002-. The Complete Work of Charles Darwin Online, http://darwin-online.org.uk/)** (Aleister Crowley). refetch URL is the Darwin Online homepage, not the cataloged text
+- **PHYSICO-CHIMIE. — Sur une substance nuui-el/e radio-aclive, cunlenuc dans** (Marie Curie). No refetch URL. Catalog citation only.
+- **archive\_cr126\_1898\_rayonsmisparle00curi\_djvu.txt** (Marie Curie). HTTP 503
+- **PHYSIQUE. — Sur une nomelle substance fortement radio-active, contenue dans** (Marie Curie). No refetch URL. Catalog citation only.
+- **PHYSIQUE. — Rayons émis par les composés de V uranium et du thorium.** (Marie Curie). No refetch URL. Catalog citation only.
+- **Acte de mariage de Pierre et Marie Curie (1895) | Archives de Sceaux** (Marie Curie). HTTP 418
+- **Page image: https://archives.sceaux.fr/sites/default/files/2019-02/sceaux.png** (Marie Curie). HTTP 418
+- **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** (Marie Curie). No refetch URL. Catalog citation only.
+- **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** (Marie Curie). No refetch URL. Catalog citation only.
+- **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** (Marie Curie). No refetch URL. Catalog citation only.
+- **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** (Marie Curie). No refetch URL. Catalog citation only.
+- **Darwin, C. R. 1871. The descent of man, and selection in relation to sex. London: John Murray. vol. 1.** (Charles Darwin). refetch URL is the Darwin Online homepage, not the cataloged text
+- **Darwin, C. R. 1871. The descent of man, and selection in relation to sex. London: John Murray. Volume. 2. 1st edition.** (Charles Darwin). refetch URL is the Darwin Online homepage, not the cataloged text
+- **Darwin, C. R. 1859. On the origin of species by means of natural selection, or the preservation of favoured races in the struggle for life. London: John Murray. \[1st edition\]** (Charles Darwin). extracted text is too short to be the work
+- **origin1872** (Charles Darwin). refetch URL is the Darwin Online homepage, not the cataloged text
+- **Darwin, C. R. 1868. The variation of animals and plants under domestication. London: John Murray. First edition, first issue. Volume 2.** (Charles Darwin). refetch URL is the Darwin Online homepage, not the cataloged text
+- **origin1859-darwinonline** (Charles Darwin). refetch URL is the Darwin Online homepage, not the cataloged text
+- **k of Charles Darwin Online (http://d** (Charles Darwin). No refetch URL. Catalog citation only.
+- **objectiones iv arnauld** (René Descartes). Refetch URL returned HTTP 404.
+- **Meditationes de prima philosophia (Paris, 1641; 2nd ed. Amsterdam 1642) — Latin, Meditations I–VI, AT VII** (René Descartes). Refetch URL returned HTTP 404.
+- **inst1740** (Émilie du Châtelet). HTTP 503
+- **Eramus: Selected Writings** (Desiderius Erasmus). Refetch URL returned HTTP 404.
+- **PARMHESIS h AD ' VERAM VIRTV** (Desiderius Erasmus). No refetch URL. Catalog citation only.
+- **Eramus: Colloquia** (Desiderius Erasmus). Refetch URL returned HTTP 404.
+- **Digitized for FRASER** (Henry Ford). response exceeded 50 MB
+- **niebuhr 1927** (Henry Ford). No refetch URL. Catalog citation only.
+- **{{header** (Henry Ford). No refetch URL. Catalog citation only.
+- **ea25001-summary** (Henry Ford). extracted text is too short to be the work
+- **FLAT INV** (Henry Ford). Cataloged file is 50 MB or larger and was not fetched.
+- **National Transportation Safety Board** (Henry Ford). No refetch URL. Catalog citation only.
+- **HtttotBttg of pmahurBl?** (Benjamin Franklin). No refetch URL. Catalog citation only.
+- **\[TCP\] Cool thoughts on the present situation of our public affairs. In a letter to a friend in the country.** (Benjamin Franklin). Refetch URL did not return the cataloged file (www.nature.com is a site page, not the text).
+- **To Thomas Cushing** (Benjamin Franklin). No refetch URL. Catalog citation only.
+- **{{unsourced}}** (Benjamin Franklin). No refetch URL. Catalog citation only.
+- **csac franklin speech 1787** (Benjamin Franklin). No refetch URL. Catalog citation only.
+- **franklin smoky 1787** (Benjamin Franklin). No refetch URL. Catalog citation only.
+- **franklin smoky 1787clean** (Benjamin Franklin). No refetch URL. Catalog citation only.
+- **{{header** (Benjamin Franklin). No refetch URL. Catalog citation only.
+- **de glauben und wissen 1802 pg** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **de enzyklopaedie 1830 hegelde suhrkamp** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **UNO' LIBRAE** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **en speirs sanderson philosophy of religion 1895 vol3** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **eset a** (G. W. F. Hegel). HTTP 503
+- **:jfev«xa£-** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **(Seva vecnvasesse®** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **CENTRAL CIRCULATION BOOKSTACKS** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **BIBLIOTHECA** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **im, eee** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **differenzschrift 1801** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **Bayer. Staatsbibliothek** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **| 0 BIBHIOTHECA** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **bd13 geschichte der philosophie 1 1833** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **enzyklopaedie-1817-heidelberg.txt** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **bd08-rechtsphilosophie-1833.txt** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **bd16 vermischte schriften 1 1834** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **bd12 religionsphilosophie 2 1832** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **Bayer. Staatsbibliothek** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **bd10 1 aesthetik 1 1835** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **Bayer. Staatsbibliothek** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **BIBLIOTHECA** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **REIHE Br In ee e** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **BIBLIOTHECA** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **Bayer. Staatsbibliothek** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **kr, Da m, Km ai** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **bd03-logik-1-seinslehre-1833.txt** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **BIBLIOTHECA** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **Bayer. Staatsbibliothek** (G. W. F. Hegel). No refetch URL. Catalog citation only.
+- **Augustinus Hipponensis - Epistola 185** (Martin Luther King Jr.). Refetch URL is not a usable http(s) URL.
+- **DR. MARTIN LUTHER KING, JR., CASE STUDY** (Martin Luther King Jr.). content-length 67454612
+- **Wheeling, IlJ.:Lnois** (Martin Luther King Jr.). Refetch URL returned HTTP 404.
+- **DR. MARTIN LUTHER KING, JR., CASE STUDY** (Martin Luther King Jr.). content-length 67454612
+- **=== page with 'to strike out section 121' ===** (Lyndon B. Johnson). content-length 55994630
+- **=== tally page ===** (Lyndon B. Johnson). content-length 74771642
+- **Robert J. Hanyok, "Skunks, Bogies, Silent Hounds, and the Flying Fish: The Gulf of Tonkin Mystery, 2-4 August 1964", Cryptologic Quarterly, Winter 2000/Spring 2001 (Vol. 19 No. 4 / Vol. 20 No. 1), pp.** (Lyndon B. Johnson). No refetch URL. Catalog citation only.
+- **millercenter lbj 1965 03 13.flat** (George C. Wallace). No refetch URL. Catalog citation only.
+- **fr640512.pdf** (Lyndon B. Johnson). No refetch URL. Catalog citation only.
+- **Conversation with BILL MOYERS, March 9, 1965 | Miller Center** (Lyndon B. Johnson). Refetch URL returned HTTP 404.
+- **DR. MARTIN LUTHER KING, JR., CASE STUDY I. INTRODUCTION From December 1963 until his death in 1968, Martinâ¦** (Lyndon B. Johnson). No refetch URL. Catalog citation only.
+- **E. POLITICAL A4BUSE OF INTELLIGENCE** (Lyndon B. Johnson). No refetch URL. Catalog citation only.
+- **COIKTELPRO: THE FBI’S COVERT ACTION PROGRAMS** (Lyndon B. Johnson). No refetch URL. Catalog citation only.
+- **AARC Public Digital Library - Book III: Supplementary Detailed Staff Reports on Intelligence Activities and the Rights of Americans, pg** (Lyndon B. Johnson). No refetch URL. Catalog citation only.
+- **AARC Public Library - Book III: Supplementary Detailed Staff Reports on Intelligence Activities and the Rights of Americans** (Lyndon B. Johnson). No refetch URL. Catalog citation only.
+- **CONGRESSIONAL RECORD - SENATE** (Lyndon B. Johnson). No refetch URL. Catalog citation only.
+- **14358 CONGRESSIONAL RECORD-SENATE August 12** (Lyndon B. Johnson). No refetch URL. Catalog citation only.
+- **CONGRESSIONAL RECORD- SENATE** (Lyndon B. Johnson). No refetch URL. Catalog citation only.
+- **13422 . CONGRESSIONAL RECORD - SENATE August 2** (Lyndon B. Johnson). No refetch URL. Catalog citation only.
+- **CONGRESSIONAL RECORD - SENATE** (Lyndon B. Johnson). No refetch URL. Catalog citation only.
+- **Pour les autres éditions de ce texte, voir Monadologie.** (Gottfried Wilhelm Leibniz). Refetch URL returned HTTP 404.
+- **La Monadologie (éd. Bertrand)** (Gottfried Wilhelm Leibniz). Refetch URL returned HTTP 404.
+- **Monadology (1890)** (Gottfried Wilhelm Leibniz). Refetch URL returned HTTP 404.
+- **Monadology (1898)** (Gottfried Wilhelm Leibniz). Refetch URL returned HTTP 404.
+- **rose\_1886\_aristotelis\_fragmenta\_archive-org-OCR.txt** (Gottfried Wilhelm Leibniz). No refetch URL. Catalog citation only.
+- **De mundo** (Gottfried Wilhelm Leibniz). HTTP 502
+- **Plutarch, Sulla 26, Greek** (Gottfried Wilhelm Leibniz). Refetch URL returned HTTP 404.
+- **Plutarch, Alexander 7, Greek** (Gottfried Wilhelm Leibniz). Refetch URL returned HTTP 404.
+- **Plutarch, Alexander 8, Greek** (Gottfried Wilhelm Leibniz). Refetch URL returned HTTP 404.
+- **Plutarch, Alexander 8** (Gottfried Wilhelm Leibniz). Refetch URL returned HTTP 404.
+- **Plutarch, Alexander 7** (Gottfried Wilhelm Leibniz). Refetch URL returned HTTP 404.
+- **Plutarch, Sulla 26 (Sulla at Athens/Apellicon's library)** (Gottfried Wilhelm Leibniz). Refetch URL returned HTTP 404.
+- **Quod Ens Perfectissimum existit** (Gottfried Wilhelm Leibniz). No refetch URL. Catalog citation only.
+- **babbage 1864 passages** (Ada Lovelace). HTTP 503
+- **Sketch of The Analytical Engine** (Ada Lovelace). extracted text is too short to be the work
+- **Sketch of The Analytical Engine** (Ada Lovelace). No refetch URL. Catalog citation only.
+- **La Monadologie (éd. Bertrand)/Texte entier** (Marvin Minsky). Refetch URL returned HTTP 404.
+- **murasaki-nikki-shibuya-ja.txt** (Murasaki Shikibu). Refetch URL returned HTTP 404.
+- **murasaki-nikki-gunsho-ruiju-ja.txt** (Murasaki Shikibu). Refetch URL returned HTTP 404.
+- **Preface** (Isaac Newton). No refetch URL. Catalog citation only.
+- **Section I** (Isaac Newton). No refetch URL. Catalog citation only.
+- **Section X** (Isaac Newton). No refetch URL. Catalog citation only.
+- **The Mathematical Principles of Natural Philosophyby Isaac Newton, translated by Andrew MotteTitle Page** (Isaac Newton). No refetch URL. Catalog citation only.
+- **The Mathematical Principles of Natural Philosophy (1729)by Isaac Newton, translated by Andrew MotteRules of Reasoning in Philosophy** (Isaac Newton). No refetch URL. Catalog citation only.
+- **Definitions** (Isaac Newton). No refetch URL. Catalog citation only.
+- **Dedication** (Isaac Newton). No refetch URL. Catalog citation only.
+- **Section I** (Isaac Newton). No refetch URL. Catalog citation only.
+- **Philosophiae Naturalis Principia Mathematica** (Isaac Newton). No refetch URL. Catalog citation only.
+- **ia 1704 newton opticks 1ed** (Isaac Newton). Refetch URL returned HTTP 404.
+- **Axioms, or Laws of Motion** (Isaac Newton). No refetch URL. Catalog citation only.
+- **republic 7 514a 518d burnet perseus** (Plato). No refetch URL. Catalog citation only.
+- **Zl 1 JJ** (Ronald Ross). No refetch URL. Catalog citation only.
+- **An Application of the Theory of Probabilities to the Study of** (Ronald Ross). No refetch URL. Catalog citation only.
+- **Study of do priori Pathometry. 225** (Ronald Ross). No refetch URL. Catalog citation only.
+- **RO N A L D R o s s** (Ronald Ross). No refetch URL. Catalog citation only.
+- **ross 1897 bmj offprint alt b30473883** (Ronald Ross). No refetch URL. Catalog citation only.
+- **Keprlnted from the British Medical Journal, December 18th, 1897.** (Ronald Ross). No refetch URL. Catalog citation only.
+- **EXTRACT from Indian Medical Gazette vol. 32 (1897), pp. 357–358.** (Ronald Ross). Refetch URL returned HTTP 404.
+- **idlesex.** (Ronald Ross). HTTP 503
+- **MEMOIRS** (Ronald Ross). HTTP 503
+- **nobel 1902 lecture 1904 printing researchesonmala00ross** (Ronald Ross). HTTP 503
+- **Jan. 1897.\] ELLIOT O^T THE TREA.TMBNT OP gRANULAR OPHTHALMIA.** (Ronald Ross). Refetch URL returned HTTP 404.
+- **EXTRACT from British Medical Journal, 26 Feb 1898, 1(1939):550–551.** (Ronald Ross). HTTP 503
+- **tfOTES ON SOME CASES OF MALARIA** (Ronald Ross). Refetch URL did not return the cataloged file (creativecommons.org is a site page, not the text).
+- **EXTRACT from Indian Medical Gazette vol. 32 (1897).** (Ronald Ross). Refetch URL returned HTTP 404.
+- **Mathematical Logic as Based on the Theory of Types** (Bertrand Russell). HTTP 404
+- **STOP** (Bertrand Russell). HTTP 404
+- **International Library of Psychology** (Bertrand Russell). Refetch URL returned HTTP 404.
+- **The analysis of matter** (Bertrand Russell). Refetch URL returned HTTP 404.
+- **ro THE READER** (Bertrand Russell). Refetch URL returned HTTP 404.
+- **Introduction to Mathematical Philosophy** (Bertrand Russell). Refetch URL returned HTTP 404.
+- **AVAILABILITY** (Bertrand Russell). HTTP 403
+- **Principia Mathematica, 2nd edition, Volume I (Cambridge University Press, 1925),** (Bertrand Russell). HTTP 403
+- **The Russell–Einstein Manifesto was issued in London on 9 July 1955.** (Bertrand Russell). HTTP 403
+- **Letters of Bertrand Russell.** (Bertrand Russell). HTTP 403
+- **A Free Man's Worship** (Bertrand Russell). No refetch URL. Catalog citation only.
+- **bibliotheca Augustana** (Bertrand Russell). extracted text is too short to be the work
+- **The Philosophy of Logical Atomism** (Bertrand Russell). Refetch URL returned HTTP 404.
+- **STOP** (Bertrand Russell). Refetch URL returned HTTP 404.
+- **STOP** (Bertrand Russell). Refetch URL returned HTTP 404.
+- **STOP** (Bertrand Russell). Refetch URL returned HTTP 404.
+- **STOP** (Bertrand Russell). Refetch URL returned HTTP 404.
+- **ulb-stunde-ohne-gott-1922** (Lou Andreas-Salomé). Refetch URL did not return the cataloged file (www.reportlab.com is a site page, not the text).
+- **ulb-teufel-und-seine-grossmutter-1922** (Lou Andreas-Salomé). Refetch URL did not return the cataloged file (www.reportlab.com is a site page, not the text).
+- **ROUGHT WITH THE INCOME** (Lou Andreas-Salomé). No refetch URL. Catalog citation only.
+- **BOUOHT WITH THE INCOME** (Lou Andreas-Salomé). No refetch URL. Catalog citation only.
+- **IE: an un m Te nn Yang** (Lou Andreas-Salomé). No refetch URL. Catalog citation only.
+- **ndr-1900-bd2\_djvu.txt** (Lou Andreas-Salomé). No refetch URL. Catalog citation only.
+- **Dir e Zukunft** (Lou Andreas-Salomé). No refetch URL. Catalog citation only.
+- **die stunde ohne gott 1922.ocr** (Lou Andreas-Salomé). extracted text is too short to be the work
+- **der teufel und seine grossmutter 1922.ocr** (Lou Andreas-Salomé). extracted text is too short to be the work
+- **jesus der jude 1896.ocr** (Lou Andreas-Salomé). Refetch URL did not return the cataloged file (books.google.com is a site page, not the text).
+- **vom kunstaffekt 1899 400dpi.ocr** (Lou Andreas-Salomé). No refetch URL. Catalog citation only.
+- **Zum Typus Weib — Lou Andreas-Salomé** (Lou Andreas-Salomé). Refetch URL returned HTTP 404.
+- **Der Teufel und seine Großmutter. Traumspiel — Lou Andreas-Salomé** (Lou Andreas-Salomé). extracted text is too short to be the work
+- **Jesus der Jude — Lou Andreas-Salomé** (Lou Andreas-Salomé). Refetch URL did not return the cataloged file (books.google.com is a site page, not the text).
+- **Gedanken über das Liebesproblem — Lou Andreas-Salomé** (Lou Andreas-Salomé). Refetch URL returned HTTP 404.
+- **Vom frühen Gottesdienst — Lou Andreas-Salomé** (Lou Andreas-Salomé). Refetch URL returned HTTP 404.
+- **Vom Kunstaffekt — Lou Andreas-Salomé** (Lou Andreas-Salomé). Refetch URL returned HTTP 404.
+- **Die Stunde ohne Gott und andere Kindergeschichten — Lou Andreas-Salomé** (Lou Andreas-Salomé). extracted text is too short to be the work
+- **sappho mele combined** (Sappho). No refetch URL. Catalog citation only.
+- **LETTER** (Adam Smith). Refetch URL returned HTTP 404.
+- **MORAL SENTIMENTS. |** (Adam Smith). No refetch URL. Catalog citation only.
+- **autobiography\_1909.txt** (Henry Morton Stanley). No refetch URL. Catalog citation only.
+- **Presented to** (Henry Morton Stanley). No refetch URL. Catalog citation only.
+- **mmimmmmmmmiwnt ,ivi\*w ---yy** (Henry Morton Stanley). No refetch URL. Catalog citation only.
+- **in darkest africa 1890 v1** (Henry Morton Stanley). No refetch URL. Catalog citation only.
+- **Price 50 Cents.** (Henry Morton Stanley). No refetch URL. Catalog citation only.
+- **ACCOUNTS AND PAPERS:** (Henry Morton Stanley). No refetch URL. Catalog citation only.
+- **in darkest africa 1890 v2** (Henry Morton Stanley). No refetch URL. Catalog citation only.
+- **NV 4} PPE ib ak Bistnded ae sean ace** (Henry Morton Stanley). No refetch URL. Catalog citation only.
+- **. 7 SVSh** (Henry Morton Stanley). No refetch URL. Catalog citation only.
+- **barttelot life 1890** (Henry Morton Stanley). HTTP 503
+- **peri\_herm.html** (John von Neumann). Refetch URL returned HTTP 404.
+- **Zur Einführung der transfiniten Zahlen** (John von Neumann). No refetch URL. Catalog citation only.
+- **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** (John von Neumann). fetched page is much smaller than the cataloged file and the SHA-256 does not match
+- **Das Judenthum in der Musik (Leipzig: J. J. Weber, 1869), incl. the open letter to Marie Muchanoff ("Aufklärungen")** (Richard Wagner). Refetch URL returned HTTP 404.
+- **Wagner Judenthum NZfM 1850 commons** (Richard Wagner). No refetch URL. Catalog citation only.
+- **Tractatus Logico-Philosophicus** (Ludwig Wittgenstein). Refetch URL returned HTTP 404.
+- **Project Gutenberg #5740 — German text of the 1922 bilingual edition (Ogden/Ramsey).** (Ludwig Wittgenstein). Refetch URL returned HTTP 404.
+- **Project Gutenberg #5740 — English text (Ogden/Ramsey 1922) including preface.** (Ludwig Wittgenstein). Refetch URL returned HTTP 404.
+- **LIBRARY** (Ludwig Wittgenstein). No refetch URL. Catalog citation only.
+- **Tractatus Logico-Philosophicus** (Ludwig Wittgenstein). Refetch URL returned HTTP 404.
+- **Rapport des commissaires chargés par le roi de l'examen du magnétisme animal (1784)** (Franz Mesmer). No refetch URL. Catalog citation only.
+- **Rapport des commissaires chargés par le roi de l'examen du magnétisme animal (1784), BIU Santé copy** (Franz Mesmer). No refetch URL. Catalog citation only.
+- **Rapport des commissaires de la Société royale de médecine nommés par le roi pour faire l'examen du magnétisme animal (1784)** (Franz Mesmer). No refetch URL. Catalog citation only.

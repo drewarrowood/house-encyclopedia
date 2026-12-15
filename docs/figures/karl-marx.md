@@ -1,0 +1,326 @@
+# Karl Marx
+
+**Card:** [10 of Disks · Wealth](<../indexes/by-card.md#10-of-disks-wealth>)
+
+Karl Marx (1818–1883), German philosopher, economist and journalist, author of the Communist Manifesto (with Engels) and Das Kapital.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:01202 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I** — 1873. [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_018.htm>) [Read text](<../../texts/public-domain/karl-marx/6cfb743106d76d02.txt>).
+    - Shelf file: de-kapital1-nachwort-1873.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1873 in file name (before 1931): public domain in the US
+- <!-- record:01203 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_035.htm>) [Read text](<../../texts/public-domain/karl-marx/f191f1fb75c1daa1.txt>).
+    - Shelf file: de-klassenkaempfe-1850-II.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
+- <!-- record:01208 --> **Work: Manifest der Kommunistischen Partei** — 1872. [Source](<https://web.archive.org/web/20160304205820id_/http://www.mlwerke.de/me/me18/me18_095.htm>) [Read text](<../../texts/public-domain/karl-marx/065a94c72388ad2f.txt>).
+    - Shelf file: de-manifest-1872-vorwort-deutsche-ausgabe.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1872 in file name (before 1931): public domain in the US
+- <!-- record:01209 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_012.htm>) [Read text](<../../texts/public-domain/karl-marx/330447db31616719.txt>).
+    - Shelf file: de-klassenkaempfe-1850-I.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
+- <!-- record:01212 --> **Work: Manifest der Kommunistischen Partei** — 1882. [Source](<https://web.archive.org/web/20160415141452id_/http://mlwerke.de/me/me19/me19_295.htm>) [Read text](<../../texts/public-domain/karl-marx/c21eed7101cf7571.txt>).
+    - Shelf file: de-manifest-1882-vorwort-russische-ausgabe.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1882 in file name (before 1931): public domain in the US
+- <!-- record:01214 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_095.htm>) [Read text](<../../texts/public-domain/karl-marx/49d05f751b4e72ff.txt>).
+    - Shelf file: de-klassenkaempfe-1850-IV.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
+- <!-- record:01217 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_064.htm>) [Read text](<../../texts/public-domain/karl-marx/c7dd83f4de9f2c59.txt>).
+    - Shelf file: de-klassenkaempfe-1850-III.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
+- <!-- record:01250 --> **Karl Marx: Zur Judenfrage (1844, Deutsch-Französische Jahrbücher)** — 1844. [Source](<https://de.wikisource.org/wiki/Zur_Judenfrage>) [Read text](<../../texts/public-domain/karl-marx/e7265f1130fef1e9.txt>).
+    - Shelf file: 1844-zur-judenfrage.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01256 --> **Karl Marx: Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung (1844, Deutsch-Französische Jahrbücher)** — 1844. [Source](<https://de.wikisource.org/wiki/Zur_Kritik_der_Hegel%E2%80%99schen_Rechtsphilosophie>) [Read text](<../../texts/public-domain/karl-marx/6a52a9e20c68a23c.txt>).
+    - Shelf file: 1844-kritik-hegelsche-rechtsphilosophie-einleitung.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01192 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/2-prolkomm.htm>).
+    - Shelf file: de-manifest-1848-2-prolkomm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01193 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/0-einleit.htm>).
+    - Shelf file: de-manifest-1848-0-einleit.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01194 --> **Work: Marx, Schriften/Briefe (MEW)** — 1870. [Source](<https://marx-ebooks.github.io/MEW/32/ME32-665.html>).
+    - Shelf file: de-brief-1870-04-09-meyer-vogt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01195 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/4-stelkomm.htm>).
+    - Shelf file: de-manifest-1848-4-stelkomm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01196 --> **Work: Marx, Schriften/Briefe (MEW)** — 1870. [Source](<https://marx-ebooks.github.io/MEW/16/ME16-409.html>).
+    - Shelf file: de-1870-konfidentielle-mitteilung.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01197 --> **Work: Briefwechsel Marx–Engels (MEW 31)** — 1867. [Source](<https://marx-ebooks.github.io/MEW/31/ME31-323.html>).
+    - Shelf file: de-brief-1867-08-16-marx-engels.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01198 --> **Work: Brief an V. I. Sassulitsch, 8. März 1881** — 1881. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1881/03/sassulitsch.htm>).
+    - Shelf file: de-1881-zasulich-brief-deutsch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01199 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. III (hg. Engels 1894)**. [Source](<https://web.archive.org/web/20160304204126id_/http://www.mlwerke.de/me/me25/me25_164.htm>).
+    - Shelf file: de-kapital3-kap09-profitrate.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01200 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I**. [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_741.htm>).
+    - Shelf file: de-kapital1-kap24-urspruengliche-akkumulation.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01201 --> **Work: Marx, Schriften/Briefe (MEW)** — 1865. [Source](<https://marx-ebooks.github.io/MEW/16/ME16-025.html>).
+    - Shelf file: de-1865-proudhon-brief-schweitzer.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01204 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I**. [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_245.htm>).
+    - Shelf file: de-kapital1-kap08-arbeitstag.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01205 --> **Work: Briefwechsel Marx–Engels (MEW 31)** — 1864. [Source](<https://marx-ebooks.github.io/MEW/31/ME31-009.html>).
+    - Shelf file: de-brief-1864-11-04-marx-engels.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01206 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/1-bourprol.htm>).
+    - Shelf file: de-manifest-1848-1-bourprol.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01207 --> **Work: Briefwechsel Marx–Engels (MEW 28)** — 1852. [Source](<https://marx-ebooks.github.io/MEW/28/ME28-128.html>).
+    - Shelf file: de-brief-1852-09-08-marx-engels.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01210 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I**. [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_192.htm>).
+    - Shelf file: de-kapital1-kap05-arbeitsprozess-verwertungsprozess.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01211 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/3-sozkomm.htm>).
+    - Shelf file: de-manifest-1848-3-sozkomm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01213 --> **Work: Marx, Schriften/Briefe (MEW)** — 1872. [Source](<https://marx-ebooks.github.io/MEW/18/ME18-003.html>).
+    - Shelf file: de-1872-angebliche-spaltungen.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01215 --> **Work: Briefwechsel Marx–Engels (MEW 30)** — 1862. [Source](<https://marx-ebooks.github.io/MEW/30/ME30-257.html>).
+    - Shelf file: de-brief-1862-07-30-marx-engels.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01216 --> **Work: Réponse à Vera Zassoulitch (lettre du 8 mars 1881)** — 1881. [Source](<https://www.marxists.org/francais/marx/works/1881/03/km18810308.htm>).
+    - Shelf file: fr-1881-zasulich-reponse.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01218 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 30 – Briefe Januar 1860 bis September 1864 - MLCLASSIC**.
+    - Shelf file: mlc30.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01219 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 18 – März 1872 bis Mai 1875 - MLCLASSIC**.
+    - Shelf file: mlc18.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01220 --> **Marx an Engels – 16. August 1867 - MLCLASSIC**.
+    - Shelf file: l323.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01221 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 31 – Briefe Oktober 1864 bis Dezember 1867 - MLCLASSIC**.
+    - Shelf file: mlc31.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01222 --> **mlwerke.de: Karl Marx/Friedrich Engels**.
+    - Shelf file: me-default.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01223 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 16 – September 1864 bis Juli 1870 - MLCLASSIC**.
+    - Shelf file: mlc16.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01224 --> **MIA - Deutsch: Karl Marx u. Friedrich Engels**.
+    - Shelf file: mia-index.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01225 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 28 – Briefe Januar 1852 bis Dezember 1855 - MLCLASSIC**.
+    - Shelf file: mlc28.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01226 --> **Karl Marx - Das Kapital. Band I**.
+    - Shelf file: me23\_000.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01227 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 32 – Briefe Januar 1868 bis Mitte Juli 1870 - MLCLASSIC**.
+    - Shelf file: mlc32.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01228 --> **Karl Marx - Das Kapital. Drittes Buch**.
+    - Shelf file: me25\_000.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01229 --> **18th Brumaire of Louis Bonaparte. VII** — 1852. [Source](<https://www.marxists.org/archive/marx/works/1852/18th-brumaire>).
+    - Shelf file: 1852-18th-brumaire-ch07.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01230 --> **18th Brumaire of Louis Bonaparte. Karl Marx 1852** — 1852. [Source](<https://www.marxists.org/archive/marx/works/1852/18th-brumaire>).
+    - Shelf file: 1852-18th-brumaire-ch01.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01231 --> **Karl Marx: The British Rule in India (NYDT, 25 June 1853, original English)** — 1853. [Source](<https://www.marxists.org/archive/marx/works/1853/06/25.htm>).
+    - Shelf file: 1853-british-rule-in-india.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01232 --> **Karl Marx: Capital Vol. I — Afterword to the Second German Edition (1873, Moore-Aveling trans.)** — 1873. [Source](<https://www.marxists.org/archive/marx/works/1867-c1/p3.htm>).
+    - Shelf file: 1873-capital-v1-afterword.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01233 --> **Critique of the Gotha Programme-- IV** — 1875. [Source](<https://www.marxists.org/archive/marx/works/1875/gotha/ch0>).
+    - Shelf file: gotha-programme-1875-ch4.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01234 --> **Karl Marx: Capital Vol. I — Ch. 7 The Labour-Process and the Process of Producing Surplus-Value (Moore-Aveling trans.)** — 1867. [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm>).
+    - Shelf file: 1867-capital-v1-ch07-labour-process.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01235 --> **Karl Marx: Capital Vol. I — Ch. 26 The Secret of Primitive Accumulation (Moore-Aveling trans.)** — 1867. [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch26.htm>).
+    - Shelf file: 1867-capital-v1-ch26-primitive-accumulation.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01236 --> **Karl Marx: Capital Vol. I — Ch. 1 Commodities (Moore-Aveling trans.)** — 1867. [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm>).
+    - Shelf file: 1867-capital-v1-ch01-commodities.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01237 --> **Economic Manuscripts: Capital Vol. I - Chapter Seven**. [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch07.h>).
+    - Shelf file: capital-vol1-ch07.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01238 --> **The Civil War in France** — 1871. [Source](<https://www.marxists.org/archive/marx/works/1871/civil-war-fra>).
+    - Shelf file: 1871-civil-war-france-ch05.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01239 --> **Critique of the Gotha Programme-- I** — 1875. [Source](<https://www.marxists.org/archive/marx/works/1875/gotha/ch0>).
+    - Shelf file: gotha-programme-1875-ch1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01240 --> **Karl Marx: Capital Vol. I — Ch. 10 The Working-Day (Moore-Aveling trans., factory inspectors)** — 1867. [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm>).
+    - Shelf file: 1867-capital-v1-ch10-working-day.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01241 --> **Karl Marx: Theses on Feuerbach (1845, W. Lough trans.)** — 1845. [Source](<https://www.marxists.org/archive/marx/works/1845/theses/theses.htm>).
+    - Shelf file: 1845-theses-on-feuerbach.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01242 --> **Address of the Central Committee to the Communist League by Marx and Engels** — 1850. [Source](<https://www.marxists.org/archive/marx/works/1847/communist-lea>).
+    - Shelf file: 1850-march-address.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01243 --> **Karl Marx: Letter to Vera Zasulich (8 March 1881, trans. from French)** — 1881. [Source](<https://www.marxists.org/archive/marx/works/1881/zasulich/reply.htm>).
+    - Shelf file: 1881-letter-to-zasulich.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01244 --> **Marx-Zasulich Correspondence February/March 1881** — 1881. [Source](<https://www.marxists.org/archive/marx/works/1881/zasulich/repl>).
+    - Shelf file: 1881-zasulich-reply.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01245 --> **Karl Marx & Friedrich Engels: Prefaces to the Communist Manifesto (incl. 1872 German edition preface)** — 1872. [Source](<https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm>).
+    - Shelf file: 1872-manifesto-preface.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01246 --> **Karl Marx: The Future Results of British Rule in India (NYDT, 8 Aug 1853, original English)** — 1853. [Source](<https://www.marxists.org/archive/marx/works/1853/07/22.htm>).
+    - Shelf file: 1853-future-results-india.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01247 --> **Communist Manifesto (Preface)** — 1872. [Source](<https://www.marxists.org/archive/marx/works/1848/communist-man>).
+    - Shelf file: 1872-manifesto-prefaces.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01248 --> **Karl Marx: Der Bürgerkrieg in Frankreich (1871) — Teil III (Pariser Kommune)** — 1871. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1871/05/teil3.htm>).
+    - Shelf file: 1871-buergerkrieg-in-frankreich-teil3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01249 --> **Karl Marx: Randglossen zum Programm d. deutschen Arbeiterpartei (1875)** — 1875. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1875/k>).
+    - Shelf file: gothaer-programm-1875.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01251 --> **Karl Marx: Thesen über Feuerbach (1845, Originalfassung)** — 1845. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue-or.htm>).
+    - Shelf file: 1845-thesen-ueber-feuerbach.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01252 --> **Karl Marx: Der achtzehnte Brumaire des Louis Bonaparte (1852) — Kapitel VII** — 1852. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1852/brumaire/kapitel7.htm>).
+    - Shelf file: 1852-brumaire-kap7.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01253 --> **Karl Marx: Ökonomisch-philosophische Manuskripte (1844) — Die entfremdete Arbeit** — 1844. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1844/oek-phil/1-4_frem.htm>).
+    - Shelf file: 1844-manuskripte-entfremdete-arbeit.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01254 --> **Karl Marx: Kritik des Gothaer Programms (1875) — Randglossen** — 1875. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1875/kritik/randglos.htm>).
+    - Shelf file: 1875-kritik-gothaer-programm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01255 --> **Karl Marx: Der achtzehnte Brumaire des Louis Bonaparte (1852) — Kapitel I** — 1852. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1852/brumaire/kapitel1.htm>).
+    - Shelf file: 1852-brumaire-kap1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01257 --> **Ware und Geld - 1. Die Ware**.
+    - Shelf file: mew23-ch1-de.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01258 --> **Political Economy-Authors-Bohm-Bawerk**.
+    - Shelf file: boehm-index-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01259 --> **On The Jewish Question by Karl Marx**.
+    - Shelf file: judenfrage-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01260 --> **Economic Manuscripts: Capital, Vol.3, Chapter 9**.
+    - Shelf file: cap3-ch9-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01261 --> **Karl Marx and the Close of His System-ch3**.
+    - Shelf file: boehm-ch3-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01262 --> **Economic Manuscripts: Capital Vol. I - 1867 Preface**.
+    - Shelf file: cap1-pref1-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01263 --> **Economic Manuscripts: Capital Vol. I - Chapter One**.
+    - Shelf file: cap1-ch1-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01264 --> **Karl Marx and the Close of His System-ch4**.
+    - Shelf file: boehm-ch4-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02637 --> <!-- house:02637 --> **SEED.md — Seed brief: Karl Marx (1818–1883)** — Karl Marx (working likeness), 2026-12-11. [Read writing](<../house-writings/karl-marx/marx-seed/SEED.md>).
+    - Shelf file: SEED.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02867 --> <!-- house:02867 --> **CHECK-marx — Karl Marx (10 of Disks · Wealth) on Adam Smith (4 of Wands · Completion)** — Karl Marx (working likeness), 2026-12-12. [Read writing](<../house-writings/karl-marx/smith-seed/CHECK-marx.md>).
+    - Shelf file: CHECK-marx.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Works the shelf notes as not yet fetched.
+
+- <!-- missing:00000 --> German original of Das Kapital, Band I: Nachwort zur zweiten Auflage (1873), Kap. 5 (Arbeitsprozeß und Verwertungsprozeß), Kap. 8 (Der Arbeitstag), Kap. 24 (Die sogenannte ursprüngliche Akkumulation), and Das Kapital, Band III (MEW 25, Kap. 9). (Do not quote these sections in German until their German originals are fetched and opened.)
+- <!-- missing:00001 --> German original of Manifest der Kommunistischen Partei (1848) and Die Klassenkämpfe in Frankreich 1848 bis 1850.
+- <!-- missing:00002 --> Selected Marx–Engels correspondence (chronic debts, financial dependence on Engels, Bakunin/Lassalle factional letters, racial/anti-Slav remarks) and the French original + drafts of the 1881 Zasulich letter.

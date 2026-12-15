@@ -1,0 +1,588 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: Reprinted from the Indian Medical Gazette, Vol. XXXIII
+Author: (not recorded)
+Figure: Ronald Ross
+Card: 8 of Cups · Indolence
+Date: 1898
+Edition: (not recorded)
+Source URL: (not recorded)
+Refetch URL: https://archive.org/download/b21363638/b21363638_djvu.txt
+Rights: public-domain
+Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+Catalog SHA-256: ddaa5eebf819bff27d9269a0b6fe4657ee6b31d79419ecce8ea6ed66589fee6b
+Fetched SHA-256: ddaa5eebf819bff27d9269a0b6fe4657ee6b31d79419ecce8ea6ed66589fee6b
+SHA-256 match: yes
+Fetch date: 2026-12-15
+Stored form: plain text
+Encoding: utf-8
+Note: Fetched bytes match the catalog SHA-256.
+END PROVENANCE
+Reprinted  from  the  Indian  Medical  Gazette,  Vol.  XXXIII
+
+(Nos.  4  &  5,  April  k  May  1898).
+
+REPORT  ON  A  PRELIMINARY  INVES-
+TIGATION INTO  MALARIA  IN  THE
+SIGUR  GHAT,  OOTACAMUND.
+
+BV
+
+Si/ftOKON-MAJOR  RONALD  ROSS,  i.m.s.
+
+1
+
+Eepiinted  from  the  Indian  Medical  Gazette,  Vol.  XXXIII
+
+(Nos.  4  &  5,  April  &  May  1898).
+
+REPORT  ON  A  PRELIMINARY  INVES-
+TIGATION INTO  MALARIA  IN  THE
+SIGUR  GHAT,  OOTACAMUND.*
+By  Subgbon-Majob  Ronald  Ross,  i.m.s.
+
+The  malaria  problem  consists  in  finding  in
+external  nature  the  protozoal  parasite  (hcema-
+mceha  malarice,  Grassi)  which  has  been  demon-
+strated to  be  the  cause  of  malarial  fevers,  but
+which,  while  it  is  easily  seen  in  the  human
+blood,  has  not  yet  been  identified  elsewhere.
+
+Its  importance. — The  importance  of  the  prob-
+lem lies  in  the  fact  that,  until  it  is  solved,  accu-
+rate methods  cannot  be  devised  against  a  disease
+which  causes  a  larger  amount  of  mortality,
+sickness,  and,  probably,  expenditure  of  public
+funds  than  any  other  tropical  disease.
+
+Its  difficulty. — Its  difficulty  is  concentrated
+in  the  facts  that  the  unknown  external  form  of
+the  parasite  may  be  very  diff'erent  morpholo-
+gically to  the  known  hsemozoic  form,  and  that,
+since  it  is  an  animal  parasite,  bacteriological
+methods  are  useless  for  purposes  of  identification.
+
+Theories  as  to  the  x-protozoon. — For  the  sake
+
+*  Read  before  the  South  Indian  Branch  of  the  British
+Medical  Association.
+
+h—1
+
+(    2  )
+
+of  brevity,  the  required  external  form  of  the
+parasite  may  be  called  the  x-protozoon.  That
+it  is  capable  of  living  and  multiplying  freely
+in  external  nature  under  certain  conditions  is
+quite  clear  from  the  epidemiological  relations
+of  the  disease,  which  show  that  the  contagium
+vivum  is  not  generally  communicable  directly
+from  man  to  man,  but  exists  ab  initio  in  certain
+localities  independently  of  human  occupation.
+This  being  the  case,  the  x-protozoon  must  exist
+in  one  of  three  following  conditions : —
+
+(a)  As  a  protozoon,  free  in  air,  water,  soil,
+rotting  vegetation,  &c.,  and  capable  of  an  op-
+tional parasitism  in  man.  According  to  this
+hypothesis,  it  is  most  likely  to  belong  to  some
+of  the  spore-producing  orders  of  the  protozoa,
+namely,  the  proteomysea,  the  myxomycetes,  the
+lobosa  or  the  flagellata;  most  probably  the
+second  of  these.
+
+(b)  As  a  parasite  in  another  animal,  by  which
+it  is  communicated  directly  or  indirectly  to  man.
+
+(c)  Both  as  (a)  and  (6),  that  is,  as  a  free  proto-
+zoon capable  of  optional  parasitism  both  in
+man  and  in  some  other  animal.
+
+Two  questions  requiring  reply. — In  order  to
+attack  the  problem  at  the  best  point,  it  is  advi-
+sable to  begin  with  the  second  of  these  hypo-
+theses, both  because  the  first  hypothesis  is
+extremely  difficult  to  investigate,  and  because
+certain  recent  inductions  of  various  writers  (1,
+2,  3)  strongly  suggest  that  the  mosquito  har-
+bours the  x-protozoon.  In  attempting  to  follow
+up  these  inductions  experimentally,  I  had
+reached  a  point  where  it  was  necessary  to  obtain
+an  answer  to  two  questions,  namely  : —
+
+(a)  Are  mosquitoes  sufficiently  numerous  in
+very  malarious  localities  to  account  for  the  ex-
+treme prevalence  of  the  disease  there  ?
+
+(    3  )
+
+(6)  Do  mosquitoes  in  such  localities  harbour
+a  parasite  morphologically  similar  to  the  hcema-
+mceba  in  man  ?
+
+Malaria  in  the  Sigiir  Ohdt. — The  locality
+chosen  by  me  for  a  study  of  these  questions
+was  the  very  malarious  Sigur  Ghat  or  Canon
+leading  from  the  Ootacamund  to  the  Mysore
+plateau.  The  top  of  the  ghit  begins  5  miles
+from  Ootacamund,  at  a  height  of  over  7,000  feet
+above  the  sea-level.  From  this  point,  the  road
+descends  7  miles  to  the  bottom  of  the  gh^t,
+which  is  at  a  height  of  3,000  feet  above  sea-
+level,  and  is  on  the  Mysore  plateau.  Malaria
+commences  3  miles  down  the  gh^t,  at  a  height
+of  5,500  feet  above  sea-level,  at  Kalhutti,  where
+there  is  a  dkk.  bungalow  and  the  residence  of
+Mr.  Nash,  a  planter.  The  rest  of  the  ghat  is
+generally  uninhabited  in  consequence  of  the
+malaria;  but  at  distances  respectively  of  1|
+miles  and  4  miles  beyond  the  foot  of  it,
+that  is,  on  the  Mysore  plateau,  there  are  two
+coffee  estates,  the  nearer  of  which  belongs  to
+Mr.  Nash,  and  the  further,  called  Westbury,
+to  Mr.  R.  Kindersley.  The  malaria  season  is
+during  the  months  of  March,  April  and  May
+and  the  beginning  of  June.  That  the  disease
+exists  at  Kalhutti  is  conclusively  proved  by  the
+fact  that  the  servant  of  the  d^k  bungalow  and
+his  wife  suffered  severely  from  it  and  had  to
+be  replaced,  and  the  new  servant,  who  arrived
+there  during  my  second  visit  to  the  place,  was
+attacked,  together  with  his  wife  and  two  children,
+within  ten  days.  Mr,  Nash  and  some  of  his
+employes  also  suffered.  That  the  disease  exists
+at  the  bottom  of  the  gh^t  was  shown  by  the
+fact  that  80  per  cent,  of  the  employes  and  their
+families  on  Mr.  Nash's  and  Mr.  Kindersley's
+plantations  had  enlarged  spleens,  or  were  getting
+
+(  *  )
+
+fever  at  the  time  of  my  visits.  The  species  of
+parasite  found  by  me  in  the  blood  of  patients
+was  the  summer-autumn  (remittent  fever  or
+crescent-bearing  species)  in  all  these  localties,
+and  the  quartan  in  one  man  at  Westbury  and
+in  one  of  my  servants.
+
+My  visits  to  Sigtir. — I  visited  the  ghait  on
+three  occasions,  namely,  on  the  22nd  April,  5th
+May  and  the  1st  June ;  living  on  the  first  occa-
+sion at  Kalhutti,  and  on  subsequent  occasions,
+for  a  few  days  each  time,  at  Westbury.
+
+Mosquitoes  in  the  Sigtir  Ghat. — With  regard
+to  the  first  question  propounded  in  para.  5,
+namely,  whether  mosquitoes  were  sufficiently
+plentiful  on  the  ghat  to  account  for  the  malaria,
+my  results  were  as  follows ; — At  Kalhutti  dak
+bungalow,  where  the  servants  and  their  families
+were  attacked,  they  were  very  plentiful,  being
+bred  in  a  puddle  lying  within  a  few  yards  of
+the  bungalow  and  of  an  irrigation  pool,  from
+which  the  servants  took  their  drinking  water.
+Further  down  the  ghat,  however,  and  for  its
+whole  length,  I  did  not  succeed  in  finding  a
+single  mosquito  grub  in  any  of  the  pools  of  the
+ghat  river  or  its  tributaries,  nor  did  I  find  a
+single  one  at  Mr.  Nash's  plantation,  where  fever
+was  prevalent.  At  Westbury,  however,  they
+were  numerous  in  an  old  disused  well.  At  both
+these  plantations,  drinking  water  was  obtained
+from  pools  banked  up  in  the  course  of  running
+irrigation  streams,  or  from  pools  naturally  form-
+ed in  the  course  of  nullah  streams,  in  none  of
+which  could  I  find  any  signs  of  mosquitoes  being
+present,  or  at  all  events  so  plentiful  as  to  render
+it  likely  that  the  disease  was  propagated  by
+their  agency.  I  felt  myself,  therefore,  at  the
+point  of  being  obliged  to  abandon  h3'pothesis ;
+(6)  namely,  the  mosquito  theory,  because  it  was
+
+(    5  )
+
+clear  that,  in  ordinary  drinking  water  at  least,
+the  larvtB  of  mosquitoes  were  not  nearly  plenti-
+ful enough  to  account  for  the  extreme  prevalence
+of  the  malaria  there.  I  was,  however,  saved  from
+this  conclusion  by  the  discovery  that,  though
+larvee  could  not  readily  be  found  in  the  ordinary
+sources  of  drinking  water,  the  whole  jungle
+abounded  with  fully-developed  mosquitoes  to
+such  an  extent  that  it  sufficed  to  sit  down  in  the
+wood  at  noon  to  be  surrounded  by  numbers
+of  a  very  virulent  but  small  species  of  the
+insect.
+
+This  species,  for  which  I  propose  the  provi-
+sional name  of  Culex  silvestris,  does  not  appear
+to  differ  markedly  from  some  species  of  the
+ordinary  mosquito  in  anatomical  details,  though
+it  does  so  in  its  habits.  While  the  ordinary
+species  frequent  dwellings,  the  C.  silvestris
+appears  to  live  entirely  in  jungle  and  under-
+growth, especially  in  the  shady  parts,  and
+seldom,  except  perhaps  at  nights,  enters  dwel-
+lings. Another  remarkable  difference  in  habits
+is  that,  while  the  ordinary  species  never  travels
+far  from  pots  and  puddles  containing  stagnant
+water,  the  silvestris  may,  in  my  experience,  be
+seen  fully  half  a  mile  from  any  water.  Indeed,
+I  found  it  a  matter  of  considerable  difficulty  to
+discover  the  larvee  at  all,  and  it  was  only  after
+some  search  that  I  met  with  them  in  a  few
+scanty  puddles  at  the  bottom  of  nearly  dried-
+up  and  dark  nullahs.  The  adults  must,  there-
+fore, be  capable  of  travelling  far  and  living  long  ;
+and  they  are  certainly  also  distinguished  by
+their  extreme  voracity  and  the  strength  of  their
+haustellary  apparatus  which  enables  them  to
+fill  themselves  with  blood  in  a  few  seconds.  I
+fancy  also  that  they  are  capable  of  attacking
+cattle  and  other  animals  as  well  as  man.
+
+(    6  )
+
+The  presence  of  the  C.  silvesfcris  then  placed
+the  mosquito  theory  in  a  far  more  favourable
+position,  at  least  so  far  as  regards  the  Sigtir
+Ghat,  and  it  now  became  obvious  that  in  that
+locality  at  least,  malarial  infection  may  be  pro-
+duced either  by  the  contact  of  the  insect  with
+the  human  skin  as  insisted  upon  by  Bignami  (2),
+or  by  people  drinking  water  out  of  jungle  pools
+when  thirsty,  or  perhaps  by  both  means.  On
+the  whole,  from  a  consideration  of  the  epidemio-
+logical facts,  I  should  be  inclined  to  favour  the
+idea  of  contact  being  the  mode  of  infection ;
+and  may  add  that  one  of  my  servants  who  was
+employed  in  catching  the  adult  silvestris  by
+allowing  them  to  settle  on  his  legs  and  arms
+was  attacked  five  days  afterwards  by  the  quar-
+tan parasite.    The  water  theory  is  also  possible.
+It  does  not  follow  that  infection  by  water  con-
+taining mosquito-larvae  is  impossible  in  a  loca-
+lity, because  the  ordinary  drinking  water  is  free
+from  them.    Coolies,  herdsmen,  wayfarers,  &c.,
+may,  when  hot  and  thirsty,  drink  occasionally
+from  jungle-puddles  and  thus  contract  the  disease.
+Still,  after   all,   puddles   containing  silvestris'
+larvse  were  so  rare  in  the  Sigilr  Ghat,  and  mala-
+ria was  so  common,  that  this  explanation  appears
+to  me  scarcely  to  suffice,  and  I  must  prefer  the
+contact  theory  as  being  the  more  probable  one.
+Since  the  presence  of  a  human  being  in  the
+jungle,  at  once  causes  a  number  of  silvestris  mos-
+quitoes to  attack  him  on  all  sides,  it  is  very  clear
+that  he  may  readily  be  infected  by  their  agency,
+either  by  injection  of  the  parasite  through  the
+puncture,  or  by  its  deposition  on  the  skin  in  the
+shape  of  spores  contained  in  the  insect's  faeces,
+which,  observation  shows,  are  always  discharged
+in  quantity  during  the  act  of  haustellation.
+As  an  answer  then  to  the  first  question  pro-
+
+(    7  )
+
+pounded  I  feel  inclined  to  admit  as  a  result  of
+my  brief  investigation  that  mosquitoes  are
+plentiful  enough  in  the  Sigiir  Ghat  to  account,
+on  the  supposition  of  the  mosquito  being  the
+alternative  host  of  the  parasite,for  the  presence  of
+malaria  in  that  locality.  At  the  same  time  I
+must  carefully  guard  myself  from  being  held  to
+mean  that  I  have  found  more  epidemiological
+evidence  for  the  mosquito-hypothesis  than  for
+the  other  hypothesis  already  defined.  On  the
+contrary,  while  I  admit  from  my  experiences  in
+the  ghat  that  the  mosquito  theory  is  possible,
+I  am  inclined  to  think,  as  a  result  of  these  ex-
+periences alone  and  apart  from  Hanson's  induc-
+tions based  on  the  evolution  of  flagellate  bodies,
+that  the  hypothesis  of  the  x-protozoon  living
+free  in  the  air,  water,  soil  is  just  as  probable,  if
+not  more  so,  than  the  mosquito  theory.
+
+Parasites  of  mosquitoes  in  Sigur. — The  other
+question  asked  in  para.  5  and  requiring  study
+in  the  ghat  was  whether  or  not  the  mosquitoes
+there  are  afiected  with  any  parasite  morphologi-
+cally similar  to  the  hoeinamoeba  malarioe  in
+men.  In  the  intervals  between  my  visits  to  the
+ghat,  I  studied  numerous  specimens  of  mos-
+quitoes, namely,  of  the  silvestris  and  of  insects
+from  Kulhutti  and  from  the  disused  well  at
+Westbury.  The  result  was  that  I  found  no
+parasite  very  similar  to  the  hmmaraceha.  At
+the  same  time,  however,  several  new  parasitic
+forms  were  noted,  as  well  as  two  forms  suspected
+to  be  parasitic,  and  I  think  it  will  be  useful  to
+describe  these  briefly  in  view  of  the  possibility
+that  the  hcemamoeba  is  dimorphic — in  other
+words  that  the  x-protozoon  in  the  mosquito  (if
+it  live  there  at  all)  is  not  morphologically  similar
+to  the  hcBmamceba — a  possibility  which  will  be
+discussed  presently.    The  following  is  a  com-
+
+(    8  )
+
+plete  list  of  parasites  of  tlie  mosquito  known
+to  me  at  present ; —
+
+(1)  The  Jilavia  sanguinis  hominis.
+
+(2)  A  nematode  found  in  the  stomach  of  one
+larva  from  the  Westbury  well.
+
+(3)  A.  fungus,  commonly  found  by  me  in  the
+large  intestine  of  mosquitoes.
+
+(4)  Gregarina  (monocystes)  culicis.  Probably
+various  species.    Found  very  frequently.
+
+The  intercellular  aud  free  stages  are  passed
+in  the  stomach  of  the  larva.  Towards  the  end  of
+the  larval  stage  the  adult  gregarines  pass  up  the
+malpighian  tubes,  when  they  become  encysted
+in  the  pupal  stage,  each  sporocyst  containing  a
+number  oi  pseudo-navicellce  with  a  schneiderian
+body  and  two  falciform  bodies.  These  pseudo-
+navicellse  are  ejected  through  the  bowel  of  the
+imago,  partly  into  the  water  from  which  it
+emerges,  and  often  upon  the  human  skin  during
+haustellation.
+
+(5)  Spores  of  a  protozoal  parasite,  probably
+entirely  intracellular,  lying  along  the  course
+of  the  nerve  trunks  and  around  the  ganglia  in
+all  stages  of  the  insect.  The  spores,  when  fully
+developed  in  the  host,  are  oval,  5fi  x  2fi  in  size,
+with  a  clear  circular  area  at  one  end,  which
+under  formalin  shows  a  nucleolar  (?j  point.
+The  spores  until  scattered  lie  always  in  clusters
+of  eight,  which  represent  the  bulk  of  original
+cystazoon  and  are  often  surrounded  with  the
+shell  of  the  containing  (lymph  ?)  cell.  Long-
+continued  efforts  to  trace  backwards  the  life-
+history  from  the  spores  to  the  adult  and  young
+cystazoahave  not  led  yet  to  determinate  results;
+but,  in  some  cases  extremely  delicate  oval  or
+crecentic  bodies  have  been  noted  lying  in  cells
+similar  to  those  which  contain  the  spores.  The
+fully-developed  spores  are  discharged  in  an  un-
+
+(    9  )
+
+known  manner  and  are  found  at  the  bottom  of
+the  vessel  containing  the  larva  where  they
+grow  to  eight  times  the  size  (sic — like  the  spores
+of  protomyxomyces  (4)  and  (1)  give  rise  to
+amcebula;.  I  doubt  whether  in  this  case  we
+have  to  deal  with  sarcosporidia,  or  with  a  body-
+like  blood  parasites  of  vertebrates  (danileivslcya,
+kar3'olysiis,  &;c.,  or  even  hcemamoeba).  It  cer-
+tainly seems  to  be  closely  allied  to  the  last.
+Found  in  all  the  Sigur  mosquitoes  and  also  in
+Ootacamund  mosquitoes.
+
+(6)  Coccidia{l)  of  the  cells  of  the  stomach  of
+the  adult  mosquitoes,  found  only  in  a  few  speci-
+mens. The  coccidia  seen  were  oval,  8fi  X  4/:*  in
+size,  with  unsegmented  contents,  containing  a
+very  faint  circular  spot  surrounded  by  very
+faint  granulation.  Under  formalin  a  single
+segmentation  (1)  occurred.  Each  coccidium  lay
+by  the  side  of  the  cell  nucleus.  Found  in  the
+mo.squitoes  of  the  disused  well  at  Westbury.
+
+(7)  Sporangia  in  the  stomach  of  some  newly-
+hatched  adult  mosquitoes  from  the  Westbury
+wells.  Under  water  the  sporangia  give  rise  at
+once  to  thousands  of  fiageUulce  and  also  (?)
+amcehulce.  The  fiageUulce  are  about  S/u  x  2/u  in
+size  with  numerous  minute  black  points  in  their
+substances  and  have  a  single  long  flagellum.
+They  grow  slightly  in  size  and  distinctness  and
+attack  the  tissues  of  the  dead  host.  I  am  in-
+clined to  think  that  naturally  they  descend  to
+the  intestines  where  they  adhere  and  undergo
+further  unknown  development,  but  they  may
+be  passed  out  upon  the  human  skin  during
+haustellation.  The  stomachs  containing  these
+sporangia  were  given  to  a  volunteer,  who  was
+attacked  with  slight  fever  on  the  5th  day ;  but
+I  found  no  parasites  in  his  blood.  Owing  to
+the  paucity  of  specimens,  1  was  not  able  to
+
+(    10  )
+
+study  the  original  sporangia,  but  they  seemed
+to  be  without  an  inclosing  cysfc-wall  and  to  lie
+unattached  among  the  food-residues  in  the
+stomach  of  the  young  imago  ;  in  short,  they
+consisted  of  free  clusters  of  flagellulae  closely  ad-
+hering at  first  but  separating  under  water.  At
+one  time  I  thought  that  the  flagellulae  might  be
+derived  from  the  sporocysts  of  englena  which
+abounded  in  the  well  and  were  swallowed  in
+large  numbers  by  the  larvse.
+
+(8)  A  doubtful  form  consisting  of  irregular
+masses  of  gregarine-Wce  brown  substance
+amongst  the  stomach  cells,  without  the  shape
+and  movement  of  gregarines.  No  sporulation
+has  been  noted.  Found  also  in  Ootacamund
+mosquitoes.
+
+(9)  Another  doubtful  form,  consisting  of  very
+numerous  greenish  cells  containing  small  or  large
+particles  which  oscillate  violently,  or  even
+rotate  under  water.  The  cells  vary  in  size  up
+to  that  of  a  large  tertian  haimamoeba  and  seem
+to  be  contained  in  the  cells  of  the  mesoblast.
+Found  also  in  Ootacamund  mosquitoes.
+
+Numbers  3  and  4  of  these  parasites  were  first
+found  by  me  in  Secunderabad  mosquitoes,  but
+are  seen  pretty  generally  everywhere.  Of  the
+rest  all  except  No.  1  have  as  yet  been  seen  only
+in  Sigur  and  Ootacamund  mosquitoes ;  but  of
+course  in  the  limited  time  at  my  disposal,  I  was
+not  nearly  able  to  give  them  suflScient  study.
+Nos.  4  to  9  inclusive  are  all  protozoal,  and,  I
+consider,  require  careful  working  out  in  view  of
+anyone  of  them  being  the  x-protozoon  we  are  in
+search  of,  on  the  supposition  of  the  malaria
+parasite  being  dimorphic.  It  must  not  be  sup-
+posed that  the  mosquito  theory  becomes  unten-
+able because  the  Siglir  mosquitoes  appeared  to
+contain  no  parasite  morphologically  the  same  as
+
+(  11  )
+
+the  hcemaviceha  in  man.  In  the  first  place,  I  may-
+have  overlooked  such  a  parasite  in  consequence
+of  so  many  of  the  cells  of  the  mosquito  having
+normally  (?)  the  appearance  of  containing  delicate
+cystozoa,  and  in  the  second  place,  it  seems  quite
+possible  that  the  x-protozoon  in  the  mosquito  (if
+it  exists  there)  may  be  very  dissimilar  to  the
+hcemamceha  in  man.  For  example,  R.  and  L.
+PfiefFer  have  advanced  certain  hypotheses  on
+dimorphism  in  the  sporozoa,  of  which  I  have
+read  only  a  criticism  by  Labbd  (5),  but  which
+seem  certainly  to  call  for  extended  observation,
+especially  as  regards  malaria.  Thus  as  regards  the
+gregaHna  culicis,  I  have  been  unable  as  yet  to
+infect  larvae  with  the  pseudo-navicellse,  while  I
+have  found  the  latter  unchanged  in  the  lower
+intestine  of  larva}  which  have  swallowed  them
+and  have  also  seen  empty  pseudo-navicella  shells
+in  water ;  all  these  facts  suggesting  some  kind
+of  dimorphism  in  the  gregarina.  Again,  Cun-
+ningham (4)  has  given  a  number  of  facts
+to  prove  dimorphism,  and  even  a  kind  of
+metagenesis  in  the  so-called  amceba  colt;  he
+gives  observations  (some  of  which  I  can  con-
+firm from  my  own  studies)  to  show  that  the
+amcebce  give  ri.se  in  the  intestines  to  the  zoos-
+pores (fiagellulce  cercomonads),  whereas  in
+exposed  cow-dung  they  proceed  by  agtnination
+to  the  production  of  a  kind  of  plasmodium,
+ultimately  forming  peculiar  spores  which  by
+another  route  produce  fiagellulce  and  amcehulcB
+again.  If  such  a  thing  be  possible  in  the  case  of
+amceba  coli,  it  may  also  obviously  be  possible  in
+the  case  of  the  hcemamoeba ;  in  which  case  we
+may  expect  the  x-protozoon,  whether  in  the
+mosquito  or  free  in  nature,  to  present  an  appear-
+ance very  different  to  the  hsemozoic  form.  In-
+deed by  the  latter  hypothesis,  if  it  exist  free  in
+
+(    12  )
+
+nature,  we  have  every  reason  for  supposing  such
+a  difference;  since  the  hsemozoic  form  seems
+scarcely  fitted  for  independent  life  outside  the
+blood.  In  this  case  it  has  always  seemed  to  me
+that  a  life-history  somewhat  similar  to  that  of
+protomyxomyces  is  probable,  and  that  the
+x-protozoon  belongs  to  the  mycetozod  and  lives
+on  the  damp  walls  of  houses,  damp  soil  or  rotting
+vegetation.  Such  a  theory,  however,  affords  no
+explanation  of  the  phenomenon  of  the  evolution
+of  the  flagellate  body.
+
+In  reply  then  to  the  second  question  the
+Sigur  enquiry  failed  to  give  a  positive  result,  but
+at  the  same  time  showed  that  in  the  mos-
+quitoes there,  several  protozoal  parasites  exist,
+anyone  of  which  may  just  possibly  be  a
+dimorphic  form  of  the  malaria  parasite.  Such
+a  brief  study,  however,  can  scai'cely  be  expected
+to  yield  determinate  results ;  and  indeed  it  has
+yielded  none  such,  except  the  discovery  of  some
+new  parasites  of  the  mosquito.
+
+A  case  of  fever  ivith  short  incubation. —
+Some  incidental  observations  are  worth  record-
+ing. On  the  25th  April,  76  hours  after  my
+reaching  the  malarious  area,  I  was  attacked  by
+rigor  and  fever,  which,  however,  owing  to  very
+large  doses  of  quinine,  were  not  repeated.  A
+single  motile  and  typical  intracorpuscular  amoe-
+hula  was  found  by  me  next  day  in  my  blood.
+The  case  is  interesting  on  account  of  the  short
+incubation  period,  but  I  failed  to  trace  the
+source  of  infection  with  certainty.  I  had  not
+been  bitten  by  mosquitoes,  nor  had  I  drunk
+unboiled  water;  but  both  myself  and  Mr.
+Kindersley,  who  was  also  attacked  (on  the  24!th)
+had  drunk  tea  made  very  hastily  from  water
+obtained  either  from  the  old  well  at  Weatbury
+or  from  a  stagnant  pool  (containiug  no  mosqui-
+
+(    13  )
+
+toes  but  swarms  of  a  species  of  englena)  on
+the  23rd  of  that  month.
+
+Protozoa  in  Sig'Ar  xvater  and  dew. — I  ex-
+amined many  of  the  pools  and  water-courses  of
+the  locality  for  'protozoa  and  found  in  excess
+mostly  englence  and  sometimes  arcellce.  Dew
+on  grass  contained  two  species  of  spores  which
+require  further  study.  I  did  not  look  for
+myeetozoa.
+
+Absence  of  malaria  in  one  spot — At  the
+bottom  of  the  ghat,  there  used  to  be  a  village,
+Sigtir,  from  which  the  ghat  takes  its  name.
+This  village  was  abandoned  on  account  of  the
+malaria.  During  my  visits,  however,  there  was
+a  family  of  Korybahs  (a  local  tribe),  consisting
+of  two  men,  two  women  and  five  children,  who
+had  lived  there  for  some  time,  and  who,  much
+to  my  surprise,  neither  had  enlarged  spleens,
+nor  were  getting  fever.  I  saw  them  frequently.
+They  drank  running  river  water,  while  the
+people  in  the  adjacent  plantations,  who  were  so
+subject  to  fever,  drank  water  from  muddy  irri-
+gation pools.
+
+Proposed  course  for  future  enquiry. — Further
+study  of  the  subject  should  be  carried  out  along
+two  lines,  namely  (a)  by  endeavouring  to  infect
+mosquitoes  by  means  of  malarial  blood,  as
+formerly  proposed  by  Manson  and  attempted
+by  me,  and  (b)  by  pursuing  the  course  adopted
+in  this  preliminary  investigation.  A  good  op-
+portunity for  both  purposes  appears  to  be
+afibrded  by  kala-azar,  which  I  understand  has
+now  been  shown  by  Surgeon-Captain  Rogers  to
+be  a  form  of  malaria,  and  which  has  long  been
+known  to  be  a  transferable  disease,  a  conjunction,
+which  ought  to  yield  a  peculiarly  favourable
+field  for  the  study  of  the  malaria  problem.
+
+I

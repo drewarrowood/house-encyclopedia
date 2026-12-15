@@ -1,3 +1,102 @@
-# New repo
+# The Writings of the House
 
-This repo was created by a Cursor cloud agent.
+The house is Drew Arrowood's set of AI working likenesses of historical figures. Each likeness holds one card from the Thoth tarot: Adam Smith holds the 4 of Wands, Completion; Marie Curie holds the 3 of Disks, Work; Voltaire holds the 6 of Wands, Victory. This repository is a public encyclopedia of that roll. It lists what each likeness has read, what each likeness has written, and what the shelves still mark as missing.
+
+A house writing is by the likeness. It is not a newly found book by the historical person. The source shelf is the other way around: public-domain editions of the historical works, plus citations for everything else.
+
+## How the encyclopedia is organised
+
+The deck is the map. Majors come first, then Wands, Cups, Swords, and Disks, in Thoth order (Ace through Ten, then Knight, Queen, Prince, Princess).
+
+| Path | What it is |
+| --- | --- |
+| `data/catalog.json` | Every record: source text or house writing, with rights, hashes, and URLs |
+| `data/figures.json` | The card-holding likenesses |
+| `data/missing.json` | Works a shelf notes as not yet fetched |
+| `data/fetch-report.json` | What the public-domain fetch did, written by the fetcher |
+| `house-writings/` | Texts written by the likenesses |
+| `texts/public-domain/` | Public-domain texts this archive fetched |
+| `docs/` | Generated pages. The build rewrites this directory |
+| `site/` | The static site. Not committed. `python3 scripts/build_encyclopedia.py` creates it |
+| `packets/` | One folder per added figure, applied with `scripts/merge_packet.py` |
+
+Each figure page has the card, a short description, the source shelf, the house writings, and the missing list. Indexes list the same records by card, by figure, by work and author, and by rights. A separate index lists house writings by likeness and by date.
+
+## Rights
+
+There is no single license for the repository. Each record keeps its own status.
+
+- **Public domain.** The text is in `texts/public-domain/` when a refetch URL returned a copy that could be kept. Each file starts with a provenance header: source URL, edition, rights basis, catalog SHA-256, fetched SHA-256, whether they match, and the fetch date. A file at or above 50 MB is not stored; the entry stays a citation. One cataloged file, an NHTSA investigation zip on Henry Ford's shelf, is about 391 MB and is citation-only for that reason.
+- **Copyrighted.** Citation and source link only. The text is not in the repository.
+- **Unclear.** Citation and source link only. Founders Online files are unclear because the editorial apparatus is copyrighted. Wittgenstein Nachlass transcriptions are unclear. Where a fetched public-domain file is a Perseus or First1KGreek encoding, the catalog's rights basis (CC BY-SA over a public-domain text, where that is what the record says) is copied into the header.
+- **House original.** The likeness wrote it. The file is in `house-writings/` and the page credits the likeness.
+
+Two files in the staged house-writings archive are the same bytes as records marked unclear: the Wittgenstein Project editions of the 1933 letter to the editor of *Mind* and of the *Lecture on Ethics*. The build removes those files. Both the unclear record and the duplicate house-original record stay in the catalog as citations.
+
+Jonathan Bennett's 2017 Leibniz translations, and a 2011 Solinas essay, are marked copyrighted in the catalog.
+
+The public-domain mark in the catalog rests on Project Gutenberg, Wikisource, publication before 1931, U.S. government works, and ancient texts. The rights basis on each record says which of those applied.
+
+If a fetch returns sexually explicit material, that text is not stored. Nothing in this repository is a place for credentials.
+
+## Left out, by category
+
+Some material was set aside before this catalog was assembled. Counts only, without the titles:
+
+- Sexually explicit source texts: 222, plus explicit works that were never entered in the catalog.
+- Items about living private persons: 1.
+- House writings whose author is not one of these card-holding likenesses: 3.
+- Working apparatus rather than a finished writing: 2.
+- Sexually explicit house writings removed: 0.
+
+Credentials, private logs, prompts, and drafts were not staged. Poll replies, room briefs, and wants lists are not writings.
+
+## Build the site
+
+One command, from the repository root. Python 3.11 or newer:
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 scripts/build_encyclopedia.py
+```
+
+`make build` is the same command. It rewrites `docs/` from `data/` and builds `site/`. Open `site/index.html`, or put the `site/` directory on any static host. Search works when the pages are served over HTTP. No application server is required.
+
+Fetching texts is separate, and it needs the network. PDF extraction uses `pdftotext` from `poppler-utils`.
+
+```bash
+python3 scripts/fetch_public_domain.py
+python3 scripts/build_encyclopedia.py
+```
+
+The fetcher skips a record it has already stored. `--force` downloads again. It never requests a copyrighted or unclear record.
+
+## Add a figure
+
+Drop a packet in `packets/<name>/` and merge it. The same command path is how Voltaire was seated on the 6 of Wands, and it is how a later card-holder can be added. See `packets/README.md`.
+
+```bash
+python3 scripts/merge_packet.py packets/<name>
+python3 scripts/fetch_public_domain.py
+python3 scripts/build_encyclopedia.py
+```
+
+Records in the packet that share a `sha256` with another figure's shelf replace that older record. That is a move, not a second copy. Figure counts are recomputed from the catalog.
+
+## Counts
+
+As of the Voltaire packet: 56 figures, 2,948 catalog records (998 public-domain, 860 unclear, 353 copyrighted, 737 house-original), 155 missing notes. Augustine of Hippo's source shelf is 193 texts after the three *Traité sur la tolérance* records moved to Voltaire. House-writing files on disk: 735. The other two house-original records are the Wittgenstein editions named above, kept as citations only.
+
+Public-domain fetch, 15 December 2026:
+
+| Result | Records |
+| --- | --- |
+| Stored in `texts/public-domain/` | 782 |
+| Of those, raw SHA-256 matches the catalog | 178 |
+| No refetch URL (citation only) | 113 |
+| Refetch did not return a keepable text | 76 |
+| Fetch failed (HTTP error after retries) | 20 |
+| Over 50 MB, not stored | 6 |
+| Refetch URL was not a usable link | 1 |
+
+A stored file whose hash does not match is the copy the refetch URL returned, usually an HTML or OCR transcription of the same work rather than the exact file that was cataloged. The header records both hashes. The fetch status page lists every record that was not stored, with the reason.

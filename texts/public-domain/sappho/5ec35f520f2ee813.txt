@@ -1,0 +1,66 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: sap me07
+Author: (not recorded)
+Figure: Sappho
+Card: Queen of Cups
+Date: (not recorded)
+Edition: LP/Voigt-type compilation; see README.txt
+Source URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me07.html
+Refetch URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me07.html
+Rights: public-domain
+Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+Catalog SHA-256: 5ec35f520f2ee81362f324c331160511cfd38927ceead72370600136cb13765f
+Fetched SHA-256: 8ed205e5d02d417902fc139dcd77f36309bcd543090c5f55de2365bfbff17bb2
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+<<< operis index   <<< retro   porro >>>
+
+BIBLIOTHECA AUGUSTANA
+
+ 
+
+Sappho
+
+ca. 630 - post 590
+
+	 
+
+Μελῶν ζ´
+
+ 
+
+D. 114
+
+ 
+
+___________________________________________________
+
+ 
+
+ 
+
+	 
+
+D. 114  L.-P. 102
+
+(Snell)
+
+Hephaest. 10, 5
+
+ 
+
+Σαπφὼ ἐπὶ τ<ελευτ>ῆς τοῦ ἑβδόμου·
+
+ 
+
+⊗
+
+Γλύκηα μᾶτερ, οὔ τοι δύναμαι κρέκην τὸν ἴστον
+
+πόθωι δάμεισα παῖδος βραδίναν δι᾽ Ἀφροδίταν.
+
+<<< operis index   <<< retro   porro >>>

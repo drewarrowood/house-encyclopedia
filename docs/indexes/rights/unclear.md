@@ -1,0 +1,3381 @@
+# Unclear
+
+Rights are not established. Citation and source link only. Full text is not in this repository.
+
+- <!-- record:00009 --> **ar nh eS**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: vol05-PA-MA-IA-GA.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00010 --> **s hboweteo Τῇ**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: vol06-opuscula-spurious.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00011 --> **JOHN M. KELLY LIBRARY**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: vol01-organon.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00012 --> **JOHN M. KELLY LIBDAEY**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: vol08-metaphysics-Ross.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00013 --> **MENTE**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: vol04-historia-animalium.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00014 --> **DOMIAG**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: vol03-meteor-deMundo-deAnima-parvaNat-deSpiritu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00015 --> **vol11 rhetoric poetics**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: vol11-rhetoric-poetics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00016 --> **WORKS OF ARISTOTLE**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: vol10-politics-athConst.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00017 --> **2 SLOFPT20 ΤΉ 1**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: vol07-problemata-school.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00018 --> **JOHN M. KELLY LIBRARY**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: vol09-ethics-NE-EE-MM.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00019 --> **WORKS OF ARISTOTLE**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: vol02-physics-Hardie-Gaye.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00020 --> **vol12 fragments**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: vol12-fragments.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00038 --> **bigenes**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: worksofaristotle0009wdro\_l1v5\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00039 --> **Pah oat, ¢ j .**. [Source](<https://archive.org/details/worksofaristotleQ002unse_a5k0>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: worksofaristotle0002unse\_a5k0\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00044 --> **Provided by The Internet Classics Archive.**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: physics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00045 --> **Provided by The Internet Classics Archive.**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: soul.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00046 --> **Provided by The Internet Classics Archive.**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: nicomachaen.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00047 --> **Provided by The Internet Classics Archive.**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: athenian\_const.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00048 --> **Provided by The Internet Classics Archive.**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: politics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00049 --> **Provided by The Internet Classics Archive.**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: parts\_animals.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00050 --> **Provided by The Internet Classics Archive.**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: metaphysics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00051 --> **Provided by The Internet Classics Archive.**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: history\_anim.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00052 --> **Provided by The Internet Classics Archive.**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: poetics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00054 --> **The "Art" of Rhetoric**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg038.tlg0086.tlg038.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00055 --> **Economics**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg029.tlg0086.tlg029.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00056 --> **Nicomachean Ethics**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg010.tlg0086.tlg010.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00057 --> **Poetics**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg034.tlg0086.tlg034.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00058 --> **Metaphysics**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg025.tlg0086.tlg025.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00059 --> **Eudemian Ethics**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg009.tlg0086.tlg009.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00060 --> **Politics**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg035.tlg0086.tlg035.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00128 --> **Letters**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg036.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00132 --> **Symposium**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg011.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00135 --> **tlg0059.tlg024.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg024.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00136 --> **tlg0059.tlg035.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg035.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00149 --> **Geography**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0099.tlg001.tlg0099.tlg001.perseus-eng4.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00151 --> **Geography (Books 6-14)**. [Source](<https://www.perseus.tufts.edu/>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0099.tlg001.tlg0099.tlg001.perseus-eng3.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00152 --> **Lives of the Eminent Philosophers/Book V**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: diogenes\_laertius\_book5\_hicks.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00192 --> **Luke**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: vulgate\_luke.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00336 --> **CORPVS**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sanctiaureliaugu36augu\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00337 --> **sanctiaureliaugu34augu**. [Source](<https://archive.org/details/sanctiaureliaugu34augu>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sanctiaureliaugu34augu\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00338 --> **corpusscriptorum53kais**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: corpusscriptorum53kais\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00339 --> **CSEL52 djvu**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: CSEL52\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00340 --> **M RIPTORVM ECCLESIASTICORVM**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: CSEL57\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00341 --> **CORPVS**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sanctiaureliaugu401augu\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00343 --> **to make the world's books discoverable online.**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: corpusscriptoru06wissgoog\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00344 --> **sanctiaureliaugu402augu**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sanctiaureliaugu402augu\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00345 --> **corpusscriptorum44auguuoft**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: corpusscriptorum44auguuoft\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00346 --> **s — MR CREE**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: A2110941\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00347 --> **SANCTI AURELII**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: bub\_gb\_Pjy3QaEh82sC\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00348 --> **Presented to the**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sanctiaureliiaug00augu\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00349 --> **sanctiaureliiau01augu**. [Source](<http://www.archive.org/details/sanctiaureliiau01augu>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sanctiaureliiau01augu\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00352 --> **suplementducomme00bayl**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: suplementducomme00bayl\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00354 --> **bub gb dhg JPlTH8C**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: bub\_gb\_dhg\_\_JPlTH8C\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00355 --> **b -fi II**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: bub\_gb\_E1cCm1pvqfIC\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00356 --> **Augustinus Hipponensis - Epistola 185**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep185\_latin.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00359 --> **Augustinus Hipponensis - Epistola 93**. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep093\_latin.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00381 --> **A few of the principal correspondences of the Qabalah**. Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: sacred-appendixV.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00382 --> **777 REVISED**. [Source](<https://www.tarrdaniel.com/documents/Thelemagick/aa/documents/Student_Reading_Curriculum/02_Liber_777_DCCLXXVII_Revised.pdf>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: 777rev.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00383 --> **The Book of the Law: Liber AL vel Legis | Read Online**. [Source](<https://sacred-texts.com/oto/engccxx.htm>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: https\_\_\_sacred-texts.com\_oto\_engccxx.htm.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00385 --> **Do what thou wilt shall be the whole of the Law**. [Source](<https://archive.org/download/CollectedPdfsByAleisterCrowley/AleisterCrowley-MagickInTheoryAndPractice.pdf>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: mtp.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00387 --> **Thelemagick Library - The Book of Thoth**. [Source](<https://archive.org/download/AleisterCrowleyTheBookOfThoth/Aleister%20Crowley%20-%20The%20book%20of%20Thoth.pdf>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: Book\_of\_Thoth.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00388 --> **/\* Layout-neutral wrapper: the placement's own box is the article above it. \*/.mm-replacement-host.svelte-1hgbdq1 {display:contents;}**. [Source](<https://sacred-texts.com/oto/engccxx.htm>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: liber-al-body.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00389 --> **Do what thou wilt shall be the whole of the Law**. [Source](<https://archive.org/download/CollectedPdfsByAleisterCrowley/AleisterCrowley-MagickInTheoryAndPractice.pdf>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: AleisterCrowley-MagickInTheoryAndPractice.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00390 --> **liber777 ia**. [Source](<https://archive.org/stream/CollectedPdfsByAleisterCrowley/AleisterCrowley-Liber777_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: liber777-ia.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00391 --> **777 REVISED**. [Source](<https://www.tarrdaniel.com/documents/Thelemagick/aa/documents/Student_Reading_Curriculum/02_Liber_777_DCCLXXVII_Revised.pdf>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: 777-revised.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00392 --> **The Confessions of Aleister Crowley**. [Source](<https://archive.org/download/AleisterEdwardCrowley/Confessions.pdf>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: confessions-symonds-grant.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00393 --> **THE OFFICIAL es v OF THE А...**. [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%208_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: equinox-1-08.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00394 --> **THE EQUINOX OF THE GODS**. [Source](<https://www.tarrdaniel.com/documents/Thelemagick/publication/english/Equinox_of_Gods.html>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: equinox-of-the-gods.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00395 --> **THE REVIEW OF SCIENTIFIC ILLUMINISM**. [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%207_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: equinox-1-07.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00396 --> **76 FULHAM ROAD,**. [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%2010_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: equinox-1-10.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00397 --> **equinox 1 04**. [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%204_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: equinox-1-04.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00398 --> **The Book of the Law: Liber AL vel Legis | Read Online**. [Source](<https://sacred-texts.com/oto/engccxx.htm>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: liber-al-sacred-texts.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00399 --> **SIENE OTEN NVERENUNMETUNME SITIO nals es TEE TOTIS TET EEN:**. [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%203%2C%20No.%201_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: equinox-3-01.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00400 --> **John St. John**. [Source](<https://www.tarrdaniel.com/documents/Thelemagick/publication/english/Liber_DCCCLX.html>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: john-st-john.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00401 --> **WHEEL AND — WHOA!**. [Source](<https://archive.org/download/AleisterCrowleyTheBookOfThoth/Aleister%20Crowley%20-%20The%20book%20of%20Thoth.pdf>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: book-of-thoth.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00402 --> **equinox-1-05**. [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%205_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: equinox-1-05.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00403 --> **Liber Samekh**. [Source](<https://www.tarrdaniel.com/documents/Thelemagick/publication/english/Liber_DCCC.html>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: liber-samekh.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00404 --> **: Vorone I PRICE FIV E SHILLING cual**. [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%201_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: equinox-1-01.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00405 --> **LIBER XXX AERVM**. [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%205_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: vision-and-the-voice.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00406 --> **pone**. [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%209_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: equinox-1-09.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00407 --> **NuMBER VI**. [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%206_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: equinox-1-06.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00408 --> **BOOK 4 - Part I.**. [Source](<https://www.tarrdaniel.com/documents/Thelemagick/publication/english/Liber_DCCC.html>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: magick-liber-aba.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00409 --> **Do what thou wilt shall be the whole of the Law**. [Source](<https://archive.org/download/CollectedPdfsByAleisterCrowley/AleisterCrowley-MagickInTheoryAndPractice.pdf>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: magick-in-theory-and-practice.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00410 --> **PRICE FIVE SHILLINGS Numere III**. [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%203_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: equinox-1-03.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00411 --> **THE OFFIC**. [Source](<https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%202_djvu.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: equinox-1-02.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00412 --> **The Book of the Law**. [Source](<https://sacred-texts.com/oto/engccxx.htm>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: liber-al.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00437 --> **Biographie de Marie Curie, née Maria Sklodowska - Musée Curie**. [Source](<https://musee.curie.fr/decouvrir/la-famille-curie/biographie-de-marie-curie>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: musee\_curie\_biographie.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00448 --> **De quoi est morte Marie Curie ? - Blog - Musée Curie**. [Source](<https://musee.curie.fr/blog/de-quoi-est-morte-marie-curie>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: musee\_curie\_cause\_of\_death.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00450 --> **Comptes Rendus de l'Académie des Sciences**. [Source](<https://comptes-rendus.academie-sciences.fr/page/marie-skodowska-curie_en/>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: academie\_cr\_page.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00473 --> **k of Charles Darwin Online (http://d**. Shelf: [Charles Darwin](<../../figures/charles-darwin.md>).
+    - Shelf file: o.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00487 --> **sblgnt\_Luke.txt**. Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00488 --> **sblgnt\_Matt.txt**. Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00489 --> **Matthew**. Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: vulgate\_matthew.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00490 --> **sblgnt\_1Cor.txt**. Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00491 --> **Corinthians I**. Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: vulgate\_1cor.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00494 --> **De Servo Arbitrio "On the Enslaved Will" or The Bondage of Will**. [Source](<https://ccel.org/ccel/l/luther/bondage/cache/bondage.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: luther-bondage-cole.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00500 --> **LES ADAGES D'ERASME,**. [Source](<https://archive.org/stream/ErasmusAdages3oo1-4150Tome4BellesLettresEtLeGracJ-cSaladinEditeur/Adages-tome-4_djvu.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: ia-adages-t4.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00502 --> **Erasmus�s Education of a Christian Prince**. [Source](<https://stoics.com/erasmus_s_education_of_a_chris.html>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: born-institutio.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00511 --> **allen 04**. [Source](<https://archive.org/details/opusepistolarumd04erasuoft>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: allen-04.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00512 --> **Digitized by**. [Source](<https://archive.org/details/opusepistolarumd01eras>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: allen-01.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00513 --> **OPVS EPISTOLARVM**. [Source](<https://archive.org/details/opusepistolarumd03erasuoft>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: allen-03.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00514 --> **ponerme ΠΣ λέχος a PEE N PRONUS. NRI pee SSICOQDCIROQONUNISTUSE**. [Source](<https://archive.org/details/opusepistolarumd02erasuoft>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: allen-02.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00515 --> **OPVS EPISTOLARVM**. Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: allen-05.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: P. S. Allen, Opus epistolarum Des. Erasmi (Oxford, 1906-1958); volume date not established
+- <!-- record:00516 --> **Page image: https://www.feynmanlectures.caltech.edu/img/FLP\_I/f01-00/f01-00.jpg**. Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: flp-I-01.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00517 --> **Cargo Cult Science**. [Source](<https://calteches.library.caltech.edu/51/2/CargoCult.htm>). Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: cargo.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00519 --> **challenger-appf**. Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: challenger-appf.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00520 --> **What is Science? – Richard Feynman**. [Source](<https://feynman.com/science/what-is-science/>). Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: what-is-science-feynman-dot-com.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00522 --> **THE CHARACTER OF PHYSICAL LAW**. [Source](<https://www.ling.upenn.edu/~kroch/courses/lx550/readings/feynman1-4.pdf>). Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: character-of-physical-law-ch1-4.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00523 --> **Page image: https://www.feynmanlectures.caltech.edu/img/FLP\_I/f06-01/f06-01\_tc\_big.svgz**. Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: flp-I-06.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00525 --> **Lean verification of the Riemann Hypothesis | Lean community blog**. [Source](<https://leanprover-community.github.io/blog/posts/riemann-hypothesis/>). Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: lean-fro-rh-statement.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00526 --> **Postmortem for Kernel Soundness Bug #14576 — Leonardo de Moura**. [Source](<https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/>). Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: demoura-postmortem-14576.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00527 --> **Intuitionistic tautology (\`itauto\`) decision procedure**. Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: itauto-docstring.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00528 --> **Greetings from The On-Line Encyclopedia of Integer Sequences! http://oeis.org/**. Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: oeis-A001035.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00529 --> **RH Lean proof: verification files**. [Source](<https://math.mit.edu/~drew/grh/index.html>). Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: sutherland-rh-verification.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00530 --> **Greetings from The On-Line Encyclopedia of Integer Sequences! http://oeis.org/**. Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: oeis-A006905.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00531 --> **v2appf**. Shelf: [Richard Feynman](<../../figures/richard-feynman.md>).
+    - Shelf file: challenger-appf.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00534 --> **ALSO BYGREG GRANDIN**. Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: grandin-fordlandia-djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00535 --> **today and tomorrow**. [Source](<https://archive.org/stream/bwb_P9-CZT-093/bwb_P9-CZT-093_djvu.txt>). Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: today-and-tomorrow.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00548 --> **COLLECTIONS**. [Source](<https://archive.org/download/bowdointemplepap00bowdrich/bowdointemplepap00bowdrich_djvu.txt>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: bt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00549 --> **Benjamin Franklin to Sarah Bache**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: ari.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00550 --> **uchi**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: uchi.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00551 --> **soc.txt**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00552 --> **From Benjamin Franklin to Joseph Galloway, 18 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: bf-galloway-wa.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00553 --> **Letter from London, \[on or after 7 February 1774\]**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: letter-from-london-wa.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00554 --> **mauduit djvu**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: mauduit-djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00555 --> **Ser ee as**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: mauduit-djvu2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00556 --> **The Final Hearing before the Privy Council Committee for Plant …**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: fo-wedderburn-wa.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00557 --> **II. The Report of the Privy Council Committee**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: 02-privy-council-report.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00558 --> **founders 01 21 02 0018**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: founders-01-21-02-0018.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00559 --> **I. WEDDERBURN’S SPEECH BEFORE THE PRIVY COUNCIL**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wedderburn-speech-only.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00560 --> **The Final Hearing before the Privy Council Committee for Plant …**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: fo-bot.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00561 --> **I. WEDDERBURN’S SPEECH BEFORE THE PRIVY COUNCIL**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: 01-wedderburn-speech.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00562 --> **founders 01 21 02 0018 clean**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: founders-01-21-02-0018-clean.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00565 --> **On the Price of Corn and Management of the Poor – Founding.com**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: fc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00566 --> **urces**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: corn.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00568 --> **Content from https://founders.archives.gov/documents/Franklin/01-27-02-0408**. [Source](<https://founders.archives.gov/documents/Franklin/01-27-02-0408>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: founders-01-27-02-0408.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00571 --> **ylvanian**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: firepl.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00572 --> **franklin galloway pref**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: pref.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00574 --> **franklin hemphill y90**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: y90.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00575 --> **franklin hemphill y65**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: y65.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00576 --> **franklin hemphill t90**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: t90.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00577 --> **franklin hemphill t65**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: t65.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00578 --> **franklin hemphill t37**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: t37.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00579 --> **franklin hemphill y37**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: y37.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00581 --> **From Benjamin Franklin to Deborah Franklin, 20 February 1774 …**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0045>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0045.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00582 --> **From Benjamin Franklin to Samuel Noble, 14 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0027.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00583 --> **From Benjamin Franklin to Josiah Tucker, 12 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0026.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00584 --> **To Benjamin Franklin from Jan Ingenhousz, \[24 February 1774\] …**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0050>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0050.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00585 --> **From Benjamin Franklin to the New Jersey Assembly Committee of …**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0042.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00586 --> **From Benjamin Franklin to Samuel Cooper, 25 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0052.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00587 --> **To Benjamin Franklin from David Finney, 27 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0055.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00588 --> **From Benjamin Franklin to John Foxcroft, 18 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0038.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00589 --> **Letter from London, \[on or after 7 February 1774\]**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0025.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00590 --> **The Reply of Homo Trium Literarum, 16 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0030.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00591 --> **Request for a Printing, 19 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0044.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00592 --> **The Reply of Homo Trium Literarum, 16 February 1774**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0030>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: founders-01-21-02-0030-clean.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00593 --> **From Benjamin Franklin to William Franklin, 18 February 1774 …**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0040.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00594 --> **From Benjamin Franklin to Josiah Tucker, 22 February 1774**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0049>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0049.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00595 --> **From Benjamin Franklin to Thomas Foxcroft, 18 February 1774**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0039>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0039.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00596 --> **From Benjamin Franklin to Josiah Tucker, 26 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0054.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00597 --> **The Reply of Homo Trium Literarum**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: homo-trium-literarum.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00598 --> **To Benjamin Franklin from Josiah Tucker, 24 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0051.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00599 --> **From Benjamin Franklin to Thomas Cushing, 15\[–19\]? February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0028.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00600 --> **Request for a Reprinting, 26 February 1774**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0053>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0053.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00601 --> **From Benjamin Franklin to Joseph Galloway, 18 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0041.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00602 --> **To Benjamin Franklin from Joshua Babcock, 15 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0029.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00603 --> **To the Printer of the Public Advertiser.**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: 01-letter.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00604 --> **\[John Temple\] to James Bowdoin, 20 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0046.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00605 --> **To Benjamin Franklin from Josiah Tucker, \[21\] February 1774**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0048>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0048.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00606 --> **From Benjamin Franklin to David Williams, 21 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0047.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00607 --> **Extract of a Letter from London, \[19 February 1774\]**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: wa-0043.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00608 --> **The Reply of Homo Trium Literarum, 16 February 1774**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: fo-0030-wa.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00609 --> **To John Jay**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: letter.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00610 --> **franklin jay 1780 y355a**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: y355a.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00611 --> **smith**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: smith.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00612 --> **franklin late protest rp**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: rp.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00613 --> **The Kite Experiment, 19 October 1752**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: fo-01-04-02-0135.webfetch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00614 --> **sources csac**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: csac.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00616 --> **An Account of the New Invented Pennsylvanian Fire-Places, \[15 …**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: fo-01-02-02-0114.webfetch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00617 --> **“The Morals of Chess,” \[before 28 June 1779\]**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: fo-01-29-02-0608.webfetch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00618 --> **Report of the Royal Commission to Investigate Animal Magnetism …**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: fo-01-42-02-0304.webfetch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00619 --> **Founders Online excerpts used in the lectures (copied from pages fetched 2026-12-06)**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: founders-excerpts.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00620 --> **Benjamin Franklin to Julien-David Le Roy: “Maritime Observatio …**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: fo-01-44-02-0296.webfetch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00622 --> **IGtbrary**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: ia.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00623 --> **flat**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: flat.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00625 --> **Content from https://founders.archives.gov/documents/Franklin/01-19-02-0165**. [Source](<https://founders.archives.gov/documents/Franklin/01-19-02-0165>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: experiments-0165.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00626 --> **Content from https://founders.archives.gov/documents/Franklin/01-19-02-0168**. [Source](<https://founders.archives.gov/documents/Franklin/01-19-02-0168>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: report-0168.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00627 --> **rep.pdf**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00630 --> **Letter from Benjamin Franklin to Ezra Stiles – Paul Salahuddin Armstrong**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: pa.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00631 --> **REVEREND AND DEAR SIR—**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: stiles.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00632 --> **Benjamin Franklin to Cadwallader Colden (1745-08-15) | Letter Library – Letter Library**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: colden.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00633 --> **proposal**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: proposal.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00636 --> **Kurt Godel**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: cw-Volume\_III-djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00638 --> **Proofs Without Nominals: Gödel’s Ontological Argument, its**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: benzmueller\_2609.36279v5.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00639 --> **Proof analysis of two Gödelian sequent calculi**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: LeAPosSC-rev.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00641 --> **Auto formalisation of Gödel’s Second Incompleteness Theorem in**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: coquand\_2606.01898v2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00642 --> **Proof Theory in the Age of AI**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: coquand\_proofai.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00643 --> **vp-peano-philsci**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: vp-peano-philsci.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00647 --> **What is Gödel's Resultate Grundlagen? - University of Helsinki Research Portal**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: hel-intro.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00649 --> **What is Gödel's Resultate Grundlagen?**. [Source](<http://hdl.handle.net/10138/628622>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: LeAIntro-rev.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00654 --> **Intuitionistic and modal logic in Gödel's Resultate Grundlagen - University of Helsinki Research Portal**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: hel.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00655 --> **S2SRSPSESESESBERSRSSSRESSCER SR SREB SRSRSRSRER**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: cw-Volume\_V-djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00659 --> **Intuitionistic and modal logic in Gödel's Resultate**. [Source](<https://helda.helsinki.fi/server/api/core/bitstreams/3abacc75-7a99-4db7-8680-6f8c808f2fba/content>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: LeAIntMod-rev.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00662 --> **Australasian Journal of Logic**. [Source](<https://ojs.victoria.ac.nz/ajl/article/download/8098/8395/14809>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: orlov-guide-ajl.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00664 --> **Kurt Gödels theologische Notizen**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: lethen.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00665 --> **& ie +t Cédel\_**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: cw-Volume\_IV-djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00666 --> **Kurt Godel**. [Source](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1746-8361.1958.tb01464.x>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: cw-Volume\_II-djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00667 --> **cwV.pdf**. [Source](<https://www.leocorry.com/_files/ugd/e6fef7_aaa629a4a38a4164a6ec4f326a206d28.pdf>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00668 --> **Deciphering Gödel**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: aitp.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00670 --> **Ever Your Kurt**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: EverYourKurt-budiansky.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00673 --> **Selected letters of Kurt Gödel to his mother (Marianne) and brother**. Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: LETTS-budiansky.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00678 --> **Preface to the Phenomenology of Spirit**. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: phen-preface.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00680 --> **Work: V. I. Lenin, Conspectus of Hegel's book The Science of Logic** — edition Lenin's Collected Works, 4th edition, Moscow: Progress Publishers, 1976, Volume 38, pp. 85–241. [Source](<https://www.marxists.org/archive/lenin/works/1914/cons-logic/index.htm>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: m-en-lenin-conspectus-sol.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:00681 --> **Extract: Vierter Theil, Dritter Abschnitt (Die neue Zeit), Drittes Capitel: „Die Aufklärung und Revolution.“** — edition G. W. F. Hegel, Vorlesungen über die Philosophie der Geschichte, ed. Eduard Gans / Karl Hegel, 2. Auflage, Berlin: Duncker und Humblot, 1840 (Freundesausgabe, Werke Bd. 9). OCR of Fraktur (long-s ſ kept), placed on the house shelf 2026-12-06 by Heidegger (archive-de INDEX: 11760714).. [Source](<https://www.digitale-sammlungen.de/de/view/bsb11760714>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: t-history-revolution-de.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00684 --> **General Introduction to the Philosophy of History by Hegel**. [Source](<https://archive.org/details/11760714>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: history-intro.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00685 --> **Work: В. И. Ленин, К вопросу о диалектике** — edition В. И. Ленин, Полное собрание сочинений, 5-е изд., т. 29, Философские тетради, М.: Политиздат, 1969. [Source](<https://leninism.su/works/68-tom-29/2033-k-voprosu-o-dialektike.html>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: m-ru-lenin-question-of-dialectics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00687 --> **Hegel's Philosophy of Right: Preface**. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: right-preface.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00689 --> **Lordship and Bondage**. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: phen-lordship.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00693 --> **Work: В. И. Ленин, Конспект книги Гегеля «Наука логики»** — edition В. И. Ленин, Полное собрание сочинений, 5-е изд., т. 29, Философские тетради, М.: Политиздат, 1969. [Source](<https://leninism.su/works/68-tom-29/2027-konspekt-knigi-gegelya-lnauka-logikir.html>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: m-ru-lenin-conspectus-sol.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00695 --> **Work: V. I. Lenin, On the Question of Dialectics** — edition Lenin's Collected Works, 4th edition, Moscow: Progress Publishers, 1976, Volume 38, pp. 357–361. [Source](<https://www.marxists.org/archive/lenin/works/1915/misc/x02.htm>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: m-en-lenin-question-of-dialectics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:00697 --> **Fetch date: 2026-12-06** — edition G. W. F. Hegel, Hegel's Philosophy of Right, translated by S. W. Dyde, M.A., D.Sc., London: George Bell and Sons, 1896. Cornell University Library copy (shelfmark B 2923.E5D9 1896). Public domain.. [Source](<https://archive.org/details/cu31924014578979>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: t-right-243-248-258-en.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:00698 --> **de philosophie der geschichte pg**. [Source](<https://archive.org/details/11760714>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: de-philosophie-der-geschichte-pg.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00750 --> **prior.1.i**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: prior.1.i.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00751 --> **politics.1.one**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: politics.1.one.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00752 --> **posterior.2.ii**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: posterior.2.ii.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00753 --> **physics.2.ii**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: physics.2.ii.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00755 --> **metaphysics.4.iv**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: metaphysics.4.iv.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00760 --> **interpretation.1.1**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: interpretation.1.1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00763 --> **categories.1.1**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: categories.1.1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00766 --> **WHO IS NIETZSCHE'S**. [Source](<https://www.bard.edu/library/pdfs/archives/Heidegger-Who_is_Neitzsches_Zarathustra.pdf>). Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: bard-who-is-nietzsches-zarathustra.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00770 --> **spiegel interview**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: spiegel-interview.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00771 --> **1. Home**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: ndpr-GA46.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00772 --> **Andrew J. Mitchell - Nihilism in Transition**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: mitchell-nihilism-in-transition.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00773 --> **Bibliography of Martin Heidegger’s Writings**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: polt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00774 --> **WHO IS NIETZSCHE'S**. [Source](<https://www.bard.edu/library/pdfs/archives/Heidegger-Who_is_Neitzsches_Zarathustra.pdf>). Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: z-raw.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00775 --> **EPT 2/1 articles**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: elden-taking-the-measure.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00776 --> **Page image: https://heideggerswritings.org/wp-content/uploads/2026/03/Heidegger-768x166.png**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: heideggerswritings-ga.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00778 --> **A Thousand Year Conclusion? Machination and Calculation in the Nietzsche lectures**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: elden-hn.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00780 --> **A Thousand Year Conclusion? Machination and Calculation in the Nietzsche lectures**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: elden-heidegger-und-nietzsche.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00783 --> **elden tm**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: elden-tm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00785 --> **Martin Heidegger (1889–1976)**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: iep-heidegger.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00786 --> **WHO IS NIETZSCHE'S**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: zarathustra.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00787 --> **Nihilism in Transition: From Heidegger’s Nietzsche Lectures to the Four Notebooks**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: mitchell.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00789 --> **Heidegger’s Nietzsche and The Origin of the**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: elkayam.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00790 --> **| WHO IS NIETZSCHE'S**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: zarathustra.flat.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00791 --> **Page image: https://www.beyng.com/images/LaterMH.jpg**. Shelf: [Martin Heidegger](<../../figures/martin-heidegger.md>).
+    - Shelf file: qct-beyng-check.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00795 --> **Verified Public-Domain Extracts: Franklin–Hume Correspondence (Founders Online, National Archives)**. [Source](<https://founders.archives.gov/documents/Franklin/01-09-02-0066>). Shelf: [David Hume](<../../figures/david-hume.md>).
+    - Shelf file: franklin-hume-correspondence-founders.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00803 --> **Constitution of Cherokee Nation, 1827**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: cherconst\_tsla.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00804 --> **to make the world's books discoverable online.**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: parton3\_archive.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00805 --> **Enslaved Stories | Andrew Jackson’s Hermitage**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: hermitage\_stories.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00806 --> **jackson\_jackson - Horseshoe Bend National Military Park (U.S. National Park Service)**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: hob\_jackson.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00808 --> **Enslaved Cemetery**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: hermitage\_cemetery.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00810 --> **March 4, 1837: Farewell Address | Miller Center**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: farewell\_miller.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00811 --> **jackson\_pinckney - Horseshoe Bend National Military Park (U.S. National Park Service)**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: hob\_pinckney.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00813 --> **Enslaved Community | Andrew Jackson’s Hermitage**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: hermitage\_community.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00814 --> **CMStory | Charlotte Mecklenburg Library**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: birth\_cmstory.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00816 --> **December 10, 1832: Nullification Proclamation | Miller Center**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: nullif\_miller2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00817 --> **May 27, 1830: Veto Message Regarding Funding of Infrastructure Development | Miller Center**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: maysville\_miller.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00819 --> **The Negro As A Soldier - Richmond National Battlefield Park (U.S. National Park Service)**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: freecolor\_nps.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00822 --> **Avalon Project - President Jackson's Veto Message Regarding the Bank of the United States; July 10, 1832**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: bankveto\_avalon.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00823 --> **History & Culture - Trail Of Tears National Historic Trail (U.S. National Park Service)**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: trte\_nps.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00824 --> **What Happened on the Trail of Tears? (U.S. National Park Service)**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: trte\_what\_nps.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00826 --> **Page Not Found | Miller Center**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: nullif\_miller.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00827 --> **The Seminole Wars - Florida Department of State**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: seminole\_fldos.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00828 --> **Treaty with the Creeks, 1814**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: fortjackson\_okstate.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00829 --> **July 10, 1832: Bank Veto | Miller Center**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: bankveto\_miller.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00830 --> **mUm\\ f mith.**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: parton3\_uoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00831 --> **The Moving Memorials to Elizabeth Jackson | Charleston County Public Library**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: birth\_ccpl.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00832 --> **December 6, 1830: Second Annual Message to Congress | Miller Center**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: annual2\_miller.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00833 --> **404 Page Not Found | The American Presidency Project**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: bankveto\_ucsb.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00834 --> **The Avalon Project : President Jackson's Proclamation Regarding Nullification, December 10, 1832**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: nullif\_avalon.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00837 --> **Cherokee Phoenix**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: cherconst\_wcu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00838 --> **SAMUEL A. WORCESTER, PLAINTIFF IN ERROR v. THE STATE OF GEORGIA. | Supreme Court | US Law | LII / Legal Information Institute**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: worcester\_cornell.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00839 --> **Treaty with the Cherokee, 1835**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: newechota\_okstate.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00840 --> **General Washington and General Jackson, on negro soldiers ...**. Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: freecolor\_loc.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00844 --> **LAWFUL TO KEEP: Jefferson's 1780s text is public domain; the Monticello page intro/headnote is Monticello's and is included only as fetched** — edition Monticello.org's online Notes on the State of Virginia text; the page does not name which printed edition it follows (unchecked). No page numbers on this copy. For paged editions see Evans/Carey 1794 at https://quod.lib.umich.edu/e/evans/N20681.0001.001/1:20 (Query XIV at its pp. 187ff. as shown in the search snippet; unopened by me) and Scholars' Lab 1784/1787 at http://notes.scholarslab.org/milestones/laws.html. [Source](<https://archive.org/details/bim_eighteenth-century_notes-on-the-state-of-vi_jefferson-thomas_1787>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: notes-query-xiv-monticello.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00845 --> **Proposals to Revise the Virginia Constitution: I. Thomas Jeffe …** — 1816, edition Papers of Thomas Jefferson: Retirement Series vol. 10 (Founders Online ID Jefferson/03-10-02-0128-0002), editorial text; page numbers not given on the Founders page. [Source](<https://founders.archives.gov/documents/Jefferson/03-10-02-0128-0002>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: kercheval-1816-founders.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00846 --> **lipscomb-bergh-vol04\_writingsthomasj40statgoog.txt**. [Source](<https://archive.org/details/writingsthomasj40statgoog>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00847 --> **i i ifl i i**. [Source](<https://archive.org/details/writingslibrarye16jeffuoft>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol16\_writingslibrarye16jeffuoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00848 --> **LIBRARY**. [Source](<https://archive.org/details/jeffersonthomas06lipsrich>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol06\_jeffersonthomas06lipsrich.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00849 --> **THE WRITINGS**. [Source](<https://archive.org/details/writingsofthomasj03jeff>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: ford-writings-vol03\_writingsofthomasj03jeff.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00851 --> **lipscomb bergh vol12 writingsofthomas0012andr**. [Source](<https://archive.org/details/writingsofthomas0012andr>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol12\_writingsofthomas0012andr.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00852 --> **illilli ik s**. [Source](<https://archive.org/details/writingslibrarye14jeffuoft>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol14\_writingslibrarye14jeffuoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00853 --> **to make the world's books discoverable online.**. [Source](<https://archive.org/details/writingsthomasj30statgoog>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol11\_writingsthomasj30statgoog.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00854 --> **CORNELL**. [Source](<https://archive.org/details/cu31924027055650>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: ford-writings-vol04\_cu31924027055650.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00855 --> **lipscomb-bergh-vol08 writingsofthomas0008unse**. [Source](<https://archive.org/details/writingsofthomas0008unse>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol08\_writingsofthomas0008unse.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00856 --> **homalTicffcr^OK**. [Source](<https://archive.org/details/writingslibrarye02jeffuoft>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol02\_writingslibrarye02jeffuoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00857 --> **ford writings vol08 cu31924027055692**. [Source](<https://archive.org/details/cu31924027055692>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: ford-writings-vol08\_cu31924027055692.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00858 --> **lipscomb bergh vol01 writingsofthomas01jeff**. [Source](<https://archive.org/details/writingsofthomas01jeff>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol01\_writingsofthomas01jeff.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00859 --> **lipscomb bergh vol18 writingsofthomas0018unse**. [Source](<https://archive.org/details/writingsofthomas0018unse>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol18\_writingsofthomas0018unse.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00860 --> **ford writings vol07 cu31924027055684**. [Source](<https://archive.org/details/cu31924027055684>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: ford-writings-vol07\_cu31924027055684.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00861 --> **iSbe'lHrjtit^s of .**. [Source](<https://archive.org/details/writingslibrarye05jeffuoft>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol05\_writingslibrarye05jeffuoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00862 --> **^to^rUraqs of**. [Source](<https://archive.org/details/writingslibrarye07jeffuoft>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol07\_writingslibrarye07jeffuoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00863 --> **lipscomb-bergh-vol15\_writingsthomasj25statgoog.txt**. [Source](<https://archive.org/details/writingsthomasj25statgoog>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00864 --> **lipscomb bergh vol10 writingslibrarye10jeffuoft**. [Source](<https://archive.org/details/writingslibrarye10jeffuoft>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol10\_writingslibrarye10jeffuoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00865 --> **CORNELL**. [Source](<https://archive.org/details/cu31924027055627>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: ford-writings-vol01\_cu31924027055627.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00866 --> **THE LIBRARY OF THE**. [Source](<https://archive.org/details/writingsofthomas20jeff>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol20\_writingsofthomas20jeff.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00867 --> **lipscomb bergh vol09 writingslibrarye00jeffuoft**. [Source](<https://archive.org/details/writingslibrarye00jeffuoft>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol09\_writingslibrarye00jeffuoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00868 --> **THE LIBRARY OF THE**. [Source](<https://archive.org/details/writingsofthomas19jeff_0>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol19\_writingsofthomas19jeff\_0.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00869 --> **CORNELL**. [Source](<https://archive.org/details/cu31924027055676>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: ford-writings-vol06\_cu31924027055676.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00871 --> **Tifs**. [Source](<https://archive.org/details/cu31924027055668>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: ford-writings-vol05\_cu31924027055668.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00872 --> **lipscomb bergh vol03 writingslibrary03jeff**. [Source](<https://archive.org/details/writingslibrary03jeff>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol03\_writingslibrary03jeff.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00873 --> **CORNELL**. [Source](<https://archive.org/details/cu31924027055700>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: ford-writings-vol09\_cu31924027055700.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00874 --> **THE WRITINGS**. [Source](<https://archive.org/details/writingsofthom02jeff>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: ford-writings-vol02\_writingsofthom02jeff.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00876 --> **CORl^JELL,.**. [Source](<https://archive.org/details/cu31924027055718>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: ford-writings-vol10\_cu31924027055718.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00877 --> **iliiliiiiii**. [Source](<https://archive.org/details/writingslibrarye17jeffuoft>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol17\_writingslibrarye17jeffuoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00879 --> **apes**. [Source](<https://archive.org/details/writingsofthomas0013andr>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: lipscomb-bergh-vol13\_writingsofthomas0013andr.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00932 --> **credibility gap press quotes**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: credibility\_gap\_press\_quotes.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00935 --> **Telephone conversation # 7095, sound recording, LBJ and GEORGE WALLACE, 3/18/1965, 4:33PM**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: discoverlbj-tel-07095.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00937 --> **Voteview | Plot Vote: 85th Congress \> Senate \> 73**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: rc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00938 --> **Johnson, Lyndon B. (Lyndon Baines), 1908-1973 | Discover LBJ**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: discoverlbj\_bio.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00939 --> **JOHNSON, Lyndon Baines |**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: house\_history\_johnson\_J000160.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00940 --> **STATUS: SECONDARY (encyclopedia). Excerpt of the passages read that bear on the bio checks (verbatim):**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: tsha\_johnson\_lyndon\_baines\_gould.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00941 --> **Lyndon B. Johnson The Teacher (U.S. National Park Service)**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: nps\_lbj\_teacher.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00942 --> **Lyndon B. Johnson - LBJ Library**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: lbjlibrary\_biography.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00943 --> **Teaching in Cotulla · Texas State University Special Collections and Archives · Digital Exhibits**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: txstate\_teaching\_in\_cotulla.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00944 --> **More Than One Semester: The Unexpected Bond Between LBJ and Georgetown University | Georgetown University Library**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: georgetown\_library\_blog\_lbj.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00965 --> **Executive Order 11154—Exemption of J. Edgar Hoover from Compulsory Retirement for Age | The American Presidency Project**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: eo.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00966 --> **Address Before a Joint Session of the Congress | The American Presidency Project**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: t.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00967 --> **Federal Register :: Request Access**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: eofr.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00971 --> **Exhibit 376: Skunks, Bogies, Silent Hounds, and the Flying Fish: The Gulf of Tonkin Mystery, 2-4 August 1964 | The Lacuna Project**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: lac.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00972 --> **The Gulf of Tonkin Incident, 40 Years Later**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: nsaeb132.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00973 --> **Tonkin Gulf Resolution (1964) | National Archives**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: tgr.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00974 --> **Lyndon B. Johnson and Bill Moyers on 9 March 1965**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: t.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00975 --> **"You’re dealing with a very treacherous guy."**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: mc\_exhibit.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00976 --> **Lyndon B. Johnson, Nicholas “Nick” Katzenbach, and Bill Moyers on 10 March 1965**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: prde87.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00977 --> **U.S. Senate: 404 Error Page**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: senbrief.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00978 --> **The President's News Conference | The American Presidency Project**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: pc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00980 --> **LBJ, Governor Wallace, and Buford Ellington in Selma, Alabama | Presidential Recordings Program**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: mc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00991 --> **NUNC COGNOSCO EX PARTE**. [Source](<https://archive.org/details/diephilosophisch0007leib>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: diephilosophisch0007leib.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00992 --> **mathematischesch04leibuoft**. [Source](<https://archive.org/details/mathematischesch04leibuoft>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: mathematischesch04leibuoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00993 --> **to make the world's books discoverable online.**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: opusculesetfrag00coutgoog.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00994 --> **to make the world's books discoverable online.**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: opusculesetfrag01coutgoog.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00996 --> **leibnizensmathe04leibgoog\_djvu.txt**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00997 --> **Acta eruditorum**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: bub\_gb\_U2\_jI9p0UF8C\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00998 --> **BayesChe ek MDZ DignaliteingsZentrun**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: 11172344bsb\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00999 --> **gothofrediguille03leib**. [Source](<https://archive.org/details/gothofrediguille03leib>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: gothofrediguille03leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01001 --> **gothofrediguille04leib djvu**. [Source](<https://archive.org/details/gothofrediguille04leib>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: gothofrediguille04leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01002 --> **PHILOSOPHISCHEN SCHRIFTEN**. [Source](<https://archive.org/details/diephilosophisch0005leib>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: diephilosophisch0005leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01003 --> **to make the world's books discoverable online.**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: diephilosophisc03leibgoog\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01004 --> **ESSAIS DE**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: bub\_gb\_hZVROfS8yZMC\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01005 --> **GOTHOFREDI GUILLELMI**. [Source](<https://archive.org/details/gothofrediguille02leib>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: gothofrediguille02leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01006 --> **PHILOSOPHISCHEN SCHRIFTEN**. [Source](<https://archive.org/details/diephilosophisch0004leib>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: diephilosophisch0004leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01008 --> **Baal =**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: 11172345bsb\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01009 --> **Early European Books, Copyright © 201 1 ProQuest LLC.**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: ita-bnc-mag-00000844-001\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01011 --> **PHILOSOPHISCHEN SCHRIFTEN**. [Source](<https://archive.org/details/diephilosophisch0001leib>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: diephilosophisch0001leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01012 --> **BRD a**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: 11172348bsb\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01013 --> **PHILOSOPHISCHEN SCHRIFTEN**. [Source](<https://archive.org/details/diephilosophisch0006leib>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: diephilosophisch0006leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01014 --> **to make the world's books discoverable online.**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: diephilosophisc01unkngoog\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01015 --> **sPnUe)**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: histoiredelacad04laca\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01016 --> **Mu. DU de**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: 11172346bsb\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01018 --> **. ilsfopbihen Schriften**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: 11320592bsb\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01019 --> **■r Aijss?^^2**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: bub\_gb\_zsfwSgg1usMC\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01020 --> **PHILOSOPHISCHEN SCHRIFTEN**. [Source](<https://archive.org/details/diephilosophisch0002leib>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: diephilosophisch0002leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01021 --> **NOVISSIMA**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: bub\_gb\_B\_6\_bXgsiOAC\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01022 --> **Bayer. Staatsbibliothek**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: 11172347bsb\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01024 --> **leibnizensmathe12leibgoog\_djvu.txt**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01025 --> **be dt me ge mr a ts" 0 00 me**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: histoiredelacad03laca\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01026 --> **ICON**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: bub\_gb\_ygDJKFealEoC\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01027 --> **"ange:**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: bub\_gb\_mDJkNTHAF10C\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01028 --> **leibnizensmathe06leibgoog\_djvu.txt**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01029 --> **11172343bsb\_djvu.txt**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01058 --> **NUNC COGNOSCO EX PARTE**. [Source](<https://archive.org/details/diephilosophisch0007leib>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: gp7\_norm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01061 --> **Letter H**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: bouvet\_H\_flow.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01069 --> **PHILOSOPHICAL WORKS**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: ia\_philosophicalwor00leibuoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01070 --> **Letter I**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: bouvet\_I.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01072 --> **Letter H**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: bouvet\_H.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01074 --> **Letter I**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: bouvet\_I\_flow.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01075 --> **ns latin webfetch excerpt**. [Source](<http://www.studien-von-zeitfragen.net/Mnemeion/Leibniz/NOVISS_1/noviss_1.HTM>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: ns\_latin\_webfetch\_excerpt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01079 --> **PHILOSOPHISCHEN SCHRIFTEN**. [Source](<https://archive.org/details/diephilosophisch0002leib>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: gp2\_norm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01082 --> **ems mon**. [Source](<https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: ems\_mon.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01084 --> **CORNELL**. [Source](<https://archive.org/details/cu31924032339511>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: ia\_cu31924032339511.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01088 --> **The Monadology**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: mon\_en.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01093 --> **motion animals**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: motion\_animals.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01094 --> **prophesying**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: prophesying.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01095 --> **Provided by The Internet Classics Archive.**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: youth\_old.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01096 --> **sleep**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: sleep.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01097 --> **longev short**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: longev\_short.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01098 --> **memory**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: memory.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01099 --> **Provided by The Internet Classics Archive.**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: sense.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01100 --> **gait anim**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: gait\_anim.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01101 --> **Provided by The Internet Classics Archive.**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: rhetoric.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01102 --> **dreams**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: dreams.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01103 --> **Provided by The Internet Classics Archive.**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: heavens.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01104 --> **Provided by The Internet Classics Archive.**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: meteorology.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01105 --> **Provided by The Internet Classics Archive.**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: gener\_corr.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01164 --> **Strabo, Geography XIII.1.57 (Assos, Hermias, Aristotle) (eng3)**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng3.xml>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: strabo\_13.1.57\_eng3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:01167 --> **Diogenes Laertius, Lives of Eminent Philosophers V.1-35 (Aristotle, with will and catalogue), English**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0004/tlg001/tlg0004.tlg001.perseus-eng2.xml>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: dl\_V.1-35\_aristotle\_hicks\_english.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:01168 --> **Strabo, Geography XIII.1.54 (eng4)**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng4.xml>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: strabo\_13.1.54\_eng4.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:01169 --> **Strabo, Geography XIII.1.54 (eng3)**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng3.xml>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: strabo\_13.1.54\_eng3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:01171 --> **rticles**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: russell-journal.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01172 --> **Gerhardt, Die philosophischen Schriften, vol. VII (Berlin 1890), pp. 261-262**. [Source](<https://archive.org/details/diephilosophisch0007leib>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: GP-VII-261-262-archive-org-OCR-leaves-278-279.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01173 --> **BARRY LOEWER**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: loewer.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01175 --> **That the most perfect being exists · Leibniz · Monadica**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: monadica-2184-A-VI-3-N81.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01186 --> **acollectionpape00leibgoog**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: acollectionpape00leibgoog.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01191 --> **ON CONTRADICTION**. Shelf: [Mao Zedong](<../../figures/mao-zedong.md>).
+    - Shelf file: oc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01192 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/2-prolkomm.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-manifest-1848-2-prolkomm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01193 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/0-einleit.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-manifest-1848-0-einleit.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01194 --> **Work: Marx, Schriften/Briefe (MEW)** — 1870. [Source](<https://marx-ebooks.github.io/MEW/32/ME32-665.html>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-brief-1870-04-09-meyer-vogt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01195 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/4-stelkomm.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-manifest-1848-4-stelkomm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01196 --> **Work: Marx, Schriften/Briefe (MEW)** — 1870. [Source](<https://marx-ebooks.github.io/MEW/16/ME16-409.html>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-1870-konfidentielle-mitteilung.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01197 --> **Work: Briefwechsel Marx–Engels (MEW 31)** — 1867. [Source](<https://marx-ebooks.github.io/MEW/31/ME31-323.html>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-brief-1867-08-16-marx-engels.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01198 --> **Work: Brief an V. I. Sassulitsch, 8. März 1881** — 1881. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1881/03/sassulitsch.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-1881-zasulich-brief-deutsch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01199 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. III (hg. Engels 1894)**. [Source](<https://web.archive.org/web/20160304204126id_/http://www.mlwerke.de/me/me25/me25_164.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-kapital3-kap09-profitrate.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01200 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I**. [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_741.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-kapital1-kap24-urspruengliche-akkumulation.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01201 --> **Work: Marx, Schriften/Briefe (MEW)** — 1865. [Source](<https://marx-ebooks.github.io/MEW/16/ME16-025.html>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-1865-proudhon-brief-schweitzer.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01204 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I**. [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_245.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-kapital1-kap08-arbeitstag.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01205 --> **Work: Briefwechsel Marx–Engels (MEW 31)** — 1864. [Source](<https://marx-ebooks.github.io/MEW/31/ME31-009.html>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-brief-1864-11-04-marx-engels.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01206 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/1-bourprol.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-manifest-1848-1-bourprol.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01207 --> **Work: Briefwechsel Marx–Engels (MEW 28)** — 1852. [Source](<https://marx-ebooks.github.io/MEW/28/ME28-128.html>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-brief-1852-09-08-marx-engels.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01210 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I**. [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_192.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-kapital1-kap05-arbeitsprozess-verwertungsprozess.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01211 --> **Work: Manifest der Kommunistischen Partei (1848)** — 1848. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/3-sozkomm.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-manifest-1848-3-sozkomm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01213 --> **Work: Marx, Schriften/Briefe (MEW)** — 1872. [Source](<https://marx-ebooks.github.io/MEW/18/ME18-003.html>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-1872-angebliche-spaltungen.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01215 --> **Work: Briefwechsel Marx–Engels (MEW 30)** — 1862. [Source](<https://marx-ebooks.github.io/MEW/30/ME30-257.html>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-brief-1862-07-30-marx-engels.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01216 --> **Work: Réponse à Vera Zassoulitch (lettre du 8 mars 1881)** — 1881. [Source](<https://www.marxists.org/francais/marx/works/1881/03/km18810308.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: fr-1881-zasulich-reponse.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01218 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 30 – Briefe Januar 1860 bis September 1864 - MLCLASSIC**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: mlc30.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01219 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 18 – März 1872 bis Mai 1875 - MLCLASSIC**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: mlc18.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01220 --> **Marx an Engels – 16. August 1867 - MLCLASSIC**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: l323.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01221 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 31 – Briefe Oktober 1864 bis Dezember 1867 - MLCLASSIC**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: mlc31.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01222 --> **mlwerke.de: Karl Marx/Friedrich Engels**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: me-default.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01223 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 16 – September 1864 bis Juli 1870 - MLCLASSIC**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: mlc16.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01224 --> **MIA - Deutsch: Karl Marx u. Friedrich Engels**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: mia-index.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01225 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 28 – Briefe Januar 1852 bis Dezember 1855 - MLCLASSIC**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: mlc28.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01226 --> **Karl Marx - Das Kapital. Band I**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: me23\_000.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01227 --> **KARL MARX FRIEDRICH ENGELS WERKE BAND 32 – Briefe Januar 1868 bis Mitte Juli 1870 - MLCLASSIC**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: mlc32.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01228 --> **Karl Marx - Das Kapital. Drittes Buch**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: me25\_000.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01229 --> **18th Brumaire of Louis Bonaparte. VII** — 1852. [Source](<https://www.marxists.org/archive/marx/works/1852/18th-brumaire>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1852-18th-brumaire-ch07.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01230 --> **18th Brumaire of Louis Bonaparte. Karl Marx 1852** — 1852. [Source](<https://www.marxists.org/archive/marx/works/1852/18th-brumaire>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1852-18th-brumaire-ch01.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01231 --> **Karl Marx: The British Rule in India (NYDT, 25 June 1853, original English)** — 1853. [Source](<https://www.marxists.org/archive/marx/works/1853/06/25.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1853-british-rule-in-india.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01232 --> **Karl Marx: Capital Vol. I — Afterword to the Second German Edition (1873, Moore-Aveling trans.)** — 1873. [Source](<https://www.marxists.org/archive/marx/works/1867-c1/p3.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1873-capital-v1-afterword.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01233 --> **Critique of the Gotha Programme-- IV** — 1875. [Source](<https://www.marxists.org/archive/marx/works/1875/gotha/ch0>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: gotha-programme-1875-ch4.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01234 --> **Karl Marx: Capital Vol. I — Ch. 7 The Labour-Process and the Process of Producing Surplus-Value (Moore-Aveling trans.)** — 1867. [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1867-capital-v1-ch07-labour-process.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01235 --> **Karl Marx: Capital Vol. I — Ch. 26 The Secret of Primitive Accumulation (Moore-Aveling trans.)** — 1867. [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch26.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1867-capital-v1-ch26-primitive-accumulation.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01236 --> **Karl Marx: Capital Vol. I — Ch. 1 Commodities (Moore-Aveling trans.)** — 1867. [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1867-capital-v1-ch01-commodities.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01237 --> **Economic Manuscripts: Capital Vol. I - Chapter Seven**. [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch07.h>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: capital-vol1-ch07.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01238 --> **The Civil War in France** — 1871. [Source](<https://www.marxists.org/archive/marx/works/1871/civil-war-fra>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1871-civil-war-france-ch05.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01239 --> **Critique of the Gotha Programme-- I** — 1875. [Source](<https://www.marxists.org/archive/marx/works/1875/gotha/ch0>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: gotha-programme-1875-ch1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01240 --> **Karl Marx: Capital Vol. I — Ch. 10 The Working-Day (Moore-Aveling trans., factory inspectors)** — 1867. [Source](<https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1867-capital-v1-ch10-working-day.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01241 --> **Karl Marx: Theses on Feuerbach (1845, W. Lough trans.)** — 1845. [Source](<https://www.marxists.org/archive/marx/works/1845/theses/theses.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1845-theses-on-feuerbach.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01242 --> **Address of the Central Committee to the Communist League by Marx and Engels** — 1850. [Source](<https://www.marxists.org/archive/marx/works/1847/communist-lea>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1850-march-address.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01243 --> **Karl Marx: Letter to Vera Zasulich (8 March 1881, trans. from French)** — 1881. [Source](<https://www.marxists.org/archive/marx/works/1881/zasulich/reply.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1881-letter-to-zasulich.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01244 --> **Marx-Zasulich Correspondence February/March 1881** — 1881. [Source](<https://www.marxists.org/archive/marx/works/1881/zasulich/repl>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1881-zasulich-reply.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01245 --> **Karl Marx & Friedrich Engels: Prefaces to the Communist Manifesto (incl. 1872 German edition preface)** — 1872. [Source](<https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1872-manifesto-preface.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01246 --> **Karl Marx: The Future Results of British Rule in India (NYDT, 8 Aug 1853, original English)** — 1853. [Source](<https://www.marxists.org/archive/marx/works/1853/07/22.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1853-future-results-india.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01247 --> **Communist Manifesto (Preface)** — 1872. [Source](<https://www.marxists.org/archive/marx/works/1848/communist-man>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1872-manifesto-prefaces.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01248 --> **Karl Marx: Der Bürgerkrieg in Frankreich (1871) — Teil III (Pariser Kommune)** — 1871. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1871/05/teil3.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1871-buergerkrieg-in-frankreich-teil3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01249 --> **Karl Marx: Randglossen zum Programm d. deutschen Arbeiterpartei (1875)** — 1875. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1875/k>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: gothaer-programm-1875.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01251 --> **Karl Marx: Thesen über Feuerbach (1845, Originalfassung)** — 1845. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue-or.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1845-thesen-ueber-feuerbach.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01252 --> **Karl Marx: Der achtzehnte Brumaire des Louis Bonaparte (1852) — Kapitel VII** — 1852. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1852/brumaire/kapitel7.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1852-brumaire-kap7.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01253 --> **Karl Marx: Ökonomisch-philosophische Manuskripte (1844) — Die entfremdete Arbeit** — 1844. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1844/oek-phil/1-4_frem.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1844-manuskripte-entfremdete-arbeit.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01254 --> **Karl Marx: Kritik des Gothaer Programms (1875) — Randglossen** — 1875. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1875/kritik/randglos.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1875-kritik-gothaer-programm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01255 --> **Karl Marx: Der achtzehnte Brumaire des Louis Bonaparte (1852) — Kapitel I** — 1852. [Source](<https://www.marxists.org/deutsch/archiv/marx-engels/1852/brumaire/kapitel1.htm>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1852-brumaire-kap1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01257 --> **Ware und Geld - 1. Die Ware**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: mew23-ch1-de.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01258 --> **Political Economy-Authors-Bohm-Bawerk**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: boehm-index-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01259 --> **On The Jewish Question by Karl Marx**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: judenfrage-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01260 --> **Economic Manuscripts: Capital, Vol.3, Chapter 9**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: cap3-ch9-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01261 --> **Karl Marx and the Close of His System-ch3**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: boehm-ch3-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01262 --> **Economic Manuscripts: Capital Vol. I - 1867 Preface**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: cap1-pref1-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01263 --> **Economic Manuscripts: Capital Vol. I - Chapter One**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: cap1-ch1-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01264 --> **Karl Marx and the Close of His System-ch4**. Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: boehm-ch4-en.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01268 --> **mirror-OLPC-2**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-2.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-OLPC-2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01273 --> **mirror-OLPC-1**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-1.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-OLPC-1.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01275 --> **First-Hand:Recollections of my Wartime and University Experiences in Nuclear Physics - Engineering and Technology History Wiki**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: ethw-edmonds.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01276 --> **COMPUTING MACHINERY**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: csail-turing.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01279 --> **MASSACHUSETTS**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: aim-516-klines.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01281 --> **The Concept of a General Education**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-4.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-OLPC-4.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01282 --> **See www**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/Ebib.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-Ebib.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01284 --> **mirror-OLPC-3**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-3.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-OLPC-3.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01285 --> **A Minsky Bibliography**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/abstracts.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-abstracts.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01286 --> **Date: Jan 4, 1994**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/NegExp.mss.txt>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-NegExp.mss.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01289 --> **Here are two unpublished chapters of "The Turing Option" by Harry**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/option.chapters.txt>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-option.chapters.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01290 --> **"Society of Mind" version of epilogue to Vernor Vinge's novel, "True Names"**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/TrueNames.Afterword.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-TrueNames.Afterword.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01291 --> **AI memo No. 603 November, 1980**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/jokes.cognitive.txt>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-jokes.cognitive.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01294 --> **Communication with Alien Intelligence**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/AlienIntelligence.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-AlienIntelligence.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01295 --> **Introduction to LogoWorks**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/Logoworks.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-Logoworks.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01297 --> **Will Robots Inherit the Earth?**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/sciam.inherit.txt>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-sciam.inherit.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01301 --> **The Concept of a General Education**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/OLPC-5.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-OLPC-5.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01302 --> **Brief Academic Biography of Marvin Minsky**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/minskybiog.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-minskybiog.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01303 --> **"Future of AI Technology,"**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/CausalDiversity.txt>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-CausalDiversity.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01304 --> **Laske interview Marvin Minsky Sat, May 25, 1991 2/15/93 page 1**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/Laske.Interview.Music.txt>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: mirror-Laske.Interview.Music.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01305 --> **Steps Toward Artificial Intelligence - - -Marvin Minsky**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: steps.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01306 --> **Music, Mind, and Meaning**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: MusicMindMeaning.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01307 --> **§3 From Pain to Suffering**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01308 --> **Chapter 1. Emotional States**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01309 --> **Chapter §4 CONSCIOUSNESS**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb4.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01311 --> **Chapter 8. Resourcefulness**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb8.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01312 --> **Monadologie (Édition Gerhardt, 1885)**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: monadologie-gerhardt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01313 --> **Logical vs**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: SymbolicVsConnectionist.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01314 --> **Brief Academic Biography of Marvin Minsky**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: bio.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01316 --> **Checking your browser — Studylib**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: klines-studylib.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01317 --> **Acknowledgments for The Emotion Machine**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-Introduction.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01318 --> **1970 ACM Turing Lecture**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: TuringLecture.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01319 --> **FRAMES**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: frames.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01320 --> **WHY PEOPLE THINK COMPUTERS CAN'T**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/ComputersCantThink.txt>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: ComputersCantThink.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01322 --> **Chapter §6 Commonsense**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb6.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01323 --> **Matter, Mind and Models**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/MatterMindModels.txt>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: MatterMindModels.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01325 --> **8 8PROCEEDINGS OF THE IRE January**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: steps-scan.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01326 --> **Chapter §7 THINKING**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb7.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01327 --> **DTIC AD0256582**. [Source](<https://archive.org/stream/DTIC_AD0256582/DTIC_AD0256582_djvu.txt>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: DTIC\_AD0256582\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01329 --> **Hauptli**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: hauptli-PI.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01330 --> **A PROPOSAL FOR THE DARTMOUTH SUMMER RESEARCH PROJECT ON ARTIFICIAL INTELLIGENCE**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: dartmouth.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01331 --> **Marvin Minsky,**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: ConfocalMemoir.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01332 --> **Linearly Unrecognizable Patterns - The Daily Papert**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: dailypapert-LUP.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01333 --> **Monadologie (Boutroux, 1892)/La Monadologie**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: monadologie-boutroux.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01334 --> **Chapter §2 Attachments and Goals**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01335 --> **US3013467.txt**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01337 --> **This is a draft (10/22/04 11:28 PM) of part V of The Emotion Machine by Marvin Minsky**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb5.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01338 --> **Chapter §9 THE SELF**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb9.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01339 --> **Page:Wittgenstein - The Blue and Brown Books.djvu/61 - Wikilivres**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: bluebook-p61.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01340 --> **Chapter §9 THE SELF**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb9.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb9.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01341 --> **Chapter 1. Emotional States**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb1.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb1.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01342 --> **Page:Wittgenstein - The Blue and Brown Books.djvu/61 - Wikilivres**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: bluebook-p61.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01343 --> **Marvin Minsky,**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/ConfocalMemoir.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: ConfocalMemoir.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01344 --> **Acknowledgments for The Emotion Machine**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/Introduction.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-Introduction.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01345 --> **This is a draft (10/22/04 11:28 PM) of part V of The Emotion Machine by Marvin Minsky**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb5.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb5.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01346 --> **Linearly Unrecognizable Patterns - The Daily Papert**. [Source](<https://dailypapert.com/linearly-unrecognizable-patterns/>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: dailypapert-LUP.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01347 --> **Monadologie (Édition Gerhardt, 1885)**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: monadologie-gerhardt.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01348 --> **Chapter §4 CONSCIOUSNESS**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb4.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb4.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01350 --> **Monadologie (Boutroux, 1892)/La Monadologie**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: monadologie-boutroux.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01351 --> **Hauptli**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: hauptli-PI.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01353 --> **Music, Mind, and Meaning**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/MusicMindMeaning.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: MusicMindMeaning.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01354 --> **Chapter §2 Attachments and Goals**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb2.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01355 --> **Logical vs**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/SymbolicVs.Connectionist.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: SymbolicVsConnectionist.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01356 --> **The Monadology**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: monadology-en.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01357 --> **Chapter 8. Resourcefulness**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb8.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb8.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01358 --> **Chapter §7 THINKING**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb7.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb7.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01360 --> **Steps Toward Artificial Intelligence - - -Marvin Minsky**. [Source](<https://courses.csail.mit.edu/6.803/pdf/steps.pdf>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: steps.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01361 --> **1970 ACM Turing Lecture**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/TuringLecture/TuringLecture.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: TuringLecture.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01362 --> **§3 From Pain to Suffering**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb3.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb3.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01363 --> **Chapter §6 Commonsense**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/eb6.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: EM-eb6.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01365 --> **FRAMES**. [Source](<https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/papers/Frames/frames.html>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: frames.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01456 --> **Brief Academic Biography of Marvin Minsky**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S02-minsky-brief-academic-biography.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01458 --> **Selected Publications of Marvin Minsky**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S03-minsky-selected-publications.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01459 --> **S06 'A Framework for Representing Knowledge', MIT-AI Laboratory Memo 306, June 1974**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S06-frames-memo-306-extract.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01463 --> **S01 ACM A.M. Turing Award page, Marvin Minsky**. Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S01-acm-turing-award-minsky.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01465 --> **S11 Rosenblatt, primary extracts**. [Source](<https://archive.org/stream/DTIC_AD0256582/DTIC_AD0256582_djvu.txt>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S11-rosenblatt-extracts.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01475 --> **United States Patent (19) 11 Patent Number: 4,683,202**. [Source](<https://patentimages.storage.googleapis.com/cc/f0/3e/dc51b1fb4af2e6/US4683202.pdf>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: pat\_4683202.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01476 --> **United States Patent (19) 11 Patent Number: 4,683,195**. [Source](<https://patentimages.storage.googleapis.com/ec/14/bf/0a414f77b2d203/US4683195.pdf>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: pat\_4683195.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01479 --> **United States Patent (19)**. [Source](<https://patentimages.storage.googleapis.com/ec/14/bf/0a414f77b2d203/US4683195.pdf>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: pat\_4683195\_patentimages.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01483 --> **Page image: https://alumni.berkeley.edu/wp-content/uploads/2019/12/Mullis4.png**. [Source](<https://alumni.berkeley.edu/california-magazine/winter-2019/intolerable-genius-berkeleys-most-controversial-nobel-laureate/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: calalumni\_secondhand.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01484 --> **DANCING**. [Source](<https://www.gbv.de/dms/goettingen/238375161.pdf>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: toc\_gbv.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01485 --> **United States Patent (19)**. [Source](<https://patentimages.storage.googleapis.com/cc/f0/3e/dc51b1fb4af2e6/US4683202.pdf>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: pat\_4683202\_patentimages.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01486 --> **Page image: https://www.ausdoc.com.au/wp-content/uploads/2024/02/Mullis\_Kary-1.jpg**. [Source](<https://www.ausdoc.com.au/news/the-dark-side-of-the-maverick-scientist-behind-a-medical-revolution/>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: ausdoc\_secondhand.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01488 --> **Also listed (not fetched): https://www.virusmyth.com/aids/hiv/kmforeword.htm**. [Source](<https://www.duesberg.com/viewpoints/kintro.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: duesberg\_foreword\_excerpt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01489 --> **Dancing Naked in the Mind Field**. [Source](<https://archive.nytimes.com/www.nytimes.com/books/first/m/mullis-mind.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nyt\_first\_chapter\_excerpt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01490 --> **AIDS and GLOBAL WARMING**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: mullis\_On\_AIDS\_and\_Global\_Warming.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01503 --> **Dr. Kary Banks Mullis**. [Source](<https://web.archive.org/web/20241107003139/https://karymullis.com/books.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: books.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01505 --> **Dr. Kary Banks Mullis**. [Source](<https://web.archive.org/web/20241106232142/https://karymullis.com/biography.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: biography.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01508 --> **After the 'Eureka,' a Nobelist Drops Out**. [Source](<https://archive.nytimes.com/www.nytimes.com/library/national/science/091598sci-mullis.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nyt\_wade.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01509 --> **Photograph by Jim Wilson, The New York Times/Redux**. [Source](<https://www.nationalgeographic.com/science/article/the-eccentric-scientist-behind-the-gold-standard-covid-19-pcr-test>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: natgeo.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01510 --> **shapin lrb**. [Source](<https://www.lrb.co.uk/the-paper/v21/n13/steven-shapin/nobel-savage>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: shapin\_lrb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01511 --> **BL Lac identified as a Radio Source | Nature**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nat\_218663a0.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01512 --> **Dr. Kary Banks Mullis**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: biography.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01513 --> **The eccentric scientist behind the ‘gold standard’ COVID-19 test | National Geographic**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: natgeo.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01518 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nobel\_bio.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01521 --> **Cosmological Significance of Time Reversal | Nature**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nat\_218663b0.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01522 --> **Steven Shapin · Nobel Savage: Kary Mullis**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: shapin\_lrb.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01527 --> **Dr. Kary Banks Mullis**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: books.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01528 --> **Dancing Naked in the Mind Field**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: \_nyt\_raw.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01530 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nobel\_interview.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01531 --> **After the 'Eureka,' a Nobelist Drops Out**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nyt\_wade.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01532 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: nobel\_lecture.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01534 --> **Kary Mullis, foreword to Peter H. Duesberg, \*Inventing the AIDS Virus\* (Regnery, 1996)**. [Source](<https://www.duesberg.com/viewpoints/kintro.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: foreword-inventing-the-aids-virus.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01535 --> **CURRICULUM VITAE**. [Source](<https://karymullis.com/pdf/karymullis-cv.pdf>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: karymullis-cv.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01536 --> **“The Medical Establishment vs. the Truth” — Kary Mullis, \*Penthouse\*, September 1998**. [Source](<https://web.archive.org/web/20091015081723id_/http://www.virusmyth.com/aids/hiv/kmdancing.htm>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: medical-establishment-vs-the-truth.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01537 --> **Kary Mullis, “The benefits of science” / “Thoughts About Science” (November 2000)**. [Source](<https://web.archive.org/web/20020804025919id_/http://www.karymullis.com:80/science.html>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: benefits-of-science.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01538 --> **Kary Mullis, “Thoughts about books” (25 July 2006)**. [Source](<https://web.archive.org/web/20090704173311id_/http://www.karymullis.com:80/pdf/thoughts-books.pdf>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: thoughts-about-books.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01539 --> **Kary Mullis, “Advice to Young Scientists” (on karymullis.com, 2009 site)**. [Source](<https://web.archive.org/web/20090621000328id_/http://www.karymullis.com:80/science.shtml>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: advice-to-young-scientists.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01540 --> **Kary Mullis, “The History of Disease” (website essay, 2009)**. [Source](<https://web.archive.org/web/20090530012533id_/http://www.karymullis.com:80/new/pdf/history-of-disease-2009.pdf>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: history-of-disease.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01541 --> **Kary Mullis, “AIDS and Global Warming” (website essay)**. [Source](<http://www.karymullis.com/pdf/On_AIDS_and_Global_Warming.pdf>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: on-aids-and-global-warming.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01542 --> **\[\["timestamp","original","statuscode","mimetype","length"\],**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: wayback-duesberg-kintro-cdx.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01543 --> **20091015081723 http://www.virusmyth.com/aids/hiv/kmdancing.htm 200 text/html 14681**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: wayback-virusmyth-dancing-cdx.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01544 --> **wayback karymullis cdx**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: wayback-karymullis-cdx.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01545 --> **Viewpoint by Kary Mullis- Duesberg on AIDS**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: duesberg-kintro.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01546 --> **20091015080103 http://www.virusmyth.com/aids/hiv/kmforeword.htm 200 text/html 4008**. Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: wayback-virusmyth-foreword-cdx.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01548 --> **Julia Puppe, “Groundbreaking discoveries of the past and the future” (profile/interview posted on karymullis.com)**. [Source](<https://web.archive.org/web/20090530012538id_/http://www.karymullis.com:80/new/pdf/jpuppe.pdf>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: julia-puppe.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01549 --> **Questions from Maria Vasilescu (Q&A posted on karymullis.com)**. [Source](<https://web.archive.org/web/20090424032613id_/http://www.karymullis.com:80/new/pdf/qa-vasilescu.pdf>). Shelf: [Kary Mullis](<../../figures/kary-mullis.md>).
+    - Shelf file: qa-vasilescu.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01609 --> **Definitiones (1687) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00077>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00075.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01611 --> **Axiomata Sive Leges Motus (1687) (Normalized)The Newton Project** — Isaac Newton. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00076.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01612 --> **The Newton Project**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-THEM00256.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01613 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: latin-praefatio.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01616 --> **Original letter from Isaac Newton to Richard Bentley, dated 10 December 1692 (Normalized) The Newton Project Home**. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00254>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: bentley1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01620 --> **'De motu corporum in mediis regulariter cedentibus' (Normalized)The Newton Project** — Isaac Newton. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00091>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00091.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01621 --> **The Newton Project**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-THEM00258.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01623 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: latin-II-2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01624 --> **The Newton Project**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-THEM00255.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01625 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: latin-definitiones.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01627 --> **'General Scholium' from the Mathematical Principles of Natural Philosophy (1729) (Normalized)The Newton Project** — Isaac Newton. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00056.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01628 --> **ees i.**. [Source](<https://archive.org/details/gri_c00033125008801785>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-gri\_c00033125008801785.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01629 --> **The Life and Work of Isaac Newton at a Glance The Newton Project**. [Source](<https://www.newtonproject.ox.ac.uk/his-life-and-work-at-a-glance>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-glance.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01630 --> **De Motu Corporum (Liber Primus) (1726) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://archive.org/details/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00087.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01632 --> **Philosophiae Naturalis Principia Mathematica. (London: 1726) (Normalized)The Newton Project** — Isaac Newton. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00073.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01633 --> **De Motu Corporum (Liber Secundus) (1726) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://archive.org/details/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00088.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01635 --> **AN ACCOUNT OF THE BOOK ENTITULED**. [Source](<https://www.maths.tcd.ie/pub/HistMath/People/Newton/CommerciumAccount/CommAcc.pdf>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: tcd-CommAcc.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01636 --> **TOiCrZ**. [Source](<https://archive.org/details/philosophiaenat00newt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-philosophiaenat00newt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01638 --> **'De motu corporum in gyrum' (Normalized)The Newton Project** — Isaac Newton. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00089>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00089.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01639 --> **De Motu Corporum (Liber Primus) (1713) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://archive.org/details/principiamathem00newtgoog>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00082.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01641 --> **SONG**. [Source](<https://archive.org/details/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-10053710bsb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01642 --> **De Motu Corporum (Liber Secundus) (1687) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00077>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00078.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01643 --> **Definitiones (1726) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://archive.org/details/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00085.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01645 --> **Definitiones (1713) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://archive.org/details/principiamathem00newtgoog>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00080.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01646 --> **INTRODUCTION TO THE**. [Source](<https://www.maths.tcd.ie/pub/HistMath/People/Newton/Quadratura/HarrisIQ.pdf>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: quad.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01648 --> **The October 1666 Tract on Fluxions (Normalized)The Newton Project** — Isaac Newton. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00100>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00100.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01650 --> **Philosophiae Naturalis Principia Mathematica. (Cambridge: 1713) (Normalized)The Newton Project** — Isaac Newton. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00072.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01652 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: latin-I-1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01654 --> **ia opticksortreatisnewt**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-opticksortreatisnewt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01656 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: latin-I-2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01658 --> **METHOD of FLUXIONS**. [Source](<https://archive.org/details/methodoffluxions00newt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-methodoffluxions00newt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01659 --> **De Motu Corporum (Liber Primus) (1687) (Normalized)The Newton Project** — Isaac Newton. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00077.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01660 --> **ia-philosophinatur00cotegoog.txt**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01661 --> **Original letter from Isaac Newton to Richard Bentley, dated 17 January 1692/3 (Normalized) The Newton Project Home**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: bentley2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01663 --> **The Analyst: a Discourse addressed to an Infidel Mathematician**. [Source](<https://www.maths.tcd.ie/pub/HistMath/People/Berkeley/Analyst/Analyst.html>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: analyst-wilkins.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01664 --> **ia-principiamathem00newtgoog.txt**. [Source](<https://archive.org/details/principiamathem00newtgoog>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01665 --> **Front Matter to the Principia (1687) (Normalized)**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00074.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01666 --> **The Mathematical Principles of Natural Philosophy (1846)/BookI-I**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: principia1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01667 --> **De Motu Corporum (Liber Secundus) (1713) (Normalized)The Newton Project** — Isaac Newton. [Source](<https://archive.org/details/principiamathem00newtgoog>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00083.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01668 --> **The Newton Project**. [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00254>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-THEM00254.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01672 --> **Front Matter to the Principia (1713) (Normalized)**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-NATP00079.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01673 --> **The Works of George Berkeley**. [Source](<https://math.dartmouth.edu/~matc/Readers/HowManyAngels/Analyst/Analyst.html>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: analyst.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01674 --> **Original letter from Richard Bentley to Newton (Normalized)**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: np-THEM00257.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01675 --> **N O N -S T A N D A R D ANALYSIS**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: robinson.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01676 --> **Index:Principia Mathematica (Motte).djvu**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: 826ddca0.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01677 --> **The Mathematical Principles of Natural Philosophy (1846)/Book 1**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: eb57e419.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01678 --> **The Analyst**. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: adf0467e.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01680 --> **Buddhismus**. Shelf: [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+    - Shelf file: der-antichrist-20-23-de.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01681 --> **apoliteia.html**. Shelf: [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01682 --> **einleitung-de.txt**. Shelf: [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01683 --> **NIETZSCHES GESAMMELTE WERKE**. Shelf: [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+    - Shelf file: musarion-gw04-clean.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01684 --> **apoliteia-einleitung.txt**. Shelf: [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01685 --> **musarion gw04**. Shelf: [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+    - Shelf file: musarion-gw04.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01687 --> **theorem**. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: lean4.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01689 --> **CS-TSR**. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ncvbdc-malaria-situation.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01693 --> **3. Country case studies**. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: who-stephensi-india-chapter-extract.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01696 --> **Surveillance and control**. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: who-stephensi-country-experiences.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01764 --> **UNIVERSITY OF DELHI**. Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: hwp\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01795 --> **^Digitized by Google**. Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: stunde-ohne-gott-ia\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01803 --> **Supporting Information**. Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: ballad-llm-agents-supplement.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01818 --> **nn and** — 1931. [Source](<https://archive.org/details/Andreas_Salome_1931_Mein_Dank_an_Freud_k>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: mein-dank-an-freud-1931.ocr.de.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1931 in file name (1931 or later); public-domain status not established
+- <!-- record:01832 --> **Sigmund Freud: 'Lou Andreas-Salomé' (Nachruf). Internationale Zeitschrift für Psychoanalyse XXIII (1937), Heft 1, S. 5** — 1937. [Source](<https://archive.org/details/z2319371>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: freud-nachruf-lou-andreas-salome-1937.de.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1937 in file name (1931 or later); public-domain status not established
+- <!-- record:01834 --> **lyragraecabeingr01edmouoft**. [Source](<https://archive.org/details/lyragraecabeingrO1edmouoft>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: lyragraecabeingr01edmouoft\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01859 --> **BOOK: Frankenstein in Baghdad, Ahmed Saadawi, trans. Jonathan Wright (Penguin Books, 2018)**. Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: excerpt-lithub.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01860 --> **BOOK: Frankenstein in Baghdad, Ahmed Saadawi, trans. Jonathan Wright (Penguin Books, 2018), ISBN 9780143128793**. Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: excerpt-penguinrandomhouse.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01861 --> **BOOK: Sea of Rust, C. Robert Cargill (Harper Voyager US / Gollancz UK, 2017)**. Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: excerpt-hachette-uk.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01903 --> **Claude’s Constitution \\ Anthropic Skip to main content News Research Policy Commitments Company Try**. Shelf: [Leon Trotsky](<../../figures/leon-trotsky.md>).
+    - Shelf file: 15-claude-constitution-wrapped.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01907 --> **Dario Amodei — We Must Pace the Frontier Dario Amodei Contents Why Pace? Embedded Evaluators Pacing**. Shelf: [Leon Trotsky](<../../figures/leon-trotsky.md>).
+    - Shelf file: 05-amodei-pace-wrapped.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01908 --> **Leon Trotsky: More on the Suppression of Kronstadt (1938)** — 1938. Shelf: [Leon Trotsky](<../../figures/leon-trotsky.md>).
+    - Shelf file: 1938\_kronstadt2.htm.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01909 --> **Leon Trotsky: More on the Suppression of Kronstadt (1938)** — 1938. Shelf: [Leon Trotsky](<../../figures/leon-trotsky.md>).
+    - Shelf file: 1938\_kronstadt2.htm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Marxists Internet Archive transcription; underlying text is old but transcription/translation rights not stated on disk
+- <!-- record:01910 --> **Inhalt**. Shelf: [Wernher von Braun](<../../figures/wernher-von-braun.md>).
+    - Shelf file: 9783689525033\_Inhaltsverzeichnis.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01911 --> **DUCING**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: tsra\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01912 --> **Numerical Integration of the Barotropic Vorticity Equation | Tellus**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: tl.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01914 --> **ma100.mets**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: ma100.mets.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01915 --> **Werk**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: g.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01916 --> **S V E N S K A G E O F Y S I S K A F O R E N I N G E N**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: tellus.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01917 --> **Lectures on**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: problogics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01918 --> **658 The Neumann Compendium**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: survive.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01920 --> **IMPARTING IIIS MUTHEMATICAL INSIGHT TO STUDENTS, VON NEUMANN FILLS BLACKBOARD WITH SYMBOLS AS HE OUTLINES 'THE SOLUTION OF A PROULEM**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: blair.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01921 --> **computerbrain**. [Source](<https://archive.org/images/glogo.jpg>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: computerbrain\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01923 --> **(lake notice about local changes in the shared Mathlib checkout omitted)**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: compile\_output.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01924 --> **The Mathematical Principles of Natural Philosophy (1729)/Axioms, or Laws of Motion**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: motte-laws.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01925 --> **Aristote : Hermeneia (bilingue)**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: remacle9.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01926 --> **The Mathematical Principles of Natural Philosophy (1729)/Book 1/Section 1**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: t.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01927 --> **motte-sec1**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: motte-sec1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01928 --> **analyst**. [Source](<https://math.dartmouth.edu/~matc/Readers/HowManyAngels/Analyst/Analyst.html>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: analyst.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01929 --> **On Interpretation by Aristotle — Ancient Greek Text | Ancient Library**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: ancientlib.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01930 --> **acc.txt**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01931 --> **The Mathematical Principles of Natural Philosophy (1729)/Book 1 - Section 2**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: motte-s2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01933 --> **Topics by Aristotle — Ancient Greek Text | Ancient Library**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: topics.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01934 --> **On the Soul by Aristotle — Ancient Greek Text | Ancient Library**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: on-the-soul.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01935 --> **On the Heavens by Aristotle — Ancient Greek Text | Ancient Library**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: on-the-heavens.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01936 --> **Physics by Aristotle — Ancient Greek Text | Ancient Library**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: physics.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01937 --> **Parts of Animals by Aristotle — Ancient Greek Text | Ancient Library**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: parts-of-animals.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01938 --> **Nicomachean Ethics by Aristotle | Ancient Library**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: nicomachean-ethics.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01939 --> **Metaphysics by Aristotle — Ancient Greek Text | Ancient Library**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: metaphysics.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01940 --> **Categories by Aristotle — Ancient Greek Text | Ancient Library**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: categories.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01941 --> **On Interpretation by Aristotle — Ancient Greek Text | Ancient Library**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: interp.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01942 --> **Item 3: Detailed description of proposed research**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: coecke.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01943 --> **ANNALS OP MATHEMATICS**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: bvn.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01944 --> **Is logic empirical?**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: bacc.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01945 --> **The birth of quantum logic**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: lse.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01946 --> **rocks**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: rocks.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01948 --> **larson**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: larson.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01949 --> **Quantum Logic and Probability Theory (Stanford Encyclopedia of Philosophy)**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: sep\_ql.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01951 --> **ANNALS OP MATHEMATICS**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: bvn\_gwern.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01952 --> **Introduction to “The First Draft of a Report on the EDVAC”** — 1945. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1945\_First\_Draft\_Report\_EDVAC\_archive-org\_vnedvac.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1945 in file name (1931 or later); public-domain status not established
+- <!-- record:01954 --> **vN 1945 First Draft Report EDVAC archive org Smithsonian firstdraftofrepo00vonn** — 1945. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1945\_First\_Draft\_Report\_EDVAC\_archive-org\_Smithsonian\_firstdraftofrepo00vonn.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1945 in file name (1931 or later); public-domain status not established
+- <!-- record:01955 --> **ANNALS OF MATHEMATICS** — 1943. [Source](<https://archive.org/details/sim_annals-of-mathematics_1943-10_44_4>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: SIM\_annals-of-mathematics\_1943-10\_44\_4\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1943 in file name (1931 or later); public-domain status not established
+- <!-- record:01957 --> **| ANNALS OF MATHEMATICS** — 1940. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1940\_rings\_of\_operators\_III\_Annals41\_94-161\_excerpt-of-archive-org-SIM.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1940 in file name (1931 or later); public-domain status not established
+- <!-- record:01958 --> **SL Lb Vucekee** — 1945. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1945\_First\_Draft\_Report\_EDVAC\_archive-org\_Moore\_Sch\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1945 in file name (1931 or later); public-domain status not established
+- <!-- record:01959 --> **ANNALS OF MATHEMATICS** — 1936. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: MvN\_1936\_rings\_of\_operators\_I\_Annals37\_116-229\_excerpt-of-archive-org-SIM.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1936 in file name (1931 or later); public-domain status not established
+- <!-- record:01960 --> **ANNALS OF MATHEMATICS** — 1936. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: BvN\_1936\_logic\_of\_quantum\_mechanics\_Annals37\_823-843\_excerpt-of-archive-org-SIM.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1936 in file name (1931 or later); public-domain status not established
+- <!-- record:01962 --> **ANNALS OF MATHEMATICS** — 1940. [Source](<https://archive.org/details/sim_annals-of-mathematics_1940-01_41_1>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: SIM\_annals-of-mathematics\_1940-01\_41\_1\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1940 in file name (1931 or later); public-domain status not established
+- <!-- record:01963 --> **Aywats OF MaTHEMATICS** — 1936. [Source](<https://archive.org/details/TheLogicOfQuantumMechanics1936>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: SIM\_annals-of-mathematics\_1936-10\_37\_4\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1936 in file name (1931 or later); public-domain status not established
+- <!-- record:01964 --> **ANNALS OF MATHEMATICS** — 1943. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: MvN\_1943\_rings\_of\_operators\_IV\_Annals44\_716-808\_excerpt-of-archive-org-SIM.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1943 in file name (1931 or later); public-domain status not established
+- <!-- record:01966 --> **ANNALS OF MATHEMATICS** — 1936. [Source](<https://archive.org/details/sim_annals-of-mathematics_1936-01_37_1>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: SIM\_annals-of-mathematics\_1936-01\_37\_1\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1936 in file name (1931 or later); public-domain status not established
+- <!-- record:01967 --> **UNIVERSAL** — 1944. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN-M\_1944\_Theory\_of\_Games\_archive-org\_DLI\_2015.215284\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Digital Library of India scan; publication year not established from file name
+- <!-- record:01970 --> **Leo Corry**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: Corry\_von-Neumann-and-impossibility.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01986 --> **sources t**. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: t.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01991 --> **Richard Wagner's Prose Works, vol. III: The Theatre (incl. 'Judaism in Music' and 'Some Explanations concerning Judaism in Music')** — Richard Wagner, edition London: Kegan Paul, Trench, Trübner, 1894/95. [Source](<https://archive.org/details/proseworks03wagnuoft>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_prose-works\_vol3\_en\_ellis\_IA.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01993 --> **Gesammelte Schriften und Dichtungen, 2. Aufl., Bd. 9: Beethoven (1870)** — Richard Wagner, edition Leipzig: E. W. Fritzsch, 2nd ed. 1887-88, Band 9; scan from Bayerische Staatsbibliothek. [Source](<https://archive.org/details/11673948bsb>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_GSD2\_Bd09\_11673948bsb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01997 --> **Gesammelte Schriften und Dichtungen, 2. Aufl., Bd. 5: incl. Das Judenthum in der Musik (essay text as reprinted in GSD) and Das Rheingold** — Richard Wagner, edition Leipzig: E. W. Fritzsch, 2nd ed. 1887-88, Band 5; scan from Bayerische Staatsbibliothek. [Source](<https://archive.org/details/11673944bsb>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_GSD2\_Bd05\_11673944bsb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01999 --> **Gesammelte Schriften und Dichtungen, 2. Aufl., Bd. 3: Die Kunst und die Revolution; Das Kunstwerk der Zukunft; Kunst und Klima; Oper und Drama Teil I** — Richard Wagner, edition Leipzig: E. W. Fritzsch, 2nd ed. 1887-88, Band 3; scan from Bayerische Staatsbibliothek. [Source](<https://archive.org/details/11673942bsb>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_GSD2\_Bd03\_11673942bsb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:02001 --> **Gesammelte Schriften und Dichtungen, 2. Aufl., Bd. 6: Die Walküre; Siegfried; Götterdämmerung (Ring poem)** — Richard Wagner, edition Leipzig: E. W. Fritzsch, 2nd ed. 1887-88, Band 6; scan from Bayerische Staatsbibliothek. [Source](<https://archive.org/details/11673945bsb>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_GSD2\_Bd06\_11673945bsb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:02004 --> **Gesammelte Schriften und Dichtungen, 2. Aufl., Bd. 10: Religion und Kunst (1880); Parsifal (poem)** — Richard Wagner, edition Leipzig: E. W. Fritzsch, 2nd ed. 1887-88, Band 10; scan from Bayerische Staatsbibliothek. [Source](<https://archive.org/details/11673949bsb>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_GSD2\_Bd10\_11673949bsb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:02005 --> **Gesammelte Schriften und Dichtungen, 2. Aufl., Bd. 4: Oper und Drama Teile II-III; Eine Mittheilung an meine Freunde** — Richard Wagner, edition Leipzig: E. W. Fritzsch, 2nd ed. 1887-88, Band 4; scan from Bayerische Staatsbibliothek. [Source](<https://archive.org/details/11673943bsb>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_GSD2\_Bd04\_11673943bsb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:02007 --> **Gesammelte Schriften und Dichtungen, 2. Aufl., Bd. 7: Tristan und Isolde; Die Meistersinger von Nürnberg (poems)** — Richard Wagner, edition Leipzig: E. W. Fritzsch, 2nd ed. 1887-88, Band 7; scan from Bayerische Staatsbibliothek. [Source](<https://archive.org/details/11673946bsb>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_GSD2\_Bd07\_11673946bsb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:02010 --> **Gesammelte Schriften und Dichtungen, 2. Aufl., Bd. 8: Über das Dirigiren; Aufklärungen über das Judenthum in der Musik** — Richard Wagner, edition Leipzig: E. W. Fritzsch, 2nd ed. 1887-88, Band 8; scan from Bayerische Staatsbibliothek. [Source](<https://archive.org/details/11673947bsb>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_GSD2\_Bd08\_11673947bsb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:02012 --> **Ms-139a.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02013 --> **Ms-141.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02014 --> **Ts-201a2.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02015 --> **Ts-212.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02016 --> **Ts-213.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02017 --> **Ms-154.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02018 --> **Ms-115.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02019 --> **Ts-310.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02020 --> **Ms-149.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02021 --> **Ms-150.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02022 --> **Ms-148.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02023 --> **Ms-114.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02024 --> **Ts-207.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02025 --> **Ms-155.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02026 --> **Ms-153a.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02027 --> **Ms-152.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02028 --> **Ts-201a1.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02029 --> **Ms-153b.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02030 --> **Ms-156a.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02031 --> **Wittgenstein Nachlass Ms-149 \[so-called C5, continuation of Ms-148\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-149.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02032 --> **Wittgenstein Nachlass Ms-141 \[early German version of the so-called Brown Book\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.n**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-141.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02033 --> **Wittgenstein Nachlass Ts-212 \[cuttings from TSS 208, 210, and 211\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/w**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ts-212.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02034 --> **Wittgenstein Nachlass Ts-213 \[so-called Big Typescript, based on TS 212\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/trans**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ts-213.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02035 --> **Wittgenstein Nachlass Ms-156a \[source for Ts-219 and Ms-114 (first part)\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/tran**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-156a.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02036 --> **Wittgenstein Nachlass Ms-148 \[so-called C4\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjoner\].**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-148.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02037 --> **Ts-207 \[so-called Lecture on Ethics\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjoner\]. Edited**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ts-207.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02038 --> **Wittgenstein Nachlass Ts-310 \[so-called Brown Book, von Wright's copy\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transfo**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ts-310.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02039 --> **Wittgenstein Nachlass Ms-154 \[source for Ms-113\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjo**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-154.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02040 --> **Wittgenstein Nachlass Ts-201a1: Notes on Logic (BRA) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjon**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ts-201a1.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02041 --> **Wittgenstein Nachlass Ms-155 \[source for MSS 111-112\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-155.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02042 --> **Wittgenstein Nachlass Ms-153a: Anmerkungen \[source for MSS 110-112\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-153a.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02043 --> **Wittgenstein Nachlass Ms-115: XI, Philosophische Bemerkungen (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-115.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02044 --> **Wittgenstein Nachlass Ts-201a2: Notes on Logic (BRA) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjon**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ts-201a2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02045 --> **Wittgenstein Nachlass Ms-139a \[so-called Lecture on Ethics\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-139a.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02046 --> **Wittgenstein Nachlass Ms-152 \[so-called C8; source for Ms-115 (second part) and Ms-142\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://w**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-152.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02047 --> **Wittgenstein Nachlass Ms-153b \[continuation of Ms-153a; source for MSS 112-113\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.n**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-153b.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02048 --> **Wittgenstein Nachlass Ms-114: X, Philosophische Grammatik (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?mo**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-114.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02049 --> **Wittgenstein Nachlass Ms-150 \[so-called C6\] (WL) - The Bergen Nachlass Edition in Interactive Dynamic Presentation (IDP). \[http://wittgensteinonline.no/://wab.uib.no/transform/wab.php?modus=opsjoner\].**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Ms-150.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02055 --> **author: Ludwig Wittgenstein** — 1922. [Source](<https://github.com/wittgenstein-project/wittgenstein-published-works>). Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: lwp-1922-logisch-philosophische-abhandlung.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02060 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: philosophische-untersuchungen.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02061 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: vortrag-ueber-ethik.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02062 --> **author: Ludwig Wittgenstein**. [Source](<https://www.wittgensteinproject.org/w/images/1/1b/W%C3%B6rterbuch_f%C3%BCr_Volks-_und_B%C3%BCrgerschulen.pdf>). Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: woerterbuch-fuer-volksschulen.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02063 --> **author: Ludwig Wittgenstein** — 1914. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: tagebuecher-1914-1916.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02064 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: vermischte-bemerkungen.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02065 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: bemerkungen-ueber-die-farben.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02066 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: zettel.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02067 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: bemerkungen-ueber-frazers-golden-bough.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02068 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ueber-gewissheit.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02069 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: blue-book.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02070 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: notes-dictated-to-moore.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02071 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: notes-on-logic.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02072 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: letter-to-the-editor-of-mind.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02073 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: lecture-on-ethics.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02074 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: some-remarks-on-logical-form.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02075 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: review-of-coffey-science-of-logic.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02076 --> **author: Ludwig Wittgenstein**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: brown-book.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02077 --> **ms-177.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02078 --> **text w ph**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-ph.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02079 --> **text w pi**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-pi.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02080 --> **ms-125.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02081 --> **ms-102.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02082 --> **ts-227a.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02083 --> **ts-213.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02084 --> **w rfm 2**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02085 --> **text w nb**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-nb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02086 --> **ms-174.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02087 --> **ms-162a.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02088 --> **ms-164.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02089 --> **Tractatus Logico-Philosophicus**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-tlp-en.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02090 --> **ms-172.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02091 --> **w tlp**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-tlp.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02092 --> **ts-222.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02093 --> **w rfm 6**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-6.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02094 --> **ms-162b.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02095 --> **w bbb**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-bbb.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02096 --> **text w z**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-z.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02097 --> **ts-224.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02098 --> **ms-122.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02099 --> **w rfm 4**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-4.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02100 --> **ms-176.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02101 --> **ms-101.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02102 --> **\[iiir-1\]**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-124.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02103 --> **ms-175.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02104 --> **2.1 We make to ourselves pictures of facts.**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: tlp-key-en.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02105 --> **text w oc**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-oc.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02106 --> **w rfm 1 app 3**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-1-app-3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02107 --> **w rfm 5**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-5.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02108 --> **ms-173.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02109 --> **w rfm 3**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02110 --> **w ppf**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-ppf.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02111 --> **ms-123.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02112 --> **text w pr**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-pr.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02113 --> **ms-163.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02114 --> **w rfm 1**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02115 --> **ms-127.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02116 --> **text w le**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-le.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02117 --> **w rfm 7**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-7.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02118 --> **ms-117.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02119 --> **ms-126.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02120 --> **ms-121.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02121 --> **ts-223.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02122 --> **\[iiir-1\]**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-103.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02123 --> **w rfm 1 app 2**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-1-app-2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02124 --> **ms-161.txt**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02125 --> **w rfm 1 app 1**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-1-app-1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02126 --> **Ms-124 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-124.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02127 --> **Ms-163 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-163.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02128 --> **Bemerkungen über die Grundlagen der Mathematik – I – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-1.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02129 --> **Ts-222 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ts-222.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02130 --> **Bemerkungen über die Grundlagen der Mathematik – IV – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-4.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02131 --> **Zettel – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-z.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02132 --> **Ms-161 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-161.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02133 --> **Philosophie – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-ph.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02134 --> **Bemerkungen über die Grundlagen der Mathematik – I App III – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-1-app-3.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02135 --> **Ms-101 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-101.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02136 --> **Ms-162a – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-162a.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02137 --> **Ms-123 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-123.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02138 --> **Ms-164 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-164.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02139 --> **Philosophische Grammatik – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-pg.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02140 --> **Bemerkungen über die Grundlagen der Mathematik – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02141 --> **A Lecture on Ethics – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-le.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02142 --> **Ms-125 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-125.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02143 --> **Bemerkungen über die Grundlagen der Mathematik – VII – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-7.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02144 --> **Ms-162b – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-162b.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02145 --> **Ms-127 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-127.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02146 --> **Ms-103 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-103.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02147 --> **Ms-172 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-172.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02148 --> **Tagebücher 1914–1916 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-nb.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02149 --> **Bemerkungen über die Grundlagen der Mathematik – V – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-5.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02150 --> **Philosophie der Psychologie – Ein Fragment – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-ppf.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02151 --> **Ts-227a – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ts-227a.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02152 --> **Ts-213 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ts-213.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02153 --> **Bemerkungen über die Grundlagen der Mathematik – VI – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-6.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02154 --> **Bemerkungen über die Grundlagen der Mathematik – I App I – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-1-app-1.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02155 --> **Ms-102 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-102.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02156 --> **Ms-173 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-173.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02157 --> **Ts-223 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ts-223.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02158 --> **Ms-121 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-121.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02159 --> **Logisch-philosophische Abhandlung – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-tlp.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02160 --> **Ms-174 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-174.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02161 --> **The Blue and Brown Books – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-bbb.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02162 --> **Ms-122 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-122.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02163 --> **Ms-126 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-126.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02164 --> **Bemerkungen über die Grundlagen der Mathematik – I App II – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-1-app-2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02165 --> **Ts-224 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ts-224.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02166 --> **Ms-177 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-177.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02167 --> **Bemerkungen über die Grundlagen der Mathematik – II – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02168 --> **Philosophische Bemerkungen – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-pr.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02169 --> **Ms-176 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-176.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02170 --> **Über Gewißheit – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-oc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02171 --> **Bemerkungen über die Grundlagen der Mathematik – III – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-rfm-3.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02172 --> **Ms-117 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-117.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02173 --> **Philosophische Untersuchungen – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: w-pi.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:02174 --> **Ms-175 – Wittgenstein’s Writings**. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: ms-175.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established

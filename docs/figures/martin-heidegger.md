@@ -1,0 +1,276 @@
+# Martin Heidegger
+
+**Card:** [XIII · Death](<../indexes/by-card.md#xiii-death>)
+
+Martin Heidegger (1889–1976), German philosopher, author of Being and Time and later essays on technology, language and poetry.
+
+## Source shelf
+
+### Copyrighted
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:00754 --> **arXiv Query: search\_query=&id\_list=2410.10135&start=0&max\_results=10**.
+    - Shelf file: arxiv-2410.10135.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00756 --> **arXiv Query: search\_query=&id\_list=2507.04719&start=0&max\_results=10**.
+    - Shelf file: arxiv-2507.04719.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00757 --> **arXiv Query: search\_query=&id\_list=2403.18120&start=0&max\_results=10**.
+    - Shelf file: arxiv-2403.18120.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00758 --> **arXiv Query: search\_query=&id\_list=2406.01940&start=0&max\_results=10**.
+    - Shelf file: arxiv-2406.01940.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00759 --> **arXiv Query: search\_query=&id\_list=2302.12433&start=0&max\_results=10**.
+    - Shelf file: arxiv-2302.12433.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00761 --> **arXiv Query: search\_query=&id\_list=2511.03108&start=0&max\_results=10**.
+    - Shelf file: arxiv-2511.03108.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00762 --> **arXiv Query: search\_query=&id\_list=2406.07222&start=0&max\_results=10**.
+    - Shelf file: arxiv-2406.07222.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00764 --> **arXiv Query: search\_query=&id\_list=2109.00110&start=0&max\_results=10**.
+    - Shelf file: arxiv-2109.00110.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00765 --> **arXiv Query: search\_query=&id\_list=2205.12615&start=0&max\_results=10**.
+    - Shelf file: arxiv-2205.12615.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:00767 --> **mdpi death of god**.
+    - Shelf file: mdpi-death-of-god.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00768 --> **Bibliography of Martin Heidegger’s Writings** — 2020.
+    - Shelf file: polt-bibliography-2020.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2020 in file name; modern publication, presumed copyrighted
+- <!-- record:00769 --> **Stanford Encyclopedia of Philosophy**.
+    - Shelf file: sep-nietzsche.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00777 --> **EINE VERLÄSSLICHE AUSGABE** — 2021.
+    - Shelf file: klostermann-HGA-catalog-2021.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2021 in file name; modern publication, presumed copyrighted
+- <!-- record:00779 --> **Toggle the table of contents**.
+    - Shelf file: wiki-black-notebooks.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:00781 --> **Heidegger and Nietzsche**.
+    - Shelf file: wiki-h-and-n.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:00782 --> **Page image: https://plato.stanford.edu/symbols/sep-man-red.png**. [Source](<https://plato.stanford.edu/entries/heidegger/>).
+    - Shelf file: sep-heidegger.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:00784 --> **Toggle the table of contents**.
+    - Shelf file: wiki-heidegger.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:00788 --> **Heidegger’s Nietzsche and The Origin of the** — 2022.
+    - Shelf file: elkayam-JSP-2022.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2022 in file name; modern publication, presumed copyrighted
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:00750 --> **prior.1.i**.
+    - Shelf file: prior.1.i.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00751 --> **politics.1.one**.
+    - Shelf file: politics.1.one.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00752 --> **posterior.2.ii**.
+    - Shelf file: posterior.2.ii.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00753 --> **physics.2.ii**.
+    - Shelf file: physics.2.ii.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00755 --> **metaphysics.4.iv**.
+    - Shelf file: metaphysics.4.iv.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00760 --> **interpretation.1.1**.
+    - Shelf file: interpretation.1.1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00763 --> **categories.1.1**.
+    - Shelf file: categories.1.1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00766 --> **WHO IS NIETZSCHE'S**. [Source](<https://www.bard.edu/library/pdfs/archives/Heidegger-Who_is_Neitzsches_Zarathustra.pdf>).
+    - Shelf file: bard-who-is-nietzsches-zarathustra.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00770 --> **spiegel interview**.
+    - Shelf file: spiegel-interview.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00771 --> **1. Home**.
+    - Shelf file: ndpr-GA46.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00772 --> **Andrew J. Mitchell - Nihilism in Transition**.
+    - Shelf file: mitchell-nihilism-in-transition.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00773 --> **Bibliography of Martin Heidegger’s Writings**.
+    - Shelf file: polt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00774 --> **WHO IS NIETZSCHE'S**. [Source](<https://www.bard.edu/library/pdfs/archives/Heidegger-Who_is_Neitzsches_Zarathustra.pdf>).
+    - Shelf file: z-raw.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00775 --> **EPT 2/1 articles**.
+    - Shelf file: elden-taking-the-measure.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00776 --> **Page image: https://heideggerswritings.org/wp-content/uploads/2026/03/Heidegger-768x166.png**.
+    - Shelf file: heideggerswritings-ga.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00778 --> **A Thousand Year Conclusion? Machination and Calculation in the Nietzsche lectures**.
+    - Shelf file: elden-hn.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00780 --> **A Thousand Year Conclusion? Machination and Calculation in the Nietzsche lectures**.
+    - Shelf file: elden-heidegger-und-nietzsche.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00783 --> **elden tm**.
+    - Shelf file: elden-tm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00785 --> **Martin Heidegger (1889–1976)**.
+    - Shelf file: iep-heidegger.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00786 --> **WHO IS NIETZSCHE'S**.
+    - Shelf file: zarathustra.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00787 --> **Nihilism in Transition: From Heidegger’s Nietzsche Lectures to the Four Notebooks**.
+    - Shelf file: mitchell.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00789 --> **Heidegger’s Nietzsche and The Origin of the**.
+    - Shelf file: elkayam.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00790 --> **| WHO IS NIETZSCHE'S**.
+    - Shelf file: zarathustra.flat.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00791 --> **Page image: https://www.beyng.com/images/LaterMH.jpg**.
+    - Shelf file: qct-beyng-check.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02512 --> <!-- house:02512 --> **99-verdict.md** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/parts/99-verdict.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02516 --> <!-- house:02516 --> **I. Was Lean stehen lässt — What Lean leaves standing** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-formalization-essays/essays/01-what-lean-leaves-standing.md>).
+    - Shelf file: 01-what-lean-leaves-standing.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02518 --> <!-- house:02518 --> **II. Wie das Modell es macht — How the model does it** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-formalization-essays/essays/02-how-the-model-does-it.md>).
+    - Shelf file: 02-how-the-model-does-it.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02515 --> <!-- house:02515 --> **III. Wo es scheitert, und warum — Where it fails, and why** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-formalization-essays/essays/03-where-it-fails.md>).
+    - Shelf file: 03-where-it-fails.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02519 --> <!-- house:02519 --> **IV. Wer sieht nach? — Who looks?** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-formalization-essays/essays/04-who-looks.md>).
+    - Shelf file: 04-who-looks.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02521 --> <!-- house:02521 --> **Political-historical honesty brief — Martin Heidegger** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-grounding/HISTORY.md>).
+    - Shelf file: HISTORY.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02513 --> <!-- house:02513 --> **Punkt für Punkt: Die zwölf Aristoteles-Vorlesungen, gelesen vom Heidegger-Likeness — Point by point: the twelve Aristotle lectures, read by the Heidegger likeness** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/parts/00-intro.md>).
+    - Shelf file: 00-intro.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02520 --> <!-- house:02520 --> **Reply to Hannah Arendt (draft, sendable)** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-grounding/REPLY_TO_HANNAH.md>).
+    - Shelf file: REPLY\_TO\_HANNAH.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02514 --> <!-- house:02514 --> **RESULTS — the experiment behind the essays** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-formalization-essays/RESULTS.md>).
+    - Shelf file: RESULTS.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02517 --> <!-- house:02517 --> **V. Gestell oder Hilfe? — Enframing, or help?** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-formalization-essays/essays/05-enframing-or-help.md>).
+    - Shelf file: 05-enframing-or-help.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02502 --> <!-- house:02502 --> **Vortrag I: Was als Beweis gilt — Talk I: What Counts as Proof** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/01-what-counts-as-proof.md>).
+    - Shelf file: 01-what-counts-as-proof.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02500 --> <!-- house:02500 --> **Vortrag II: Der Syllogismus in der Maschine — Talk II: The Syllogism by Machine** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/02-the-syllogism-by-machine.md>).
+    - Shelf file: 02-the-syllogism-by-machine.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02503 --> <!-- house:02503 --> **Vortrag III: Existenzannahme und Reductio — Talk III: Existential Import and the Reductio Step** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/03-existential-import-and-the-reductio-step.md>).
+    - Shelf file: 03-existential-import-and-the-reductio-step.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02507 --> <!-- house:02507 --> **Vortrag IV: Widerspruch und ausgeschlossenes Drittes — Talk IV: Non-Contradiction and Excluded Middle** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/04-non-contradiction-and-excluded-middle.md>).
+    - Shelf file: 04-non-contradiction-and-excluded-middle.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02511 --> <!-- house:02511 --> **Vortrag IX: Was sich nicht beweisen lässt — Talk IX: What Cannot Be Demonstrated** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/09-what-cannot-be-demonstrated.md>).
+    - Shelf file: 09-what-cannot-be-demonstrated.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02499 --> <!-- house:02499 --> **Vortrag V: Die Seeschlacht und die Modalität — Talk V: The Sea Battle and Modality** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/05-the-sea-battle-and-modality.md>).
+    - Shelf file: 05-the-sea-battle-and-modality.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02506 --> <!-- house:02506 --> **Vortrag VI: Das Unendliche — Talk VI: The Infinite** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/06-the-infinite.md>).
+    - Shelf file: 06-the-infinite.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02501 --> <!-- house:02501 --> **Vortrag VII: Das Kontinuum — Talk VII: The Continuum** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/07-the-continuum.md>).
+    - Shelf file: 07-the-continuum.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02510 --> <!-- house:02510 --> **Vortrag VIII: Kategorien und Typen — Talk VIII: Categories and Types** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/08-categories-and-types.md>).
+    - Shelf file: 08-categories-and-types.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02505 --> <!-- house:02505 --> **Vortrag X: Ursachen, Zufall und zureichender Grund — Talk X: Causes, Chance and Sufficient Reason** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/10-causes-chance-and-sufficient-reason.md>).
+    - Shelf file: 10-causes-chance-and-sufficient-reason.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02504 --> <!-- house:02504 --> **Vortrag XI: Gegen Gödels Platonismus — Talk XI: Mathematical Objects, Against Gödel's Platonism** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/11-against-godels-platonism.md>).
+    - Shelf file: 11-against-godels-platonism.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02498 --> <!-- house:02498 --> **Vortrag XII: Irrtum, Korrektur und Urteil — Talk XII: Error, Correction and the Verdict** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/12-error-correction-and-the-verdict.md>).
+    - Shelf file: 12-error-correction-and-the-verdict.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02508 --> <!-- house:02508 --> **Vortrag XIII: Das Gesamturteil und der Nachtrag — Talk XIII: The Overall Verdict and the Addendum** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/13-the-verdict-and-the-addendum.md>).
+    - Shelf file: 13-the-verdict-and-the-addendum.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02226 --> <!-- house:02226 --> **Was der Beweisprüfer stehen lässt — What the proof checker leaves standing** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/aristotle-lectures/responses/heidegger-essays-llm-meaning.md>).
+    - Shelf file: heidegger-essays-llm-meaning.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02221 --> <!-- house:02221 --> **Was der Beweisprüfer zeigt, und was nicht — What the proof checker shows, and what it doesn't** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/aristotle-lectures/responses/heidegger.md>).
+    - Shelf file: heidegger.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02509 --> <!-- house:02509 --> **Zum Hören: Einführung — For listening: Introduction** — Martin Heidegger (working likeness), 2026-12-11. [Read writing](<../house-writings/martin-heidegger/heidegger-aristotle-analysis/talks/00-intro.md>).
+    - Shelf file: 00-intro.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02862 --> <!-- house:02862 --> **Chamber II Check — Martin Heidegger (Being, Nothingness, \*Anattā\*, \*Suññatā\*)** — Martin Heidegger (working likeness), 2026-12-12. [Read writing](<../house-writings/martin-heidegger/siddhartha-seed/CHECK-heidegger.md>).
+    - Shelf file: CHECK-heidegger.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Works the shelf notes as not yet fetched.
+
+- <!-- missing:00075 --> Nothing from the 1936–46 Nietzsche lectures, in German or English, could be obtained legitimately in text form. Missing in particular: all of Neske 1961 / GA 6.1–6.2; GA 43, 44, 46, 47, 48, 50, 87; Krell's volumes and Analyses; Lovitt's "God Is Dead" and the Gray What Is Called Thinking? text (beyond fragments); Fried's Appendix; Krell's Editor's Preface.

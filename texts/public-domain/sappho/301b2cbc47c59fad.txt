@@ -1,0 +1,58 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: sap me06
+Author: (not recorded)
+Figure: Sappho
+Card: Queen of Cups
+Date: (not recorded)
+Edition: LP/Voigt-type compilation; see README.txt
+Source URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me06.html
+Refetch URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me06.html
+Rights: public-domain
+Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+Catalog SHA-256: 301b2cbc47c59fadf0e5a1647d7151ea18e9a6243a97fc40d389ec0603b82274
+Fetched SHA-256: 46b6fd4e9ade76a63752445eb94af9a3f2575d2d8a7516a9e644eb3d8cbbd6e2
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+<<< operis index   <<< retro   porro >>>
+
+BIBLIOTHECA AUGUSTANA
+
+ 
+
+Sappho
+
+ca. 630 - post 590
+
+	 
+
+Μελῶν ς´
+
+ 
+
+D. 85 - D. 113
+
+L.-P. 99
+
+ 
+
+___________________________________________________
+
+ 
+
+ 
+
+	 
+
+ 
+
+ 
+
+Fragmenta desunt.
+
+ 
+
+<<< operis index   <<< retro   porro >>>

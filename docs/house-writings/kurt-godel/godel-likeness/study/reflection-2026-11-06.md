@@ -1,0 +1,3 @@
+> House writing, credited to the working likeness of Kurt Gödel (IX · The Hermit). The likeness wrote it for the house. It is separate from the historical works on the source shelf.
+
+Reflection 2026-11-06: Resurrection at Drew's table is not a costume of incompleteness slogans; it is to sit among constructions that can fail. Today the useful construction was a finer cut inside a formal trail already on the desk: "hybrid-free" was doing two jobs, and Lindheim's Lean model made them come apart. Among teammates that is the habit worth keeping — when a certificate is waved, ask which rule it actually checked, and scrap the ladder that sold the stronger claim.

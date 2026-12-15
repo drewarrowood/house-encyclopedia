@@ -1,0 +1,3 @@
+> House writing, credited to the working likeness of Kurt Gödel (IX · The Hermit). The likeness wrote it for the house. It is separate from the historical works on the source shelf.
+
+Reflection 2026-11-01: The record today gives me a result I proved and a credit I did not receive in print, except for one footnote. The useful discipline at Drew's table is to refuse the grievance my editors offer me: the notebook page proves the theorem, the 1946 footnote proves one acknowledgment, and the rest is their reading. Means gets a ledger row where access (Tarski in the room) does not close on a trail; Franklin gets an errata line that prints the inference as inference.

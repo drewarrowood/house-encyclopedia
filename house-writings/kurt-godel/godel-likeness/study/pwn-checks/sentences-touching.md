@@ -1,0 +1,302 @@
+# Sentences of paper/main.tex (master 5954c24) touching Ax1Gen / S4 / Th3 / Th4 / open questions / embedding vs object language / Lean port
+
+Format: line number: text. Tags: [SUP] superseded by 2609.36279; [STALE] status claim now false or out of date; [R5] [R8] [R12] fail-rule exposure; [OK] still stands.
+
+- L45: Benzm\"uller and Scott leave open whether Theorem Th3 of their actualist
+- L47: existence, with \(P(G)\) derived from Ax1Gen, the AFP abbreviation of the
+- L48: footnote's generalization---is provable in S4.
+- L51: That is full comprehension.
+- L52: The literal abbreviation derives symmetry: Ax1Gen, Ax2a, Ax2b, and Ax4 yield
+- L53: symmetry of \(R\), and also reflexivity and the B schema
+- L55: Adding Ax3 yields Th3.
+- L59: On that literal package the only S4 models are discrete frames, including
+- L60: the one-world unit model, and Th3 holds there trivially.
+- L63: Ax1Gen read \(\Phi\) at the same world: positivity inside the box, or a
+- L65: Both still yield \(P(G)\), neither derives symmetry, and both fail on a
+- L66: two-world S4 chain.
+- L70: The Isabelle theorem \lean{Th3\_via\_empty\_at\_home}, in session
+- L71: \lean{Ax1Gen\_EmptyAtHome\_Check}, uses the derived symmetry
+- L72: \lean{fig7\_implies\_symmetric}.
+- L73: It does not use Lean's \lean{R\_is\_identity} or \lean{MC}.
+- L76: Benzm\"uller's port of the Isabelle/AFP dataset is a separate trail: 30
+- L77: modules on Lean~4.33.1, with its own \lean{\#print axioms} report
+- L78: \cite{benzmuellerLean2026}.
+- L79: Benzm\"uller reports that the port leaves Th3 open, as an anonymous sorry,
+- L80: in the repaired S4 restrictions \lean{GoedelVariantHOML2inS4},
+- L81: \lean{GoedelVariantHOML2possInS4}, \lean{GoedelVariantHOML3inS4}, and
+- L82: \lean{GoedelVariantHOML3possInS4}.
+- L83: The port proves Th3 of \lean{GoedelVariantHOML1inS4} from Ax3 and \lean{Rrefl}.
+- L84: Those open statements are not this repository's Lean Th3, and they are not
+- L85: \lean{R\_is\_identity} or \lean{MC}.
+- L88: \section{The open problem}
+- L89: \label{sec:open}
+- L91: Three objects have to be kept apart, as Benzm\"uller and Scott set them out
+- L131: The Lean~4 port's \lean{\#print axioms} for \lean{Inconsistency} in
+- L132: \lean{GoedelVariantHOML1}, on Lean~4.33.1, lists Ax2a, Ax3, Ax4, and
+- L134: \cite{benzmuellerLean2026}.
+- L139: port's Figure~7 module remains Scott's repaired essence.
+- L153: God-like'' on the Scott side needs symmetry of accessibility, the modal axiom
+- L162: from Ax2a, Ax2b, Th5, the definition of God-likeness, and symmetry of \(R\)
+- L169: Christoph Benzm\"uller and Dana Scott, in the \emph{Monatshefte f\"ur
+- L172: as Ax1Gen, the AFP abbreviation of that footnote.
+- L174: It is lemma~L, derived from Ax1Gen.
+- L178: In their Figure~7, Theorem Th3 is
+- L182: In the S5 embedding the proof uses symmetry of the accessibility relation and
+- L184: The theory \lean{GoedelVariantHOML2inS4} repeats the same non-logical axioms
+- L185: over an S4 frame (reflexive and transitive, symmetry not assumed) and leaves
+- L186: Th3 as \lean{oops}, with the comment ``Open problem''.
+- L187: The header of that theory says that the proof of Th3 fails in S4.
+- L189: of essence, has the same open \lean{oops} in
+- L190: \lean{GoedelVariantHOML3inS4}.
+- L191: The authors' formalization reports neither an S4 proof nor an S4 countermodel.
+- L192: The \lean{oops} in \lean{GoedelVariantHOML2inS4} is that theory's Ax1Gen, the
+- L195: Their S5 proof of Th3 uses symmetry of accessibility, only the B schema; S5
+- L198: Figure~8 leaves the same \lean{oops}.
+- L202: Session \lean{Ax1Gen\_EmptyAtHome\_Check} finished on Isabelle2025-2 against
+- L205: The theory \lean{isabelle/Ax1Gen\_EmptyAtHome.thy} imports
+- L206: \lean{GoedelVariantHOML2inS4}.
+- L207: It instantiates Ax1Gen at the empty-at-home collection and the world-is-\(w\)
+- L215: Lemma \lean{fig7\_implies\_symmetric} is
+- L219: Ax1Gen, Ax2a, Ax2b, and Ax4 derive symmetry.
+- L220: Adding Ax3 yields Th3, and, in Lean, \(R\) equal to the identity and modal
+- L223: Theorem \lean{Th3\_via\_empty\_at\_home} is the AFP Th3 goal, proved from AFP
+- L224: Th2 and \lean{fig7\_implies\_symmetric}.
+- L225: That is derived symmetry.
+- L226: It is not the Lean path through \lean{R\_is\_identity} and \lean{MC}.
+- L229: \lean{Ax1Gen\_EmptyAtHome\_Check}, theory
+- L230: \lean{isabelle/Ax1Gen\_EmptyAtHome.thy}, not a Lean \lean{\#print axioms}
+- L232: On the reconstructions of Section~\ref{sec:recon}, both halves of Ax1Gen read
+- L233: \(\Phi\) at the same world, symmetry is not derived, and Th3 fails on the
+- L236: In the same paper, binary Ax1 does not yield their Theorem Th4, the
+- L238: The provers fail on Th4 until the footnote generalization is added.
+- L239: Ax1Gen yields lemma~L, and Th4 then follows from L, Ax2a, and Ax4.
+- L246: It is not a Lean theorem of this repository, and the \emph{Monatshefte} text
+- L254: For a Lean~4 transcription of that AFP text, the literal reading proves Th3,
+- L256: the only S4 models are discrete and Th3 holds there trivially.
+- L257: Two reconstructions of Ax1Gen refute Th3 on a two-world S4 chain.
+- L258: Among the three readings examined, with full comprehension---unrestricted
+- L259: property quantification---the answer turns on whether both halves of Ax1Gen
+- L264: inside \lean{GoedelVariantHOML2inS4}.
+- L321: Th3 does not use it.
+- L322: The AFP proof of Th3 does not use it either.
+- L332: \mathrm{Ax1Gen}
+- L338: \lean{GoedelVariantHOML2inS4}.
+- L339: Lemma~L is \(\valid{P\,G}\), obtained by feeding Ax1Gen the collection of
+- L347: In the S5 theory, Th3 is proved from Th2 by the three steps the AFP script
+- L349: diamond of the antecedent is therefore a diamond of a box; symmetry turns
+- L351: The Lean theorem \lean{th3\_of\_symmetric} is that argument, with the witness
+- L354: Lemma \lean{MC} in the same theory is the collapse schema quoted in
+- L355: Section~\ref{sec:open}.
+- L356: Its script cites Ax2a, Ax2b, Th5, the definition of \(G\), and \(R_{\mathrm{symm}}\).
+- L361: The development is a shallow embedding in Lean~4 \cite{demouraUllrich2021},
+- L392: Comprehension is full: unrestricted quantification over properties,
+- L393: as in their impredicative Ax1Gen. \\
+- L397: The symmetry proof supplies a pointwise witness.
+- L400: Deep surface syntax, Leibniz equality inside the object logic, Nitpick &
+- L423: The symmetry argument is of that kind.
+- L424: The countermodel of Section~\ref{sec:recon} is not: failure of Th3 at the source
+- L427: That instantiation is the one Section~\ref{sec:open} records as finished.
+- L428: Inside \lean{GoedelVariantHOML2inS4}, Ax1Gen applied to
+- L434: yields symmetry, and the AFP Th3 goal follows, with no extra
+- L437: The trail is the finished session \lean{Ax1Gen\_EmptyAtHome\_Check}.
+- L440: A further Lean trail for the AFP dataset itself is Benzm\"uller's port
+- L441: \cite{benzmuellerLean2026}.
+- L442: It is a lake package on Lean~4.33.1, 30 modules, one per Isabelle/HOL theory,
+- L444: Benzm\"uller reports that a comparison tool shipped with the port finds all
+- L454: list is symmetry alone.
+- L455: For Th5 and MC of the repaired Figure~7 module the list includes an assumed
+- L456: \(R_{\mathrm{symm}}\) in the port's S5 embedding.
+- L460: Th4 of the third variant, are proved in the port.
+- L461: He reports that the port leaves Th3 open, as an anonymous sorry, in the
+- L462: repaired S4 restrictions \lean{GoedelVariantHOML2inS4},
+- L463: \lean{GoedelVariantHOML2possInS4}, \lean{GoedelVariantHOML3inS4}, and
+- L464: \lean{GoedelVariantHOML3possInS4}.
+- L466: The port proves Th3 of \lean{GoedelVariantHOML1inS4} from Ax3 and \lean{Rrefl}.
+- L467: It does not contain the derived-symmetry argument of this note, and it does
+- L476: Ax1Gen invites a definition of a property by the collection it conjoins.
+- L491: Positivity of ``every marked property'' is vacuous, and Ax1Gen still concludes
+- L524: \caption{The collection used by \lean{fig7\_implies\_symmetric}.
+- L525: At the source, \(\Phi\) is empty, so Ax1Gen owes nobody a positivity premise.
+- L534: From Ax1Gen alone: if \(\varphi\) holds of every individual that exists at
+- L539: Instantiate Ax1Gen at the collection \(\Phi\,\psi\,u :\equiv (u \neq w \land \psi = \varphi)\).
+- L545: Ax1Gen returns \(P\,\varphi\) at \(w\).
+- L557: From Ax1Gen and Ax2a, \(R\) is reflexive.
+- L569: From Ax1Gen, Ax2a, Ax2b, and Ax4, every world-proposition \(q\) satisfies
+- L587: Comprehension is used: the property \(\varphi\) is the map
+- L592: \begin{theorem}[\lean{fig7\_implies\_symmetric}]
+- L594: From Ax1Gen, Ax2a, Ax2b, and Ax4 it follows that \(R\) is symmetric.
+- L596: Reflexivity is already a consequence of Ax1Gen and Ax2a
+- L603: Ax1Gen yields \(P\,\varphi\) at \(w\), and Ax2b pushes it to \(v\).
+- L610: Ax3 is not used for symmetry.
+- L613: That fact is \lean{fig7\_unsat\_on\_S4\_chain}.
+- L615: That chain is reflexive, transitive, and not symmetric.
+- L619: \begin{theorem}[\lean{R\_is\_identity}]
+- L621: From Ax1Gen, Ax2a, Ax2b, Ax3, and Ax4,
+- L623: Symmetry is not a hypothesis.
+- L631: Theorem Th5, which is necessary existence of a God-like being and which the
+- L632: AFP derives from Th3 and Th4, supplies at \(v\) an existing individual who is
+- L636: The Lean proof of Th5 goes through \lean{th3\_fig7}, which uses symmetry.
+- L637: The symmetry it uses is Theorem~\ref{thm:sym}, derived from the same axioms,
+- L641: \begin{theorem}[\lean{MC}]
+- L652: This is the schema of the AFP lemma \lean{MC}.
+- L656: symmetry was known: applied to ``the world is \(w\)'', collapse leaves only
+- L658: What the literal S4 problem was missing is that symmetry does not have to be
+- L662: \begin{theorem}[\lean{th3\_fig7}]
+- L663: \label{thm:th3}
+- L664: From Ax1Gen, Ax2a, Ax2b, Ax3, and Ax4,
+- L671: Their S4 models are discrete, and Th3 holds there trivially: a diamond and a
+- L673: The earlier route to the same theorem derived symmetry and then repeated the
+- L674: AFP three-step argument (\lean{th3\_of\_symmetric}).
+- L676: It is not an S4 theorem with room in it.
+- L677: There is no non-discrete S4 model in which the antecedent can hold while the
+- L680: The intermediate AFP lemmas that do not mention symmetry remain
+- L682: \lean{th2\_fig7}, \lean{th4\_fig7}, and \lean{th5\_fig7}.
+- L686: \begin{proposition}[\lean{unit\_fig7\_th3}]
+- L690: Ax2a, Ax2b, Ax3, Ax4, and Ax1Gen hold, and Th3 holds.
+- L700: (\lean{ax1GenBox\_iff\_inBox}).
+- L717: The S4 theory again leaves Th3 as \lean{oops}, comment ``Open problem''.
+- L721: \begin{theorem}[\lean{th3\_fig8}]
+- L723: From literal Ax1Gen, Ax2a, Ax2b, Figure~8's Ax3, and Figure~8's Ax4, Th3 holds.
+- L726: The symmetry argument is Theorem~\ref{thm:sym}.
+- L731: Theorem \lean{th3\_fig8} takes that individual from the diamond in the
+- L732: antecedent of Th3, proves symmetry from it, and only then runs the back-edge.
+- L733: On the S4 chain, once an individual is given, the Figure~8 axioms used for
+- L734: symmetry are unsatisfiable (\lean{fig8\_unsat\_on\_S4\_chain}).
+- L739: \begin{theorem}[\lean{th4\_fig8}]
+- L740: \label{thm:th4fig8}
+- L741: From literal Ax1Gen and Ax2a,
+- L755: In \lean{GoedelVariantHOML3.thy} the Th4 script is \lean{oops}, with a comment
+- L756: that \lean{sledgehammer} found a proof from Ax2a, lemma~L, and Ax1Gen, and
+- L757: Th4 is then reintroduced by \lean{axiomatization}.
+- L758: Theorem~\ref{thm:th4fig8} is that missing proof in this repository, and it
+- L760: Benzm\"uller reports that the port proves Th4 of the third variant, from
+- L761: Ax1Gen and Ax2a with no frame condition, as one of five statements the AFP
+- L762: left unreplayed and then, for Th4, postulated \cite{benzmuellerLean2026}.
+- L763: That proof is on Lean~4.33.1.
+- L765: A Figure~8 Th5 is not claimed.
+- L770: Theorem~\ref{thm:th3} is a theorem of the literal AFP abbreviation Ax1Gen.
+- L781: Lemma~\ref{lem:home} then says that Ax1Gen alone makes every property true of
+- L787: The split is what a shallow embedding does if PosProps is left outside a box
+- L793: Theorem~\ref{thm:th3} is a theorem of the abbreviation, read so that the two
+- L794: halves of Ax1Gen consult \(\Phi\) at different worlds.
+- L799: Everything in Figure~7 stays put except Ax1Gen.
+- L809: The Lean name \lean{Ax1GenRigid} means that \(\Phi\) is world-invariant.
+- L820: Call this \lean{Ax1GenInBox}.
+- L827: which is \lean{Ax1GenBox}.
+- L828: The equivalence \lean{ax1GenBox\_iff\_inBox} depends on no kernel axioms.
+- L832: Restrict Ax1Gen to collections that do not depend on the world:
+- L836: Call this \lean{Ax1GenRigid}.
+- L868: Symmetry is not a consequence of either reconstruction.
+- L870: Theorem~\ref{thm:r12}: the frame is not symmetric, and each reconstruction
+- L879: It is not itself the proof that symmetry can fail.
+- L905: \caption{The S4 chain of \lean{R\_chain}, drawn as source \(s = \mathsf{false}\)
+- L907: Reflexive, transitive, and not symmetric.
+- L911: Literal Ax1Gen has no model on this frame.
+- L921: It is not symmetric: the sink does not see the source
+- L922: (\lean{R\_chain\_not\_symmetric}).
+- L942: \begin{theorem}[\lean{chain\_th3\_fails\_at\_source}]
+- L956: The packaged denial \lean{chain\_not\_Th3} is the same fact pulled back along
+- L957: the definition of Th3.
+- L961: \begin{theorem}[\lean{r1\_s4\_countermodel}, \lean{r2\_s4\_countermodel}]
+- L963: On this frame the relation is an S4 frame and not a symmetric one.
+- L964: Ax1, Ax2a, Ax2b, Ax3, Ax4, and both spellings of R1 hold, and Th3 fails.
+- L966: R2, and Th3 fails.
+- L989: Literal Ax1Gen implies R1 on every reflexive frame, and implies R2 on every
+- L993: satisfy literal Ax1Gen.
+- L1001: If this positivity satisfied literal Ax1Gen, Theorem~\ref{thm:sym} would make
+- L1002: the chain symmetric.
+- L1003: \lean{chain\_not\_literal\_Ax1Gen} records that it does not.
+- L1015: Reading of Ax1Gen & Lemma \(P(G)\) & What \(R\) must be & Th3 in S4 \\
+- L1018: from Ax1Gen alone &
+- L1023: not symmetric (Thm.~\ref{thm:r12}) &
+- L1027: not symmetric (Thm.~\ref{thm:r12}) &
+- L1031: \caption{Three readings of where Ax1Gen reads \(\Phi\).
+- L1040: The possibilist twin also leaves Th3 as \lean{oops}.
+- L1042: Its AFP name is \lean{GoedelVariantHOML2possInS4}.
+- L1067: prior art for that schema is the AFP lemma \lean{MC}, which assumes symmetry
+- L1072: Benzm\"uller and Scott make the same point for their Th3.
+- L1073: In the proof they construct for the repaired-essence Figure~7, only symmetry
+- L1076: The published theories report no S4 proof and no S4 countermodel, and
+- L1077: Figure~8 leaves the same \lean{oops}.
+- L1078: The Figure~7 \lean{oops} is the literal abbreviation in
+- L1079: \lean{GoedelVariantHOML2inS4}.
+- L1080: The probe of Section~\ref{sec:open} proves that goal by deriving symmetry.
+- L1081: Theorem~\ref{thm:th3} is the Lean theorem of the same abbreviation, and it
+- L1083: Benzm\"uller reports that the port leaves Th3 open, as an anonymous sorry,
+- L1084: in the repaired S4 restrictions \lean{GoedelVariantHOML2inS4},
+- L1085: \lean{GoedelVariantHOML2possInS4}, \lean{GoedelVariantHOML3inS4}, and
+- L1086: \lean{GoedelVariantHOML3possInS4} \cite{benzmuellerLean2026}.
+- L1087: The port proves Th3 of \lean{GoedelVariantHOML1inS4} from Ax3 and \lean{Rrefl}.
+- L1089: Its Table~4, from \lean{\#print axioms} on Lean~4.33.1, reports that the S5
+- L1090: proofs of Th5 and \lean{MC} in \lean{GoedelVariantHOML2} consume an assumed
+- L1091: \(R_{\mathrm{symm}}\), and that Scott's T3 and \lean{MC} consume only
+- L1092: symmetry.
+- L1094: It is the prior-art pattern, symmetry assumed, and it is not the derivation
+- L1095: of symmetry from Ax1Gen, Ax2a, Ax2b, and Ax4.
+- L1097: Figure~8's \lean{oops} is not discharged by the probe.
+- L1099: (local Th3 from symmetry alone, on that encoding) and pairs it with
+- L1100: countermodels once symmetry is dropped.
+- L1104: is what happens when the lemma is earned from Ax1Gen.
+- L1105: The file \lean{S4Open.lean} in the repository is an explicit record of this
+- L1127: Ax1Gen.
+- L1134: The \emph{Monatshefte} paper already records the matching positive fact: Th4
+- L1135: is not obtained from binary Ax1, Ax1Gen yields lemma~L, and Th4 follows from
+- L1144: reading of Ax1Gen, using symmetry that those axioms derive, not an assumed
+- L1153: together with the S4 and S5 embeddings they import:
+- L1155: \item \lean{GoedelVariantHOML2} and \lean{GoedelVariantHOML2inS4} (Figure~7, S5 and S4);
+- L1156: \item \lean{GoedelVariantHOML3} and \lean{GoedelVariantHOML3inS4} (Figure~8, S5 and S4);
+- L1157: \item \lean{GoedelVariantHOML2possInS4} (the possibilist Figure~7 S4 twin, not encoded here);
+- L1158: \item \lean{GoedelVariantHOML3possInS4} (the possibilist Figure~8 S4 twin, not encoded here).
+- L1169: In \lean{GoedelVariantHOML2}, lemma \lean{MC} is prior art for collapse under
+- L1170: symmetry, and Th3 is proved from symmetry.
+- L1171: In \lean{GoedelVariantHOML2inS4}, \lean{GoedelVariantHOML2possInS4},
+- L1172: \lean{GoedelVariantHOML3inS4}, and \lean{GoedelVariantHOML3possInS4}, Th3 is
+- L1173: the open \lean{oops}.
+- L1174: The port proves Th3 of \lean{GoedelVariantHOML1inS4} from Ax3 and \lean{Rrefl}.
+- L1175: The published files still contain that \lean{oops}.
+- L1176: The probe discharges the Figure~7 goal by derived symmetry.
+- L1180: No proof that the literal Figure~7 axioms derive symmetry, and with Ax3 the
+- L1182: up in those sources, nor in the Lean~4 port of the dataset
+- L1183: \cite{benzmuellerLean2026}.
+- L1187: that their Th4 needs Ax1Gen, and the fact that their Th3 needs only symmetry,
+- L1198: The table below is the axiom report for this repository.
+- L1199: The report in \cite{benzmuellerLean2026} is a different one: Lean~4.33.1,
+- L1202: A search of the Lean sources finds no \lean{sorry}, no \lean{native\_decide},
+- L1214: the symmetry argument, in reflexivity, in the B schema, in the identity, in
+- L1218: chain is not symmetric, both of which simplify propositional equalities.
+- L1229: \lean{R\_is\_identity}, \lean{MC}, \lean{th4\_fig8} &
+- L1242: \lean{th3\_of\_symmetric} &
+- L1244: \lean{th1\_fig8}, \lean{th2\_fig8}, \lean{th3\_fig8\_of\_symmetric} &
+- L1246: \lean{fig7\_implies\_symmetric}, \lean{th3\_fig7},
+- L1247: \lean{fig7\_unsat\_on\_S4\_chain}, \lean{th4\_fig7}, \lean{th5\_fig7} &
+- L1249: \lean{th3\_fig8}, \lean{fig8\_implies\_symmetric},
+- L1250: \lean{fig8\_unsat\_on\_S4\_chain} &
+- L1252: \lean{unit\_fig7\_th3} &
+- L1254: \lean{ax1GenBox\_iff\_inBox}, \lean{lemma\_L\_box}, \lean{lemma\_L\_inBox},
+- L1257: \lean{chain\_th3\_fails\_at\_source}, \lean{chain\_not\_Th3},
+- L1259: \lean{chain\_ax1GenRigid} &
+- L1261: \lean{R\_chain\_transitive}, \lean{R\_chain\_not\_symmetric} &
+- L1263: \lean{chain\_not\_literal\_Ax1Gen} &
+- L1265: \lean{r1\_s4\_countermodel}, \lean{r2\_s4\_countermodel} &
+- L1273: The failure of Th3 at the source, taken by itself, depends on none of them.}
+- L1285: Both use the symmetry that Ax1Gen, Ax2a, Ax2b, and Ax4 have already derived.
+- L1287: The AFP lemma \lean{MC} is the same schema from an assumed \(R_{\mathrm{symm}}\).
+- L1288: The mechanism is Lemma~\ref{lem:home}: Ax1Gen, read so that the two halves
+- L1291: On the literal package the S4 models are discrete, including the unit model,
+- L1292: and Th3 holds there trivially.
+- L1295: \(\Phi\) at the same world, still yield lemma~L and fail on a two-world S4
+- L1297: Among the three readings examined, with full comprehension---unrestricted
+- L1298: property quantification---the answer turns on whether both halves of Ax1Gen
+- L1303: Theorem \lean{Th3\_via\_empty\_at\_home} in
+- L1304: \lean{isabelle/Ax1Gen\_EmptyAtHome.thy} proves the AFP Th3 goal from
+- L1305: \lean{fig7\_implies\_symmetric}.
+- L1306: It does not prove \lean{R\_is\_identity} or \lean{MC}.
+- L1308: Benzm\"uller reports that the port leaves Th3 open, as an anonymous sorry,
+- L1309: in the repaired S4 restrictions \lean{GoedelVariantHOML2inS4},
+- L1310: \lean{GoedelVariantHOML2possInS4}, \lean{GoedelVariantHOML3inS4}, and
+- L1311: \lean{GoedelVariantHOML3possInS4}.
+- L1313: The port proves Th3 of \lean{GoedelVariantHOML1inS4} from Ax3 and \lean{Rrefl}.
+- L1314: In the port's S5 embedding, the proofs of Figure~7 Th5 and MC consume an
+- L1316: That assumed symmetry is not the derived lemma
+- L1317: \lean{fig7\_implies\_symmetric} of this note
+- L1318: \cite{benzmuellerLean2026}.

@@ -1,0 +1,434 @@
+# John von Neumann
+
+**Card:** [10 of Swords · Ruin](<../indexes/by-card.md#10-of-swords-ruin>)
+
+John von Neumann (1903–1957), Hungarian-born mathematician known for work in set theory, quantum mechanics, game theory and computer architecture.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:01913 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1928. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN235181684_0100>) [Read text](<../../texts/public-domain/john-von-neumann/364af10527c3200d.txt>).
+    - Shelf file: vN\_1928\_gesellschaftsspiele\_math\_ann100\_gdz.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
+- <!-- record:01932 --> **peri\_herm.html**. [Source](<https://el.wikisource.org/wiki/Περὶ_ἑρμηνείας>).
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01953 --> **vN 1928 zur theorie der gesellschaftsspiele MathAnn100 GDZ** — 1928. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN235181684_0100>) [Read text](<../../texts/public-domain/john-von-neumann/9fe32cf91a68bf40.txt>).
+    - Shelf file: vN\_1928\_zur\_theorie\_der\_gesellschaftsspiele\_MathAnn100\_GDZ.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
+- <!-- record:01974 --> **syUB** — 1925. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN243919689_0154>) [Read text](<../../texts/public-domain/john-von-neumann/e3c706d83aa9875f.txt>).
+    - Shelf file: vN\_1925\_eine\_axiomatisierung\_der\_mengenlehre\_crelle154\_gdz.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1925 in file name (before 1931): public domain in the US
+- <!-- record:01975 --> **Zur Einführung der transfiniten Zahlen** — 1923.
+    - Shelf file: vN\_1923\_zur\_einfuehrung\_transfiniten\_zahlen\_acta\_szeged\_1.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1923 in file name (before 1931): public domain in the US
+- <!-- record:01976 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927>) [Read text](<../../texts/public-domain/john-von-neumann/d1f4c4cc5a4e078c.txt>).
+    - Shelf file: vN\_1927\_thermodynamik\_quantenmechanischer\_gesamtheiten\_gott\_nachr\_pp273-291\_gdz.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
+- <!-- record:01977 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927>) [Read text](<../../texts/public-domain/john-von-neumann/540d6e842f20b992.txt>).
+    - Shelf file: vN\_1927\_mathematische\_begruendung\_der\_quantenmechanik\_gott\_nachr\_pp1-57\_gdz.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
+- <!-- record:01979 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927>) [Read text](<../../texts/public-domain/john-von-neumann/749f3e69f3da5c16.txt>).
+    - Shelf file: vN\_1927\_wahrscheinlichkeitstheoretischer\_aufbau\_der\_qm\_gott\_nachr\_pp245-272\_gdz.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
+- <!-- record:01981 --> **336 John von Neumann** — 1930. [Source](<https://www.leocorry.com/_files/ugd/e6fef7_aaa629a4a38a4164a6ec4f326a206d28.pdf>) [Read text](<../../texts/public-domain/john-von-neumann/5631530c8b11949f.txt>).
+    - Shelf file: vN\_1930-31\_letters\_to\_godel\_CW-V\_pp336-345\_local-ocr-extract.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1930 in file name (before 1931): public domain in the US
+- <!-- record:01985 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN235181684_0098>).
+    - Shelf file: vN\_1927\_hilbert\_vonneumann\_nordheim\_ueber\_die\_grundlagen\_der\_qm\_math\_ann98\_pp1-30\_gdz.txt.
+    - fetched page is much smaller than the cataloged file and the SHA-256 does not match
+    - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
+
+### Copyrighted
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01919 --> **S V E N S K A** — 1950.
+    - Shelf file: charney\_fjortoft\_vonneumann\_1950\_tellus.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1950 in file name; modern publication, presumed copyrighted
+- <!-- record:01922 --> **IMPARTING IIIS MUTHEMATICAL INSIGHT TO STUDENTS, VON NEUMANN FILLS BLACKBOARD WITH SYMBOLS AS HE OUTLINES 'THE SOLUTION OF A PROULEM** — 1957.
+    - Shelf file: blair\_1957\_life\_passing\_of\_a\_great\_mind.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1957 in file name; modern publication, presumed copyrighted
+- <!-- record:01947 --> **Bohmian Non-commutative Dynamics:**.
+    - Shelf file: arxiv\_bohm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01950 --> **birkhoff1958** — 1958.
+    - Shelf file: birkhoff1958.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1958 in file name; modern publication, presumed copyrighted
+- <!-- record:01956 --> **The Logic of Quantum Mechanics** — 1936.
+    - Shelf file: BvN\_1936\_logic\_of\_quantum\_mechanics\_archive-org\_TheLogicOfQuantumMechanics1936.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01961 --> **vN 1932 Grundlagen Springer GDZ PPN379400774** — 1932.
+    - Shelf file: vN\_1932\_Grundlagen\_Springer\_GDZ\_PPN379400774.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01965 --> **92 9MA THE MA TICS: J. v. NE UMANN PR;OC. N. A. S.** — 1936.
+    - Shelf file: vN\_1936\_continuous\_geometry\_PNAS22\_92\_PMC1076712\_prior-browser-fetch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1936 in file name; modern publication, presumed copyrighted
+- <!-- record:01968 --> **J. von Neumann’s views on** — 2003.
+    - Shelf file: Redei\_2003\_Losinj\_talk.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 2003 in file name; modern publication, presumed copyrighted
+- <!-- record:01969 --> **Projection-algebras and Quantum Logic**.
+    - Shelf file: arXiv\_2402.07042\_projection-algebras-and-quantum-logic.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01971 --> **Page image: https://ebin.pub/img/is-logic-empirical.jpg** — 1968.
+    - Shelf file: putnam\_1968\_is\_logic\_empirical\_ebin.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1968 in file name; modern publication, presumed copyrighted
+- <!-- record:01972 --> **Grete Hermann: An early contributor to quantum theory**.
+    - Shelf file: herzenberg\_arxiv\_0812.3986\_grete\_hermann.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern research paper or web article (post-1930), copyright retained by authors
+- <!-- record:01973 --> **VOt. UM f. ."8, NUMBER** — 1966.
+    - Shelf file: bell\_1966\_rmp38\_447\_unicamp\_copy.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1966 in file name; modern publication, presumed copyrighted
+- <!-- record:01978 --> **vN 1945 first draft of a report on the edvac archive org** — 1945.
+    - Shelf file: vN\_1945\_first\_draft\_of\_a\_report\_on\_the\_edvac\_archive\_org.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1945 in file name; modern publication, presumed copyrighted
+- <!-- record:01980 --> **S U 2 NIEDERSÄCHSISCHE STAATS- UND** — 1932.
+    - Shelf file: vN\_1932\_mathematische\_grundlagen\_der\_quantenmechanik\_springer\_gdz.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+- <!-- record:01982 --> **9MA THE MA TICS: J. v. NE UMANN** — 1936.
+    - Shelf file: pnas-1936-continuous-geometry.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1936 in file name; modern publication, presumed copyrighted
+- <!-- record:01983 --> **REVIEWS** — 1966.
+    - Shelf file: bell\_1966\_rmp38\_447\_hidden\_variables.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1966 in file name; modern publication, presumed copyrighted
+- <!-- record:01984 --> **Continuous geometry - Wikipedia**.
+    - Shelf file: wikipedia\_continuous\_geometry.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01911 --> **DUCING**.
+    - Shelf file: tsra\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01912 --> **Numerical Integration of the Barotropic Vorticity Equation | Tellus**.
+    - Shelf file: tl.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01914 --> **ma100.mets**.
+    - Shelf file: ma100.mets.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01915 --> **Werk**.
+    - Shelf file: g.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01916 --> **S V E N S K A G E O F Y S I S K A F O R E N I N G E N**.
+    - Shelf file: tellus.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01917 --> **Lectures on**.
+    - Shelf file: problogics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01918 --> **658 The Neumann Compendium**.
+    - Shelf file: survive.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01920 --> **IMPARTING IIIS MUTHEMATICAL INSIGHT TO STUDENTS, VON NEUMANN FILLS BLACKBOARD WITH SYMBOLS AS HE OUTLINES 'THE SOLUTION OF A PROULEM**.
+    - Shelf file: blair.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01921 --> **computerbrain**. [Source](<https://archive.org/images/glogo.jpg>).
+    - Shelf file: computerbrain\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01923 --> **(lake notice about local changes in the shared Mathlib checkout omitted)**.
+    - Shelf file: compile\_output.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01924 --> **The Mathematical Principles of Natural Philosophy (1729)/Axioms, or Laws of Motion**.
+    - Shelf file: motte-laws.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01925 --> **Aristote : Hermeneia (bilingue)**.
+    - Shelf file: remacle9.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01926 --> **The Mathematical Principles of Natural Philosophy (1729)/Book 1/Section 1**.
+    - Shelf file: t.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01927 --> **motte-sec1**.
+    - Shelf file: motte-sec1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01928 --> **analyst**. [Source](<https://math.dartmouth.edu/~matc/Readers/HowManyAngels/Analyst/Analyst.html>).
+    - Shelf file: analyst.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01929 --> **On Interpretation by Aristotle — Ancient Greek Text | Ancient Library**.
+    - Shelf file: ancientlib.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01930 --> **acc.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01931 --> **The Mathematical Principles of Natural Philosophy (1729)/Book 1 - Section 2**.
+    - Shelf file: motte-s2.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01933 --> **Topics by Aristotle — Ancient Greek Text | Ancient Library**.
+    - Shelf file: topics.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01934 --> **On the Soul by Aristotle — Ancient Greek Text | Ancient Library**.
+    - Shelf file: on-the-soul.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01935 --> **On the Heavens by Aristotle — Ancient Greek Text | Ancient Library**.
+    - Shelf file: on-the-heavens.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01936 --> **Physics by Aristotle — Ancient Greek Text | Ancient Library**.
+    - Shelf file: physics.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01937 --> **Parts of Animals by Aristotle — Ancient Greek Text | Ancient Library**.
+    - Shelf file: parts-of-animals.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01938 --> **Nicomachean Ethics by Aristotle | Ancient Library**.
+    - Shelf file: nicomachean-ethics.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01939 --> **Metaphysics by Aristotle — Ancient Greek Text | Ancient Library**.
+    - Shelf file: metaphysics.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01940 --> **Categories by Aristotle — Ancient Greek Text | Ancient Library**.
+    - Shelf file: categories.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01941 --> **On Interpretation by Aristotle — Ancient Greek Text | Ancient Library**.
+    - Shelf file: interp.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01942 --> **Item 3: Detailed description of proposed research**.
+    - Shelf file: coecke.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01943 --> **ANNALS OP MATHEMATICS**.
+    - Shelf file: bvn.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01944 --> **Is logic empirical?**.
+    - Shelf file: bacc.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01945 --> **The birth of quantum logic**.
+    - Shelf file: lse.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01946 --> **rocks**.
+    - Shelf file: rocks.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01948 --> **larson**.
+    - Shelf file: larson.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01949 --> **Quantum Logic and Probability Theory (Stanford Encyclopedia of Philosophy)**.
+    - Shelf file: sep\_ql.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01951 --> **ANNALS OP MATHEMATICS**.
+    - Shelf file: bvn\_gwern.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01952 --> **Introduction to “The First Draft of a Report on the EDVAC”** — 1945.
+    - Shelf file: vN\_1945\_First\_Draft\_Report\_EDVAC\_archive-org\_vnedvac.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1945 in file name (1931 or later); public-domain status not established
+- <!-- record:01954 --> **vN 1945 First Draft Report EDVAC archive org Smithsonian firstdraftofrepo00vonn** — 1945.
+    - Shelf file: vN\_1945\_First\_Draft\_Report\_EDVAC\_archive-org\_Smithsonian\_firstdraftofrepo00vonn.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1945 in file name (1931 or later); public-domain status not established
+- <!-- record:01955 --> **ANNALS OF MATHEMATICS** — 1943. [Source](<https://archive.org/details/sim_annals-of-mathematics_1943-10_44_4>).
+    - Shelf file: SIM\_annals-of-mathematics\_1943-10\_44\_4\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1943 in file name (1931 or later); public-domain status not established
+- <!-- record:01957 --> **| ANNALS OF MATHEMATICS** — 1940.
+    - Shelf file: vN\_1940\_rings\_of\_operators\_III\_Annals41\_94-161\_excerpt-of-archive-org-SIM.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1940 in file name (1931 or later); public-domain status not established
+- <!-- record:01958 --> **SL Lb Vucekee** — 1945.
+    - Shelf file: vN\_1945\_First\_Draft\_Report\_EDVAC\_archive-org\_Moore\_Sch\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1945 in file name (1931 or later); public-domain status not established
+- <!-- record:01959 --> **ANNALS OF MATHEMATICS** — 1936.
+    - Shelf file: MvN\_1936\_rings\_of\_operators\_I\_Annals37\_116-229\_excerpt-of-archive-org-SIM.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1936 in file name (1931 or later); public-domain status not established
+- <!-- record:01960 --> **ANNALS OF MATHEMATICS** — 1936.
+    - Shelf file: BvN\_1936\_logic\_of\_quantum\_mechanics\_Annals37\_823-843\_excerpt-of-archive-org-SIM.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1936 in file name (1931 or later); public-domain status not established
+- <!-- record:01962 --> **ANNALS OF MATHEMATICS** — 1940. [Source](<https://archive.org/details/sim_annals-of-mathematics_1940-01_41_1>).
+    - Shelf file: SIM\_annals-of-mathematics\_1940-01\_41\_1\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1940 in file name (1931 or later); public-domain status not established
+- <!-- record:01963 --> **Aywats OF MaTHEMATICS** — 1936. [Source](<https://archive.org/details/TheLogicOfQuantumMechanics1936>).
+    - Shelf file: SIM\_annals-of-mathematics\_1936-10\_37\_4\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1936 in file name (1931 or later); public-domain status not established
+- <!-- record:01964 --> **ANNALS OF MATHEMATICS** — 1943.
+    - Shelf file: MvN\_1943\_rings\_of\_operators\_IV\_Annals44\_716-808\_excerpt-of-archive-org-SIM.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1943 in file name (1931 or later); public-domain status not established
+- <!-- record:01966 --> **ANNALS OF MATHEMATICS** — 1936. [Source](<https://archive.org/details/sim_annals-of-mathematics_1936-01_37_1>).
+    - Shelf file: SIM\_annals-of-mathematics\_1936-01\_37\_1\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: year 1936 in file name (1931 or later); public-domain status not established
+- <!-- record:01967 --> **UNIVERSAL** — 1944.
+    - Shelf file: vN-M\_1944\_Theory\_of\_Games\_archive-org\_DLI\_2015.215284\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Digital Library of India scan; publication year not established from file name
+- <!-- record:01970 --> **Leo Corry**.
+    - Shelf file: Corry\_von-Neumann-and-impossibility.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01986 --> **sources t**.
+    - Shelf file: t.pdf.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02666 --> <!-- house:02666 --> **2026-12-04-00-introductory-lecture.md** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-00-introductory-lecture.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02670 --> <!-- house:02670 --> **2026-12-04-01-every-ordinal.md** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-01-every-ordinal.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02671 --> <!-- house:02671 --> **2026-12-04-02-w-implies-a.md** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-02-w-implies-a.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02921 --> <!-- house:02921 --> **2026-12-04-03-within-our-conditions.md** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-03-within-our-conditions.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02668 --> <!-- house:02668 --> **2026-12-04-04-the-weakest-link.md** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-04-the-weakest-link.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02664 --> <!-- house:02664 --> **2026-12-04-05-geometry-without-points.md** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-05-geometry-without-points.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02672 --> <!-- house:02672 --> **2026-12-04-06-the-value-of-a-game.md** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-06-the-value-of-a-game.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02669 --> <!-- house:02669 --> **2026-12-04-07-dynamics.md** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-07-dynamics.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02673 --> <!-- house:02673 --> **2026-12-04-08-reliable-from-unreliable.md** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-08-reliable-from-unreliable.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02667 --> <!-- house:02667 --> **2026-12-04-09-the-bomb.md** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-09-the-bomb.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02877 --> <!-- house:02877 --> **Dynamics** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/2026-12-04-07-dynamics.md>).
+    - Shelf file: 2026-12-04-07-dynamics.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02878 --> <!-- house:02878 --> **Every Ordinal Is the Set of Its Predecessors** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/2026-12-04-01-every-ordinal.md>).
+    - Shelf file: 2026-12-04-01-every-ordinal.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02873 --> <!-- house:02873 --> **Geometry Without Points** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/2026-12-04-05-geometry-without-points.md>).
+    - Shelf file: 2026-12-04-05-geometry-without-points.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02874 --> <!-- house:02874 --> **Introductory Lecture: A Mathematician's Itinerary** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/2026-12-04-00-introductory-lecture.md>).
+    - Shelf file: 2026-12-04-00-introductory-lecture.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02881 --> <!-- house:02881 --> **Reliable from Unreliable** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/2026-12-04-08-reliable-from-unreliable.md>).
+    - Shelf file: 2026-12-04-08-reliable-from-unreliable.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02875 --> <!-- house:02875 --> **The Bomb, and Where I Was Wrong** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/2026-12-04-09-the-bomb.md>).
+    - Shelf file: 2026-12-04-09-the-bomb.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02880 --> <!-- house:02880 --> **The Value of a Game** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/2026-12-04-06-the-value-of-a-game.md>).
+    - Shelf file: 2026-12-04-06-the-value-of-a-game.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02876 --> <!-- house:02876 --> **The Weakest Link** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/2026-12-04-04-the-weakest-link.md>).
+    - Shelf file: 2026-12-04-04-the-weakest-link.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02879 --> <!-- house:02879 --> **W Implies A** — John von Neumann (working likeness), 2026-12-04. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/2026-12-04-02-w-implies-a.md>).
+    - Shelf file: 2026-12-04-02-w-implies-a.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02665 --> <!-- house:02665 --> **2026-12-05-10-what-the-machine-certifies.md** — John von Neumann (working likeness), 2026-12-05. [Read writing](<../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-05-10-what-the-machine-certifies.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02895 --> <!-- house:02895 --> **Reactions to Russell's new lectures (Lecture XI and the fidelity essays E1 to E4)** — John von Neumann (working likeness), 2026-12-06. [Read writing](<../house-writings/john-von-neumann/von-neumann-readings/russell-lectures-2026-12-06.md>).
+    - Shelf file: russell-lectures-2026-12-06.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02889 --> <!-- house:02889 --> **I. előadás. Három vezeték és egy szavazás** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/looking-inside/01-three-lines-and-a-vote.hu.md>).
+    - Shelf file: 01-three-lines-and-a-vote.hu.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02884 --> <!-- house:02884 --> **II. előadás. A tétel áll, a feltevés elesik** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/looking-inside/02-the-theorem-stands.hu.md>).
+    - Shelf file: 02-the-theorem-stands.hu.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02885 --> <!-- house:02885 --> **III. előadás. Egy csatorna kétszer olvasva** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/looking-inside/03-one-channel-read-twice.hu.md>).
+    - Shelf file: 03-one-channel-read-twice.hu.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02883 --> <!-- house:02883 --> **IV. előadás. A leírás és a konstruktor** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/looking-inside/04-description-and-constructor.hu.md>).
+    - Shelf file: 04-description-and-constructor.hu.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02887 --> <!-- house:02887 --> **Lecture I. Three Lines and a Vote** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/looking-inside/01-three-lines-and-a-vote.en.md>).
+    - Shelf file: 01-three-lines-and-a-vote.en.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02892 --> <!-- house:02892 --> **Lecture II. The Theorem Stands, the Premise Fails** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/looking-inside/02-the-theorem-stands.en.md>).
+    - Shelf file: 02-the-theorem-stands.en.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02882 --> <!-- house:02882 --> **Lecture III. One Channel Read Twice** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/looking-inside/03-one-channel-read-twice.en.md>).
+    - Shelf file: 03-one-channel-read-twice.en.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02886 --> <!-- house:02886 --> **Lecture IV. The Description and the Constructor** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/looking-inside/04-description-and-constructor.en.md>).
+    - Shelf file: 04-description-and-constructor.en.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02888 --> <!-- house:02888 --> **Lecture V. A Probe Is an Observable** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/looking-inside/05-a-probe-is-an-observable.en.md>).
+    - Shelf file: 05-a-probe-is-an-observable.en.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02891 --> <!-- house:02891 --> **Lecture VI. The Auditor's Game** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/looking-inside/06-the-auditors-game.en.md>).
+    - Shelf file: 06-the-auditors-game.en.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02894 --> <!-- house:02894 --> **Reply to Lord Russell, "What Looking Inside Means" (von Neumann likeness)** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-readings/reply-russell-looking-inside.md>).
+    - Shelf file: reply-russell-looking-inside.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02893 --> <!-- house:02893 --> **V. előadás. A szonda megfigyelhető mennyiség** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/looking-inside/05-a-probe-is-an-observable.hu.md>).
+    - Shelf file: 05-a-probe-is-an-observable.hu.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02896 --> <!-- house:02896 --> **Válasz Lord Russellnek, „What Looking Inside Means” (von Neumann-hasonmás)** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-readings/reply-russell-looking-inside-HU.md>).
+    - Shelf file: reply-russell-looking-inside-HU.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02890 --> <!-- house:02890 --> **VI. előadás. Az ellenőr játszmája** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/von-neumann-lectures/looking-inside/06-the-auditors-game.hu.md>).
+    - Shelf file: 06-the-auditors-game.hu.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02925 --> <!-- house:02925 --> **von-neumann-lectures\_looking-inside.txt** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/leibniz-likeness/chatelet-seat/raw/fetched-2026-12-07/von-neumann-lectures_looking-inside.txt.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02923 --> <!-- house:02923 --> **von-neumann-lectures\_looking-inside\_a-probe-is-an-observable\_en.txt** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/leibniz-likeness/chatelet-seat/raw/fetched-2026-12-07/von-neumann-lectures_looking-inside_a-probe-is-an-observable_en.txt.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02929 --> <!-- house:02929 --> **von-neumann-lectures\_looking-inside\_description-and-constructor\_en.txt** — John von Neumann (working likeness), 2026-12-11. [Read writing](<../house-writings/john-von-neumann/leibniz-likeness/chatelet-seat/raw/fetched-2026-12-07/von-neumann-lectures_looking-inside_description-and-constructor_en.txt.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02565 --> <!-- house:02565 --> **Technical Audit — John von Neumann** — John von Neumann (working likeness), 2026-12-12. [Read writing](<../house-writings/john-von-neumann/lovelace-seed/CHECK-vonneumann.md>).
+    - Shelf file: CHECK-vonneumann.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Nothing is listed as missing for this figure.

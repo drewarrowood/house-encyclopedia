@@ -1,0 +1,108 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: sap f
+Author: (not recorded)
+Figure: Sappho
+Card: Queen of Cups
+Date: (not recorded)
+Edition: LP/Voigt-type compilation; see README.txt
+Source URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_f.html
+Refetch URL: https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_f.html
+Rights: public-domain
+Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+Catalog SHA-256: bfba00bc9e76bd759fb9db1871870f543fc3b1f83b3f3fec634a16f8efcdf8e5
+Fetched SHA-256: 7681ddcb2ec392abe882c6e403a302d15db0e96d349ca87483e2ca6ca691dab3
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+<<< introductio
+
+BIBLIOTHECA AUGUSTANA
+
+ 
+
+Sappho
+
+ca. 630 - post 590
+
+	 
+
+Bibliographia
+
+ 
+
+___________________________________________________
+
+ 
+
+ 
+
+	 
+
+editiones:
+
+Sappho, carmina
+
+in: Poetae Lyrici Graeci
+
+ed. Th. Bergk, Leipzig 1882
+
+Sappho, carmina
+
+in: Anthologia Lyrica Graeca I, 4
+
+ed. E. Diehl, Leipzig 1935
+
+Alcée, Sapho
+
+ed. Th. Reinach/A. Puech, Paris 1937/1966
+
+Sappho, carmina
+
+ed. M. Treu, München 1954/1968
+
+Sappho, carmina
+
+in: Poetarum Lesbiorum fragmenta
+
+ed. E. Lobel/D. Page, Oxford 1955
+
+Sappho et Alcaeus, Fragmenta
+
+ed. Eva-Maria Voigt, Amsterdam 1971
+
+Frühgriechische Lyriker III
+
+Sappho, Alkaios, Anakreon
+
+ed. B. Snell, Berlin/DDR 1976
+
+Greek Lyric I
+
+Sappho, Alcaeus
+
+ed. D. Campbell, Cambridge/London 1982
+
+Sappho Lieder
+
+Griechisch und Deutsch
+
+ed. Anton Bierl, Stuttgart: Reclam 2021
+
+ 
+
+versio electronica:
+
+Ulrich Harsch 2003
+
+ 
+
+translatio unicodena:
+
+Agelos Perdikouris
+
+pagina domestica (bibliotheca graeca)
+
+<<< introductio

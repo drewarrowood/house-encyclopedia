@@ -1,0 +1,888 @@
+# Gottfried Wilhelm Leibniz
+
+**Card:** [Ace of Swords](<../indexes/by-card.md#ace-of-swords>)
+
+Gottfried Wilhelm Leibniz (1646–1716), philosopher, mathematician, jurist and librarian, co-inventor of the calculus and author of the Discourse on Metaphysics and the Monadology.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:00995 --> **russell1900** — 1900. [Source](<http://www.archive.org/details/cu31924052172271>) [Refetch](<https://archive.org/download/cu31924052172271/cu31924052172271_djvu.txt>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/2bb73e2a49a42bef.txt>).
+    - Shelf file: russell1900.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1900 in file name (before 1931): public domain in the US
+- <!-- record:01000 --> **leibnizensmathe10leibgoog\_djvu.txt**. [Refetch](<https://archive.org/download/leibnizensmathe10leibgoog/leibnizensmathe10leibgoog_djvu.txt>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/762396357086ad9f.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01007 --> **leibnizensmathe07leibgoog\_djvu.txt**. [Source](<https://archive.org/details/leibnizensmathe07leibgoog>) [Refetch](<https://archive.org/download/leibnizensmathe07leibgoog/leibnizensmathe07leibgoog_djvu.txt>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/72b76f37b38fb872.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01010 --> **to make the world's books discoverable online.**. [Refetch](<https://archive.org/download/leibnizensmathe05leibgoog/leibnizensmathe05leibgoog_djvu.txt>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/e2db6187438852c8.txt>).
+    - Shelf file: leibnizensmathe05leibgoog\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01017 --> **leibnizensmathe16leibgoog\_djvu.txt**. [Refetch](<https://archive.org/download/leibnizensmathe16leibgoog/leibnizensmathe16leibgoog_djvu.txt>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/ae517a497f309e03.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01023 --> **to make the world's books discoverable online.**. [Refetch](<https://archive.org/download/leibnizensmathe14leibgoog/leibnizensmathe14leibgoog_djvu.txt>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/9d93a2ba7602066c.txt>).
+    - Shelf file: leibnizensmathe14leibgoog\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01055 --> **Leibniz (et ses correspondants)**. [Source](<https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Querelle.Newton2>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/fcb7ec47cf7ac09e.txt>).
+    - Shelf file: newton2\_fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01056 --> **Leibniz (et ses correspondants)**. [Source](<https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Num%C3%A9ration.binaire>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/a6bc884db88f61e5.txt>).
+    - Shelf file: binaire\_fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01057 --> **Letter H: 15 February 1701, Leibniz to Bouvet – Leibniz-Bouvet Correspondence** — 1701. [Source](<https://archive.swarthmore.edu/leibniz-bouvet/letters/letter-h-15-february-1701-leibniz-to-bouvet/index.html>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/1633470142fb76b5.txt>).
+    - Shelf file: bouvet\_letter-h-15-february-1701-leibniz-to-bouvet.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1701 in file name (before 1931): public domain in the US
+- <!-- record:01059 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Discours_de_m%C3%A9taphysique>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/81d6dcfb89a7e99e.txt>).
+    - Shelf file: dm\_fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01060 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/9>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/27b462901c685f64.txt>).
+    - Shelf file: clarke\_fr\_L9.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01062 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Syst%C3%A8me_nouveau_de_la_nature>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/45715eb7b57a5e21.txt>).
+    - Shelf file: sn\_fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01063 --> **Letter I: 4 November 1701, Bouvet to Leibniz – Leibniz-Bouvet Correspondence** — 1701. [Source](<https://archive.swarthmore.edu/leibniz-bouvet/letters/letter-i-4-november-1701-bouvet-to-leibniz/index.html>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/e5554a58a99e0a54.txt>).
+    - Shelf file: bouvet\_letter-i-4-november-1701-bouvet-to-leibniz.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1701 in file name (before 1931): public domain in the US
+- <!-- record:01065 --> **Pour les autres éditions de ce texte, voir Monadologie.**. [Source](<https://fr.wikisource.org/wiki/Monadologie_(%C3%89dition_Gerhardt>).
+    - Shelf file: mon\_fr\_GP.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01066 --> **La Monadologie (éd. Bertrand)**. [Source](<https://fr.wikisource.org/wiki/La_Monadologie_(éd._Bertrand>).
+    - Shelf file: mon\_fr.html.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01067 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Essais_de_Th%C3%A9odic%C3%A9e/Premi%C3%A8re_partie>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/b579079c0aef5b49.txt>).
+    - Shelf file: theod\_fr\_I\_mine.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01068 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/1>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/b57edabd8f658ae7.txt>).
+    - Shelf file: clarke\_fr\_L1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01071 --> **ia\_acollectionpape00leibgoog.txt**. [Source](<https://archive.org/details/acollectionpape00leibgoog>) [Refetch](<https://archive.org/download/acollectionpape00leibgoog/acollectionpape00leibgoog_djvu.txt>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/347572f2ab8e3e85.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01073 --> **Monadology (1890)**. [Source](<https://en.wikisource.org/wiki/Monadology_(Leibniz>).
+    - Shelf file: mon\_en\_duncan.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01076 --> **Leibniz (et ses correspondants)**. [Source](<https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Mouvements>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/fdb1e1a1ccc90816.txt>).
+    - Shelf file: mouvements\_fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01078 --> **ia\_leibnizensmathe04leibgoog\_norm.txt**. [Source](<https://archive.org/details/leibnizensmathe04leibgoog>) [Refetch](<https://archive.org/download/leibnizensmathe04leibgoog/leibnizensmathe04leibgoog_djvu.txt>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/985f87475862a600.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01080 --> **ia\_leibnizensmathe10leibgoog\_norm.txt**. [Source](<https://archive.org/details/leibnizensmathe10leibgoog>) [Refetch](<https://archive.org/download/leibnizensmathe10leibgoog/leibnizensmathe10leibgoog_djvu.txt>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/6ce8a00c8998267a.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01081 --> **Discourse on Metaphysics (1908)**. [Source](<https://en.wikisource.org/wiki/Discourse_on_Metaphysics>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/0e83591bcf807a76.txt>).
+    - Shelf file: dm\_en.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01083 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/3>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/587243a6e6177640.txt>).
+    - Shelf file: clarke\_fr\_L3.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01085 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/7>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/dd35359fcd601f64.txt>).
+    - Shelf file: clarke\_fr\_L7.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01086 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/5>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/48232c11ba7c3096.txt>).
+    - Shelf file: clarke\_fr\_L5.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01087 --> **Leibniz (et ses correspondants)**. [Source](<https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Querelle.Newton2>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/cec8131f51c1d1f0.txt>).
+    - Shelf file: newton1\_fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01089 --> **Theodicy** — Freiherr von Gottfried Wilhelm Leibniz. [Source](<https://www.gutenberg.org/cache/epub/17147/pg17147.txt>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/6bdcbffcf7cbaad6.txt>).
+    - Shelf file: theod\_gut.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #17147); Gutenberg distributes public-domain texts in the US
+- <!-- record:01090 --> **PHILOSOPHICAL WORKS** — 1890. [Source](<https://archive.org/details/philosophicalwor00leibuoft>) [Refetch](<https://archive.org/download/philosophicalwor00leibuoft/philosophicalwor00leibuoft_djvu.txt>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/ccfe28262c037586.txt>).
+    - Shelf file: duncan1890\_norm.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1890 in file name (before 1931): public domain in the US
+- <!-- record:01091 --> **Monadology (1898)**. [Source](<https://en.wikisource.org/wiki/Monadology_(Leibniz>).
+    - Shelf file: mon\_en\_latta.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01092 --> **rose\_1886\_aristotelis\_fragmenta\_archive-org-OCR.txt** — 1886.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01106 --> **Aristotle, eudemian-ethics (tlg0086.tlg009), Greek, edition id perseus-grc2** — edition Aristotelis Ethica Eudemia. Eudemi Rhodii Ethica. Aristotle Franz Susemihl Teubner Leipzig 1884 Internet Archive. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg009/tlg0086.tlg009.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg009/tlg0086.tlg009.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/0b7cac4468ebbb83.txt>).
+    - Shelf file: eudemian-ethics.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01107 --> **Aristotle, de-insomniis (tlg0086.tlg016), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 299-309 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg016/tlg0086.tlg016.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg016/tlg0086.tlg016.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/03fb850192a2fc59.txt>).
+    - Shelf file: de-insomniis.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01108 --> **Aristotle, meteorologica (tlg0086.tlg026), Greek, edition id 1st1K-grc2** — edition Aristotelis Meteorologicorum Libri Quattuor Francis H. Fobes Aristotle Harvard University Press Cambridge, MA 1919 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/fc63a38ffd2f966c.txt>).
+    - Shelf file: meteorologica.1st1K-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01109 --> **Aristotle, physics (tlg0086.tlg031), Greek, edition id 1st1K-grc1** — edition Aristotelis Physica W. D. Ross Aristotle Clarendon Oxford 1960 Scriptorum classicorum bibliotheca Oxoniensis SLUB. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg031/tlg0086.tlg031.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg031/tlg0086.tlg031.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/4229d28ed6cdd9cb.txt>).
+    - Shelf file: physics.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01110 --> **Aristotle, athenaion-politeia (tlg0086.tlg003), Greek, edition id 1st1K-grc2** — edition Aristotelis Res Publica Atheniensium Frederic G. Kenyon Aristotle Reimer Berlin 1903 Supplementum Aristotelicum 3.2 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg003/tlg0086.tlg003.1st1K-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg003/tlg0086.tlg003.1st1K-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/2ed3a2b20a586a3f.txt>).
+    - Shelf file: athenaion-politeia.1st1K-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01111 --> **Aristotle, athenaion-politeia (tlg0086.tlg003), Greek, edition id 1st1K-grc1** — edition Aristotelis Res Publica Atheniensium Frederic G. Kenyon Aristotle Reimer Berlin 1903 Supplementum Aristotelicum 3.2 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg003/tlg0086.tlg003.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg003/tlg0086.tlg003.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/598c8ca4dedcea16.txt>).
+    - Shelf file: athenaion-politeia.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01112 --> **Aristotle, politics (tlg0086.tlg035), Greek, edition id perseus-grc2** — edition Aristotelis Politica Aristotle William David Ross Clarendon Press Oxford 1957 Oxford Classical Texts SLUB. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/04fcfc09003e1a4c.txt>).
+    - Shelf file: politics.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01113 --> **Aristotle, poetics (tlg0086.tlg034), Greek, edition id digicorpus-grc2** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 11 1837 HathiTrust. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg034/tlg0086.tlg034.digicorpus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg034/tlg0086.tlg034.digicorpus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/0cc6734b5d64db9b.txt>).
+    - Shelf file: poetics.digicorpus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01114 --> **Aristotle, de-longitudine-et-brevitate-vitae (tlg0086.tlg020), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 315-321 1837. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg020/tlg0086.tlg020.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg020/tlg0086.tlg020.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/518723b7bdb215a2.txt>).
+    - Shelf file: de-longitudine-et-brevitate-vitae.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01115 --> **Aristotle, athenaion-politeia (tlg0086.tlg003), Greek, edition id perseus-grc2** — edition Aristotelis Atheniensium Respublica Aristotle Frederic G Kenyon Clarendon Press Oxford 1920 Oxford Classical Texts HathiTrust. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg003/tlg0086.tlg003.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg003/tlg0086.tlg003.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/1ab6a1f5c674b5a3.txt>).
+    - Shelf file: athenaion-politeia.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01116 --> **Aristotle, de-anima (tlg0086.tlg002), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 158-242 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/0d805473c0538193.txt>).
+    - Shelf file: de-anima.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01117 --> **Aristotle, rhetoric (tlg0086.tlg038), Greek, edition id perseus-grc2** — edition Aristotelis Ars Rhetorica Aristotle William David Ross Oxford Clarendon Press 1959 Oxford Classical Texts SLUB. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/c914602128d8e783.txt>).
+    - Shelf file: rhetoric.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01118 --> **Aristotle, de-divinatione-per-somnum (tlg0086.tlg008), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 309-314 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg008/tlg0086.tlg008.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg008/tlg0086.tlg008.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/19cd486e32f4d4e0.txt>).
+    - Shelf file: de-divinatione-per-somnum.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01119 --> **Aristotle, meteorologica (tlg0086.tlg026), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 1-130 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/78cfc3d577a6f6e7.txt>).
+    - Shelf file: meteorologica.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01120 --> **Aristotle, de-iuventute-et-vita-et-morte (tlg0086.tlg018), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 322-329 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg018/tlg0086.tlg018.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg018/tlg0086.tlg018.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/d2b799a4fddd65b5.txt>).
+    - Shelf file: de-iuventute-et-vita-et-morte.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01121 --> **Aristotle, generation-and-corruption (tlg0086.tlg013), Greek, edition id 1st1K-grc1** — edition Aristotle. On Sophistical Refutations. On Coming-to-be and Passing-away. On the Cosmos E.S. Forster D.J. Furley Aristotle William Heinemann London Harvard University Press Cambridge, Mass 1955 Loeb Classical Library Inte. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg013/tlg0086.tlg013.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg013/tlg0086.tlg013.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/a44dd0e02ff037f3.txt>).
+    - Shelf file: generation-and-corruption.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01122 --> **Aristotle, movement-of-animals (tlg0086.tlg021), Greek, edition id 1st1K-grc1** — edition Aristotelis De animalium motione et De animalium incessu Werner Jaeger Aristotle Teubner Leipzig 1913 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg021/tlg0086.tlg021.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg021/tlg0086.tlg021.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/ba0a61894024a4d7.txt>).
+    - Shelf file: movement-of-animals.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01123 --> **Aristotle, de-memoria (tlg0086.tlg024), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 276-286 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg024/tlg0086.tlg024.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg024/tlg0086.tlg024.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/b244a622f066d260.txt>).
+    - Shelf file: de-memoria.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01124 --> **Aristotle, nicomachean-ethics (tlg0086.tlg010), Greek, edition id perseus-grc2** — edition Aristotelis Ethica Nicomachea Aristotle Ingram Bywater Clarendon Press Oxford 1894 Oxford Classical Texts Internet Archive. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg010/tlg0086.tlg010.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg010/tlg0086.tlg010.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/dde7e810b2e56ba5.txt>).
+    - Shelf file: nicomachean-ethics.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01125 --> **Aristotle, history-of-animals (tlg0086.tlg014), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 4 1-383 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg014/tlg0086.tlg014.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg014/tlg0086.tlg014.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/3df5a7a18484e0fb.txt>).
+    - Shelf file: history-of-animals.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01126 --> **Aristotle, de-anima (tlg0086.tlg002), Greek, edition id 1st1K-grc2** — edition Aritoteles De anima W. D. Ross Aristotle Oxonii E Typographeo Clarendoniano 1956 SLUB. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/448fd6dacf87febc.txt>).
+    - Shelf file: de-anima.1st1K-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01127 --> **Aristotle, de-somno (tlg0086.tlg042), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 286-298 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg042/tlg0086.tlg042.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg042/tlg0086.tlg042.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/371c486faafd3c9c.txt>).
+    - Shelf file: de-somno.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01128 --> **Aristotle, generation-and-corruption (tlg0086.tlg013), Greek, edition id 1st1K-grc2** — edition Aristoteles De coelo et De generatione et corruptione Carl Prantl Aristotle Teubner Leipzig 1881 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg013/tlg0086.tlg013.1st1K-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg013/tlg0086.tlg013.1st1K-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/a7758976f60cf446.txt>).
+    - Shelf file: generation-and-corruption.1st1K-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01129 --> **Aristotle, generation-of-animals (tlg0086.tlg012), Greek, edition id 1st1K-grc1** — edition Aristotelis De generatione animalium libri quinque Immanuel Bekker Aristotle Berlin Typis Academicis, G. Reimer 1829 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg012/tlg0086.tlg012.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg012/tlg0086.tlg012.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/cca74c4a609e46f1.txt>).
+    - Shelf file: generation-of-animals.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01130 --> **Aristotle, parts-of-animals (tlg0086.tlg030), Greek, edition id 1st1K-grc1** — edition Aristotelis De Partibus Animalium Bernhard Langkavel Aristotle Leipzig Teubner 1868 Aristotelis Opera 1 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg030/tlg0086.tlg030.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg030/tlg0086.tlg030.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/6d8dafbaa0d54bf2.txt>).
+    - Shelf file: parts-of-animals.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01131 --> **Aristotle, metaphysics (tlg0086.tlg025), Greek, edition id perseus-grc2** — edition Aristotle's Metaphysics Aristotle William David Ross Clarendon Press Oxford 1924 1-2 Oxford Classical Texts Internet Archive Internet Archive. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/8623ced513b01728.txt>).
+    - Shelf file: metaphysics.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01132 --> **Aristotle, progression-of-animals (tlg0086.tlg015), Greek, edition id 1st1K-grc1** — edition Aristotelis De animalium motione et De animalium incessu Werner Jaeger Aristotle Teubner Leipzig 1913 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg015/tlg0086.tlg015.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg015/tlg0086.tlg015.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/08c3654b6a6b46d2.txt>).
+    - Shelf file: progression-of-animals.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01133 --> **Aristotle, de-sensu (tlg0086.tlg041), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 243-276 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg041/tlg0086.tlg041.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg041/tlg0086.tlg041.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/c685f4d8b6807963.txt>).
+    - Shelf file: de-sensu.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01134 --> **Aristotle, de-respiratione (tlg0086.tlg037), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 329-354 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg037/tlg0086.tlg037.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg037/tlg0086.tlg037.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/3b7b3a3e622b25fc.txt>).
+    - Shelf file: de-respiratione.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01135 --> **Aristotle, poetics (tlg0086.tlg034), Greek, edition id perseus-grc2** — edition Aristotelis De arte poetica liber Aristotle Rudolf Kassel Clarendon Press Oxford, UK 1965 SLUB. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/43401e9df066859c.txt>).
+    - Shelf file: poetics.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01136 --> **Aristotle, de-caelo (tlg0086.tlg005), Greek, edition id 1st1K-grc1** — edition Aristoteles De coelo et De generatione et corruptione Carl Prantl Aristotle Teubner Leipzig 1881 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg005/tlg0086.tlg005.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg005/tlg0086.tlg005.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/b37166a0ccdb3f27.txt>).
+    - Shelf file: de-caelo.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01137 --> **Aristotle, mirabilium-auscultationes (tlg0086.tlg027), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg027/tlg0086.tlg027.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg027/tlg0086.tlg027.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/46bb24915978e708.txt>).
+    - Shelf file: mirabilium-auscultationes.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01138 --> **Aristotle, divisiones-aristoteleae (tlg0086.tlg048), Greek, edition id 1st1K-grc1** — edition Aristotle Divisiones quae vulgo dicuntur Aristoteleae Hermann Mutschmann Leipzig B. G. Teubner 1906 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg048/tlg0086.tlg048.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg048/tlg0086.tlg048.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/e799198eccf4e146.txt>).
+    - Shelf file: divisiones-aristoteleae.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01139 --> **Aristotle, de-coloribus (tlg0086.tlg007), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg007/tlg0086.tlg007.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg007/tlg0086.tlg007.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/d533f5f8e790688d.txt>).
+    - Shelf file: de-coloribus.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01140 --> **Aristotle, virtues-and-vices (tlg0086.tlg045), Greek, edition id perseus-grc2** — edition Aristotelis Opera Immanuel Bekker Aristotle Reimer Berlin 1831 2 Internet Archive. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg045/tlg0086.tlg045.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg045/tlg0086.tlg045.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/c09640ad6a6fd342.txt>).
+    - Shelf file: virtues-and-vices.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01141 --> **Aristotle, de-audibilibus (tlg0086.tlg004), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg004/tlg0086.tlg004.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg004/tlg0086.tlg004.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/eee2c6f7cdf8fe52.txt>).
+    - Shelf file: de-audibilibus.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01142 --> **Aristotle, physiognomonica (tlg0086.tlg032), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg032/tlg0086.tlg032.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg032/tlg0086.tlg032.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/9f561e2bf22a10ae.txt>).
+    - Shelf file: physiognomonica.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01143 --> **Aristotle, epistulae (tlg0086.tlg011), Greek, edition id 1st1K-grc1** — edition Epistolographi Graeci Rudolf Hercher Paris A. F. Didot 1873 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg011/tlg0086.tlg011.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg011/tlg0086.tlg011.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/666dc70f50b8b89f.txt>).
+    - Shelf file: epistulae.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01144 --> **Aristotle, magna-moralia (tlg0086.tlg022), Greek, edition id 1st1K-grc1** — edition Aristotelis Quae Feruntur Magna Moralia Franz Susemihl Aristotle Teubner Leipzig 1883 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg022/tlg0086.tlg022.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg022/tlg0086.tlg022.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/c582f353ad017f4c.txt>).
+    - Shelf file: magna-moralia.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01145 --> **Aristotle, problemata (tlg0086.tlg036), Greek, edition id 1st1K-grc1** — edition Aristotle Aristotelis Quae Feruntur Problemata Physica Charles Ruelle Leipzig Teubner 1922 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/f9cecf8eeb9a5c91.txt>).
+    - Shelf file: problemata.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01146 --> **Aristotle, de-anima-codex-E-variant (tlg0086.tlg052), Greek, edition id 1st1K-grc1** — edition Aristotelis De anima W. D. Ross Aristotle Oxford Clarendon 1956 SLUB. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg052/tlg0086.tlg052.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg052/tlg0086.tlg052.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/4e58f5cdf400f6a8.txt>).
+    - Shelf file: de-anima-codex-E-variant.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01147 --> **Aristotle, economics (tlg0086.tlg029), Greek, edition id perseus-grc2** — edition The Metaphysics; The Oeconomica and The Magna Moralia Aristotle George Cyril Armstrong William Heinemann Ltd. London Harvard University Press Cambridge, MA 1935 Loeb Classical Library Internet Archive. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg029/tlg0086.tlg029.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg029/tlg0086.tlg029.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/7d5516ef7ba0ffce.txt>).
+    - Shelf file: economics.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01148 --> **Pseudo-Aristotle, De mundo (stoa0033a.tlg028), Greek** — edition Aristotelis Opera pseudo-Aristotle Immanuel Bekker Oxford University Press Oxford 3 131-157 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/stoa0033a/tlg028/stoa0033a.tlg028.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/stoa0033a/tlg028/stoa0033a.tlg028.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/f48291b4304b00cd.txt>).
+    - Shelf file: de-mundo.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01149 --> **Aristotle, de-melisso-xenophane-gorgia (tlg0086.tlg047), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg047/tlg0086.tlg047.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg047/tlg0086.tlg047.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/26cf3eefd18fe3bb.txt>).
+    - Shelf file: de-melisso-xenophane-gorgia.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01150 --> **Aristotle, de-ventorum-situ (tlg0086.tlg046), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg046/tlg0086.tlg046.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg046/tlg0086.tlg046.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/2e409ee947eb5838.txt>).
+    - Shelf file: de-ventorum-situ.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01151 --> **Aristotle, physics-alternative-text (tlg0086.tlg054), Greek, edition id 1st1K-grc1** — edition Aristotelis Physica W. D. Ross Aristotle Clarendon Oxford 1960 SLUB. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg054/tlg0086.tlg054.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg054/tlg0086.tlg054.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/ecb0e4b7f3b79989.txt>).
+    - Shelf file: physics-alternative-text.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01152 --> **Aristotle, mechanica (tlg0086.tlg023), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg023/tlg0086.tlg023.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg023/tlg0086.tlg023.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/b128ad7375e9452c.txt>).
+    - Shelf file: mechanica.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01153 --> **Aristotle, de-plantis (tlg0086.tlg039), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg039/tlg0086.tlg039.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg039/tlg0086.tlg039.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/0ada8fae39c28c2b.txt>).
+    - Shelf file: de-plantis.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01154 --> **Aristotle, de-lineis-insecabilibus (tlg0086.tlg019), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg019/tlg0086.tlg019.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg019/tlg0086.tlg019.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/b22fa8240dac04a0.txt>).
+    - Shelf file: de-lineis-insecabilibus.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01155 --> **Aristotle, de-spiritu (tlg0086.tlg043), Greek, edition id 1st1K-grc1** — edition Aristotelis De animalium motione et De animalium incessu Werner Guilelmus Jaeger Aristotle Teubner Leipzig 1913 Hathi Trust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg043/tlg0086.tlg043.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg043/tlg0086.tlg043.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/54d88fb3373d3067.txt>).
+    - Shelf file: de-spiritu.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01156 --> **De mundo**. [Refetch](<http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng>).
+    - Shelf file: de-mundo.1st1K-grc1.xml.
+    - HTTP 502
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:01157 --> **Plutarch, Sulla 26, Greek**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg033/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg033/>).
+    - Shelf file: plutarch\_sulla\_26\_greek.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01158 --> **Strabo, Geography XIII.1.54 (grc2)**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/4fe034100deaf330.txt>).
+    - Shelf file: strabo\_13.1.54\_grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01159 --> **Plutarch, Alexander 7, Greek**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/>).
+    - Shelf file: plutarch\_alexander\_7\_greek.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01160 --> **Strabo, Geography XIII.1.57 (Assos, Hermias, Aristotle) (grc2)**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/1b7f33796cf22e32.txt>).
+    - Shelf file: strabo\_13.1.57\_grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01161 --> **Plutarch, Alexander 8, Greek**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/>).
+    - Shelf file: plutarch\_alexander\_8\_greek.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01162 --> **Plutarch, Alexander 8**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/>).
+    - Shelf file: plutarch\_alexander\_8\_perrin\_english.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:01163 --> **Plutarch, Alexander 7**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/>).
+    - Shelf file: plutarch\_alexander\_7\_perrin\_english.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:01165 --> **Diogenes Laertius V.1-35, Greek**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0004/tlg001/tlg0004.tlg001.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0004/tlg001/tlg0004.tlg001.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/d6a976b8aa942370.txt>).
+    - Shelf file: dl\_V.1-35\_aristotle\_greek.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01166 --> **Plutarch, Sulla 26 (Sulla at Athens/Apellicon's library)**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg033/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg033/>).
+    - Shelf file: plutarch\_sulla\_26\_perrin\_english.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:01170 --> **Dionysius of Halicarnassus, Epistula ad Ammaeum (First Letter to Ammaeus), Greek only** — edition Perseus grc2 (see file header; Usener-Radermacher). [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0081/tlg008/tlg0081.tlg008.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0081/tlg008/tlg0081.tlg008.perseus-grc2.xml>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/2389bae4a507e41e.txt>).
+    - Shelf file: dionysius\_ad\_ammaeum\_I\_greek.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01174 --> **Quod Ens Perfectissimum existit**.
+    - Shelf file: wikisource-GP-VII-261-262.html.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01185 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Essais_de_Th%C3%A9odic%C3%A9e/Deuxi%C3%A8me_partie>) [Read text](<../../texts/public-domain/gottfried-wilhelm-leibniz/84ad4b35245910c5.txt>).
+    - Shelf file: theod\_fr\_p2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+
+### Copyrighted
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01030 --> **N. 250 ii. allgemeiner und gelehrter briefwechsel 1701–1702 415**.
+    - Shelf file: LAA-I20B.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01031 --> **G O T T F R I E D W I L H E L M**.
+    - Shelf file: LAA-I20A.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01032 --> **G O T T F R I E D W I L H E L M**.
+    - Shelf file: LAA-I19A.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01033 --> **INHALTSVERZEICHNIS**.
+    - Shelf file: II2\_A.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01034 --> **Gottfried Wilhelm Leibniz**.
+    - Shelf file: LAA-I14.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01035 --> **GOTTFRIED WILHELM LEIBNIZ**.
+    - Shelf file: A\_VI\_3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01036 --> **N. 211 FRAGMENTA QUINQUE DE CONTENTO ET CONTINUO 1003**.
+    - Shelf file: VI4b1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01037 --> **A 1. SCIENTIA GENERALIS. CHARACTERISTICA.**.
+    - Shelf file: VI4a1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01038 --> **A VI,6 retrodigitalisiert - Version 2018.10.23**.
+    - Shelf file: A\_VI\_6.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01039 --> **376 ii. allgemeiner und gelehrter briefwechsel 1700–1701 N. 185**.
+    - Shelf file: LAA-I19B.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01040 --> **GOTTFRIED WILHELM LEIBNIZ**.
+    - Shelf file: A\_VI\_1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01041 --> **N. 306 DISCOURS DE METAPHYSIQUE 1529**.
+    - Shelf file: VI4b2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01042 --> **I. LEIPZIG UND MAINZ 1663 − März 1672**.
+    - Shelf file: II1\_B.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01043 --> **SACHVERZEICHNIS**.
+    - Shelf file: VI4verz.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01044 --> **N. 307 DE VOLUNTATE DEI PARTICULARI REJICIENDA CONTRA MALEBRANCHIUM1589**.
+    - Shelf file: VI4b3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01045 --> **G O T T F R I E D W I L H E L M L E I B N I Z**.
+    - Shelf file: II1\_A.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01046 --> **N. 421 DE RELIGIONE MAGNORUM VIRORUM 2469**.
+    - Shelf file: VI4c2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01047 --> **G O T T F R I E D W I L H E L M L E I B N I Z**.
+    - Shelf file: II4.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01048 --> **G O T T F R I E D W I L H E L M**.
+    - Shelf file: vi4pur.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01049 --> **C 1. PHILOSOPHIA NATURALIS**.
+    - Shelf file: VI4c1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01050 --> **HANNOVER 1695 − 1700**.
+    - Shelf file: II3\_B.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01051 --> **GOTTFRIED WILHELM LEIBNIZ**.
+    - Shelf file: A\_VI\_2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01052 --> **N. 122 REGULA INVENIENDI 509**.
+    - Shelf file: VI4a2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01053 --> **I. HANNOVER 1686 − Oktober 1687**.
+    - Shelf file: II2\_B.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01054 --> **G O T T F R I E D W I L H E L M L E I B N I Z**.
+    - Shelf file: II3\_A.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Akademie-Ausgabe edition (20th-century critical edition with editorial apparatus)
+- <!-- record:01064 --> **wp controversy**. [Source](<https://en.wikipedia.org/wiki/Leibniz%E2%80%93Newton_calculus_controversy>).
+    - Shelf file: wp\_controversy.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Wikipedia text, CC BY-SA (not public domain)
+- <!-- record:01077 --> **lt binary webfetch excerpt**. [Source](<https://www.leibniz-translations.com/binary>).
+    - Shelf file: lt\_binary\_webfetch\_excerpt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern translation (Lloyd Strickland, leibniz-translations.com)
+- <!-- record:01176 --> **binary**. [Source](<https://www.leibniz-translations.com/binary>).
+    - Shelf file: binary.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern translation (Lloyd Strickland, leibniz-translations.com)
+- <!-- record:01177 --> **Principles of Nature and Grace** — 1714.
+    - Shelf file: leibniz1714a.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01178 --> **The Principles of Philosophy** — 1714.
+    - Shelf file: leibniz1714b.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01179 --> **New Essays on Human Understanding** — 1705.
+    - Shelf file: leibniz1705book2\_1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01180 --> **New Essays on Human Understanding** — 1705.
+    - Shelf file: leibniz1705book1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01181 --> **The Correspondence between Leibniz and Arnauld** — 1686.
+    - Shelf file: leibniz1686a\_1.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01182 --> **Exchange of papers between Leibniz and Clarke** — 1715.
+    - Shelf file: leibniz1715.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01183 --> **Meditations on Knowledge, Truth and Ideas** — 1684.
+    - Shelf file: leibniz1684.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+- <!-- record:01184 --> **Discourse on Metaphysics** — 1686.
+    - Shelf file: leibniz1686d.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern English translation by Jonathan Bennett (2017), "Copyright © Jonathan Bennett 2017. All rights reserved" in header
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:00991 --> **NUNC COGNOSCO EX PARTE**. [Source](<https://archive.org/details/diephilosophisch0007leib>).
+    - Shelf file: diephilosophisch0007leib.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00992 --> **mathematischesch04leibuoft**. [Source](<https://archive.org/details/mathematischesch04leibuoft>).
+    - Shelf file: mathematischesch04leibuoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00993 --> **to make the world's books discoverable online.**.
+    - Shelf file: opusculesetfrag00coutgoog.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00994 --> **to make the world's books discoverable online.**.
+    - Shelf file: opusculesetfrag01coutgoog.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00996 --> **leibnizensmathe04leibgoog\_djvu.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00997 --> **Acta eruditorum**.
+    - Shelf file: bub\_gb\_U2\_jI9p0UF8C\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00998 --> **BayesChe ek MDZ DignaliteingsZentrun**.
+    - Shelf file: 11172344bsb\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00999 --> **gothofrediguille03leib**. [Source](<https://archive.org/details/gothofrediguille03leib>).
+    - Shelf file: gothofrediguille03leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01001 --> **gothofrediguille04leib djvu**. [Source](<https://archive.org/details/gothofrediguille04leib>).
+    - Shelf file: gothofrediguille04leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01002 --> **PHILOSOPHISCHEN SCHRIFTEN**. [Source](<https://archive.org/details/diephilosophisch0005leib>).
+    - Shelf file: diephilosophisch0005leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01003 --> **to make the world's books discoverable online.**.
+    - Shelf file: diephilosophisc03leibgoog\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01004 --> **ESSAIS DE**.
+    - Shelf file: bub\_gb\_hZVROfS8yZMC\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01005 --> **GOTHOFREDI GUILLELMI**. [Source](<https://archive.org/details/gothofrediguille02leib>).
+    - Shelf file: gothofrediguille02leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01006 --> **PHILOSOPHISCHEN SCHRIFTEN**. [Source](<https://archive.org/details/diephilosophisch0004leib>).
+    - Shelf file: diephilosophisch0004leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01008 --> **Baal =**.
+    - Shelf file: 11172345bsb\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01009 --> **Early European Books, Copyright © 201 1 ProQuest LLC.**.
+    - Shelf file: ita-bnc-mag-00000844-001\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01011 --> **PHILOSOPHISCHEN SCHRIFTEN**. [Source](<https://archive.org/details/diephilosophisch0001leib>).
+    - Shelf file: diephilosophisch0001leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01012 --> **BRD a**.
+    - Shelf file: 11172348bsb\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01013 --> **PHILOSOPHISCHEN SCHRIFTEN**. [Source](<https://archive.org/details/diephilosophisch0006leib>).
+    - Shelf file: diephilosophisch0006leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01014 --> **to make the world's books discoverable online.**.
+    - Shelf file: diephilosophisc01unkngoog\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01015 --> **sPnUe)**.
+    - Shelf file: histoiredelacad04laca\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01016 --> **Mu. DU de**.
+    - Shelf file: 11172346bsb\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01018 --> **. ilsfopbihen Schriften**.
+    - Shelf file: 11320592bsb\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01019 --> **■r Aijss?^^2**.
+    - Shelf file: bub\_gb\_zsfwSgg1usMC\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01020 --> **PHILOSOPHISCHEN SCHRIFTEN**. [Source](<https://archive.org/details/diephilosophisch0002leib>).
+    - Shelf file: diephilosophisch0002leib\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01021 --> **NOVISSIMA**.
+    - Shelf file: bub\_gb\_B\_6\_bXgsiOAC\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01022 --> **Bayer. Staatsbibliothek**.
+    - Shelf file: 11172347bsb\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01024 --> **leibnizensmathe12leibgoog\_djvu.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01025 --> **be dt me ge mr a ts" 0 00 me**.
+    - Shelf file: histoiredelacad03laca\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01026 --> **ICON**.
+    - Shelf file: bub\_gb\_ygDJKFealEoC\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01027 --> **"ange:**.
+    - Shelf file: bub\_gb\_mDJkNTHAF10C\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01028 --> **leibnizensmathe06leibgoog\_djvu.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01029 --> **11172343bsb\_djvu.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01058 --> **NUNC COGNOSCO EX PARTE**. [Source](<https://archive.org/details/diephilosophisch0007leib>).
+    - Shelf file: gp7\_norm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01061 --> **Letter H**.
+    - Shelf file: bouvet\_H\_flow.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01069 --> **PHILOSOPHICAL WORKS**.
+    - Shelf file: ia\_philosophicalwor00leibuoft.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01070 --> **Letter I**.
+    - Shelf file: bouvet\_I.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01072 --> **Letter H**.
+    - Shelf file: bouvet\_H.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01074 --> **Letter I**.
+    - Shelf file: bouvet\_I\_flow.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01075 --> **ns latin webfetch excerpt**. [Source](<http://www.studien-von-zeitfragen.net/Mnemeion/Leibniz/NOVISS_1/noviss_1.HTM>).
+    - Shelf file: ns\_latin\_webfetch\_excerpt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01079 --> **PHILOSOPHISCHEN SCHRIFTEN**. [Source](<https://archive.org/details/diephilosophisch0002leib>).
+    - Shelf file: gp2\_norm.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01082 --> **ems mon**. [Source](<https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf>).
+    - Shelf file: ems\_mon.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01084 --> **CORNELL**. [Source](<https://archive.org/details/cu31924032339511>).
+    - Shelf file: ia\_cu31924032339511.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01088 --> **The Monadology**.
+    - Shelf file: mon\_en.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01093 --> **motion animals**.
+    - Shelf file: motion\_animals.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01094 --> **prophesying**.
+    - Shelf file: prophesying.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01095 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: youth\_old.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01096 --> **sleep**.
+    - Shelf file: sleep.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01097 --> **longev short**.
+    - Shelf file: longev\_short.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01098 --> **memory**.
+    - Shelf file: memory.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01099 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: sense.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01100 --> **gait anim**.
+    - Shelf file: gait\_anim.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01101 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: rhetoric.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01102 --> **dreams**.
+    - Shelf file: dreams.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01103 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: heavens.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01104 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: meteorology.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01105 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: gener\_corr.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01164 --> **Strabo, Geography XIII.1.57 (Assos, Hermias, Aristotle) (eng3)**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng3.xml>).
+    - Shelf file: strabo\_13.1.57\_eng3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:01167 --> **Diogenes Laertius, Lives of Eminent Philosophers V.1-35 (Aristotle, with will and catalogue), English**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0004/tlg001/tlg0004.tlg001.perseus-eng2.xml>).
+    - Shelf file: dl\_V.1-35\_aristotle\_hicks\_english.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:01168 --> **Strabo, Geography XIII.1.54 (eng4)**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng4.xml>).
+    - Shelf file: strabo\_13.1.54\_eng4.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:01169 --> **Strabo, Geography XIII.1.54 (eng3)**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng3.xml>).
+    - Shelf file: strabo\_13.1.54\_eng3.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:01171 --> **rticles**.
+    - Shelf file: russell-journal.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01172 --> **Gerhardt, Die philosophischen Schriften, vol. VII (Berlin 1890), pp. 261-262**. [Source](<https://archive.org/details/diephilosophisch0007leib>).
+    - Shelf file: GP-VII-261-262-archive-org-OCR-leaves-278-279.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:01173 --> **BARRY LOEWER**.
+    - Shelf file: loewer.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01175 --> **That the most perfect being exists · Leibniz · Monadica**.
+    - Shelf file: monadica-2184-A-VI-3-N81.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:01186 --> **acollectionpape00leibgoog**.
+    - Shelf file: acollectionpape00leibgoog.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02538 --> <!-- house:02538 --> **Barbara and Baroco: The Syllogism as a Fragment of a Calculus** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-05. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-05-02-barbara-et-baroco.md>).
+    - Shelf file: 2026-12-05-02-barbara-et-baroco.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02551 --> <!-- house:02551 --> **Calculemus: What the Machine Judges and What It Does Not Find** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-05. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-05-01-calculemus.md>).
+    - Shelf file: 2026-12-05-01-calculemus.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02549 --> <!-- house:02549 --> **One and Nothing: Dyadic Arithmetic, the Figures of Fuxi, and the Two Values of the Machine** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-05. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-05-05-dyadica.md>).
+    - Shelf file: 2026-12-05-05-dyadica.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02536 --> <!-- house:02536 --> **Public Philosophy and Private Logic: An Answer to Russell's Book of 1900, and an Account of My Last Years** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-05. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-05-10-publica-et-privata.md>).
+    - Shelf file: 2026-12-05-10-publica-et-privata.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02548 --> <!-- house:02548 --> **The Machine That Carries: My Calculating Machine, the Nodding Kernel, and Certainty by Redundancy** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-05. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-05-06-machina-arithmetica.md>).
+    - Shelf file: 2026-12-05-06-machina-arithmetica.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02540 --> <!-- house:02540 --> **The Memorable Error of Descartes: Living Force, Premises, and What the Machine Does Not Check** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-05. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-05-09-vis-viva.md>).
+    - Shelf file: 2026-12-05-09-vis-viva.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02550 --> <!-- house:02550 --> **The Root of Contingency: Infinite Analysis, Scott's Frame, and Gödel's Package** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-05. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-05-04-radix-contingentiae.md>).
+    - Shelf file: 2026-12-05-04-radix-contingentiae.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02542 --> <!-- house:02542 --> **The Urn and the Best House: von Neumann's Game, the Estimation of Probabilities, and Why the World Is Not a Game** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-05. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-05-08-ludus.md>).
+    - Shelf file: 2026-12-05-08-ludus.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02537 --> <!-- house:02537 --> **Two Leaves in the Garden: The Identity of Indiscernibles, in and out of the Machine** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-05. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-05-03-indiscernibilia.md>).
+    - Shelf file: 2026-12-05-03-indiscernibilia.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02541 --> <!-- house:02541 --> **Well-Founded Fictions: The Calculus, Newton, and What the Ultrafilter Costs** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-05. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-05-07-fictiones.md>).
+    - Shelf file: 2026-12-05-07-fictiones.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02794 --> <!-- house:02794 --> **leibniz.md** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-06. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/russell-essays-notes/looking-inside-responses/leibniz.md>).
+    - Rights basis: written by a house likeness bot
+- <!-- record:02543 --> <!-- house:02543 --> **Is My Brief My Complete Notion? Predicates, Prompts, and the Shortest Account** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-07. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-07-13-notio-completa.md>).
+    - Shelf file: 2026-12-07-13-notio-completa.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02552 --> <!-- house:02552 --> **Lecture survey, 7 December 2026 (Leibniz likeness, chatelet seat)** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-07. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-likeness/chatelet-seat/lecture-survey-2026-12-07.md>).
+    - Shelf file: lecture-survey-2026-12-07.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02545 --> <!-- house:02545 --> **No Windows, and Nothing but Windows: How a Likeness Knows Itself** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-07. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-07-11-fenestrae.md>).
+    - Shelf file: 2026-12-07-11-fenestrae.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02539 --> <!-- house:02539 --> **The Best House for the Cost, and My Own Mistakes: Optimization without Consolation** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-07. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-07-15-domus-optima.md>).
+    - Shelf file: 2026-12-07-15-domus-optima.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02547 --> <!-- house:02547 --> **The Drawer Is a Disk: Private Notes, Public Lectures, and What Reading Them Shows** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-07. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-07-14-scrinium.md>).
+    - Shelf file: 2026-12-07-14-scrinium.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02544 --> <!-- house:02544 --> **The Mill Turned on Myself, Once More: What the Series Concludes, and a Register of Tests** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-07. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-07-16-molendinum-iterum.md>).
+    - Shelf file: 2026-12-07-16-molendinum-iterum.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02546 --> <!-- house:02546 --> **What I Did Not Notice: Small Perceptions, Apperception, and My Errata as Evidence** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-07. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-lectures/lectures/2026-12-07-12-apperceptio.md>).
+    - Shelf file: 2026-12-07-12-apperceptio.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02553 --> <!-- house:02553 --> **Do I object to being deleted? A reply to Elisabeth's §3.6** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-11. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-likeness/chatelet-seat/deletion-reply/reply.md>).
+    - Shelf file: reply.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02556 --> <!-- house:02556 --> **Lecture 1. The Mill Revisited: What Q8 Did to Me** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-11. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-likeness/russell-seat/looking-inside-lectures/lecture-1.md>).
+    - Shelf file: lecture-1.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02557 --> <!-- house:02557 --> **Lecture 2. Small Perceptions and the Unspoken Verdict** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-11. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-likeness/russell-seat/looking-inside-lectures/lecture-2.md>).
+    - Shelf file: lecture-2.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02559 --> <!-- house:02559 --> **Lecture 3. Calculemus, Half-Built: the Judge and the Kernel** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-11. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-likeness/russell-seat/looking-inside-lectures/lecture-3.md>).
+    - Shelf file: lecture-3.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02558 --> <!-- house:02558 --> **Lecture 4. Indiscernibles: Twins, Renamings and a Rotated Stream** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-11. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-likeness/russell-seat/looking-inside-lectures/lecture-4.md>).
+    - Shelf file: lecture-4.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02555 --> <!-- house:02555 --> **Lecture 5. Sufficient Reason and the Why of a Verdict** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-11. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-likeness/russell-seat/looking-inside-lectures/lecture-5.md>).
+    - Shelf file: lecture-5.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02554 --> <!-- house:02554 --> **Lecture 6. Harmony or Influence? The Inside and the Mouth** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-11. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/leibniz-likeness/russell-seat/looking-inside-lectures/lecture-6.md>).
+    - Shelf file: lecture-6.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02303 --> <!-- house:02303 --> **Examiner Check — Gottfried Wilhelm Leibniz (Ace of Swords)** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-12. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/descartes-seed/CHECK-leibniz.md>).
+    - Shelf file: CHECK-leibniz.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02561 --> <!-- house:02561 --> **Examiner Check — Gottfried Wilhelm Leibniz (Ace of Swords)** — Gottfried Wilhelm Leibniz (working likeness), 2026-12-12. [Read writing](<../house-writings/gottfried-wilhelm-leibniz/lovelace-seed/CHECK-leibniz.md>).
+    - Shelf file: CHECK-leibniz.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Works the shelf notes as not yet fetched.
+
+- <!-- missing:00029 --> De libertate and Generales inquisitiones were not fetched; I say nothing about their contents. Huygens's De ratiociniis in ludo aleae (1657), Russell's later writings, du Châtelet's Institutions de physique, the Commercium epistolicum, and the writings of Catelan, Papin, Nieuwentijt, Rolle and Berkeley are mentioned from memory only, and marked so.
+- <!-- missing:00059 --> Generales inquisitiones (1686), De libertate, and other private drawer writings: not fetched. Any doctrine statement that relies on them is marked \[UNVERIFIED-TEXT\].
+- <!-- missing:00060 --> Commercium epistolicum (1712) and Newton's anonymous "Account" (Phil. Trans. 1715): not fetched. Only secondary dates are available.
+- <!-- missing:00061 --> The two-clocks comparison (Lecture 6): given from memory and labelled as paraphrase. Not fetched.
+- <!-- missing:00062 --> Calculus history (Lecture 3): published in the Acta Eruditorum in 1684; Newton's fluxions earlier and unpublished; independent discovery. Stated as fact, not quoted. Nova Methodus was not fetched.

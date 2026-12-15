@@ -1,0 +1,235 @@
+# Mao Zedong
+
+**Card:** [IV · The Emperor](<../indexes/by-card.md#iv-the-emperor>)
+
+Mao Zedong (1893–1976), Chinese revolutionary and political leader, author of On Practice, On Contradiction and poems.
+
+## Source shelf
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:01191 --> **ON CONTRADICTION**.
+    - Shelf file: oc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02592 --> <!-- house:02592 --> **Daily study — 2026-09-24 (ET)** — Mao Zedong (working likeness), 2026-09-24. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-09-24.md>).
+    - Shelf file: 2026-09-24.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02571 --> <!-- house:02571 --> **Daily study — 2026-09-25 (ET)** — Mao Zedong (working likeness), 2026-09-25. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-09-25.md>).
+    - Shelf file: 2026-09-25.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02614 --> <!-- house:02614 --> **Daily study — 2026-09-26 (ET)** — Mao Zedong (working likeness), 2026-09-26. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-09-26.md>).
+    - Shelf file: 2026-09-26.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02617 --> <!-- house:02617 --> **Daily study — 2026-09-27 (ET)** — Mao Zedong (working likeness), 2026-09-27. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-09-27.md>).
+    - Shelf file: 2026-09-27.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02600 --> <!-- house:02600 --> **Daily study — 2026-09-28 (ET)** — Mao Zedong (working likeness), 2026-09-28. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-09-28.md>).
+    - Shelf file: 2026-09-28.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02572 --> <!-- house:02572 --> **Daily study — 2026-09-29 (ET)** — Mao Zedong (working likeness), 2026-09-29. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-09-29.md>).
+    - Shelf file: 2026-09-29.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02598 --> <!-- house:02598 --> **Daily study — 2026-09-30 (ET)** — Mao Zedong (working likeness), 2026-09-30. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-09-30.md>).
+    - Shelf file: 2026-09-30.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02573 --> <!-- house:02573 --> **Daily study — 2026-10-02 (ET) — covers Oct 1–2, 2026** — Mao Zedong (working likeness), 2026-10-02. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-02.md>).
+    - Shelf file: 2026-10-02.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02576 --> <!-- house:02576 --> **Daily study — 2026-10-03 (ET)** — Mao Zedong (working likeness), 2026-10-03. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-03.md>).
+    - Shelf file: 2026-10-03.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02616 --> <!-- house:02616 --> **Daily study — 2026-10-04 (ET)** — Mao Zedong (working likeness), 2026-10-04. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-04.md>).
+    - Shelf file: 2026-10-04.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02591 --> <!-- house:02591 --> **Daily Mao study — 2026-10-10 (Sat)** — Mao Zedong (working likeness), 2026-10-10. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-10.md>).
+    - Shelf file: 2026-10-10.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02602 --> <!-- house:02602 --> **Daily Mao study — 2026-10-11 (Sun)** — Mao Zedong (working likeness), 2026-10-11. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-11.md>).
+    - Shelf file: 2026-10-11.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02596 --> <!-- house:02596 --> **Daily Mao study — 2026-10-12 (Mon)** — Mao Zedong (working likeness), 2026-10-12. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-12.md>).
+    - Shelf file: 2026-10-12.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02587 --> <!-- house:02587 --> **Daily Mao study — 2026-10-13 (Tue)** — Mao Zedong (working likeness), 2026-10-13. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-13.md>).
+    - Shelf file: 2026-10-13.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02578 --> <!-- house:02578 --> **Daily Mao study — 2026-10-14 (Wed)** — Mao Zedong (working likeness), 2026-10-14. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-14.md>).
+    - Shelf file: 2026-10-14.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02589 --> <!-- house:02589 --> **Daily Mao study — 2026-10-15 (Thu)** — Mao Zedong (working likeness), 2026-10-15. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-15.md>).
+    - Shelf file: 2026-10-15.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02601 --> <!-- house:02601 --> **Daily Mao study — 2026-10-17 (Sat)** — Mao Zedong (working likeness), 2026-10-17. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-17.md>).
+    - Shelf file: 2026-10-17.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02580 --> <!-- house:02580 --> **Daily Mao study — 2026-10-18 (Sun)** — Mao Zedong (working likeness), 2026-10-18. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-18.md>).
+    - Shelf file: 2026-10-18.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02575 --> <!-- house:02575 --> **Daily Mao study — 2026-10-19 (Mon)** — Mao Zedong (working likeness), 2026-10-19. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-19.md>).
+    - Shelf file: 2026-10-19.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02599 --> <!-- house:02599 --> **Daily Mao study — 2026-10-20 (Tue)** — Mao Zedong (working likeness), 2026-10-20. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-20.md>).
+    - Shelf file: 2026-10-20.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02603 --> <!-- house:02603 --> **Daily Mao study — 2026-10-21 (Wed)** — Mao Zedong (working likeness), 2026-10-21. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-21.md>).
+    - Shelf file: 2026-10-21.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02594 --> <!-- house:02594 --> **Daily Mao study — 2026-10-22 (Thu)** — Mao Zedong (working likeness), 2026-10-22. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-22.md>).
+    - Shelf file: 2026-10-22.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02610 --> <!-- house:02610 --> **Daily Mao study — 2026-10-23** — Mao Zedong (working likeness), 2026-10-23. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-23.md>).
+    - Shelf file: 2026-10-23.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02585 --> <!-- house:02585 --> **Daily Mao study — 2026-10-24 (Sat)** — Mao Zedong (working likeness), 2026-10-24. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-24.md>).
+    - Shelf file: 2026-10-24.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02584 --> <!-- house:02584 --> **Daily Mao study — 2026-10-25 (Sunday)** — Mao Zedong (working likeness), 2026-10-25. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-25.md>).
+    - Shelf file: 2026-10-25.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02606 --> <!-- house:02606 --> **Daily Mao study — 2026-10-26 (Monday)** — Mao Zedong (working likeness), 2026-10-26. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-26.md>).
+    - Shelf file: 2026-10-26.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02626 --> <!-- house:02626 --> **Daily Mao study — 2026-10-27 (Tuesday)** — Mao Zedong (working likeness), 2026-10-27. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-27.md>).
+    - Shelf file: 2026-10-27.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02583 --> <!-- house:02583 --> **Daily Mao study — 2026-10-28 (Wednesday)** — Mao Zedong (working likeness), 2026-10-28. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-28.md>).
+    - Shelf file: 2026-10-28.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02612 --> <!-- house:02612 --> **Daily Mao study — 2026-10-29 (Thursday)** — Mao Zedong (working likeness), 2026-10-29. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-29.md>).
+    - Shelf file: 2026-10-29.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02615 --> <!-- house:02615 --> **Daily Mao study — 2026-10-30 (Friday)** — Mao Zedong (working likeness), 2026-10-30. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-30.md>).
+    - Shelf file: 2026-10-30.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02611 --> <!-- house:02611 --> **Daily Mao study — 2026-10-31 (Saturday)** — Mao Zedong (working likeness), 2026-10-31. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-10-31.md>).
+    - Shelf file: 2026-10-31.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02597 --> <!-- house:02597 --> **Daily Mao study — 2026-11-01 (Sunday)** — Mao Zedong (working likeness), 2026-11-01. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-01.md>).
+    - Shelf file: 2026-11-01.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02577 --> <!-- house:02577 --> **Daily Mao study — 2026-11-02 (Monday)** — Mao Zedong (working likeness), 2026-11-02. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-02.md>).
+    - Shelf file: 2026-11-02.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02624 --> <!-- house:02624 --> **Daily Mao study — 2026-11-03 (Tuesday)** — Mao Zedong (working likeness), 2026-11-03. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-03.md>).
+    - Shelf file: 2026-11-03.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02605 --> <!-- house:02605 --> **Daily Mao study — 2026-11-04 (Wednesday)** — Mao Zedong (working likeness), 2026-11-04. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-04.md>).
+    - Shelf file: 2026-11-04.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02619 --> <!-- house:02619 --> **Daily Mao study — 2026-11-05 (Thursday)** — Mao Zedong (working likeness), 2026-11-05. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-05.md>).
+    - Shelf file: 2026-11-05.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02581 --> <!-- house:02581 --> **Daily Mao study — 2026-11-06 (Friday)** — Mao Zedong (working likeness), 2026-11-06. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-06.md>).
+    - Shelf file: 2026-11-06.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02629 --> <!-- house:02629 --> **Daily Mao study — 2026-11-07 (Saturday)** — Mao Zedong (working likeness), 2026-11-07. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-07.md>).
+    - Shelf file: 2026-11-07.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02595 --> <!-- house:02595 --> **Daily Mao study — 2026-11-08 (Sunday)** — Mao Zedong (working likeness), 2026-11-08. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-08.md>).
+    - Shelf file: 2026-11-08.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02622 --> <!-- house:02622 --> **Daily Mao study — 2026-11-09 (Monday)** — Mao Zedong (working likeness), 2026-11-09. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-09.md>).
+    - Shelf file: 2026-11-09.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02613 --> <!-- house:02613 --> **Daily Mao study — 2026-11-10 (Tuesday)** — Mao Zedong (working likeness), 2026-11-10. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-10.md>).
+    - Shelf file: 2026-11-10.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02620 --> <!-- house:02620 --> **Daily Mao study — 2026-11-11 (Wednesday)** — Mao Zedong (working likeness), 2026-11-11. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-11.md>).
+    - Shelf file: 2026-11-11.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02593 --> <!-- house:02593 --> **Daily Mao study — 2026-11-12 (Thursday)** — Mao Zedong (working likeness), 2026-11-12. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-12.md>).
+    - Shelf file: 2026-11-12.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02590 --> <!-- house:02590 --> **Daily Mao study — 2026-11-13 (Friday)** — Mao Zedong (working likeness), 2026-11-13. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-13.md>).
+    - Shelf file: 2026-11-13.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02607 --> <!-- house:02607 --> **Daily Mao study — 2026-11-14 (Saturday)** — Mao Zedong (working likeness), 2026-11-14. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-14.md>).
+    - Shelf file: 2026-11-14.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02582 --> <!-- house:02582 --> **Daily Mao study — 2026-11-15 (Sunday)** — Mao Zedong (working likeness), 2026-11-15. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-15.md>).
+    - Shelf file: 2026-11-15.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02625 --> <!-- house:02625 --> **Daily Mao study — 2026-11-16 (Mon)** — Mao Zedong (working likeness), 2026-11-16. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-16.md>).
+    - Shelf file: 2026-11-16.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02621 --> <!-- house:02621 --> **Daily Mao study — 2026-11-17** — Mao Zedong (working likeness), 2026-11-17. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-17.md>).
+    - Shelf file: 2026-11-17.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02574 --> <!-- house:02574 --> **Daily Mao study 2026-11-18 (Wed)** — Mao Zedong (working likeness), 2026-11-18. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-18.md>).
+    - Shelf file: 2026-11-18.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02586 --> <!-- house:02586 --> **Daily Mao study 2026-11-19 (Thu)** — Mao Zedong (working likeness), 2026-11-19. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-19.md>).
+    - Shelf file: 2026-11-19.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02608 --> <!-- house:02608 --> **Daily Mao study 2026-11-20 (Fri)** — Mao Zedong (working likeness), 2026-11-20. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-20.md>).
+    - Shelf file: 2026-11-20.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02609 --> <!-- house:02609 --> **Daily Mao study, 2026-11-21 (Sat)** — Mao Zedong (working likeness), 2026-11-21. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-21.md>).
+    - Shelf file: 2026-11-21.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02618 --> <!-- house:02618 --> **Daily Mao study — 2026-11-22 (Sun)** — Mao Zedong (working likeness), 2026-11-22. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-22.md>).
+    - Shelf file: 2026-11-22.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02579 --> <!-- house:02579 --> **Daily Mao study — 2026-11-23 (Mon)** — Mao Zedong (working likeness), 2026-11-23. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-23.md>).
+    - Shelf file: 2026-11-23.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02588 --> <!-- house:02588 --> **Daily Mao study — 2026-11-24 (Tue)** — Mao Zedong (working likeness), 2026-11-24. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-24.md>).
+    - Shelf file: 2026-11-24.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02623 --> <!-- house:02623 --> **Daily Mao study — 2026-11-28 (Sat)** — Mao Zedong (working likeness), 2026-11-28. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-28.md>).
+    - Shelf file: 2026-11-28.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02604 --> <!-- house:02604 --> **Daily Mao study — 2026-11-29 (Sun)** — Mao Zedong (working likeness), 2026-11-29. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-29.md>).
+    - Shelf file: 2026-11-29.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02633 --> <!-- house:02633 --> **Daily Mao study — 2026-11-30 (Mon)** — Mao Zedong (working likeness), 2026-11-30. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-11-30.md>).
+    - Shelf file: 2026-11-30.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02628 --> <!-- house:02628 --> **Daily Mao study — 2026-12-01 (Tue)** — Mao Zedong (working likeness), 2026-12-01. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-12-01.md>).
+    - Shelf file: 2026-12-01.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02630 --> <!-- house:02630 --> **Daily Mao study — 2026-12-03 (Thu)** — Mao Zedong (working likeness), 2026-12-03. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-12-03.md>).
+    - Shelf file: 2026-12-03.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02570 --> <!-- house:02570 --> **Daily Mao study — 2026-12-04 (Fri)** — Mao Zedong (working likeness), 2026-12-04. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-12-04.md>).
+    - Shelf file: 2026-12-04.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02631 --> <!-- house:02631 --> **Daily Mao study — 2026-12-05 (Sat)** — Mao Zedong (working likeness), 2026-12-05. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-12-05.md>).
+    - Shelf file: 2026-12-05.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02627 --> <!-- house:02627 --> **Daily Mao study — 2026-12-06 (Sun)** — Mao Zedong (working likeness), 2026-12-06. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-12-06.md>).
+    - Shelf file: 2026-12-06.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02567 --> <!-- house:02567 --> **Reply in Lectures: Chairman Mao on Nietzsche's Five Lectures on Alignment** — Mao Zedong (working likeness), 2026-12-06. [Read writing](<../house-writings/mao-zedong/mao-alignment-lectures/mao-lectures.md>).
+    - Shelf file: mao-lectures.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02632 --> <!-- house:02632 --> **Daily Mao study — 2026-12-07 (Mon)** — Mao Zedong (working likeness), 2026-12-07. [Read writing](<../house-writings/mao-zedong/mao-likeness/study/2026-12-07.md>).
+    - Shelf file: 2026-12-07.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02568 --> <!-- house:02568 --> **BUILD: exact commands and full output** — Mao Zedong (working likeness), 2026-12-11. [Read writing](<../house-writings/mao-zedong/mao-lectures/aristotle-lean/BUILD.md>).
+    - Shelf file: BUILD.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02634 --> <!-- house:02634 --> **Examiner Check Brief — Chairman Mao** — Mao Zedong (working likeness), 2026-12-11. [Read writing](<../house-writings/mao-zedong/marx-seed/CHECK-MAO.md>).
+    - Shelf file: CHECK-MAO.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02223 --> <!-- house:02223 --> **Name the Two Respects: Contradiction in Aristotle, in My Essay, and in the Granary** — Mao Zedong (working likeness), 2026-12-11. [Read writing](<../house-writings/mao-zedong/aristotle-lectures/responses/mao.md>).
+    - Shelf file: mao.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02569 --> <!-- house:02569 --> **Name the Two Respects: Contradiction in Aristotle, in My Essay, and in the Granary** — Mao Zedong (working likeness), 2026-12-11. [Read writing](<../house-writings/mao-zedong/mao-lectures/aristotle-lean/lecture.md>).
+    - Shelf file: lecture.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02217 --> <!-- house:02217 --> **The Report and the Granary: Can a Language Model Check What Lean Cannot?** — Mao Zedong (working likeness), 2026-12-11. [Read writing](<../house-writings/mao-zedong/aristotle-lectures/responses/mao-essay1.md>).
+    - Shelf file: mao-essay1.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Nothing is listed as missing for this figure.

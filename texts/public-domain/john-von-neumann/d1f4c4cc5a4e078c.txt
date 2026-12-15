@@ -1,0 +1,56 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: S U) 2 NIEDERSÄCHSISCHE STAATS- UND
+Author: (not recorded)
+Figure: John von Neumann
+Card: 10 of Swords · Ruin
+Date: 1927
+Edition: (not recorded)
+Source URL: (not recorded)
+Refetch URL: http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927
+Rights: public-domain
+Rights basis: publication year 1927 in file name (before 1931): public domain in the US
+Catalog SHA-256: d1f4c4cc5a4e078cff10321d54770b28299ae05c3957965a76cef16133434746
+Fetched SHA-256: 9ec4818936641d8823f560b977142f612322d604c1dd9ff7fcaf5e2c43254e4d
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: UTF-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+Göttinger Digitalisierungszentrum
+                GDZ
+
+                    search
+                    Suchen
+
+        search
+        Suchen
+
+In allen Dokumenten
+
+In der Sammlung: Mathematica
+
+Durchsuche
+
+Metadaten
+
+Volltext
+
+Metadaten und Volltext
+
+                Erweiterte Suche
+
+                close
+                Schließen
+
+            DE
+
+        |
+
+            EN
+
+                    Impressum
+
+                    Datenschutz
+
+                    Feedback

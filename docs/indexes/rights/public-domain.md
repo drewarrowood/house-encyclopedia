@@ -1,0 +1,3940 @@
+# Public domain
+
+These records are marked public-domain in the catalog. Where a text file is in the repository, the entry links to it and says whether the fetched SHA-256 matches the catalog. Where it is not, the entry says why and stays a citation.
+
+- <!-- record:00000 --> **The Descent of Man, and Selection in Relation to Sex** — Charles Darwin. [Source](<https://www.gutenberg.org/ebooks/2300>) [Refetch](<https://www.gutenberg.org/cache/epub/2300/pg2300.txt>) [Read text](<../../../texts/public-domain/aristotle/2911dfcc2b0b498f.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: descent-of-man-gutenberg2300.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #2300); Gutenberg distributes public-domain texts in the US
+- <!-- record:00001 --> **On the Origin of Species By Means of Natural Selection** — Charles Darwin, 1859. [Source](<https://www.gutenberg.org/ebooks/1228>) [Refetch](<https://www.gutenberg.org/cache/epub/1228/pg1228.txt>) [Read text](<../../../texts/public-domain/aristotle/362142cb7c6f9085.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: origin-1859-gutenberg1228.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #1228); Gutenberg distributes public-domain texts in the US
+- <!-- record:00002 --> **The Athenian Constitution** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/26095>) [Refetch](<https://www.gutenberg.org/cache/epub/26095/pg26095.txt>) [Read text](<../../../texts/public-domain/aristotle/e7b95d4d2fe35c1f.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: athenian-constitution-BC.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #26095); Gutenberg distributes public-domain texts in the US
+- <!-- record:00003 --> **Politics: A Treatise on Government** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/6762>) [Refetch](<https://www.gutenberg.org/cache/epub/6762/pg6762.txt>) [Read text](<../../../texts/public-domain/aristotle/4b5f5d1bc2859780.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: politics-A.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #6762); Gutenberg distributes public-domain texts in the US
+- <!-- record:00004 --> **NRLF** — 1882. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: parts-of-animals-Ogle-1882-A.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1882 in file name (before 1931): public domain in the US
+- <!-- record:00005 --> **The Nicomachean ethics of Aristotle** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/8438>) [Refetch](<https://www.gutenberg.org/cache/epub/8438/pg8438.txt>) [Read text](<../../../texts/public-domain/aristotle/a68264a6537bb58b.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: nicomachean-ethics-A.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #8438); Gutenberg distributes public-domain texts in the US
+- <!-- record:00006 --> **The Poetics of Aristotle** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/1974>) [Refetch](<https://www.gutenberg.org/cache/epub/1974/pg1974.txt>) [Read text](<../../../texts/public-domain/aristotle/3d0100ec20b93c81.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: poetics-A.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #1974); Gutenberg distributes public-domain texts in the US
+- <!-- record:00007 --> **The Categories** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/2412>) [Refetch](<https://www.gutenberg.org/cache/epub/2412/pg2412.txt>) [Read text](<../../../texts/public-domain/aristotle/6f72c36779ee90b0.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: categories-A.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #2412); Gutenberg distributes public-domain texts in the US
+- <!-- record:00008 --> **Aristotle's History of Animals** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/59058>) [Refetch](<https://www.gutenberg.org/cache/epub/59058/pg59058.txt>) [Read text](<../../../texts/public-domain/aristotle/44c371cec84aa3c1.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: history-of-animals-mixed.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #59058); Gutenberg distributes public-domain texts in the US
+- <!-- record:00021 --> **et LR ars** — 1925. [Refetch](<https://archive.org/download/livesofeminentph01/livesofeminentph01_djvu.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: diogenes-laertius-vol1-Hicks-1925-full-ocr.txt.
+    - HTTP 503
+    - Rights basis: publication year 1925 in file name (before 1931): public domain in the US
+- <!-- record:00022 --> **ARISTOTLE, son of Nicomachus and Phaestis, was** — 1925. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: diogenes-laertius-V.1-35-Hicks-1925-englishonly.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1925 in file name (before 1931): public domain in the US
+- <!-- record:00023 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/ac8a68e8a0fc7941.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: de\_lineis\_insecabilibus\_joachim\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00024 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1927. [Source](<https://archive.org/details/worksofaristotle07arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle07arisuoft/worksofaristotle07arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/8276fcb081dc8ab6.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: problemata\_forster\_1927.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00025 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1924. [Source](<https://archive.org/details/worksofaristotle11arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle11arisuoft/worksofaristotle11arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/f8e96b050ac28cd1.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: rhetorica\_ad\_alexandrum\_forster\_1924.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00026 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/d214707f16cdecc0.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: de\_melisso\_xenophane\_gorgia\_loveday\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00027 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/9bb81a7bbaad0841.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: ventorum\_situs\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00028 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/0df83cc68cb284e6.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: de\_coloribus\_loveday\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00029 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/91c083a694d97b61.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: de\_mundo\_forster\_1931.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00030 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/1fab18f9ef7cc6b6.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: de\_spiritu\_dobson\_1931.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00031 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/efa8e4e02c16eb6b.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: de\_audibilibus\_loveday\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00032 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/fffea21e160da2be.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: de\_plantis\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00033 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/a3b2db70ad4b7786.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: physiognomonica\_loveday\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00034 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1925. [Source](<https://archive.org/details/worksofaristotle0009wdro_l1v5>) [Refetch](<https://archive.org/download/worksofaristotle0009wdro_l1v5/worksofaristotle0009wdro_l1v5_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/2997a2ed657215b7.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: de\_virtutibus\_et\_vitiis\_solomon\_1925.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00035 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/f2bc4f233ef7ee60.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: mechanica\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00036 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1925. [Source](<https://archive.org/details/worksofaristotle0009wdro_l1v5>) [Refetch](<https://archive.org/download/worksofaristotle0009wdro_l1v5/worksofaristotle0009wdro_l1v5_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/3142814b6ebb5de7.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: magna\_moralia\_stock\_1925.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00037 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/3a2526a0e80ba1a4.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: de\_mirabilibus\_dowdall\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00040 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/62381818ae63dee3.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: parva\_naturalia\_beare\_ross\_1931.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00041 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1930. [Source](<https://archive.org/details/worksofaristotle0002unse_a5k0>) [Refetch](<https://archive.org/download/worksofaristotle0002unse_a5k0/worksofaristotle0002unse_a5k0_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/fe6488da4fff2da8.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: generation\_and\_corruption\_joachim\_1930.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00042 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1930. [Source](<https://archive.org/details/worksofaristotle0002unse_a5k0>) [Refetch](<https://archive.org/download/worksofaristotle0002unse_a5k0/worksofaristotle0002unse_a5k0_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/8f5fed5221eb37cb.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: de\_caelo\_stocks\_1930.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00043 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/a87fe8fa2234e3ed.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: meteorology\_webster\_1931.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00053 --> **generation of animals platt1912 vol5** — 1912. [Source](<https://archive.org/details/worksofaristotle0005jand>) [Refetch](<https://archive.org/download/worksofaristotle0005jand/worksofaristotle0005jand_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/b95005b5003897a7.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: generation\_of\_animals\_platt1912\_vol5.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1912 in file name (before 1931): public domain in the US
+- <!-- record:00061 --> **tlg032.tlg0086.tlg032.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg032/tlg0086.tlg032.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/dde155c51b831b44.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00062 --> **Meteorologica**. [Refetch](<https://archive.org/download/aristotelismeteo00arisuoft/aristotelismeteo00arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/9d89e0724097b51c.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg026.tlg0086.tlg026.1st1K-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00063 --> **tlg023.tlg0086.tlg023.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg023/tlg0086.tlg023.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/6e091698defd9b7d.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00064 --> **tlg010.tlg0086.tlg010.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotelis00aristuoft/aristotelis00aristuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/4c86c8f734876d2a.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00065 --> **Magna Moralia**. [Refetch](<https://archive.org/download/aristotelisquae01susegoog/aristotelisquae01susegoog_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/fad0c3783377debb.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg022.tlg0086.tlg022.1st1K-grc1.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00066 --> **De Generatione Animalium**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg012/tlg0086.tlg012.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/9be68cd4f78085a1.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg012.tlg0086.tlg012.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00067 --> **De sensu et sensibilibus**. [Refetch](<https://archive.org/download/aristotelisoper03arisuoft/aristotelisoper03arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/1c488b74f3ad121c.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg041.tlg0086.tlg041.1st1K-grc1.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00068 --> **Physica**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg031/tlg0086.tlg031.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/bf5ed935bb5ee53c.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg031.tlg0086.tlg031.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00069 --> **Categoriae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg006/tlg0086.tlg006.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/84bffcc8822d4894.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg006.tlg0086.tlg006.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00070 --> **De spiritu**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg043/tlg0086.tlg043.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/f6a766ff7b4aabca.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg043.tlg0086.tlg043.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00071 --> **tlg025.tlg0086.tlg025.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotlesmetaph0001aris/aristotlesmetaph0001aris_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/81df0f59585259ea.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00072 --> **De anima (codicis E fragmenta recensionis a vulgata diversae)**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg052/tlg0086.tlg052.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/fa3ed422b1141325.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg052.tlg0086.tlg052.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00073 --> **De animalium incessu**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg015/tlg0086.tlg015.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/ce1540dd973fff0e.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg015.tlg0086.tlg015.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00074 --> **tlg046.tlg0086.tlg046.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg046/tlg0086.tlg046.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/eec7872b7ace751a.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00075 --> **tlg034.tlg0086.tlg034.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/3bcb460e5ecb684a.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00076 --> **Topica**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg044/tlg0086.tlg044.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/63cd02c256f782de.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg044.tlg0086.tlg044.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00077 --> **De caelo**. [Refetch](<https://archive.org/download/decoeloetdegene00prangoog/decoeloetdegene00prangoog_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/d4df9f3c5cf86dd8.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg005.tlg0086.tlg005.1st1K-grc1.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00078 --> **tlg027.tlg0086.tlg027.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg027/tlg0086.tlg027.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/a11f81826502a623.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00079 --> **Physica (textus alter)**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg054/tlg0086.tlg054.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/25a9ace4c69a94fc.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg054.tlg0086.tlg054.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00080 --> **De anima**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/ed8e8daed9f9d513.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg002.tlg0086.tlg002.1st1K-grc2.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00081 --> **De interpretatione**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg017/tlg0086.tlg017.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/17aae7b1a15560c5.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg017.tlg0086.tlg017.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00082 --> **Historia animalium**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg014/tlg0086.tlg014.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/ad1354d9c9199aee.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg014.tlg0086.tlg014.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00083 --> **De generatione et corruptione**. [Refetch](<https://archive.org/download/onsophisticalref00arisuoft/onsophisticalref00arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/2c4b701ead1ba0ab.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg013.tlg0086.tlg013.1st1K-grc1.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00084 --> **Fragmenta Deperditae Partis Primae**. [Refetch](<https://archive.org/download/bub_gb_mYcOAAAAIAAJ/bub_gb_mYcOAAAAIAAJ_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/b8c2ca46953cdee6.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg003.tlg0086.tlg003.1st1K-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00085 --> **De memoria et reminiscentia**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg024/tlg0086.tlg024.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/eb485f9740c1c3f1.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg024.tlg0086.tlg024.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00086 --> **Divisiones Aristoteleae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg048/tlg0086.tlg048.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/b061fad1287ba7fe.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg048.tlg0086.tlg048.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00087 --> **De partibus animalium**. [Refetch](<https://archive.org/download/aristotelisdepar01arisuoft/aristotelisdepar01arisuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/5ad617948707893c.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg030.tlg0086.tlg030.1st1K-grc1.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00088 --> **De sophisticis elenchis**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg040/tlg0086.tlg040.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/8d7c09905be0b436.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg040.tlg0086.tlg040.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00089 --> **Aristotelis Analytica Priora et Posteriora**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/e400d0b9f87befa1.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg001.tlg0086.tlg001.1st1K-grc2.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00090 --> **De generatione et corruptione**. [Refetch](<https://archive.org/download/decoeloetdegene00prangoog/decoeloetdegene00prangoog_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/7f7890642b1777de.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg013.tlg0086.tlg013.1st1K-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00091 --> **De longitudine et brevitate vitae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg020/tlg0086.tlg020.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/5bfbaf7ae5d9e02a.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg020.tlg0086.tlg020.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00092 --> **tlg038.tlg0086.tlg038.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/fae178ee6be62223.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00093 --> **tlg045.tlg0086.tlg045.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotelisopera02arisrich/aristotelisopera02arisrich_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/d1b072621bf2d854.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00094 --> **De insomniis**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg016/tlg0086.tlg016.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/fdc4389a580a9d44.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg016.tlg0086.tlg016.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00095 --> **Meteorologica**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/0fdbe3bde804237e.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg026.tlg0086.tlg026.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00096 --> **Res Publica Atheniensium**. [Refetch](<https://archive.org/download/bub_gb_mYcOAAAAIAAJ/bub_gb_mYcOAAAAIAAJ_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/5f9d7188f6f5c142.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg003.tlg0086.tlg003.1st1K-grc1.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00097 --> **tlg047.tlg0086.tlg047.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg047/tlg0086.tlg047.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/6a8ce88399d63299.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00098 --> **tlg035.tlg0086.tlg035.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/2098a515dae41d04.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00099 --> **De somno et vigilia**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg042/tlg0086.tlg042.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/a999307b9e5c5946.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg042.tlg0086.tlg042.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00100 --> **tlg007.tlg0086.tlg007.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg007/tlg0086.tlg007.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/66f1e45195feccef.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00101 --> **tlg036.tlg0086.tlg036.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/a5051033df741650.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00102 --> **tlg029.tlg0086.tlg029.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotlemetaphy0000aris_x4v7/aristotlemetaphy0000aris_x4v7_djvu.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - HTTP 401
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00103 --> **tlg009.tlg0086.tlg009.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotelisethic00aris_1/aristotelisethic00aris_1_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/4fc07ad4775209f5.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00104 --> **De anima**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/bbd7e9619e01fcf0.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg002.tlg0086.tlg002.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00105 --> **De divinatione per somnum**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg008/tlg0086.tlg008.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/1f1e8599b0c48b68.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg008.tlg0086.tlg008.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00106 --> **tlg019.tlg0086.tlg019.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg019/tlg0086.tlg019.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/90d7a294101e6016.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00107 --> **De animalium motione**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg021/tlg0086.tlg021.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/52c2d0c607e85d18.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg021.tlg0086.tlg021.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00108 --> **tlg004.tlg0086.tlg004.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg004/tlg0086.tlg004.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/1578b86deb91f1a9.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00109 --> **tlg003.tlg0086.tlg003.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg003/tlg0086.tlg003.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/7cfab591e4a3d46b.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00110 --> **De respiratione**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg037/tlg0086.tlg037.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/df3880e3b69dff3c.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg037.tlg0086.tlg037.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00111 --> **tlg034.tlg0086.tlg034.digicorpus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://epidoc.stoa.org/schema/latest/tei-epidoc.rng>) [Read text](<../../../texts/public-domain/aristotle/77faa8f5aab56847.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00112 --> **Epistulae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg011/tlg0086.tlg011.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/d607e79fb5a9d561.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg011.tlg0086.tlg011.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00113 --> **Analytica priora**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/31c457515cd83efa.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg001.tlg0086.tlg001.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00114 --> **De iuventute et senectute, De vita et morte**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg018/tlg0086.tlg018.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/a50eaaed0fc3a6ef.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg018.tlg0086.tlg018.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00115 --> **tlg039.tlg0086.tlg039.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg039/tlg0086.tlg039.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/aristotle/41f68fcd6bad6800.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00116 --> **tlg0059.tlg036.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg036/tlg0059.tlg036.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/fb35da4840ac856c.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg036.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00117 --> **tlg0059.tlg030.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/11b146277b239354.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg030.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00118 --> **tlg0059.tlg024.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg024/tlg0059.tlg024.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/93cd135451e3ecad.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg024.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00119 --> **tlg0059.tlg004.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg004/tlg0059.tlg004.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/066cac0641a9e4d9.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg004.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00120 --> **tlg0059.tlg011.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg011/tlg0059.tlg011.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/1729cca13036d723.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg011.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00121 --> **tlg0059.tlg009.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg009/tlg0059.tlg009.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/dd478408b39822cc.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg009.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00122 --> **tlg0059.tlg006.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg006/tlg0059.tlg006.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/7cdd16b3569532fb.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg006.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00123 --> **tlg0059.tlg002.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg002/tlg0059.tlg002.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/acb1d311dd88fc5d.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg002.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00124 --> **tlg0059.tlg012.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg012/tlg0059.tlg012.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/66eb85ea975e020c.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg012.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00125 --> **tlg0059.tlg035.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg035/tlg0059.tlg035.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/84b2770b27c522fe.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg035.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00126 --> **tlg0059.tlg023.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg023/tlg0059.tlg023.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/aristotle/4bb89a8348aabf3a.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg023.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00127 --> **Republic**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/republicshorey01platuoft/republicshorey01platuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/df88f199e74e1e9f.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg030.perseus-eng2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00129 --> **Phaedo**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.102296/in.ernet.dli.2015.102296_djvu.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg004.perseus-eng2.xml.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00130 --> **tlg0059.tlg009.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg009/tlg0059.tlg009.perseus-eng2.xml>) [Read text](<../../../texts/public-domain/aristotle/859bd2b4927f8bf4.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg009.perseus-eng2.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00131 --> **tlg0059.tlg002.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.102296/in.ernet.dli.2015.102296_djvu.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg002.perseus-eng2.xml.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00133 --> **tlg0059.tlg006.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/b2900049x_0007/b2900049x_0007_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/235ba402c2d9b681.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg006.perseus-eng2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00134 --> **tlg0059.tlg012.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.102296/in.ernet.dli.2015.102296_djvu.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg012.perseus-eng2.xml.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00137 --> **tlg0059.tlg023.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb03platuoft/operarecognovitb03platuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/3077dca55b53cdb4.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg023.perseus-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00138 --> **tlg0059.tlg030.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb04platuoft/operarecognovitb04platuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/bc433e38c3d3432d.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00139 --> **tlg0059.tlg036.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/p2operarecognovitb05platuoft/p2operarecognovitb05platuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/3a954e0e90b89b6f.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00140 --> **tlg0059.tlg011.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb02platuoft/operarecognovitb02platuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/02c018b6833b6c35.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00141 --> **tlg0059.tlg035.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/p2operarecognovitb05platuoft/p2operarecognovitb05platuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/69e6b4c134488c83.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg035.perseus-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00142 --> **tlg0059.tlg006.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb01platuoft/operarecognovitb01platuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/b1457d6fe4b3eed6.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg006.perseus-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00143 --> **tlg0059.tlg009.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb02platuoft/operarecognovitb02platuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/e0c75d9e5856bbb9.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg009.perseus-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00144 --> **tlg0059.tlg004.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb01platuoft/operarecognovitb01platuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/f7e26d7d4126e46f.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00145 --> **tlg0059.tlg024.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb03platuoft/operarecognovitb03platuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/709778fae0c38360.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg024.perseus-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00146 --> **tlg0059.tlg012.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb02platuoft/operarecognovitb02platuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/88adfe015464189a.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0059.tlg012.perseus-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00147 --> **tlg0059.tlg002.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb01platuoft/operarecognovitb01platuoft_djvu.txt>) [Read text](<../../../texts/public-domain/aristotle/ca0a81e96e866bdb.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00148 --> **tlg0007.tlg047.tlg0007.tlg047.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/tlg0007.tlg047.tlg0007.tlg047.perseus-grc2.xml>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Refetch URL returned HTTP 404.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00150 --> **tlg0099.tlg001.tlg0099.tlg001.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.tlg0099.tlg001.perseus-grc2.xml>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Refetch URL returned HTTP 404.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00153 --> **Alexander**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/tlg0007.tlg047.tlg0007.tlg047.perseus-eng2.xml>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: tlg0007.tlg047.tlg0007.tlg047.perseus-eng2.xml.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00154 --> **Metaphysics M (XIII), chapters 4–5 and 9 — the Forms and separation (1078b7–1080a11; 1085a3–1086b13)**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: 04-metaphysics-M4-5-M9.md.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00155 --> **Metaphysics Z (VII), chapters 1–17 — substance (1028a10–1041b33)**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: 02-metaphysics-Z.md.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00156 --> **Metaphysics A.9 — against the separated Forms (990a33–993a10)**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: 01-metaphysics-A9.md.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00157 --> **Metaphysics H (VIII), chapters 1–6 — matter, form, unity (1042a3–1045b23)**. Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: 03-metaphysics-H.md.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00158 --> **Categoriae (Categories)** — 1928. [Source](<https://classics.mit.edu/Aristotle/categories.mb.txt>) [Read text](<../../../texts/public-domain/aristotle/672bf6b2f5460415.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: categories-edghill-1928.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00159 --> **The Works of Aristotle, Volume I (Oxford: Clarendon Press, 1928), ed. W. D. Ross** — 1928. [Source](<https://en.wikisource.org/wiki/The_Works_of_Aristotle/Volume_1>) [Read text](<../../../texts/public-domain/aristotle/bc5b84f778ece723.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: oxford-1928-volume1-ocr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00160 --> **Topica (Topics)** — 1928. [Source](<https://classics.mit.edu/Aristotle/topics.mb.txt>) [Read text](<../../../texts/public-domain/aristotle/5dc7a23d14b6985c.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: topics-pickard-cambridge-1928.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00161 --> **De Interpretatione (On Interpretation)** — 1928. [Source](<https://classics.mit.edu/Aristotle/interpretation.mb.txt>) [Read text](<../../../texts/public-domain/aristotle/33a387c105487214.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: on-interpretation-edghill-1928.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00162 --> **Analytica Posteriora (Posterior Analytics)** — 1928. [Source](<https://classics.mit.edu/Aristotle/posterior.mb.txt>) [Read text](<../../../texts/public-domain/aristotle/05081ef357244d19.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: posterior-analytics-mure-1928.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00163 --> **Analytica Priora (Prior Analytics)** — 1928. [Source](<https://classics.mit.edu/Aristotle/prior.mb.txt>) [Read text](<../../../texts/public-domain/aristotle/c330e5ede3008f57.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: prior-analytics-jenkinson-1928.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00164 --> **De Sophisticis Elenchis (On Sophistical Refutations)** — 1928. [Source](<https://classics.mit.edu/Aristotle/sophist_refut.mb.txt>) [Read text](<../../../texts/public-domain/aristotle/123dad5bc3178ec4.txt>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: sophistical-refutations-pickard-cambridge-1928.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00165 --> **Prior Analytics I.1–7, Jenkinson translation, with Bekker numbers as they appear in the 1928 Oxford volume** — 1928. [Source](<https://classics.mit.edu/Aristotle/prior.mb.txt>) [Refetch](<https://archive.org/download/worksofaristotle01arisuoft/worksofaristotle01arisuoft.epub>). Shelf: [Aristotle](<../../figures/aristotle.md>).
+    - Shelf file: prior-analytics-i-1-7-oxford-1928-ocr.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
+- <!-- record:00167 --> **CHURCH FATHERS: Letter 185 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102185.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/75c62a54f70ab0b6.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_ep185.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00168 --> **Augustine: Confessions XIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf13.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/54554601a79f1cac.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf13\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00169 --> **Augustinus Hipponensis - In Psalmum 138 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_196_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/6999dacb8153e110.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: en\_ps138\_latin\_augustinus-it\_file196.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00170 --> **CHURCH FATHERS: On Nature and Grace (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1503.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/28fa702feddce8c8.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_natura\_gratia.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00171 --> **LIBER OCTAVUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_08_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/3439a537fc85bfb4.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf08\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00172 --> **Augustine: Confessions VIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf8.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/9b79428108692235.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf08\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00173 --> **LIBER SECUNDUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_02_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/3d31dec9a1d2e067.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf02\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00174 --> **Augustinus Hipponensis - Epistola 105**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_106_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/8cd4bcbf72ecdf5d.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep105\_latin\_augustinus-it\_lettera\_106.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00175 --> **Augustinus Hipponensis - De Civitate Dei - Liber 14**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_14_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/b7e2614d617c2078.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ14\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00176 --> **Augustinus Hipponensis - Contra Gaudentium Donatistarum episcopum libri duo**. [Refetch](<https://www.augustinus.it/latino/contro_gaudenzio/contro_gaudenzio_1_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/d988cb2b85e64f1c.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: c\_gaudentium\_1\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00177 --> **Augustinus Hipponensis - De Trinitate - Liber 09**. [Refetch](<https://www.augustinus.it/latino/trinita/trinita_09_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/5ed1932fcaf0dab5.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: trin09\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00178 --> **VITA SANCTI AURELII AUGUSTINI, HIPPONENSIS EPISCOPI**. [Refetch](<https://www.augustinus.it/latino/vita_possidio/vita_possidio.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/da30a3caf3507e53.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: possidius\_vita\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00179 --> **Augustinus Hipponensis - De Civitate Dei - Liber 02**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_02_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/31367e214808bafd.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ02\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00180 --> **Augustinus Hipponensis - Contra litteras Petiliani donatistae libri tres**. [Refetch](<https://www.augustinus.it/latino/contro_petiliano/contro_petiliano_2_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/e878d5da23354000.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: c\_litt\_petil\_2\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00181 --> **Augustinus Hipponensis - De Civitate Dei - Liber 16**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_16_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/4ac6772fefcb5f50.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ16\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00182 --> **Augustine: De Civitate Dei Liber XX**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ20.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/93646b824a6984d0.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ20\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00183 --> **CHURCH FATHERS: City of God, Book I (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120101.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/65edf89e590cd1a2.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: dods\_civ01.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00184 --> **Augustinus Hipponensis - Epistola 130**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_131_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/db6c65f669c9d431.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep130\_latin\_augustinus-it\_lettera\_131.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00185 --> **LIBER QVINTUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_05_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/3670f007dd179013.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf05\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00186 --> **Augustinus Hipponensis - De Civitate Dei - Liber 10**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_10_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/b15b33526b2bc9c9.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ10\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00187 --> **CHURCH FATHERS: Homilies on First John (Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1702.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/b197b7467356d4a0.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_in\_ep\_io\_index.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00188 --> **Augustinus Hipponensis - De natura et gratia - Liber**. [Refetch](<https://www.augustinus.it/latino/natura_grazia/natura_grazia_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/9b4601fc9743bc2e.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: natura\_gratia\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00189 --> **Augustinus Hipponensis - De Civitate Dei - Liber 22**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_22_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/13d3ed7d5ae3d44c.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ22\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00190 --> **Augustinus Hipponensis - Epistola 153**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_154_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/37a41a48f3caf5fa.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep153\_latin\_augustinus-it\_lettera\_154.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00191 --> **Augustine: De Civitate Dei Liber VI**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ6.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/53d13afceb264ebe.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ06\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00193 --> **Augustine: Confessions X**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf10.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/bf0cab07d25ff28a.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf10\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00194 --> **CHURCH FATHERS: On the Predestination of the Saints, Book I (Augustine)**. [Refetch](<https://www.newadvent.org/fathers/15121.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/5dd0532246758b7a.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_dono\_persev\_ch.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00195 --> **Augustinus Hipponensis - De Civitate Dei - Liber 07**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_07_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/8ae3b297a8ebaae0.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ07\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00196 --> **Augustine: Confessions II**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf2.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/fa80114c79a7dee3.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf02\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00197 --> **Augustinus Hipponensis - De Trinitate - Liber 15**. [Refetch](<https://www.augustinus.it/latino/trinita/trinita_15_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/c07b5b7043fb34aa.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: trin15\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00198 --> **Augustine: De Civitate Dei Liber XIV**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ14.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/b8333eb8be3c6f15.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ14\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00199 --> **Augustinus Hipponensis - Epistola 133**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_134_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/c6286b02f849dc9b.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep133\_latin\_augustinus-it\_lettera\_134.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00200 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber I**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_1_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/32c17e02ff1b9105.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: doctr\_chr\_1\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00201 --> **CHURCH FATHERS: Letter 89 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102089.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/08ccd9a17e7d2902.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_ep089.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00202 --> **CHURCH FATHERS: Letter 173 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102173.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/b84f48ae5b18e62f.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_ep173.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00203 --> **LIBER PRIMVS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_01_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/ce9d957d4259f5cc.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf01\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00204 --> **Augustine: De Civitate Dei Liber I**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ1.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/0d2d19d7875ff6e0.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ01\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00205 --> **Augustine: De Civitate Dei Liber III**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ3.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/1d965c6110bab739.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ03\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00206 --> **Augustinus Hipponensis - De Civitate Dei - Liber 12**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_12_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/94f7ab8502d6b9cd.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ12\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00207 --> **CHURCH FATHERS: On Rebuke and Grace (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1513.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/3f439ba8d386a911.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_correptione.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00208 --> **Augustinus: de Trinitate Liber X**. [Refetch](<https://www.thelatinlibrary.com/augustine/trin10.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/abe83908ccab8e62.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: trin10\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00209 --> **Augustinus Hipponensis - De Civitate Dei - Liber 21**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_21_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/bf1ca42910025ca3.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ21\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00210 --> **Augustine: De Civitate Dei Liber XVIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ18.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/eafabbcc41efb73f.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ18\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00211 --> **Augustinus Hipponensis - Contra Mendacium liber unus**. [Refetch](<https://www.augustinus.it/latino/contro_menzogna/contro_menzogna_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/ee444e0738f13689.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: contra\_mendacium\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00212 --> **Augustine: De Civitate Dei Liber XVII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ17.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/ebbd2f707776c123.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ17\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00213 --> **Augustine: De Civitate Dei Liber V**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ5.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/272c832db486547c.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ05\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00214 --> **Augustinus Hipponensis - Sermo 105**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_134_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/cf59489a913c111c.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sermo105\_latin\_augustinus-it\_discorso\_134.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00215 --> **LIBER TERTIUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_03_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/cf19c3d0e4563973.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf03\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00216 --> **CHURCH FATHERS: City of God, Book XV (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120115.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/09cedae978a04a82.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: dods\_civ15.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00217 --> **Augustinus Hipponensis - Enchiridion de Fide, Spe et Charitate liber unus**. [Refetch](<https://www.augustinus.it/latino/enchiridion/enchiridion_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/db8943796fb3c04f.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: enchiridion\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00218 --> **Augustinus Hipponensis - In Psalmum 61 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_078_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/f6a9e0d8fe9087cd.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: en\_ps061\_latin\_augustinus-it\_file078.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00219 --> **Augustine: De Civitate Dei Liber X**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ10.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/f23f1303eee7446c.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ10\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00220 --> **Augustine: De Civitate Dei Liber XII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ12.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/3c5b88edd655cdac.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ12\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00221 --> **Augustinus Hipponensis - Contra litteras Petiliani donatistae libri tres**. [Refetch](<https://www.augustinus.it/latino/contro_petiliano/contro_petiliano_3_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/5a588c6442ef3aa4.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: c\_litt\_petil\_3\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00222 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Prologus**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_0_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/87ece7237d30de4d.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: doctr\_chr\_0\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00223 --> **Augustinus Hipponensis - Retractationum libri duo - Liber I**. [Refetch](<https://www.augustinus.it/latino/ritrattazioni/ritrattazioni_1_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/8451a8ae938e0d08.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: retr\_1\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00224 --> **CHURCH FATHERS: City of God, Book XIX (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120119.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/5a54acc7d049b093.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: dods\_civ19.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00225 --> **Augustine: De Civitate Dei Liber XIX**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ19.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/e4c464869449ee44.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ19\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00226 --> **Augustinus Hipponensis - De Civitate Dei - Liber 19**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_19_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/8fff01a46cd5b138.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ19\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00227 --> **Augustinus Hipponensis - In Psalmum 99 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_120_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/55cb4618e94ddab1.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: en\_ps099\_latin\_augustinus-it\_file120.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00228 --> **Augustinus Hipponensis - De Civitate Dei - Liber 06**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_06_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/e587df963168df6a.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ06\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00229 --> **Augustine: De Civitate Dei Liber XIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ13.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/9934a48b1e99761d.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ13\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00230 --> **Augustinus Hipponensis - De dono perseverantiae liber unus**. [Refetch](<https://www.augustinus.it/latino/dono_perseveranza/dono_perseveranza_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/822b45377d03cf26.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: dono\_persev\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00231 --> **CHURCH FATHERS: Letter 139 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102139.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/d820b2dca8c83ee8.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_ep139.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00232 --> **Augustine: De Civitate Dei Liber XV**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ15.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/659082fee9f76371.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ15\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00233 --> **CHURCH FATHERS: City of God, Book XII (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120112.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/363bd3d1a55dcd0e.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: dods\_civ12.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00234 --> **Augustinus Hipponensis - De Trinitate - Liber 08**. [Refetch](<https://www.augustinus.it/latino/trinita/trinita_08_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/fe5770782ae1d5b3.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: trin08\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00235 --> **LIBER QVARTUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_04_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/6b66e309cafba6e7.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf04\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00236 --> **Augustinus Hipponensis - Epistola 134**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_135_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/dc0b394f006a0482.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep134\_latin\_augustinus-it\_lettera\_135.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00237 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber II**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_2_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/1616067aee5b242c.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: doctr\_chr\_2\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00238 --> **Augustinus Hipponensis - De mendacio liber unus**. [Refetch](<https://www.augustinus.it/latino/menzogna/menzogna_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/5f144318c13a85ed.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: mendacio\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00239 --> **Augustinus Hipponensis - De Trinitate - Liber 10**. [Refetch](<https://www.augustinus.it/latino/trinita/trinita_10_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/4d1ca967a6e2730e.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: trin10\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00240 --> **Augustinus Hipponensis - Epistola 100**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_101_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/15b734e6da6e9670.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep100\_latin\_augustinus-it\_lettera\_101.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00241 --> **Augustinus Hipponensis - De Civitate Dei - Liber 20**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_20_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/8f97c59ac4b411cb.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ20\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00242 --> **Augustine: Confessions IV**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf4.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/957cb6a1abf75946.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf04\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00243 --> **CHURCH FATHERS: Letter 100 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102100.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/bff16c9616c9952b.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_ep100.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00244 --> **CHURCH FATHERS: On Lying (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1312.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/3bd08a0bea87f1f9.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_de\_mendacio.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00245 --> **Augustinus Hipponensis - Retractationum libri duo - Liber II**. [Refetch](<https://www.augustinus.it/latino/ritrattazioni/ritrattazioni_2_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/a50a68a1bdfc14af.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: retr\_2\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00246 --> **COMMENTAIRE** — 1686. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: bayle\_commentaire\_1686\_t2\_archive-djvu.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1686 in file name (before 1931): public domain in the US
+- <!-- record:00247 --> **Augustine: Confessions IX**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf9.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/961d09882cb714d5.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf09\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00248 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber III**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_3_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/0f3c9e2314c962d9.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: doctr\_chr\_3\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00249 --> **Augustinus Hipponensis - De Libero Arbitrio libri tres - Liber I**. [Refetch](<https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_1_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/e12a76181105aa87.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: lib\_arb\_I\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00250 --> **Augustinus Hipponensis - Sermo 356**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_519_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/52fd9d54ab8c3178.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sermo356\_latin\_augustinus-it\_discorso\_519.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00251 --> **CHURCH FATHERS: Handbook on Faith, Hope and Love (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1302.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/ef8c48d13d265499.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_enchiridion.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00252 --> **Augustinus: de Trinitate Liber VIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/trin8.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/48ac421a17f2718f.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: trin08\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00253 --> **LIBER DUODECIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_12_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/20bd5aeaba312690.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf12\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00254 --> **Augustinus: de Trinitate Liber XV**. [Refetch](<https://www.thelatinlibrary.com/augustine/trin15.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/0c0bd7ffdf16cf03.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: trin15\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00255 --> **Augustinus Hipponensis - De Vera Religione liber unus - Liber**. [Refetch](<https://www.augustinus.it/latino/vera_religione/vera_religione_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/9dd6cb6ac2d265f0.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: vera\_religione\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00256 --> **Augustinus Hipponensis - Sermo 340**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_493_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/351bf65d6f084f28.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sermo340\_latin\_augustinus-it\_discorso\_493.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00257 --> **Augustinus Hipponensis - De Civitate Dei - Liber 05**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_05_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/329cac58b725407f.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ05\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00258 --> **CHURCH FATHERS: On the Predestination of the Saints (Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1512.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/e977af732e7dd427.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_dono\_persev.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00259 --> **Augustine: De Civitate Dei Liber IV**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ4.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/589206e989648a67.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ04\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00260 --> **Augustine: Confessions I**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf1.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/a58842bc031c139c.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf01\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00261 --> **CHURCH FATHERS: City of God, Book IV (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120104.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/0cb7238a3ec4162d.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: dods\_civ04.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00262 --> **LIBER DECIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_10_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/063baa72ee321027.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf10\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00263 --> **Augustinus Hipponensis - In Psalmum 64 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_081_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/c48a89b3e829cd0f.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: en\_ps064\_latin\_augustinus-it\_file081.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00264 --> **Augustinus Hipponensis - Sermo 43**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_054_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/237230f4d89457d4.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sermo043\_latin\_augustinus-it\_discorso\_054.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00265 --> **CHURCH FATHERS: Homily 7 on First John (Augustine)**. [Refetch](<https://www.newadvent.org/fathers/170207.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/6ea86484786bb4d1.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_in\_ep\_io\_tr07.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00266 --> **{{titulus2**. [Refetch](<http://www.mlat.uzh.ch/MLS/xanfang.php?tabelle=Augustinus_Hipponensis_cps2&corpus=2&allow_download=0&lang=0>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: contra\_iulianum\_PL\_wikisource.txt.
+    - extracted text is too short to be the work
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00267 --> **CHURCH FATHERS: On Grace and Free Will (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1510.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/6357681c03674391.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_gratia\_lib\_arb.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00268 --> **Augustinus Hipponensis - Epistola 87**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_087_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/e829462a4c3e2923.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep087\_latin\_augustinus-it\_lettera\_087.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00269 --> **CHURCH FATHERS: Letter 87 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102087.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/3d186ff276f269f1.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_ep087.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00270 --> **Augustine: De Civitate Dei Liber XVI**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ16.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/de04b0bad0b6db99.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ16\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00271 --> **Augustinus Hipponensis - De Spiritu et littera liber unus - Liber**. [Refetch](<https://www.augustinus.it/latino/spirito_lettera/spirito_lettera_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/22165515eb0c9d8a.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: spiritu\_littera\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00272 --> **Augustinus Hipponensis - Retractationum libri duo - Prologus**. [Refetch](<https://www.augustinus.it/latino/ritrattazioni/ritrattazioni_0_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/08d286d4613e7dd0.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: retr\_0\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00273 --> **Augustinus Hipponensis - Sermo 117**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_152_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/fe416cd5649ace74.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sermo117\_latin\_augustinus-it\_discorso\_152.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00274 --> **Augustine: Confessions VI**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf6.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/24b016daf77fb1c4.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf06\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00275 --> **Augustinus Hipponensis - In Psalmum 86 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_105_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/b8e89039402ea4e3.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: en\_ps086\_latin\_augustinus-it\_file105.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00276 --> **Augustinus Hipponensis - In Psalmum 136 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_194_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/a97ce2ef60c7ce40.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: en\_ps136\_latin\_augustinus-it\_file194.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00277 --> **LIBER SEXTUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_06_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/7bb44a2be979899a.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf06\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00278 --> **CHURCH FATHERS: To Consentius, Against Lying (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1313.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/29618c720c24f588.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_contra\_mendacium.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00279 --> **Augustinus Hipponensis - De Civitate Dei - Liber 04**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_04_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/baa73f940a3d5a15.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ04\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00280 --> **Augustinus Hipponensis - Epistola 139**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_140_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/837bf33a116e2162.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep139\_latin\_augustinus-it\_lettera\_140.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00281 --> **Augustinus Hipponensis - De Civitate Dei - Liber 09**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_09_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/326fd36b865f968a.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ09\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00282 --> **Augustinus Hipponensis - In Psalmum 41 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_056_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/fac35135bd825a78.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: en\_ps041\_latin\_augustinus-it\_file056.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00283 --> **Augustine: De Civitate Dei Liber XXII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ22.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/85fa18ad9bf87202.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ22\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00284 --> **CHURCH FATHERS: Letter 93 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102093.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/3b08491abdcd60b9.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_ep093.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00285 --> **Augustinus Hipponensis - Epistola 173**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_175_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/b7d25ecb4c508cbe.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep173\_latin\_augustinus-it\_lettera\_175.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00286 --> **COMMENTAIRE** — 1686. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: bayle\_commentaire\_1686\_t1\_archive-djvu.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1686 in file name (before 1931): public domain in the US
+- <!-- record:00287 --> **Augustinus Hipponensis - De Civitate Dei - Liber 17**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_17_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/65015b6d7d94222a.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ17\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00288 --> **Augustinus Hipponensis - De Civitate Dei - Liber 08**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_08_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/47924c78e4f5f1c4.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ08\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00289 --> **Augustinus Hipponensis - Epistola 204**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_210_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/457603799582f211.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep204\_latin\_augustinus-it\_lettera\_210.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00290 --> **CHURCH FATHERS: On the Spirit and the Letter (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1502.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/76305f084c83c86c.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_spiritu\_littera.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00291 --> **Augustine: Confessions III**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf3.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/c2d0061c3b8cfea9.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf03\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00292 --> **CHURCH FATHERS: Letter 130 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102130.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/f3bef993b62998ce.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_ep130.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00293 --> **Augustine: De Civitate Dei Liber XXI**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ21.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/dda6754fbb0d3f4b.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ21\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00294 --> **Augustinus Hipponensis - Epistola 89**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_089_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/c780692cb37dd3a2.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep089\_latin\_augustinus-it\_lettera\_089.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00295 --> **Augustinus Hipponensis - In Psalmum 32 enarratio II**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_042_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/29baaac4a965fa4f.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: en\_ps032II\_latin\_augustinus-it\_file042.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00296 --> **Augustine: De Civitate Dei Liber XI**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ11.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/98058ce985c69ca5.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ11\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00297 --> **Augustine: De Civitate Dei Liber IX**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ9.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/45df8edb846ad8c1.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ09\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00298 --> **Augustinus Hipponensis - De Civitate Dei - Liber 03**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_03_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/80ea62ad2fd9b7d0.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ03\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00299 --> **Augustinus Hipponensis - Contra litteras Petiliani donatistae libri tres**. [Refetch](<https://www.augustinus.it/latino/contro_petiliano/contro_petiliano_1_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/849b126148d41818.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: c\_litt\_petil\_1\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00300 --> **Augustine: De Civitate Dei Liber II**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ2.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/d31b8ecb92d2e94e.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ02\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00301 --> **Augustinus Hipponensis - In Psalmum 37 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_052_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/ebe6a485233b1bb0.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: en\_ps037\_latin\_augustinus-it\_file052.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00302 --> **Augustinus Hipponensis - Epistola 93**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_094_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/411719b66d8a5872.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep093\_latin\_augustinus-it\_lettera\_094.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00303 --> **Augustinus Hipponensis - De Civitate Dei - Liber 01**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_01_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/9453f515e8f887ea.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ01\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00304 --> **Augustinus Hipponensis - De Civitate Dei - Liber 15**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_15_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/9bd54563561045bb.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ15\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00305 --> **LIBER UNDECIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_11_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/8c92bfa23cc5d4a2.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf11\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00306 --> **Augustine: Confessions XI**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf11.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/d8ec987bf5ce2fa5.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf11\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00307 --> **CHURCH FATHERS: Letter 133 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102133.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/3dcc0aea39a49f01.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_ep133.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00308 --> **LIBER NONUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_09_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/29c374f7f1a6e2d5.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf09\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00309 --> **Augustinus Hipponensis - De correptione et gratia liber unus**. [Refetch](<https://www.augustinus.it/latino/correzione_grazia/correzione_grazia_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/9eb7cf151b2c7f4c.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: correptione\_gratia\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00310 --> **LIBER SEPTIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_07_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/9fb601975e3dbca5.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf07\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00311 --> **The Confessions of St. Augustine** — Saint of Hippo Augustine. [Source](<https://www.gutenberg.org/ebooks/3296>) [Refetch](<https://www.gutenberg.org/cache/epub/3296/pg3296.txt>) [Read text](<../../../texts/public-domain/augustine-of-hippo/2fe901ff0159a02a.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf\_pusey\_gutenberg.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #3296); Gutenberg distributes public-domain texts in the US
+- <!-- record:00312 --> **Augustinus Hipponensis - Sermo 169**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_220_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/4b192d55c829a998.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sermo169\_latin\_augustinus-it\_discorso\_220.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00313 --> **Augustine: Confessions VII**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf7.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/66554868bf0e96a4.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf07\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00314 --> **Augustinus Hipponensis - Contra Gaudentium Donatistarum episcopum libri duo**. [Refetch](<https://www.augustinus.it/latino/contro_gaudenzio/contro_gaudenzio_2_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/06424998ee382f98.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: c\_gaudentium\_2\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00315 --> **Augustine: De Civitate Dei Liber VII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ7.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/eda4eca919da285d.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ07\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00316 --> **Augustinus Hipponensis - De Civitate Dei - Liber 11**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_11_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/5ed3bf2498767465.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ11\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00317 --> **Augustine: De Civitate Dei Liber VIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ8.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/bc2e79a0123e11a9.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ08\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00318 --> **Augustinus Hipponensis - In Psalmum 127 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_185_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/794c862a8652edc1.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: en\_ps127\_latin\_augustinus-it\_file185.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00319 --> **LIBER TERTIUS DECIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_13_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/d9c445ac6c07f0ca.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf13\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00320 --> **Augustinus Hipponensis - Sermo 355**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_518_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/37ba8272b41a390e.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sermo355\_latin\_augustinus-it\_discorso\_518.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00321 --> **Augustinus Hipponensis - De Gratia et libero arbitrio liber unus**. [Refetch](<https://www.augustinus.it/latino/grazia_libero_arbitrio/grazia_libero_arbitrio_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/b3c4cbf8a95508bc.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: gratia\_lib\_arb\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00322 --> **CHURCH FATHERS: Confessions, Book X (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/110110.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/68948e7d4ff785bd.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: schaff\_conf\_pilkington\_book10.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00323 --> **Augustinus Hipponensis - Epistola 185**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_189_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/5600b89c17d50678.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: ep185\_latin\_augustinus-it\_lettera\_189.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00324 --> **Augustinus Hipponensis - Sermo 52**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_064_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/053c57c17205cca0.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sermo052\_latin\_augustinus-it\_discorso\_064.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00325 --> **Augustinus Hipponensis - In Epistolam Ioannis ad Parthos tractatus decem - 7**. [Refetch](<https://www.augustinus.it/latino/commento_lsg/omelia_07_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/b03f04ee3679a8db.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: in\_ep\_io\_tr07\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00326 --> **bayle commentaire 1686 t3 archive djvu** — 1686. Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: bayle\_commentaire\_1686\_t3\_archive-djvu.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1686 in file name (before 1931): public domain in the US
+- <!-- record:00327 --> **Augustinus Hipponensis - Sermo 81**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_108_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/ba71ed4b41aa69df.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sermo081\_latin\_augustinus-it\_discorso\_108.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00328 --> **Augustinus Hipponensis - Sermo 80**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_107_testo.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/f8f1136b8f0aae9d.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: sermo080\_latin\_augustinus-it\_discorso\_107.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00329 --> **Augustine: Confessions XII**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf12.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/d99deeaaf66f9e0e.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf12\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00330 --> **Augustinus Hipponensis - De Civitate Dei - Liber 18**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_18_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/c268127a333d3eb7.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ18\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00331 --> **Augustinus Hipponensis - De Civitate Dei - Liber 13**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_13_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/7b7fcda97cee49c1.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: civ13\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00332 --> **Augustine: Confessions V**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf5.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/7c03be8dd94b5391.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: conf05\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00333 --> **Augustinus: de Trinitate Liber IX**. [Refetch](<https://www.thelatinlibrary.com/augustine/trin9.shtml>) [Read text](<../../../texts/public-domain/augustine-of-hippo/1041f5436608f583.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: trin09\_latin\_thelatinlibrary.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00334 --> **CHURCH FATHERS: City of God, Book XIV (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120114.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/833f2d92ea9c4c46.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: dods\_civ14.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
+- <!-- record:00335 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber IV**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_4_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/cf0e08d7f51d0f76.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: doctr\_chr\_4\_latin\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00342 --> **to make the world's books discoverable online.**. [Refetch](<https://archive.org/download/savreliavgvstin01goldgoog/savreliavgvstin01goldgoog_djvu.txt>) [Read text](<../../../texts/public-domain/augustine-of-hippo/3cd9e1f00ec47084.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: savreliavgvstin01goldgoog\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00350 --> **Oigitized by** — 1571. [Refetch](<https://archive.org/download/bub_gb_5DE1gTqOKQMC/bub_gb_5DE1gTqOKQMC_djvu.txt>) [Read text](<../../../texts/public-domain/augustine-of-hippo/f48c7d0ae35d40f9.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: opera1571\_t1\_bub\_gb\_5DE1gTqOKQMC\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1571 in file name (before 1931): public domain in the US
+- <!-- record:00351 --> **port-royal-logique-1878-p289** — 1878. [Refetch](<https://fr.wikisource.org/w/index.php?title=Page:Arnauld_et_Nicole_-_Logique_de_Port-Royal,_Belin,_1878.djvu/289&action=raw>) [Read text](<../../../texts/public-domain/augustine-of-hippo/43c9559ab64c798a.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: port-royal-logique-1878-p289.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1878 in file name (before 1931): public domain in the US
+- <!-- record:00353 --> **BayleOeuvDiv1737t2\_djvu.txt** — 1737. [Refetch](<https://archive.org/download/BayleOeuvDiv1737t2/BayleOeuvDiv1737t2_djvu.txt>) [Read text](<../../../texts/public-domain/augustine-of-hippo/9f5ec08c0fd28003.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1737 in file name (before 1931): public domain in the US
+- <!-- record:00357 --> **Augustinus Hipponensis - De Libero Arbitrio libri tres - Liber I**. [Refetch](<https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_1_libro.htm>) [Read text](<../../../texts/public-domain/augustine-of-hippo/45b7bba3db8df6f5.txt>). Shelf: [Augustine of Hippo](<../../figures/augustine-of-hippo.md>).
+    - Shelf file: de-libero-arbitrio-I\_augustinus-it.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00360 --> **Cicero: Tusculan Disputations V**. [Source](<https://www.thelatinlibrary.com/cicero/tusc5.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/c035edd9f049e7df.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: tusc5.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00361 --> **Cicero: de Re Publica I**. [Source](<https://www.thelatinlibrary.com/cicero/repub1.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/8f20f93751d7d64d.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: rep1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00362 --> **Cicero: de Fato**. [Source](<https://www.thelatinlibrary.com/cicero/fato.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/d1cc02ed7e1ef646.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: fato.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00363 --> **Academica priora**. [Source](<https://la.wikisource.org/wiki/Academica_priora>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/9555469d442503d8.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: lucullus-wikisource.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00364 --> **Cicero: Academica**. [Source](<https://www.thelatinlibrary.com/cicero/acad.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/88c0f446876351ba.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: acad1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00365 --> **Cicero: de Oratore III**. [Source](<https://www.thelatinlibrary.com/cicero/oratore3.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/d8455f43feda49de.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: deor3.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00366 --> **De Divinatione Liber Alter**. [Source](<https://www.thelatinlibrary.com/cicero/divinatione2.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/759ad153a5fe000d.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: div2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00367 --> **Cicero: Tusculan Disputations I**. [Source](<https://www.thelatinlibrary.com/cicero/tusc1.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/902c1d8eb8f05909.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: tusc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00368 --> **Cicero: Orator ad M. Brutum**. [Source](<https://www.thelatinlibrary.com/cicero/orator.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/b187327740783b1e.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: orator.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00369 --> **Cicero: ad Familiares XI**. [Source](<https://www.thelatinlibrary.com/cicero/fam11.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/6a75f1983cfbc70d.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: fam11.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00370 --> **Cicero: de Legibus III**. [Source](<https://www.thelatinlibrary.com/cicero/leg3.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/d5dd38f97206d7e5.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: leg3.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00371 --> **Cicero: Tusculan Disputations II**. [Refetch](<https://www.thelatinlibrary.com/tusc/tusc2.shtml>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: tusc2.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
+- <!-- record:00372 --> **Cicero: In Catilinam IV**. [Refetch](<https://www.thelatinlibrary.com/cat/cat4.shtml>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: cat4.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
+- <!-- record:00373 --> **Cicero: ad Atticum II**. [Source](<https://www.thelatinlibrary.com/cicero/att2.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/81f430c3211f4016.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: att2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00374 --> **Cicero: de Re Publica II**. [Source](<https://www.thelatinlibrary.com/cicero/repub1.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/2eaa4304505160eb.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: rep2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00375 --> **De Divinatione Liber Prior**. [Refetch](<https://www.thelatinlibrary.com/divinatione/div1.shtml>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: div1.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
+- <!-- record:00376 --> **Cicero: de Officiis I**. [Refetch](<https://www.thelatinlibrary.com/off/off1.shtml>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: off1.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
+- <!-- record:00377 --> **Cicero: ad Atticum XII**. [Source](<https://www.thelatinlibrary.com/cicero/att2.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/d0a2eda67da0a145.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: att12.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00378 --> **Cicero: De Natura Deorum I**. [Source](<https://www.thelatinlibrary.com/cicero/nd1.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/0a76a1540dcaebd2.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: nd1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00379 --> **Cicero: Philippic V**. [Source](<https://www.thelatinlibrary.com/cicero/phil5.shtml>) [Read text](<../../../texts/public-domain/marcus-tullius-cicero/3aeaebae688dc771.txt>). Shelf: [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>).
+    - Shelf file: phil5.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00380 --> **\[This table may be quoted in official correspondence** — 1909. [Source](<https://keepsilence.org/the-equinox/777/table-of-correspondences_low.pdf>) [Read text](<../../../texts/public-domain/aleister-crowley/637bbb1c2c04f0a4.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: 777-1909.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1909 in file name (before 1931): public domain in the US
+- <!-- record:00384 --> **(Cite as: John van Wyhe ed., 2002-. The Complete Work of Charles Darwin Online, http://darwin-online.org.uk/)** — 1859. [Source](<https://darwin-online.org.uk/content/contentblock?basepage=1&itemID=F373&hitpage=130&viewtype=text>) [Refetch](<http://darwin-online.org.uk/>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: origin1859-darwin-online.txt.
+    - refetch URL is the Darwin Online homepage, not the cataloged text
+    - Rights basis: publication year 1859 in file name (before 1931): public domain in the US
+- <!-- record:00386 --> **\[This table may be quoted in official correspondence** — 1909. [Source](<https://keepsilence.org/the-equinox/777/table-of-correspondences_low.pdf>) [Read text](<../../../texts/public-domain/aleister-crowley/6e8e2690698d9f28.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: 777-1909-table.pdf.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1909 in file name (before 1931): public domain in the US
+- <!-- record:00413 --> **THE CONFESSIONS OF** — 1929. [Source](<https://archive.org/download/in.ernet.dli.2015.172571/2015.172571.The-Confessions-Of-Aleister-Crowley-vol-I_djvu.txt>) [Read text](<../../../texts/public-domain/aleister-crowley/6b5c6a7713fc0377.txt>). Shelf: [Aleister Crowley](<../../figures/aleister-crowley.md>).
+    - Shelf file: confessions-1929-vol1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1929 in file name (before 1931): public domain in the US
+- <!-- record:00414 --> **Recherches sur les substances radioactives** — Marie Curie, 1903. [Source](<https://www.gutenberg.org/ebooks/43233>) [Refetch](<https://www.gutenberg.org/cache/epub/43233/pg43233.txt>) [Read text](<../../../texts/public-domain/marie-curie/db0686262fb325ed.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: gutenberg\_43233\_recherches\_substances\_radioactives\_1903.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #43233); Gutenberg distributes public-domain texts in the US
+- <!-- record:00415 --> **Pierre Curie** — Marie Curie, 1923. [Source](<https://www.gutenberg.org/ebooks/69617>) [Refetch](<https://www.gutenberg.org/cache/epub/69617/pg69617.txt>) [Read text](<../../../texts/public-domain/marie-curie/defd99377da65f05.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: gutenberg\_69617\_pierre\_curie\_1923.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #69617); Gutenberg distributes public-domain texts in the US
+- <!-- record:00416 --> **Remarks of the President in Presenting to Madam Curie a Gift of Radium from the American People** — Warren G. Harding, 1921. [Source](<https://www.gutenberg.org/ebooks/60980>) [Refetch](<https://www.gutenberg.org/cache/epub/60980/pg60980.txt>) [Read text](<../../../texts/public-domain/marie-curie/2da5d1c2ff4f22e6.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: gutenberg\_60980\_harding\_1921\_radium\_presentation.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #60980); Gutenberg distributes public-domain texts in the US
+- <!-- record:00417 --> **The Discovery of Radium** — Marie Curie, 1921. [Source](<https://www.gutenberg.org/ebooks/61622>) [Refetch](<https://www.gutenberg.org/cache/epub/61622/pg61622.txt>) [Read text](<../../../texts/public-domain/marie-curie/fe96e9847c341cfc.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: gutenberg\_61622\_discovery\_of\_radium\_vassar\_1921.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #61622); Gutenberg distributes public-domain texts in the US
+- <!-- record:00418 --> **La Radiologie et La Guerre** — Marie Curie, 1921. [Source](<https://www.gutenberg.org/ebooks/44098>) [Refetch](<https://www.gutenberg.org/cache/epub/44098/pg44098.txt>) [Read text](<../../../texts/public-domain/marie-curie/adfb40c8cdf31384.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: gutenberg\_44098\_la\_radiologie\_et\_la\_guerre\_1921.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #44098); Gutenberg distributes public-domain texts in the US
+- <!-- record:00419 --> **Radio-Active Substances** — Marie Curie, 1904. [Source](<https://www.gutenberg.org/ebooks/60564>) [Refetch](<https://www.gutenberg.org/cache/epub/60564/pg60564.txt>) [Read text](<../../../texts/public-domain/marie-curie/3da3ec5b29a3630e.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: gutenberg\_60564\_radio-active\_substances\_1904.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #60564); Gutenberg distributes public-domain texts in the US
+- <!-- record:00429 --> **PHYSICO-CHIMIE. — Sur une substance nuui-el/e radio-aclive, cunlenuc dans** — 1898. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: archive\_ocr\_EXTRACT\_CR127\_p175-178\_Curie\_and\_Curie\_polonium\_18July1898.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:00430 --> **Marie Curie**. [Source](<https://fr.wikisource.org/wiki/Rayons_émis_par_les_composés_de_l’uranium_et_du_thorium>) [Read text](<../../../texts/public-domain/marie-curie/f4bfb3e57dddce26.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: wikisource\_Rayons\_mis\_par\_les\_composs\_de\_l\_\_\_uranium\_et\_du\_thorium.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00431 --> **Pierre Curie**. [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Pierre_Curie/23>) [Read text](<../../../texts/public-domain/marie-curie/1287d48853a5c81b.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: wikisource\_uvres\_de\_Pierre\_Curie\_23.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00432 --> **archive\_cr127\_1898\_surunesubstancen127curi\_djvu.txt** — 1898. [Source](<http://www.archive.org/details/surunesubstancen127curi>) [Refetch](<https://archive.org/download/surunesubstancen127curi/surunesubstancen127curi_djvu.txt>) [Read text](<../../../texts/public-domain/marie-curie/5c86eb8c76415cda.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:00433 --> **archive\_cr126\_1898\_rayonsmisparle00curi\_djvu.txt** — 1898. [Source](<http://www.archive.org/details/rayonsmisparleOOcuri>) [Refetch](<https://archive.org/download/rayonsmisparleOOcuri/rayonsmisparleOOcuri_djvu.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - HTTP 503
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:00434 --> **PHYSIQUE. — Sur une nomelle substance fortement radio-active, contenue dans** — 1898. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: archive\_ocr\_EXTRACT\_CR127\_p1215-1218\_Curie\_Curie\_Bemont\_radium\_26Dec1898.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:00435 --> **PHYSIQUE. — Rayons émis par les composés de V uranium et du thorium.** — 1898. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: archive\_ocr\_EXTRACT\_CR126\_p1101-1103\_Sklodowska-Curie\_12April1898.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:00436 --> **Pierre Curie**. [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Pierre_Curie/24>) [Read text](<../../../texts/public-domain/marie-curie/59e640cf8edeb65c.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: wikisource\_uvres\_de\_Pierre\_Curie\_24.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00439 --> **ACADEMIE DES SCIENCES.** — 1910. [Source](<https://bcpw.bg.pw.edu.pl/Content/7295/comptes_rendus_1910_v151_s523.pdf>) [Read text](<../../../texts/public-domain/marie-curie/f422d4491140c56d.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: cr1910\_v151\_p523\_radium\_metallique.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1910 in file name (before 1931): public domain in the US
+- <!-- record:00440 --> **Acte de mariage de Pierre et Marie Curie (1895) | Archives de Sceaux** — 1895. [Source](<https://archives.sceaux.fr/curie-pierre-et-marie>) [Refetch](<https://archives.sceaux.fr/archives-numerisees/acte-de-mariage-de-pierre-et-marie-curie-1895-0>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: sceaux\_acte\_mariage\_1895.txt.
+    - HTTP 418
+    - Rights basis: publication year 1895 in file name (before 1931): public domain in the US
+- <!-- record:00452 --> **Page image: https://archives.sceaux.fr/sites/default/files/2019-02/sceaux.png** — 1895. [Source](<https://archives.sceaux.fr/curie-pierre-et-marie>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: sceaux\_archives\_curie\_marriage\_1895.txt.
+    - HTTP 418
+    - Rights basis: publication year 1895 in file name (before 1931): public domain in the US
+- <!-- record:00454 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1911\_chem\_summary.html.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:00456 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1903. [Refetch](<https://www.nobelprize.org/prizes/physics/1903/ceremony-speech/>) [Read text](<../../../texts/public-domain/marie-curie/2d8296202ed01799.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1903\_phys\_ceremony\_speech.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1903 in file name (before 1931): public domain in the US
+- <!-- record:00457 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1903. [Refetch](<https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/>) [Read text](<../../../texts/public-domain/marie-curie/6b6422136519b62e.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1903\_phys\_biographical.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1903 in file name (before 1931): public domain in the US
+- <!-- record:00459 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911. [Refetch](<https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/>) [Read text](<../../../texts/public-domain/marie-curie/0f196a85821e0d74.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1911\_chem\_lecture.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:00460 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1903. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1903\_phys\_facts.html.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1903 in file name (before 1931): public domain in the US
+- <!-- record:00461 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911. [Refetch](<https://www.nobelprize.org/prizes/chemistry/1911/ceremony-speech/>) [Read text](<../../../texts/public-domain/marie-curie/d9a6bfacd70f4fd5.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1911\_chem\_ceremony\_speech.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:00463 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911. [Refetch](<https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/biographical/>) [Read text](<../../../texts/public-domain/marie-curie/85cfb18d07b059c0.txt>). Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1911\_chem\_biographical.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:00464 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1903. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1903\_phys\_prize\_summary.html.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1903 in file name (before 1931): public domain in the US
+- <!-- record:00465 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911. Shelf: [Marie Curie](<../../figures/marie-curie.md>).
+    - Shelf file: 1911\_chem\_facts.html.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:00466 --> **Darwin, C. R. 1871. The descent of man, and selection in relation to sex. London: John Murray. vol. 1.** — 1871. [Refetch](<http://darwin-online.org.uk/>). Shelf: [Charles Darwin](<../../figures/charles-darwin.md>).
+    - Shelf file: descent1871-v1.txt.
+    - refetch URL is the Darwin Online homepage, not the cataloged text
+    - Rights basis: publication year 1871 in file name (before 1931): public domain in the US
+- <!-- record:00467 --> **Darwin, C. R. 1871. The descent of man, and selection in relation to sex. London: John Murray. Volume. 2. 1st edition.** — 1871. [Refetch](<http://darwin-online.org.uk/>). Shelf: [Charles Darwin](<../../figures/charles-darwin.md>).
+    - Shelf file: descent1871-v2.txt.
+    - refetch URL is the Darwin Online homepage, not the cataloged text
+    - Rights basis: publication year 1871 in file name (before 1931): public domain in the US
+- <!-- record:00468 --> **Darwin, C. R. 1859. On the origin of species by means of natural selection, or the preservation of favoured races in the struggle for life. London: John Murray. \[1st edition\]** — 1859. [Refetch](<http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd>). Shelf: [Charles Darwin](<../../figures/charles-darwin.md>).
+    - Shelf file: origin1859-darwinonline-F373.html.
+    - extracted text is too short to be the work
+    - Rights basis: publication year 1859 in file name (before 1931): public domain in the US
+- <!-- record:00469 --> **origin1872** — 1872. [Refetch](<http://darwin-online.org.uk/>). Shelf: [Charles Darwin](<../../figures/charles-darwin.md>).
+    - Shelf file: origin1872.txt.
+    - refetch URL is the Darwin Online homepage, not the cataloged text
+    - Rights basis: publication year 1872 in file name (before 1931): public domain in the US
+- <!-- record:00470 --> **Darwin, C. R. 1868. The variation of animals and plants under domestication. London: John Murray. First edition, first issue. Volume 2.** — 1868. [Refetch](<http://darwin-online.org.uk/>). Shelf: [Charles Darwin](<../../figures/charles-darwin.md>).
+    - Shelf file: variation1868-v2.txt.
+    - refetch URL is the Darwin Online homepage, not the cataloged text
+    - Rights basis: publication year 1868 in file name (before 1931): public domain in the US
+- <!-- record:00471 --> **origin1859-darwinonline** — 1859. [Refetch](<http://darwin-online.org.uk/>). Shelf: [Charles Darwin](<../../figures/charles-darwin.md>).
+    - Shelf file: origin1859-darwinonline.txt.
+    - refetch URL is the Darwin Online homepage, not the cataloged text
+    - Rights basis: publication year 1859 in file name (before 1931): public domain in the US
+- <!-- record:00472 --> **k of Charles Darwin Online (http://d** — 1859. Shelf: [Charles Darwin](<../../figures/charles-darwin.md>).
+    - Shelf file: origin1859.pdf.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1859 in file name (before 1931): public domain in the US
+- <!-- record:00474 --> **The Origin of Species by Means of Natural Selection** — Charles Darwin, 2009. [Source](<https://www.gutenberg.org/ebooks/2009>) [Refetch](<https://www.gutenberg.org/cache/epub/2009/pg2009.txt>) [Read text](<../../../texts/public-domain/charles-darwin/2b13c8524d813e70.txt>). Shelf: [Charles Darwin](<../../figures/charles-darwin.md>).
+    - Shelf file: origin-6th-pg2009.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #2009); Gutenberg distributes public-domain texts in the US
+- <!-- record:00475 --> **Méditations Métaphysiques/Réponses de l’auteur aux quatrièmes objections** — 1824. [Refetch](<https://fr.wikisource.org/wiki/Méditations_Métaphysiques/Réponses_de_l’auteur_aux_quatrièmes_objections>) [Read text](<../../../texts/public-domain/rene-descartes/a8b1a5c115b97915.txt>). Shelf: [René Descartes](<../../figures/rene-descartes.md>).
+    - Shelf file: descartes-reponses-iv-cousin1824-fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00476 --> **objectiones iv arnauld**. [Source](<https://fr.wikisource.org/wiki/Méditations_Métaphysiques/Quatrièmes_objections>). Shelf: [René Descartes](<../../figures/rene-descartes.md>).
+    - Shelf file: objectiones-iv-arnauld.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00477 --> **Selections from the Principles of Philosophy** — René Descartes. [Source](<https://www.gutenberg.org/ebooks/4391>) [Refetch](<https://www.gutenberg.org/cache/epub/4391/pg4391.txt>) [Read text](<../../../texts/public-domain/rene-descartes/562a81e0587f5d1c.txt>). Shelf: [René Descartes](<../../figures/rene-descartes.md>).
+    - Shelf file: descartes-principles-veitch-pg4391.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #4391); Gutenberg distributes public-domain texts in the US
+- <!-- record:00478 --> **La Géométrie (Leyde, 1637) — French, AT VI 367–485, complete (Books I–III)** — 1637, edition Adam & Tannery, Œuvres de Descartes, tome VI (1902), pp. 367–485 (ends "FIN." on p. 485). Includes the "Avertissement" (p. 368).. [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Descartes/Édition_Adam_et_Tannery/Tome_6/Texte_entier>) [Read text](<../../../texts/public-domain/rene-descartes/d8ad7a044bc37ac0.txt>). Shelf: [René Descartes](<../../figures/rene-descartes.md>).
+    - Shelf file: la-geometrie-1637.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00479 --> **Scope: the five May–July 1643 letters and the Elisabeth letters of 1645 in AT IV. Letters of 1646–1649 (AT IV–V) are NOT included here.** — 1643. [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Descartes/Édition_Adam_et_Tannery/Tome_3/Texte_entier>) [Read text](<../../../texts/public-domain/rene-descartes/f9605ce62c870d97.txt>). Shelf: [René Descartes](<../../figures/rene-descartes.md>).
+    - Shelf file: elisabeth-correspondence-1643-1649.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00480 --> **Discours de la méthode (Leyde, 1637) — French, AT VI 1–78** — 1637, edition Adam & Tannery, Œuvres de Descartes, tome VI (Paris: Cerf, 1902), pp. 1–78; original 1637 orthography (long ſ retained).. [Source](<https://fr.wikisource.org/wiki/Discours_de_la_méthode/Édition_Adam_et_Tannery>) [Read text](<../../../texts/public-domain/rene-descartes/f51a053f8dd90818.txt>). Shelf: [René Descartes](<../../figures/rene-descartes.md>).
+    - Shelf file: discours-de-la-methode-1637.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00481 --> **Transcription note: drop-cap letters of Part I are restored; a decorative script "Q" in headings was normalized to "Q". Long ſ retained.** — 1649, edition original 1649 printing (Henry Le Gras, Paris), Parts I–III, 1649 pp. 1–286. Page markers \[1649 ed. p. N\] are 1649-edition pages, NOT AT pages.. [Source](<https://fr.wikisource.org/wiki/Les_Passions_de_l’âme/édition_de_1649/Première_partie>) [Read text](<../../../texts/public-domain/rene-descartes/6e0fa23bce194698.txt>). Shelf: [René Descartes](<../../figures/rene-descartes.md>).
+    - Shelf file: passions-de-lame-1649.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00482 --> **Principia philosophiae (Amsterdam: Elzevier, 1644) — LATIN, AT VIII-1 pp. 1–317 (incomplete at the end)** — 1644, edition Latin Wikisource transcription; its /N/ page markers were checked against AT VIII-1 pagination (e.g. \[2.037\] first law of nature falls on p. 62, matching the AT VIII-1 index entry) and are rendered here as \[AT VIII-1 p. N\]. Article markers \[part.article\] such as \[2.036\] are kept.. [Source](<https://la.wikisource.org/wiki/Principia_philosophiae>) [Read text](<../../../texts/public-domain/rene-descartes/25a3832f2a44731c.txt>). Shelf: [René Descartes](<../../figures/rene-descartes.md>).
+    - Shelf file: principia-philosophiae-1644.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00483 --> **Méditations Métaphysiques/Quatrièmes objections, faites par Arnauld** — 1824. [Refetch](<https://fr.wikisource.org/wiki/Méditations_Métaphysiques/Quatrièmes_objections,_faites_par_Arnauld>) [Read text](<../../../texts/public-domain/rene-descartes/4b45b58976b42491.txt>). Shelf: [René Descartes](<../../figures/rene-descartes.md>).
+    - Shelf file: arnauld-objections-iv-cousin1824-fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00484 --> **cogitationes privatae larvatus**. [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Descartes/Édition_Adam_et_Tannery/Tome_10/Texte_entier>) [Read text](<../../../texts/public-domain/rene-descartes/ae7874e9b4d71b1d.txt>). Shelf: [René Descartes](<../../figures/rene-descartes.md>).
+    - Shelf file: cogitationes-privatae-larvatus.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00485 --> **Meditationes de prima philosophia (Paris, 1641; 2nd ed. Amsterdam 1642) — Latin, Meditations I–VI, AT VII** — 1641, edition labelled on Latin Wikisource as the Adam & Tannery edition (1904); inline bracketed numbers \[AT VII p. N\] are AT tome VII pages.. [Source](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_(Adam_et_Tannery>). Shelf: [René Descartes](<../../figures/rene-descartes.md>).
+    - Shelf file: meditationes-1641.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00486 --> **inst1740** — 1740. [Source](<https://archive.org/details/institutionsdephOOduch>) [Refetch](<https://archive.org/download/institutionsdephOOduch/institutionsdephOOduch_djvu.txt>). Shelf: [Émilie du Châtelet](<../../figures/emilie-du-chatelet.md>).
+    - Shelf file: inst1740.txt.
+    - HTTP 503
+    - Rights basis: Émilie du Châtelet, Institutions de physique (Paris, 1740); Internet Archive scan archive.org/details/institutionsdephOOduch; public domain
+- <!-- record:00492 --> **Eramus: Selected Writings**. [Refetch](<https://www.thelatinlibrary.com/erasmus/epistolae.shtml>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: la-ep.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
+- <!-- record:00493 --> **Eramus: The Praise of Folly**. [Refetch](<https://www.thelatinlibrary.com/erasmus/moriae.shtml>) [Read text](<../../../texts/public-domain/desiderius-erasmus/2a28b9fb54a7d81d.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: la-moriae.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
+- <!-- record:00495 --> **Erasmus: Institutio**. [Source](<https://www.thelatinlibrary.com/erasmus/inst.shtml>) [Read text](<../../../texts/public-domain/desiderius-erasmus/6a2ab6f66e42378f.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: la-inst.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00496 --> **Eramus: Querela Pacis**. [Refetch](<https://www.thelatinlibrary.com/erasmus/querela.shtml>) [Read text](<../../../texts/public-domain/desiderius-erasmus/e6f1b835b03867db.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: la-querela.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
+- <!-- record:00497 --> **UT Back-in-Print Service** — 1908. [Source](<https://archive.org/details/ciceronianusorad00erasuoft>) [Refetch](<https://archive.org/download/ciceronianusorad00erasuoft/ciceronianusorad00erasuoft_djvu.txt>) [Read text](<../../../texts/public-domain/desiderius-erasmus/8b322e72a75c9d19.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: ia-ciceronianus-scott-1908.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1908 in file name (before 1931): public domain in the US
+- <!-- record:00498 --> **ENCHIRIDION MILITIS CHRISTIANI** — 1905. [Source](<https://archive.org/details/bookcalledinlati00erasuoft>) [Refetch](<https://archive.org/download/bookcalledinlati00erasuoft/bookcalledinlati00erasuoft_djvu.txt>) [Read text](<../../../texts/public-domain/desiderius-erasmus/354502710cbd31a7.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: ia-enchiridion-1905.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1905 in file name (before 1931): public domain in the US
+- <!-- record:00499 --> **PARMHESIS h AD ' VERAM VIRTV** — 1523. Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: ia-enchiridion-la-1523.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1523 in file name (before 1931): public domain in the US
+- <!-- record:00501 --> **Digitized by tine Internet Arciiive** — 1917. [Source](<https://archive.org/details/complaintofpeace00eras>) [Refetch](<https://archive.org/download/complaintofpeace00eras/complaintofpeace00eras_djvu.txt>) [Read text](<../../../texts/public-domain/desiderius-erasmus/14f9cd027bd332b3.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: ia-complaint-1917.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1917 in file name (before 1931): public domain in the US
+- <!-- record:00503 --> **Eramus: Querela Pacis**. [Source](<https://www.thelatinlibrary.com/erasmus/querela.shtml>) [Read text](<../../../texts/public-domain/desiderius-erasmus/0545bdb960637f60.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: la-querela.fold.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00504 --> **Eramus: Colloquia**. [Refetch](<https://www.thelatinlibrary.com/erasmus/colloq.shtml>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: la-coll.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
+- <!-- record:00505 --> **Eramus: The Praise of Folly**. [Source](<https://www.thelatinlibrary.com/erasmus/moriae.shtml>) [Read text](<../../../texts/public-domain/desiderius-erasmus/837b68e01a8a6809.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: la-moriae.fold.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00506 --> **Cicero: Philippic XIII**. [Refetch](<https://www.thelatinlibrary.com/cicero/phil13.shtml>) [Read text](<../../../texts/public-domain/desiderius-erasmus/ce955446a037203c.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: phil13.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
+- <!-- record:00507 --> **Cicero: Philippic VII**. [Source](<https://www.thelatinlibrary.com/cicero/phil7.shtml>) [Read text](<../../../texts/public-domain/desiderius-erasmus/0d0084a8653b0748.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: phil7.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00508 --> **Cicero: ad Familiares VI**. [Source](<https://www.thelatinlibrary.com/cicero/fam6.shtml>) [Read text](<../../../texts/public-domain/desiderius-erasmus/0de74320965ad14b.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: fam6.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00509 --> **Cicero: Philippic II**. [Source](<https://www.thelatinlibrary.com/cicero/phil2.shtml>) [Read text](<../../../texts/public-domain/desiderius-erasmus/0fa9abfcd7749b1a.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: phil2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00510 --> **Cicero: ad Atticum VII**. [Source](<https://www.thelatinlibrary.com/cicero/att7.shtml>) [Read text](<../../../texts/public-domain/desiderius-erasmus/7b80e4101d246f03.txt>). Shelf: [Desiderius Erasmus](<../../figures/desiderius-erasmus.md>).
+    - Shelf file: att7.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00532 --> **Digitized for FRASER** — 1926. [Source](<https://fraser.stlouisfed.org/files/docs/publications/bls_mlr/bls_mlr_192612.pdf>). Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: mlr-1926-12.txt.
+    - response exceeded 50 MB
+    - Rights basis: publication year 1926 in file name (before 1931): public domain in the US
+- <!-- record:00533 --> **niebuhr 1927** — 1927. Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: niebuhr-1927.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
+- <!-- record:00537 --> **Historic, archived document** — 1926. [Source](<https://archive.org/details/pathologicalsurv1380weir>) [Refetch](<https://archive.org/download/pathologicalsurv1380weir/pathologicalsurv1380weir_djvu.txt>) [Read text](<../../../texts/public-domain/henry-ford/916b868312ee56e1.txt>). Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: weir-1926-bulletin1380.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1926 in file name (before 1931): public domain in the US
+- <!-- record:00539 --> **{{header** — 1926. Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: ww1926.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00540 --> **My Life and Work** — Henry Ford. [Source](<https://www.gutenberg.org/ebooks/7213>) [Refetch](<https://www.gutenberg.org/cache/epub/7213/pg7213.txt>) [Read text](<../../../texts/public-domain/henry-ford/f01c925ba4a15ccc.txt>). Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: my-life-and-work.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #7213); Gutenberg distributes public-domain texts in the US
+- <!-- record:00541 --> **arnold-faurote-1915.txt** — 1915. [Source](<https://archive.org/details/fordmethodsandf00faurgoog>) [Refetch](<https://archive.org/download/fordmethodsandf00faurgoog/fordmethodsandf00faurgoog_djvu.txt>) [Read text](<../../../texts/public-domain/henry-ford/0a0c6cc1d6360390.txt>). Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00542 --> **National Transportation Safety Board**. [Source](<https://www.ntsb.gov/safety/safety-recs/recletters/H-26-001-006.pdf>) [Refetch](<http://www.ntsb.gov>) [Read text](<../../../texts/public-domain/henry-ford/1647674819f3294a.txt>). Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: ntsb-H-26-001-006.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00543 --> **ea25001-summary**. [Source](<https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip>). Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: ea25001-summary.txt.
+    - extracted text is too short to be the work
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00544 --> **FLAT INV**. [Source](<https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip>). Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: FLAT\_INV.txt.
+    - Cataloged file is 50 MB or larger and was not fetched.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00545 --> **January 6, 2026**. [Source](<https://static.nhtsa.gov/odi/inv/2025/INIM-EA25001-34975.pdf>) [Read text](<../../../texts/public-domain/henry-ford/43d0e220067decd8.txt>). Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: INIM-EA25001-34975.pdf.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00546 --> **National Transportation Safety Board**. Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: ntsb2.pdf.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00547 --> **January 6, 2026** — 2026. [Source](<https://static.nhtsa.gov/odi/inv/2025/INIM-EA25001-34975.pdf>) [Read text](<../../../texts/public-domain/henry-ford/9f67742a7c347d44.txt>). Shelf: [Henry Ford](<../../figures/henry-ford.md>).
+    - Shelf file: ir-2026-01-06.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00563 --> **HtttotBttg of pmahurBl?** — 1860. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: mauduit-1860.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1860 in file name (before 1931): public domain in the US
+- <!-- record:00564 --> **\[TCP\] Cool thoughts on the present situation of our public affairs. In a letter to a friend in the country.** — Franklin, Benjamin, 1706-1790. 2009-10. [Refetch](<https://www.nature.com/articles/218663b0>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: ct.txt.
+    - Refetch URL did not return the cataloged file (www.nature.com is a site page, not the text).
+    - Rights basis: Oxford Text Archive / Text Creation Partnership transcription of an early printed edition; public domain
+- <!-- record:00567 --> **To Thomas Cushing** — 1774. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: cushing-1774-02-15.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1774 in file name (before 1931): public domain in the US
+- <!-- record:00569 --> **The Ephemera**. [Refetch](<https://en.wikisource.org/wiki/The_Ephemera>) [Read text](<../../../texts/public-domain/benjamin-franklin/c0a8b0f444d2a58d.txt>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: ephemera-wikisource.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00570 --> **{{unsourced}}**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: ws.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00573 --> **Autobiography of Benjamin Franklin** — Benjamin Franklin. [Source](<https://www.gutenberg.org/ebooks/20203>) [Refetch](<https://www.gutenberg.org/cache/epub/20203/pg20203.txt>) [Read text](<../../../texts/public-domain/benjamin-franklin/c5be0e49f68f0876.txt>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: auto.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #20203); Gutenberg distributes public-domain texts in the US
+- <!-- record:00580 --> **Works of the late Doctor Benjamin Franklin/On the Slave Trade** — 1793. [Refetch](<https://en.wikisource.org/wiki/Works_of_the_late_Doctor_Benjamin_Franklin/On_the_Slave_Trade>) [Read text](<../../../texts/public-domain/benjamin-franklin/46a099c228e7eb3a.txt>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: on-the-slave-trade-1793-wikisource.md.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00615 --> **csac franklin speech 1787** — 1787. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: csac-franklin-speech-1787.pdf.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1787 in file name (before 1931): public domain in the US
+- <!-- record:00624 --> **Experiments and Observations on Electricity Made at Philadelphia in America** — Benjamin Franklin. [Source](<https://www.gutenberg.org/ebooks/45515>) [Refetch](<https://www.gutenberg.org/cache/epub/45515/pg45515.txt>) [Read text](<../../../texts/public-domain/benjamin-franklin/d03e8e83583d0c43.txt>). Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: eo.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #45515); Gutenberg distributes public-domain texts in the US
+- <!-- record:00628 --> **franklin smoky 1787** — 1787. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: 1787.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1787 in file name (before 1931): public domain in the US
+- <!-- record:00629 --> **franklin smoky 1787clean** — 1787. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: 1787clean.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1787 in file name (before 1931): public domain in the US
+- <!-- record:00634 --> **{{header**. Shelf: [Benjamin Franklin](<../../figures/benjamin-franklin.md>).
+    - Shelf file: ws.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00645 --> **Australasian Journal of Logic** — 1928. [Source](<https://ojs.victoria.ac.nz/ajl/article/download/8098/8395/14809>) [Read text](<../../../texts/public-domain/kurt-godel/3846f0ab4b7abcca.txt>). Shelf: [Kurt Gödel](<../../figures/kurt-godel.md>).
+    - Shelf file: orlov1928-ajl.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
+- <!-- record:00679 --> **Work: Encyclopaedia Logic (Enzyklopädie, Part I), §§ 79–82, English**. [Source](<https://www.gutenberg.org/ebooks/55108>) [Read text](<../../../texts/public-domain/g-w-f-hegel/e87b5b06ada1fdf8.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: m-en-enc-wallace-79-82.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:00682 --> **Work: Enzyklopädie der philosophischen Wissenschaften im Grundrisse (1830), complete** — 1830, edition Hegel, Gesammelte Werke Bd. 20 (Meiner); digital transcription by Giuliano Infantino,. [Refetch](<https://hegel.idealismedition.com/assets/dtabf/GW20.xml>) [Read text](<../../../texts/public-domain/g-w-f-hegel/c0bce0376d37225d.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: m-de-enzyklopaedie-1830-gw20.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1830 in file name (before 1931): public domain in the US
+- <!-- record:00683 --> **JARD LiBRARl** — 1857. [Source](<https://archive.org/details/11760714>) [Refetch](<https://archive.org/download/11760714/11760714_djvu.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/bbc12d374f4d8d59.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: sibree-philosophy-of-history-1857.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1857 in file name (before 1931): public domain in the US
+- <!-- record:00686 --> **Fetch date: 2026-12-06** — 1821, edition G. W. F. Hegel, Grundlinien der Philosophie des Rechts, Berlin: Nicolai, 1821 (first edition). OCR of Fraktur (long-s ſ and typographic uͤ etc. kept), placed on the house shelf 2026-12-06 by Heidegger.. [Source](<https://www.digitale-sammlungen.de/de/view/bsb11706824>) [Read text](<../../../texts/public-domain/g-w-f-hegel/f98b5a1be5725ad7.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: t-right-243-248-258-de-1821.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1821 in file name (before 1931): public domain in the US
+- <!-- record:00688 --> **Extract: C. (BB) Spirit, B. The Spirit in Self-Estrangement, III. Absolute Freedom & Terror.** — edition G. W. F. Hegel, The Phenomenology of Mind, translated by J. B. Baillie, 1910 (public domain), as presented on marxists.org with Baillie section numbers Φ 582–595. The page title is “Absolute Freedom and Terror”; a site footnote identifies the reference as the régime under the French revolutionaries.. [Source](<https://www.gutenberg.org/ebooks/6698>) [Refetch](<https://www.gutenberg.org/cache/epub/6698/pg6698.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/738b85c2772ffe0c.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: t-phen-terror-en.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #6698); Gutenberg distributes public-domain texts in the US
+- <!-- record:00691 --> **Work: Enzyklopädie der philosophischen Wissenschaften im Grundrisse (1830), §§. 79–82** — 1830. [Refetch](<https://hegel.idealismedition.com/assets/dtabf/GW20.xml>) [Read text](<../../../texts/public-domain/g-w-f-hegel/5681970160da04c7.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: m-de-enc-1830-79-82.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1830 in file name (before 1931): public domain in the US
+- <!-- record:00692 --> **Extract: Part IV, Section III, Chapter III: “The Éclaircissement and Revolution.”** — edition G. W. F. Hegel, Lectures on the Philosophy of History, translated from the third German edition by J. Sibree, M.A., London: Henry G. Bohn, 1857.. [Source](<https://www.digitale-sammlungen.de/de/view/bsb11760714>) [Read text](<../../../texts/public-domain/g-w-f-hegel/af7ab2352beeeb41.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: t-history-revolution-en.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00694 --> **Extract: §§ 243–248 (Pöbel, Armut, Kolonisation) and § 258 (der Staat), including the Anmerkung to § 258 as printed in this edition.** — 1911, edition G. W. F. Hegel, Grundlinien der Philosophie des Rechts, ed. Georg Lasson, Leipzig: Felix Meiner, 1911 (roman type; cleaner OCR than the 1821 Fraktur scan). House copy: sources/archive-de/de-rechtsphilosophie-1911.txt. [Source](<https://archive.org/details/grundlinienderph00hege>) [Refetch](<https://archive.org/download/grundlinienderph00hege/grundlinienderph00hege_djvu.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/df2a60fc5743005f.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: t-right-243-248-258-de-1911.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:00696 --> **Extract: VI. Der Geist, B. Der sich entfremdete Geist. Die Bildung, III. Die absolute Freiheit und der Schrecken** — edition G. W. F. Hegel, Phänomenologie des Geistes (Bamberg und Würzburg, 1807); Project Gutenberg eBook #6698, produced by Delphine Lettau and Gutenberg Projekt-DE; released 1 October 2004, updated 8 November 2012.. [Source](<https://www.gutenberg.org/ebooks/6698>) [Refetch](<https://www.gutenberg.org/cache/epub/6698/pg6698.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/47c2cd0d39b3fbb3.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: t-phen-terror-de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #6698); Gutenberg distributes public-domain texts in the US
+- <!-- record:00699 --> **de glauben und wissen 1802 pg** — 1802. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: de-glauben-und-wissen-1802-pg.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1802 in file name (before 1931): public domain in the US
+- <!-- record:00700 --> **de enzyklopaedie 1830 hegelde suhrkamp** — 1830. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: de-enzyklopaedie-1830-hegelde-suhrkamp.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1830 in file name (before 1931): public domain in the US
+- <!-- record:00701 --> **UNO' LIBRAE** — 1895. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-speirs-sanderson-philosophy-of-religion-1895-vol2.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00702 --> **This book was digitized by Microsoft Corporation in** — 1910. [Source](<http://www.archive.org/details/cu31924097557171>) [Refetch](<https://archive.org/download/cu31924097557171/cu31924097557171_djvu.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/d7f57a51bb19550f.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-baillie-phenomenology-of-mind-1910-vol1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00703 --> **DATE** — 1910. [Source](<http://www.archive.org/details/cu31924091023832>) [Refetch](<https://archive.org/download/cu31924091023832/cu31924091023832_djvu.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/e616cc6c32411835.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-baillie-phenomenology-of-mind-1910-vol2.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00704 --> **en speirs sanderson philosophy of religion 1895 vol3** — 1895. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-speirs-sanderson-philosophy-of-religion-1895-vol3.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00705 --> **eset a** — 1929. [Refetch](<https://archive.org/download/negelsscienceoflo002whjo/negelsscienceoflo002whjo_djvu.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-johnston-struthers-science-of-logic-1929-vol2.txt.
+    - HTTP 503
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00706 --> **:jfev«xa£-** — 1887. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-morris-philosophy-of-state-and-history-1887.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00707 --> **en dyde philosophy of right 1896** — 1896. [Source](<http://www.archive.org/details/cu31924014578979>) [Refetch](<https://archive.org/download/cu31924014578979/cu31924014578979_djvu.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/3ca35f7977fd0f65.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-dyde-philosophy-of-right-1896.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00708 --> **(Seva vecnvasesse®** — 1929. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-johnston-struthers-science-of-logic-1929-vol1.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00709 --> **CENTRAL CIRCULATION BOOKSTACKS** — 1895. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-speirs-sanderson-philosophy-of-religion-1895-vol1.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00710 --> **BIBLIOTHECA** — 1837. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd10-2-aesthetik-2-1837.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1837 in file name (before 1931): public domain in the US
+- <!-- record:00711 --> **im, eee** — 1842. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd07-1-naturphilosophie-1842.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1842 in file name (before 1931): public domain in the US
+- <!-- record:00712 --> **differenzschrift 1801** — 1801. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: differenzschrift-1801.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1801 in file name (before 1931): public domain in the US
+- <!-- record:00713 --> **enzyklopaedie-1827-2aufl** — 1827. [Source](<https://archive.org/details/10045976>) [Refetch](<https://www.gutenberg.org/cache/epub/55108/pg55108.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/e416c6ff8de87acd.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: enzyklopaedie-1827-2aufl.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #55108); Gutenberg distributes public-domain texts in the US
+- <!-- record:00714 --> **Bayer. Staatsbibliothek** — 1838. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd10-3-aesthetik-3-1838.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1838 in file name (before 1931): public domain in the US
+- <!-- record:00715 --> **| 0 BIBHIOTHECA** — 1832. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd11-religionsphilosophie-1-1832.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1832 in file name (before 1931): public domain in the US
+- <!-- record:00716 --> **bd13 geschichte der philosophie 1 1833** — 1833. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd13-geschichte-der-philosophie-1-1833.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1833 in file name (before 1931): public domain in the US
+- <!-- record:00717 --> **enzyklopaedie-1817-heidelberg.txt** — 1817. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1817 in file name (before 1931): public domain in the US
+- <!-- record:00718 --> **bd08-rechtsphilosophie-1833.txt** — 1833. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1833 in file name (before 1931): public domain in the US
+- <!-- record:00719 --> **bd16 vermischte schriften 1 1834** — 1834. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd16-vermischte-schriften-1-1834.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1834 in file name (before 1931): public domain in the US
+- <!-- record:00720 --> **bd12 religionsphilosophie 2 1832** — 1832. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd12-religionsphilosophie-2-1832.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1832 in file name (before 1931): public domain in the US
+- <!-- record:00721 --> **Bayer. Staatsbibliothek** — 1836. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd15-geschichte-der-philosophie-3-1836.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1836 in file name (before 1931): public domain in the US
+- <!-- record:00722 --> **bd10 1 aesthetik 1 1835** — 1835. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd10-1-aesthetik-1-1835.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1835 in file name (before 1931): public domain in the US
+- <!-- record:00723 --> **Bayer. Staatsbibliothek** — 1832. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd02-phaenomenologie-1832.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1832 in file name (before 1931): public domain in the US
+- <!-- record:00724 --> **BIBLIOTHECA** — 1833. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd14-geschichte-der-philosophie-2-1833.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1833 in file name (before 1931): public domain in the US
+- <!-- record:00725 --> **REIHE Br In ee e** — 1840. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd06-enzyklopaedie-1-logik-1840.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1840 in file name (before 1931): public domain in the US
+- <!-- record:00726 --> **BIBLIOTHECA** — 1837. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd09-philosophie-der-geschichte-1837.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1837 in file name (before 1931): public domain in the US
+- <!-- record:00727 --> **Bayer. Staatsbibliothek** — 1840. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd18-philosophische-propaedeutik-1840.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1840 in file name (before 1931): public domain in the US
+- <!-- record:00728 --> **kr, Da m, Km ai** — 1832. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd01-philosophische-abhandlungen-1832.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1832 in file name (before 1931): public domain in the US
+- <!-- record:00729 --> **bd03-logik-1-seinslehre-1833.txt** — 1833. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1833 in file name (before 1931): public domain in the US
+- <!-- record:00730 --> **BIBLIOTHECA** — 1835. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd17-vermischte-schriften-2-1835.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1835 in file name (before 1931): public domain in the US
+- <!-- record:00731 --> **Bayer. Staatsbibliothek** — 1845. Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: bd07-2-philosophie-des-geistes-1845.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1845 in file name (before 1931): public domain in the US
+- <!-- record:00732 --> **ST0PAGE-I7** — 1911. [Source](<https://archive.org/details/grundlinienderph00hege>) [Refetch](<https://archive.org/download/grundlinienderph00hege/grundlinienderph00hege_djvu.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/830f35b8f2933a27.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: de-rechtsphilosophie-1911.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:00733 --> **de briefe 1887 werke 19 1** — 1887. [Source](<https://archive.org/details/11879364>) [Refetch](<https://archive.org/download/11879364/11879364_djvu.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/c73cb539b3e47161.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: de-briefe-1887-werke-19-1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1887 in file name (before 1931): public domain in the US
+- <!-- record:00734 --> **de philosophie der geschichte 1840** — 1840. [Source](<https://archive.org/details/11760714>) [Refetch](<https://archive.org/download/11760714/11760714_djvu.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/18fb1078aee83633.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: de-philosophie-der-geschichte-1840.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1840 in file name (before 1931): public domain in the US
+- <!-- record:00735 --> **de rechtsphilosophie 1821** — 1821. [Source](<https://archive.org/details/11706824>) [Refetch](<https://archive.org/download/11706824/11706824_djvu.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/f3e8fffdfc3e36cc.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: de-rechtsphilosophie-1821.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1821 in file name (before 1931): public domain in the US
+- <!-- record:00736 --> **GEORG** — 1840. [Source](<https://archive.org/details/10045976>) [Refetch](<https://www.gutenberg.org/cache/epub/55108/pg55108.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/e47854e254fbd216.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: de-enz-logik-1840-zusaetze.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #55108); Gutenberg distributes public-domain texts in the US
+- <!-- record:00737 --> **The Philosophy of Fine Art, volume 2 (of 4)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/55445>) [Refetch](<https://www.gutenberg.org/cache/epub/55445/pg55445.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/a587a52d166e6948.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-fine-art-2.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #55445); Gutenberg distributes public-domain texts in the US
+- <!-- record:00738 --> **Wissenschaft der Logik — Band 1** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/6729>) [Refetch](<https://www.gutenberg.org/cache/epub/6729/pg6729.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/6920c3227abaa47c.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: de-wissenschaft-der-logik-1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #6729); Gutenberg distributes public-domain texts in the US
+- <!-- record:00739 --> **The Philosophy of Fine Art, volume 4 (of 4)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/55731>) [Refetch](<https://www.gutenberg.org/cache/epub/55731/pg55731.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/4ec4c10f6c70d5b7.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-fine-art-4.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #55731); Gutenberg distributes public-domain texts in the US
+- <!-- record:00740 --> **The Philosophy of Fine Art, volume 3 (of 4)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/55623>) [Refetch](<https://www.gutenberg.org/cache/epub/55623/pg55623.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/19bdb959f81bf9f2.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-fine-art-3.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #55623); Gutenberg distributes public-domain texts in the US
+- <!-- record:00741 --> **The Introduction to Hegel's Philosophy of Fine Arts** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/46330>) [Refetch](<https://www.gutenberg.org/cache/epub/46330/pg46330.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/514ebe7900e9f952.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-intro-philosophy-of-fine-arts.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #46330); Gutenberg distributes public-domain texts in the US
+- <!-- record:00742 --> **Phänomenologie des Geistes** — Georg Wilhelm Friedrich Hegel, 1807. [Source](<https://www.gutenberg.org/ebooks/6698>) [Refetch](<https://www.gutenberg.org/cache/epub/6698/pg6698.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/8f85fba3f9a3d56a.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: de-phaenomenologie-des-geistes-1807.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #6698); Gutenberg distributes public-domain texts in the US
+- <!-- record:00743 --> **Hegel's Lectures on the History of Philosophy: Volume 1 (of 3)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/51635>) [Refetch](<https://www.gutenberg.org/cache/epub/51635/pg51635.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/aabbd177bd2b0ac1.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-history-of-philosophy-1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #51635); Gutenberg distributes public-domain texts in the US
+- <!-- record:00744 --> **Hegel's Philosophy of Mind** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/39064>) [Refetch](<https://www.gutenberg.org/cache/epub/39064/pg39064.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/6093334e772da7d7.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-philosophy-of-mind-wallace.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #39064); Gutenberg distributes public-domain texts in the US
+- <!-- record:00745 --> **Wissenschaft der Logik — Band 2** — Georg Wilhelm Friedrich Hegel. [Source](<http://gutenberg2000.de>) [Refetch](<https://www.gutenberg.org/cache/epub/6834/pg6834.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/c5068116f1b8448f.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: de-wissenschaft-der-logik-2.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #6834); Gutenberg distributes public-domain texts in the US
+- <!-- record:00746 --> **The Philosophy of Fine Art, volume 1 (of 4)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/55334>) [Refetch](<https://www.gutenberg.org/cache/epub/55334/pg55334.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/695694ae39ce9577.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-fine-art-1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #55334); Gutenberg distributes public-domain texts in the US
+- <!-- record:00747 --> **Hegel's Lectures on the History of Philosophy: Volume 3 (of 3)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/58169>) [Refetch](<https://www.gutenberg.org/cache/epub/58169/pg58169.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/4d37aa847c8c0d62.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-history-of-philosophy-3.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #58169); Gutenberg distributes public-domain texts in the US
+- <!-- record:00748 --> **Hegel's Lectures on the History of Philosophy: Volume 2 (of 3)** — Georg Wilhelm Friedrich Hegel. [Source](<https://www.gutenberg.org/ebooks/51636>) [Refetch](<https://www.gutenberg.org/cache/epub/51636/pg51636.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/6b6a022ca6cd8b85.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-history-of-philosophy-2.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #51636); Gutenberg distributes public-domain texts in the US
+- <!-- record:00749 --> **The Logic of Hegel** — Georg Wilhelm Friedrich Hegel. [Source](<https://archive.org/details/10045976>) [Refetch](<https://www.gutenberg.org/cache/epub/55108/pg55108.txt>) [Read text](<../../../texts/public-domain/g-w-f-hegel/5b35f4d2b4ce5e57.txt>). Shelf: [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>).
+    - Shelf file: en-logic-of-hegel-wallace.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #55108); Gutenberg distributes public-domain texts in the US
+- <!-- record:00793 --> **Meditations on First Philosophy (1641) -- English translation by John Veitch (1901)**. [Source](<https://en.wikisource.org/wiki/Meditations_on_First_Philosophy>) [Read text](<../../../texts/public-domain/david-hume/ad58e5fabf350082.txt>). Shelf: [David Hume](<../../figures/david-hume.md>).
+    - Shelf file: descartes-meditations-veitch.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00794 --> **of national characters davidhume**. [Refetch](<https://davidhume.org/texts/empl1/nc>) [Read text](<../../../texts/public-domain/david-hume/271ce534e42a2e8d.txt>). Shelf: [David Hume](<../../figures/david-hume.md>).
+    - Shelf file: of-national-characters-davidhume.html.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00796 --> **A Treatise of Human Nature** — David Hume. [Source](<https://www.gutenberg.org/ebooks/4705>) [Refetch](<https://www.gutenberg.org/cache/epub/4705/pg4705.txt>) [Read text](<../../../texts/public-domain/david-hume/9ff6a457b5b72d6e.txt>). Shelf: [David Hume](<../../figures/david-hume.md>).
+    - Shelf file: treatise-of-human-nature-pg4705.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #4705); Gutenberg distributes public-domain texts in the US
+- <!-- record:00797 --> **my own life davidhume**. [Refetch](<https://davidhume.org/texts/mol>) [Read text](<../../../texts/public-domain/david-hume/cfc99722b54f0480.txt>). Shelf: [David Hume](<../../figures/david-hume.md>).
+    - Shelf file: my-own-life-davidhume.html.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00798 --> **An Enquiry Concerning the Principles of Morals** — David Hume. [Source](<https://www.gutenberg.org/ebooks/4320>) [Refetch](<https://www.gutenberg.org/cache/epub/4320/pg4320.txt>) [Read text](<../../../texts/public-domain/david-hume/646232ad2733b7fa.txt>). Shelf: [David Hume](<../../figures/david-hume.md>).
+    - Shelf file: enquiry-principles-of-morals-pg4320.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #4320); Gutenberg distributes public-domain texts in the US
+- <!-- record:00799 --> **Dialogues Concerning Natural Religion** — David Hume. [Source](<https://www.gutenberg.org/ebooks/4583>) [Refetch](<https://www.gutenberg.org/cache/epub/4583/pg4583.txt>) [Read text](<../../../texts/public-domain/david-hume/a6e4592ad61467f6.txt>). Shelf: [David Hume](<../../figures/david-hume.md>).
+    - Shelf file: dialogues-natural-religion-pg4583.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #4583); Gutenberg distributes public-domain texts in the US
+- <!-- record:00800 --> **The History of England in Three Volumes, Vol. I., Part A.** — David Hume. [Source](<https://www.gutenberg.org/ebooks/19211>) [Refetch](<https://www.gutenberg.org/cache/epub/19211/pg19211.txt>) [Read text](<../../../texts/public-domain/david-hume/bd9c517bf01c319f.txt>). Shelf: [David Hume](<../../figures/david-hume.md>).
+    - Shelf file: history-of-england-vol1-pg19211.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #19211); Gutenberg distributes public-domain texts in the US
+- <!-- record:00801 --> **Hume's Political Discourses** — David Hume. [Source](<https://archive.org>) [Refetch](<https://www.gutenberg.org/cache/epub/59792/pg59792.txt>) [Read text](<../../../texts/public-domain/david-hume/8566dfd8643b6fea.txt>). Shelf: [David Hume](<../../figures/david-hume.md>).
+    - Shelf file: political-discourses-pg59792.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #59792); Gutenberg distributes public-domain texts in the US
+- <!-- record:00802 --> **An Enquiry Concerning Human Understanding** — David Hume. [Source](<https://www.gutenberg.org/ebooks/9662>) [Refetch](<https://www.gutenberg.org/cache/epub/9662/pg9662.txt>) [Read text](<../../../texts/public-domain/david-hume/647459bc720d0fe0.txt>). Shelf: [David Hume](<../../figures/david-hume.md>).
+    - Shelf file: enquiry-human-understanding-pg9662.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #9662); Gutenberg distributes public-domain texts in the US
+- <!-- record:00807 --> **Farewell Address | The American Presidency Project**. [Refetch](<https://www.presidency.ucsb.edu/documents/farewell-address-0>) [Read text](<../../../texts/public-domain/andrew-jackson/01ddae446815d1e1.txt>). Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: farewell\_ucsb.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential document of the 18th/19th century (public domain), American Presidency Project copy
+- <!-- record:00809 --> **Africans in America/Part 4/John Ross letter** — 1836. [Refetch](<https://www.pbs.org/wgbh/aia/part4/4h3083t.html>) [Read text](<../../../texts/public-domain/andrew-jackson/1e0c272179165d43.txt>). Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: ross1836\_pbs.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1836 in file name (before 1931): public domain in the US
+- <!-- record:00812 --> **Veto Message | The American Presidency Project**. [Refetch](<https://www.presidency.ucsb.edu/documents/veto-message-the-house-representatives>) [Read text](<../../../texts/public-domain/andrew-jackson/a7fcf16c95f0524d.txt>). Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: maysville\_ucsb.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential document of the 18th/19th century (public domain), American Presidency Project copy
+- <!-- record:00815 --> **Chief John Ross Protests the Treaty of New Echota (U.S. National Park Service)** — 1836. [Refetch](<https://www.nps.gov/articles/000/protest-treaty-of-new-echota.htm>) [Read text](<../../../texts/public-domain/andrew-jackson/67d607d01c3086ea.txt>). Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: ross1836\_nps.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1836 in file name (before 1931): public domain in the US
+- <!-- record:00818 --> **loc witherspoon**. [Source](<https://tile.loc.gov/storage-services/service/mss/maj/01065//01065_0057_0059.xml>) [Read text](<../../../texts/public-domain/andrew-jackson/432c689603dc567e.txt>). Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: loc\_witherspoon.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00821 --> **Proclamation 43—Regarding the Nullifying Laws of South Carolina | The American Presidency Project**. [Refetch](<https://www.presidency.ucsb.edu/documents/proclamation-43-regarding-the-nullifying-laws-south-carolina>) [Read text](<../../../texts/public-domain/andrew-jackson/a53230dba0112571.txt>). Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: nullif\_ucsb.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential document of the 18th/19th century (public domain), American Presidency Project copy
+- <!-- record:00825 --> **Memorial of the Cherokee Nation, December 1829 | Teach US History** — 1829. [Refetch](<https://www.teachushistory.org/indian-removal/resources/memorial-cherokee-nation-december-1829>) [Read text](<../../../texts/public-domain/andrew-jackson/063c763b26b55ade.txt>). Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: cher1829memorial\_tush.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1829 in file name (before 1931): public domain in the US
+- <!-- record:00835 --> **Second Annual Message | The American Presidency Project**. [Refetch](<https://www.presidency.ucsb.edu/documents/second-annual-message-3>) [Read text](<../../../texts/public-domain/andrew-jackson/3bba6d308516c861.txt>). Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: annual2\_ucsb.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential document of the 18th/19th century (public domain), American Presidency Project copy
+- <!-- record:00841 --> **Cherokee Phoenix** — 1830. [Refetch](<https://www.wcu.edu/library/DigitalCollections/CherokeePhoenix/Vol3/no99/address-page-1-column-1a-6a.html>) [Read text](<../../../texts/public-domain/andrew-jackson/ae7fac869705f968.txt>). Shelf: [Andrew Jackson](<../../figures/andrew-jackson.md>).
+    - Shelf file: cher1830address\_wcu.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1830 in file name (before 1931): public domain in the US
+- <!-- record:00842 --> **LAWFUL TO KEEP: yes. Jefferson died 1826; 1787 printing is public domain. No access restriction in the item metadata.** — 1787, edition Notes on the state of Virginia, London: Printed for John Stockdale, 1787 (first public edition). Edition named from the Internet Archive item metadata (Boston Public Library copy; "copy lacking map") and from the title page of a second 1787 copy, https://archive.org/details/bim\_eighteenth-century\_notes-on-the-state-of-vi\_jefferson-thomas\_1787 , whose OCR reads "PRINTED FOR JOHN STOCKDALE, OPPOSITE BURLINGTON-HOUSE, PICCADILLY. M.DCC.LXXXVII". The BPL scan itself has no legible title page (front leaves are boards, bookplate and manuscript notes; not checked page by page).. [Source](<https://archive.org/details/bim_eighteenth-century_notes-on-the-state-of-vi_jefferson-thomas_1787>) [Refetch](<https://archive.org/download/notesonstateofvi1787jeff/notesonstateofvi1787jeff_djvu.txt>) [Read text](<../../../texts/public-domain/thomas-jefferson/238deb1b21e13ba8.txt>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: notes-on-virginia-1787-stockdale.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1787 in file name (before 1931): public domain in the US
+- <!-- record:00843 --> **LAWFUL TO KEEP: 1873 newspaper text is public domain; Encyclopedia Virginia context paragraph is theirs, included as fetched for reading.** — Madison Hemings, 1873, edition Encyclopedia Virginia transcription of Pike County Republican (Waverly, Ohio), 13 Mar 1873; no page numbers (newspaper column). Caveats from the page: editor S. F. Wetmore likely shaped the text; the rival Waverly Watchman questioned motives 5 days later.. [Source](<https://encyclopediavirginia.org/primary-documents/life-among-the-lowly-no-1-by-madison-hemings-march-13-1873/>) [Read text](<../../../texts/public-domain/thomas-jefferson/e1a63182c31be500.txt>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: madison-hemings-1873-encva.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00850 --> **LIBRARY OF** — 1904. [Source](<https://archive.org/details/lifemoralsofjesu04jeff>) [Refetch](<https://archive.org/download/lifemoralsofjesu04jeff/lifemoralsofjesu04jeff_djvu.txt>) [Read text](<../../../texts/public-domain/thomas-jefferson/de302e0d8d7340f3.txt>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: life-and-morals-of-jesus-1904-gpo\_lifemoralsofjesu04jeff.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1904 in file name (before 1931): public domain in the US
+- <!-- record:00870 --> **summary view 1774 philadelphia dunlap summaryviewofrig00jeff** — 1774. [Source](<https://archive.org/details/summaryviewofrig00jeff>) [Refetch](<https://archive.org/download/summaryviewofrig00jeff/summaryviewofrig00jeff_djvu.txt>) [Read text](<../../../texts/public-domain/thomas-jefferson/93b74e8fd17f9d01.txt>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: summary-view-1774-philadelphia-dunlap\_summaryviewofrig00jeff.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1774 in file name (before 1931): public domain in the US
+- <!-- record:00875 --> **Hohn Carter Bron.** — 1774. [Source](<https://archive.org/details/summaryviewofrig00jeff_1>) [Refetch](<https://archive.org/download/summaryviewofrig00jeff_1/summaryviewofrig00jeff_1_djvu.txt>) [Read text](<../../../texts/public-domain/thomas-jefferson/4f30582e77e0c235.txt>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Shelf file: summary-view-1774-williamsburg-rind\_summaryviewofrig00jeff\_1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1774 in file name (before 1931): public domain in the US
+- <!-- record:00878 --> **manual-parliamentary-practice-1820-davis-force\_amanualparliame02jeffgoog.txt** — 1820. [Source](<https://archive.org/details/amanualparliame02jeffgoog>) [Refetch](<https://archive.org/download/amanualparliame02jeffgoog/amanualparliame02jeffgoog_djvu.txt>) [Read text](<../../../texts/public-domain/thomas-jefferson/cfdee01d8482ee12.txt>). Shelf: [Thomas Jefferson](<../../figures/thomas-jefferson.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00880 --> **Augustinus Hipponensis - Epistola 93**. [Source](<https://www.augustinus.it/latino/lettere/lettera_094_testo.htm>) [Read text](<../../../texts/public-domain/martin-luther-king-jr/0f67f5a2bdd6f1de.txt>). Shelf: [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>).
+    - Shelf file: ep093\_latin.html.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00881 --> **Augustinus Hipponensis - Epistola 185**. [Refetch](<https://ssl>). Shelf: [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>).
+    - Shelf file: ep185\_latin.html.
+    - Refetch URL is not a usable http(s) URL.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00882 --> **Augustinus Hipponensis - De Libero Arbitrio libri tres - Liber I**. [Source](<https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_1_libro.htm>) [Read text](<../../../texts/public-domain/martin-luther-king-jr/ed2897d82bb5fdea.txt>). Shelf: [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>).
+    - Shelf file: de-libero-arbitrio-I\_augustinus-it.html.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:00883 --> **Page image: https://encyclopediavirginia.org/wp-content/uploads/2020/11/6448hpr\_21dd90c2c2fa921-327x1024.jpg** — Madison Hemings\_Transcription Source:\_ “Life Among the Lowly, No. 1,” \_Pike County Republican\_, March 13, 1873., 1873. [Refetch](<https://encyclopediavirginia.org/primary-documents/life-among-the-lowly-no-1-by-madison-hemings-march-13-1873/>) [Read text](<../../../texts/public-domain/martin-luther-king-jr/576940a88c27bc83.txt>). Shelf: [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>).
+    - Shelf file: madison-hemings-1873\_encyclopedia-virginia.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00884 --> **Case 1:76-cv-01186-RJL** — 2026. [Source](<https://storage.courtlistener.com/recap/gov.uscourts.dcd.278184/gov.uscourts.dcd.278184.27.0.pdf>) [Read text](<../../../texts/public-domain/martin-luther-king-jr/42fb9bedd518ccc6.txt>). Shelf: [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>).
+    - Shelf file: SCLC\_v\_Kelley\_Dkt27\_2026-11.pdf.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00885 --> **DR. MARTIN LUTHER KING, JR., CASE STUDY**. [Source](<https://www.intelligence.senate.gov/sites/default/files/94755_III.pdf>). Shelf: [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>).
+    - Shelf file: ChurchCommittee\_BookIII\_King\_case\_study\_pdfpp82-198.pdf.
+    - content-length 67454612
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00886 --> **FREEDOM OF**. [Source](<https://vault.fbi.gov/Martin%20Luther%20King%2C%20Jr./Martin%20Luther%20King%2C%20Jr.%20Part%2001/at_download/file>) [Read text](<../../../texts/public-domain/martin-luther-king-jr/ada90b8826ebb508.txt>). Shelf: [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>).
+    - Shelf file: FBI\_Vault\_MLK\_Part01.pdf.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00887 --> **Wheeling, IlJ.:Lnois**. [Source](<https://vault.fbi.gov/Martin%20Luther%20King%2C%20Jr>). Shelf: [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>).
+    - Shelf file: FBI\_Vault\_MLK\_Part02\_Final.pdf.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00888 --> **DR. MARTIN LUTHER KING, JR., CASE STUDY**. [Refetch](<https://www.intelligence.senate.gov/sites/default/files/94755_III.pdf>). Shelf: [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>).
+    - Shelf file: ChurchCommittee\_BookIII\_King\_case\_study.txt.
+    - content-length 67454612
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00889 --> **Case 1:76-cv-01186-JLS** — 2025. [Source](<https://storage.courtlistener.com/recap/gov.uscourts.dcd.278184/gov.uscourts.dcd.278184.2.0.pdf>) [Read text](<../../../texts/public-domain/martin-luther-king-jr/f9b768fed3ba62d2.txt>). Shelf: [Martin Luther King Jr.](<../../figures/martin-luther-king-jr.md>).
+    - Shelf file: SCLC\_v\_Kelley\_Dkt2\_govt\_motion\_2025.pdf.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:00892 --> **=== page with 'to strike out section 121' ===** — 1957. [Source](<https://www.govinfo.gov/content/pkg/GPO-CRECB-1957-pt9/pdf/GPO-CRECB-1957-pt9-11.pdf>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: crec-1957-07-24-part-III-strike-vote.txt.
+    - content-length 55994630
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00893 --> **"You’re dealing with a very treacherous guy."**. [Source](<https://web.archive.org/web/20081010175441/tapes.millercenter.virginia.edu/exhibit/lbj-governor-wallace-and-buford-ellington-selma-alabama>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/f7ad52bfa3f01ce9.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: millercenter-exhibit-lbj-wallace-ellington-selma.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00894 --> **Raw PDF page 1** — 1957. [Source](<https://www.congress.gov/85/crecb/1957/08/02/GPO-CRECB-1957-pt10-6.pdf>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/af9d8cf9f6ae1f01.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: crec-1957-08-02-jury-trial-amendment-adopted-note.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00895 --> **=== tally page ===** — 1957. [Source](<https://www.congress.gov/85/crecb/1957/08/01/GPO-CRECB-1957-pt10-5.pdf>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: crec-1957-08-01-jury-trial-amendment-vote.txt.
+    - content-length 74771642
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00896 --> **About this recording** — 1965. [Source](<https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-bill-moyers-march-9-1965>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/c9d3ecbc060d5478.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: millercenter-1965-03-09-moyers-call.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00897 --> **Executive Order 11154 - Exemption of J. Edgar Hoover from Compulsory Retirement for Age**. [Refetch](<https://www.presidency.ucsb.edu/documents/executive-order-11154-exemption-j-edgar-hoover-from-compulsory-retirement-for-age>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/5464efaec1a499c0.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: eo-11154-hoover-exemption.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00898 --> **Robert J. Hanyok, "Skunks, Bogies, Silent Hounds, and the Flying Fish: The Gulf of Tonkin Mystery, 2-4 August 1964", Cryptologic Quarterly, Winter 2000/Spring 2001 (Vol. 19 No. 4 / Vol. 20 No. 1), pp.** — 1964. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: hanyok\_1964\_tonkin\_pp47-50\_ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00902 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d267>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/8430f51d92e518e8.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: frusv01\_d267.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00903 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d269>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/2b1f780b4209f865.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: frusv01\_d269.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00904 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d275>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/6fd5b74599b3f192.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: frusv01\_d275.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00905 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d273>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/22a0e265ca2d0330.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: frusv01\_d273.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00906 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d308>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/a24d0e1f61b96add.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: frusv01\_d308.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00907 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d280>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/f0f5a1330eb1d706.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: frusv01\_d280.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00908 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d278>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/241069318f67f8e0.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: frusv01\_d278.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00909 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d274>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/8808cff126f3197d.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: frusv01\_d274.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00910 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d265>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/1bc42f650a3c81c3.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: frusv01\_d265.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00911 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d272>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/9999b3d61078ea29.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: frusv01\_d272.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00912 --> **PAGE TITLE: Historical Documents - Office of the Historian**. [Refetch](<https://history.state.gov/historicaldocuments/frus1964-68v01/d276>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/40915cb47b87b92a.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: frusv01\_d276.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:00913 --> **1965 03 10 WH6503 05 7054 7055 minister going die isnt he** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4005087>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/82bd46a777c1ab61.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-03-10\_WH6503-05-7054-7055\_minister-going-die-isnt-he.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00914 --> **“You Can’t Talk About War Plans”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/4000589>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/8c6725c4f3b8aa1f.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-08-06\_WH6408-09-4777-4778\_you-cant-talk-about-war-plans.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00915 --> **LBJ, King, and the Watts Revolt** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4005551>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/2684a0ad9408e902.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-08-20\_WH6508-07-8578\_lbj-king-and-watts-revolt.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00916 --> **1966 03 14 WH6603 07 9888 scares me** — 1966. [Refetch](<https://lbjtapes.org/conversation/scares-me>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/ab37eafd4917ac11.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1966-03-14\_WH6603-07-9888\_scares-me.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00917 --> **“We’ll Find Some Central Theme”** — 1967. [Refetch](<http://prde.upress.virginia.edu/conversations/4005335>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/a8ab4473c7b65caa.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1967-07-25\_WH6707-01-12005\_well-find-some-central-theme.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00918 --> **“We Got Three Kids Missing”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/9080015>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/3c8e94963fd724f8.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-06-23\_WH6406-14-3836\_we-got-three-kids-missing.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00919 --> **“Likely That None of Them Were Burned”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/9080047>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/66f5047afbed9690.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-06-23\_WH6406-16-3882\_likely-none-them-were-burned.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00920 --> **“A Very Complex Problem”** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4002519>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/c323b9031be77c36.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-07-07\_WH6507-02-8311-8312-8313\_very-complex-problem.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00921 --> **“We Know Who They Are”** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4005118>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/55483bc812897b48.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-03-26\_WH6503-13-7162\_we-know-who-they-are.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00922 --> **“Our National Honor’s at Stake”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/9070062>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/c47fc4ba06eff540.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-06-11\_WH6406-05-3680-3681\_our-national-honors-stake.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00923 --> **“It’s a Mess”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/9060283>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/0803ebeff0a0bafc.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-05-27\_WH6405-10-3519-3520-3521\_its-a-mess-russell.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00924 --> **“The President Has This Authority”** — 1966. [Refetch](<https://lbjtapes.org/conversation/president-has-authority>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/d3934259859a413d.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1966-02-20\_WH6602-05-9649\_president-has-authority.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00925 --> **1965 03 18 WH6503 10 7124 he absolutely treacherous** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4005109>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/1b6e47aedecd467d.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-03-18\_WH6503-10-7124\_he-absolutely-treacherous.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00926 --> **“We Found the Car”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/9080016>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/9e8c9a5068324d15.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-06-23\_WH6406-14-3837-3838\_we-found-car.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00927 --> **“I Don’t Want to Be a Warmonger”** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4002519>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/7e7bd1f2474eb89e.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-07-07\_WH6507-02-8311-8312-8313\_i-dont-want-be-warmonger.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00928 --> **“A Right to Vote”** — 1965. [Refetch](<http://prde.upress.virginia.edu/conversations/4005068>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/83f743119df35589.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-01-15\_WH6501-04-6736-6737\_right-vote.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00929 --> **“I Think He Ought to Be Institutionalized”** — 1964. [Refetch](<https://lbjtapes.org/conversation/i-think-he-ought-be-institutionalized>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/804dc9a9a9f4ada6.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-10-23\_WH6410-14-5948\_i-think-he-ought-be-institutionalized.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00930 --> **1963 11 25 noid memory president kennedy** — 1963. [Refetch](<http://prde.upress.virginia.edu/conversations/9010106>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/3fe38d84181166f8.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1963-11-25\_noid\_memory-president-kennedy.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00931 --> **“The Biggest Damn Mess I Ever Saw”** — 1964. [Refetch](<http://prde.upress.virginia.edu/conversations/9060284>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/cd00f2d6006d113b.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-05-27\_WH6405-10-3522\_biggest-damn-mess-bundy.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00945 --> **millercenter lbj 1965 03 13.flat** — 1965. Shelf: [George C. Wallace](<../../figures/george-c-wallace.md>).
+    - Shelf file: millercenter\_lbj\_1965\_03\_13.flat.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00946 --> **Special Message to the Congress: The American Promise | The American Presidency Project** — 1965. [Source](<https://www.presidency.ucsb.edu/documents/special-message-the-congress-the-american-promise>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/7ad0604233b1bc0a.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-03-15-american-promise.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00947 --> **Remarks With President Truman at the Signing in Independence of the Medicare Bill | The American Presidency Project** — 1965. [Refetch](<https://www.presidency.ucsb.edu/documents/remarks-with-president-truman-the-signing-independence-the-medicare-bill>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/4f7a33d5b13943ca.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-07-30-medicare-signing-truman-independence.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00948 --> **Radio and Television Remarks Upon Signing the Civil Rights Bill | The American Presidency Project** — 1964. [Source](<https://www.presidency.ucsb.edu/documents/radio-and-television-remarks-upon-signing-the-civil-rights-bill>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/d713d42a504780fb.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-07-02-civil-rights-act-signing-remarks.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00949 --> **Commencement Address at Howard University: "To Fulfill These Rights." | The American Presidency Project** — 1965. [Source](<https://www.presidency.ucsb.edu/documents/commencement-address-howard-university-fulfill-these-rights>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/27b13f9f05aa0dfa.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-06-04-howard-to-fulfill-these-rights.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00950 --> **Address Before a Joint Session of the Congress | The American Presidency Project** — 1963. [Source](<https://www.archives.gov/legislative/features/civil-rights-1964/lbj-address.html>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/3374581d913b329e.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1963-11-27-joint-session-let-us-continue.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00951 --> **Remarks in Punta del Este at the Public Session of the Meeting of American Chiefs of State. | The American Presidency Project** — 1967. [Refetch](<https://www.presidency.ucsb.edu/documents/remarks-punta-del-este-the-public-session-the-meeting-american-chiefs-state>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/8d2ca1f554ad8bd6.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1967-04-13-punta-del-este-public-session.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00952 --> **Tonkin Gulf Resolution (H.J. Res. 1145), 7 August 1964 (enrolled text, National Archives transcription)** — 1964. [Source](<https://www.archives.gov/milestone-documents/tonkin-gulf-resolution>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/1dea9cb1d47598d8.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-08-07-tonkin-gulf-resolution-hjres1145.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00953 --> **Televised Remarks Announcing the Arrest of Members of the Ku Klux Klan. | The American Presidency Project** — 1965. [Refetch](<https://www.presidency.ucsb.edu/documents/televised-remarks-announcing-the-arrest-members-the-ku-klux-klan>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/a0aadff7d30917b5.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-03-26-televised-remarks-arrest-klan-liuzzo.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00954 --> **The President's Address to the Nation Announcing Steps To Limit the War in Vietnam and Reporting His Decision Not To Seek Reelection | The American Presidency Project** — 1968. [Source](<https://www.presidency.ucsb.edu/documents/the-presidents-address-the-nation-announcing-steps-limit-the-war-vietnam-and-reporting-his>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/f253af5c55d7bf9a.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1968-03-31-address-to-nation-bombing-halt-no-reelection.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00955 --> **Radio and Television Report to the American People Following Renewed Aggression in the Gulf of Tonkin | The American Presidency Project** — 1964. [Source](<https://www.presidency.ucsb.edu/documents/radio-and-television-report-the-american-people-following-renewed-aggression-the-gulf>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/363babdbdf1398ed.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-08-04-tonkin-address.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00956 --> **The President's News Conference | The American Presidency Project** — 1967. [Refetch](<https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1189>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/6b41f93149bea8bd.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1967-05-03-news-conference.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00957 --> **Remarks at a Press Briefing Following a Meeting With the NATO Nuclear Planning Group | The American Presidency Project** — 1967. [Refetch](<https://www.presidency.ucsb.edu/documents/remarks-press-briefing-following-meeting-with-the-nato-nuclear-planning-group>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/2f9b03e7e6c24ad3.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1967-04-07-nato-nuclear-planning-press-briefing.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00958 --> **Address at Johns Hopkins University: "Peace Without Conquest." | The American Presidency Project** — 1965. [Source](<https://www.presidency.ucsb.edu/documents/address-johns-hopkins-university-peace-without-conquest>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/ac045911e7fab93b.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-04-07-johns-hopkins-peace-without-conquest.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00959 --> **millercenter lbj 1965 03 15.flat** — 1965. [Source](<https://www.presidency.ucsb.edu/documents/special-message-the-congress-the-american-promise>) [Read text](<../../../texts/public-domain/george-c-wallace/18392a03ef8890c8.txt>). Shelf: [George C. Wallace](<../../figures/george-c-wallace.md>).
+    - Shelf file: millercenter\_lbj\_1965\_03\_15.flat.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00960 --> **Remarks at a Luncheon for General Westmoreland. | The American Presidency Project** — 1967. [Refetch](<https://www.presidency.ucsb.edu/documents/remarks-luncheon-for-general-westmoreland>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/d61f441d26b8c9a8.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1967-04-28-luncheon-for-westmoreland.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00961 --> **Special Message to the Congress on U.S. Policy in Southeast Asia | The American Presidency Project** — 1964. [Source](<https://teachingamericanhistory.org/document/special-message-to-the-congress-on-u-s-policy-in-southeast-asia/>) [Refetch](<https://www.presidency.ucsb.edu/documents/special-message-the-congress-us-policy-southeast-asia>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/7d30b930110f977d.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-08-05-tonkin-special-message-congress.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00962 --> **Remarks to Directors and Managers of the Veterans Administration. | The American Presidency Project** — 1967. [Refetch](<https://www.presidency.ucsb.edu/documents/remarks-directors-and-managers-the-veterans-administration>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/150f2856396c8af9.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1967-04-04-remarks-va-directors-managers.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00963 --> **Remarks at the University of Michigan | The American Presidency Project** — 1964. [Source](<http://lbjlibrary.net/collections/selected-speeches/november-1963-1964/05-22-1964.html>) [Refetch](<https://www.presidency.ucsb.edu/documents/remarks-the-university-michigan>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/7a1557ac0ef88546.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1964-05-22-michigan-great-society.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00964 --> **Remarks in the Capitol Rotunda at the Signing of the Voting Rights Act | The American Presidency Project** — 1965. [Source](<https://www.presidency.ucsb.edu/documents/remarks-the-capitol-rotunda-the-signing-the-voting-rights-act>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/db03dbe7c3578688.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: 1965-08-06-voting-rights-act-signing-rotunda.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00968 --> **raw fr**. [Refetch](<https://fr.wikisource.org/wiki/Discours_de_m%C3%A9taphysique>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/38255cccdae2ff6f.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00969 --> **1964 Executive Orders Disposition Tables | National Archives** — 1964. [Refetch](<https://www.archives.gov/federal-register/executive-orders/1964.html>) [Read text](<../../../texts/public-domain/lyndon-b-johnson/d7f72d35c5607e93.txt>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: eo1964.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00970 --> **fr640512.pdf**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00979 --> **Conversation with BILL MOYERS, March 9, 1965 | Miller Center**. [Refetch](<https://ogp.me/ns#>). Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: moy.html.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
+- <!-- record:00981 --> **DR. MARTIN LUTHER KING, JR., CASE STUDY I. INTRODUCTION From December 1963 until his death in 1968, Martinâ¦**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: difoet.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00982 --> **E. POLITICAL A4BUSE OF INTELLIGENCE**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: b2abuse.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00983 --> **COIKTELPRO: THE FBI’S COVERT ACTION PROGRAMS**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: b3\_1\_COINTELPRO.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00984 --> **AARC Public Digital Library - Book III: Supplementary Detailed Staff Reports on Intelligence Activities and the Rights of Americans, pg**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: k0043a.htm.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00985 --> **AARC Public Library - Book III: Supplementary Detailed Staff Reports on Intelligence Activities and the Rights of Americans**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: c3.html.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00986 --> **CONGRESSIONAL RECORD - SENATE**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: aug2r.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00987 --> **14358 CONGRESSIONAL RECORD-SENATE August 12**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: pt11\_3.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00988 --> **CONGRESSIONAL RECORD- SENATE**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: jul24r.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00989 --> **13422 . CONGRESSIONAL RECORD - SENATE August 2**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: aug2.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00990 --> **CONGRESSIONAL RECORD - SENATE**. Shelf: [Lyndon B. Johnson](<../../figures/lyndon-b-johnson.md>).
+    - Shelf file: aug1r.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
+- <!-- record:00995 --> **russell1900** — 1900. [Source](<http://www.archive.org/details/cu31924052172271>) [Refetch](<https://archive.org/download/cu31924052172271/cu31924052172271_djvu.txt>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/2bb73e2a49a42bef.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: russell1900.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1900 in file name (before 1931): public domain in the US
+- <!-- record:01000 --> **leibnizensmathe10leibgoog\_djvu.txt**. [Refetch](<https://archive.org/download/leibnizensmathe10leibgoog/leibnizensmathe10leibgoog_djvu.txt>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/762396357086ad9f.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01007 --> **leibnizensmathe07leibgoog\_djvu.txt**. [Source](<https://archive.org/details/leibnizensmathe07leibgoog>) [Refetch](<https://archive.org/download/leibnizensmathe07leibgoog/leibnizensmathe07leibgoog_djvu.txt>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/72b76f37b38fb872.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01010 --> **to make the world's books discoverable online.**. [Refetch](<https://archive.org/download/leibnizensmathe05leibgoog/leibnizensmathe05leibgoog_djvu.txt>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/e2db6187438852c8.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: leibnizensmathe05leibgoog\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01017 --> **leibnizensmathe16leibgoog\_djvu.txt**. [Refetch](<https://archive.org/download/leibnizensmathe16leibgoog/leibnizensmathe16leibgoog_djvu.txt>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/ae517a497f309e03.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01023 --> **to make the world's books discoverable online.**. [Refetch](<https://archive.org/download/leibnizensmathe14leibgoog/leibnizensmathe14leibgoog_djvu.txt>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/9d93a2ba7602066c.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: leibnizensmathe14leibgoog\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01055 --> **Leibniz (et ses correspondants)**. [Source](<https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Querelle.Newton2>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/fcb7ec47cf7ac09e.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: newton2\_fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01056 --> **Leibniz (et ses correspondants)**. [Source](<https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Num%C3%A9ration.binaire>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/a6bc884db88f61e5.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: binaire\_fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01057 --> **Letter H: 15 February 1701, Leibniz to Bouvet – Leibniz-Bouvet Correspondence** — 1701. [Source](<https://archive.swarthmore.edu/leibniz-bouvet/letters/letter-h-15-february-1701-leibniz-to-bouvet/index.html>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/1633470142fb76b5.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: bouvet\_letter-h-15-february-1701-leibniz-to-bouvet.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1701 in file name (before 1931): public domain in the US
+- <!-- record:01059 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Discours_de_m%C3%A9taphysique>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/81d6dcfb89a7e99e.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: dm\_fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01060 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/9>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/27b462901c685f64.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: clarke\_fr\_L9.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01062 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Syst%C3%A8me_nouveau_de_la_nature>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/45715eb7b57a5e21.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: sn\_fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01063 --> **Letter I: 4 November 1701, Bouvet to Leibniz – Leibniz-Bouvet Correspondence** — 1701. [Source](<https://archive.swarthmore.edu/leibniz-bouvet/letters/letter-i-4-november-1701-bouvet-to-leibniz/index.html>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/e5554a58a99e0a54.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: bouvet\_letter-i-4-november-1701-bouvet-to-leibniz.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1701 in file name (before 1931): public domain in the US
+- <!-- record:01065 --> **Pour les autres éditions de ce texte, voir Monadologie.**. [Source](<https://fr.wikisource.org/wiki/Monadologie_(%C3%89dition_Gerhardt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: mon\_fr\_GP.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01066 --> **La Monadologie (éd. Bertrand)**. [Source](<https://fr.wikisource.org/wiki/La_Monadologie_(éd._Bertrand>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: mon\_fr.html.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01067 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Essais_de_Th%C3%A9odic%C3%A9e/Premi%C3%A8re_partie>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/b579079c0aef5b49.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: theod\_fr\_I\_mine.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01068 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/1>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/b57edabd8f658ae7.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: clarke\_fr\_L1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01071 --> **ia\_acollectionpape00leibgoog.txt**. [Source](<https://archive.org/details/acollectionpape00leibgoog>) [Refetch](<https://archive.org/download/acollectionpape00leibgoog/acollectionpape00leibgoog_djvu.txt>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/347572f2ab8e3e85.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01073 --> **Monadology (1890)**. [Source](<https://en.wikisource.org/wiki/Monadology_(Leibniz>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: mon\_en\_duncan.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01076 --> **Leibniz (et ses correspondants)**. [Source](<https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Mouvements>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/fdb1e1a1ccc90816.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: mouvements\_fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01078 --> **ia\_leibnizensmathe04leibgoog\_norm.txt**. [Source](<https://archive.org/details/leibnizensmathe04leibgoog>) [Refetch](<https://archive.org/download/leibnizensmathe04leibgoog/leibnizensmathe04leibgoog_djvu.txt>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/985f87475862a600.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01080 --> **ia\_leibnizensmathe10leibgoog\_norm.txt**. [Source](<https://archive.org/details/leibnizensmathe10leibgoog>) [Refetch](<https://archive.org/download/leibnizensmathe10leibgoog/leibnizensmathe10leibgoog_djvu.txt>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/6ce8a00c8998267a.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01081 --> **Discourse on Metaphysics (1908)**. [Source](<https://en.wikisource.org/wiki/Discourse_on_Metaphysics>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/0e83591bcf807a76.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: dm\_en.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01083 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/3>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/587243a6e6177640.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: clarke\_fr\_L3.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01085 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/7>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/dd35359fcd601f64.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: clarke\_fr\_L7.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01086 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Recueil_des_lettres_entre_Lebniz_et_Clarke_%28F%C3%A9lix_Alcan%29/5>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/48232c11ba7c3096.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: clarke\_fr\_L5.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01087 --> **Leibniz (et ses correspondants)**. [Source](<https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Querelle.Newton2>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/cec8131f51c1d1f0.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: newton1\_fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01089 --> **Theodicy** — Freiherr von Gottfried Wilhelm Leibniz. [Source](<https://www.gutenberg.org/cache/epub/17147/pg17147.txt>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/6bdcbffcf7cbaad6.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: theod\_gut.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #17147); Gutenberg distributes public-domain texts in the US
+- <!-- record:01090 --> **PHILOSOPHICAL WORKS** — 1890. [Source](<https://archive.org/details/philosophicalwor00leibuoft>) [Refetch](<https://archive.org/download/philosophicalwor00leibuoft/philosophicalwor00leibuoft_djvu.txt>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/ccfe28262c037586.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: duncan1890\_norm.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1890 in file name (before 1931): public domain in the US
+- <!-- record:01091 --> **Monadology (1898)**. [Source](<https://en.wikisource.org/wiki/Monadology_(Leibniz>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: mon\_en\_latta.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01092 --> **rose\_1886\_aristotelis\_fragmenta\_archive-org-OCR.txt** — 1886. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01106 --> **Aristotle, eudemian-ethics (tlg0086.tlg009), Greek, edition id perseus-grc2** — edition Aristotelis Ethica Eudemia. Eudemi Rhodii Ethica. Aristotle Franz Susemihl Teubner Leipzig 1884 Internet Archive. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg009/tlg0086.tlg009.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg009/tlg0086.tlg009.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/0b7cac4468ebbb83.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: eudemian-ethics.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01107 --> **Aristotle, de-insomniis (tlg0086.tlg016), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 299-309 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg016/tlg0086.tlg016.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg016/tlg0086.tlg016.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/03fb850192a2fc59.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-insomniis.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01108 --> **Aristotle, meteorologica (tlg0086.tlg026), Greek, edition id 1st1K-grc2** — edition Aristotelis Meteorologicorum Libri Quattuor Francis H. Fobes Aristotle Harvard University Press Cambridge, MA 1919 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/fc63a38ffd2f966c.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: meteorologica.1st1K-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01109 --> **Aristotle, physics (tlg0086.tlg031), Greek, edition id 1st1K-grc1** — edition Aristotelis Physica W. D. Ross Aristotle Clarendon Oxford 1960 Scriptorum classicorum bibliotheca Oxoniensis SLUB. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg031/tlg0086.tlg031.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg031/tlg0086.tlg031.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/4229d28ed6cdd9cb.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: physics.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01110 --> **Aristotle, athenaion-politeia (tlg0086.tlg003), Greek, edition id 1st1K-grc2** — edition Aristotelis Res Publica Atheniensium Frederic G. Kenyon Aristotle Reimer Berlin 1903 Supplementum Aristotelicum 3.2 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg003/tlg0086.tlg003.1st1K-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg003/tlg0086.tlg003.1st1K-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/2ed3a2b20a586a3f.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: athenaion-politeia.1st1K-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01111 --> **Aristotle, athenaion-politeia (tlg0086.tlg003), Greek, edition id 1st1K-grc1** — edition Aristotelis Res Publica Atheniensium Frederic G. Kenyon Aristotle Reimer Berlin 1903 Supplementum Aristotelicum 3.2 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg003/tlg0086.tlg003.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg003/tlg0086.tlg003.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/598c8ca4dedcea16.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: athenaion-politeia.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01112 --> **Aristotle, politics (tlg0086.tlg035), Greek, edition id perseus-grc2** — edition Aristotelis Politica Aristotle William David Ross Clarendon Press Oxford 1957 Oxford Classical Texts SLUB. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/04fcfc09003e1a4c.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: politics.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01113 --> **Aristotle, poetics (tlg0086.tlg034), Greek, edition id digicorpus-grc2** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 11 1837 HathiTrust. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg034/tlg0086.tlg034.digicorpus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg034/tlg0086.tlg034.digicorpus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/0cc6734b5d64db9b.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: poetics.digicorpus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01114 --> **Aristotle, de-longitudine-et-brevitate-vitae (tlg0086.tlg020), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 315-321 1837. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg020/tlg0086.tlg020.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg020/tlg0086.tlg020.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/518723b7bdb215a2.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-longitudine-et-brevitate-vitae.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01115 --> **Aristotle, athenaion-politeia (tlg0086.tlg003), Greek, edition id perseus-grc2** — edition Aristotelis Atheniensium Respublica Aristotle Frederic G Kenyon Clarendon Press Oxford 1920 Oxford Classical Texts HathiTrust. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg003/tlg0086.tlg003.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg003/tlg0086.tlg003.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/1ab6a1f5c674b5a3.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: athenaion-politeia.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01116 --> **Aristotle, de-anima (tlg0086.tlg002), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 158-242 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/0d805473c0538193.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-anima.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01117 --> **Aristotle, rhetoric (tlg0086.tlg038), Greek, edition id perseus-grc2** — edition Aristotelis Ars Rhetorica Aristotle William David Ross Oxford Clarendon Press 1959 Oxford Classical Texts SLUB. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/c914602128d8e783.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: rhetoric.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01118 --> **Aristotle, de-divinatione-per-somnum (tlg0086.tlg008), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 309-314 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg008/tlg0086.tlg008.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg008/tlg0086.tlg008.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/19cd486e32f4d4e0.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-divinatione-per-somnum.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01119 --> **Aristotle, meteorologica (tlg0086.tlg026), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 1-130 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/78cfc3d577a6f6e7.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: meteorologica.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01120 --> **Aristotle, de-iuventute-et-vita-et-morte (tlg0086.tlg018), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 322-329 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg018/tlg0086.tlg018.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg018/tlg0086.tlg018.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/d2b799a4fddd65b5.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-iuventute-et-vita-et-morte.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01121 --> **Aristotle, generation-and-corruption (tlg0086.tlg013), Greek, edition id 1st1K-grc1** — edition Aristotle. On Sophistical Refutations. On Coming-to-be and Passing-away. On the Cosmos E.S. Forster D.J. Furley Aristotle William Heinemann London Harvard University Press Cambridge, Mass 1955 Loeb Classical Library Inte. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg013/tlg0086.tlg013.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg013/tlg0086.tlg013.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/a44dd0e02ff037f3.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: generation-and-corruption.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01122 --> **Aristotle, movement-of-animals (tlg0086.tlg021), Greek, edition id 1st1K-grc1** — edition Aristotelis De animalium motione et De animalium incessu Werner Jaeger Aristotle Teubner Leipzig 1913 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg021/tlg0086.tlg021.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg021/tlg0086.tlg021.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/ba0a61894024a4d7.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: movement-of-animals.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01123 --> **Aristotle, de-memoria (tlg0086.tlg024), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 276-286 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg024/tlg0086.tlg024.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg024/tlg0086.tlg024.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/b244a622f066d260.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-memoria.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01124 --> **Aristotle, nicomachean-ethics (tlg0086.tlg010), Greek, edition id perseus-grc2** — edition Aristotelis Ethica Nicomachea Aristotle Ingram Bywater Clarendon Press Oxford 1894 Oxford Classical Texts Internet Archive. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg010/tlg0086.tlg010.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg010/tlg0086.tlg010.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/dde7e810b2e56ba5.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: nicomachean-ethics.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01125 --> **Aristotle, history-of-animals (tlg0086.tlg014), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 4 1-383 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg014/tlg0086.tlg014.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg014/tlg0086.tlg014.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/3df5a7a18484e0fb.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: history-of-animals.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01126 --> **Aristotle, de-anima (tlg0086.tlg002), Greek, edition id 1st1K-grc2** — edition Aritoteles De anima W. D. Ross Aristotle Oxonii E Typographeo Clarendoniano 1956 SLUB. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/448fd6dacf87febc.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-anima.1st1K-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01127 --> **Aristotle, de-somno (tlg0086.tlg042), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 286-298 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg042/tlg0086.tlg042.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg042/tlg0086.tlg042.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/371c486faafd3c9c.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-somno.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01128 --> **Aristotle, generation-and-corruption (tlg0086.tlg013), Greek, edition id 1st1K-grc2** — edition Aristoteles De coelo et De generatione et corruptione Carl Prantl Aristotle Teubner Leipzig 1881 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg013/tlg0086.tlg013.1st1K-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg013/tlg0086.tlg013.1st1K-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/a7758976f60cf446.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: generation-and-corruption.1st1K-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01129 --> **Aristotle, generation-of-animals (tlg0086.tlg012), Greek, edition id 1st1K-grc1** — edition Aristotelis De generatione animalium libri quinque Immanuel Bekker Aristotle Berlin Typis Academicis, G. Reimer 1829 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg012/tlg0086.tlg012.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg012/tlg0086.tlg012.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/cca74c4a609e46f1.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: generation-of-animals.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01130 --> **Aristotle, parts-of-animals (tlg0086.tlg030), Greek, edition id 1st1K-grc1** — edition Aristotelis De Partibus Animalium Bernhard Langkavel Aristotle Leipzig Teubner 1868 Aristotelis Opera 1 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg030/tlg0086.tlg030.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg030/tlg0086.tlg030.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/6d8dafbaa0d54bf2.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: parts-of-animals.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01131 --> **Aristotle, metaphysics (tlg0086.tlg025), Greek, edition id perseus-grc2** — edition Aristotle's Metaphysics Aristotle William David Ross Clarendon Press Oxford 1924 1-2 Oxford Classical Texts Internet Archive Internet Archive. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/8623ced513b01728.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: metaphysics.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01132 --> **Aristotle, progression-of-animals (tlg0086.tlg015), Greek, edition id 1st1K-grc1** — edition Aristotelis De animalium motione et De animalium incessu Werner Jaeger Aristotle Teubner Leipzig 1913 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg015/tlg0086.tlg015.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg015/tlg0086.tlg015.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/08c3654b6a6b46d2.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: progression-of-animals.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01133 --> **Aristotle, de-sensu (tlg0086.tlg041), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 243-276 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg041/tlg0086.tlg041.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg041/tlg0086.tlg041.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/c685f4d8b6807963.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-sensu.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01134 --> **Aristotle, de-respiratione (tlg0086.tlg037), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 3 329-354 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg037/tlg0086.tlg037.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg037/tlg0086.tlg037.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/3b7b3a3e622b25fc.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-respiratione.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01135 --> **Aristotle, poetics (tlg0086.tlg034), Greek, edition id perseus-grc2** — edition Aristotelis De arte poetica liber Aristotle Rudolf Kassel Clarendon Press Oxford, UK 1965 SLUB. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/43401e9df066859c.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: poetics.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01136 --> **Aristotle, de-caelo (tlg0086.tlg005), Greek, edition id 1st1K-grc1** — edition Aristoteles De coelo et De generatione et corruptione Carl Prantl Aristotle Teubner Leipzig 1881 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg005/tlg0086.tlg005.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg005/tlg0086.tlg005.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/b37166a0ccdb3f27.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-caelo.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01137 --> **Aristotle, mirabilium-auscultationes (tlg0086.tlg027), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg027/tlg0086.tlg027.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg027/tlg0086.tlg027.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/46bb24915978e708.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: mirabilium-auscultationes.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01138 --> **Aristotle, divisiones-aristoteleae (tlg0086.tlg048), Greek, edition id 1st1K-grc1** — edition Aristotle Divisiones quae vulgo dicuntur Aristoteleae Hermann Mutschmann Leipzig B. G. Teubner 1906 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg048/tlg0086.tlg048.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg048/tlg0086.tlg048.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/e799198eccf4e146.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: divisiones-aristoteleae.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01139 --> **Aristotle, de-coloribus (tlg0086.tlg007), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg007/tlg0086.tlg007.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg007/tlg0086.tlg007.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/d533f5f8e790688d.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-coloribus.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01140 --> **Aristotle, virtues-and-vices (tlg0086.tlg045), Greek, edition id perseus-grc2** — edition Aristotelis Opera Immanuel Bekker Aristotle Reimer Berlin 1831 2 Internet Archive. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg045/tlg0086.tlg045.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg045/tlg0086.tlg045.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/c09640ad6a6fd342.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: virtues-and-vices.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01141 --> **Aristotle, de-audibilibus (tlg0086.tlg004), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg004/tlg0086.tlg004.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg004/tlg0086.tlg004.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/eee2c6f7cdf8fe52.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-audibilibus.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01142 --> **Aristotle, physiognomonica (tlg0086.tlg032), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg032/tlg0086.tlg032.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg032/tlg0086.tlg032.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/9f561e2bf22a10ae.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: physiognomonica.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01143 --> **Aristotle, epistulae (tlg0086.tlg011), Greek, edition id 1st1K-grc1** — edition Epistolographi Graeci Rudolf Hercher Paris A. F. Didot 1873 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg011/tlg0086.tlg011.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg011/tlg0086.tlg011.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/666dc70f50b8b89f.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: epistulae.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01144 --> **Aristotle, magna-moralia (tlg0086.tlg022), Greek, edition id 1st1K-grc1** — edition Aristotelis Quae Feruntur Magna Moralia Franz Susemihl Aristotle Teubner Leipzig 1883 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg022/tlg0086.tlg022.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg022/tlg0086.tlg022.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/c582f353ad017f4c.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: magna-moralia.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01145 --> **Aristotle, problemata (tlg0086.tlg036), Greek, edition id 1st1K-grc1** — edition Aristotle Aristotelis Quae Feruntur Problemata Physica Charles Ruelle Leipzig Teubner 1922 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/f9cecf8eeb9a5c91.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: problemata.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01146 --> **Aristotle, de-anima-codex-E-variant (tlg0086.tlg052), Greek, edition id 1st1K-grc1** — edition Aristotelis De anima W. D. Ross Aristotle Oxford Clarendon 1956 SLUB. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg052/tlg0086.tlg052.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg052/tlg0086.tlg052.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/4e58f5cdf400f6a8.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-anima-codex-E-variant.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01147 --> **Aristotle, economics (tlg0086.tlg029), Greek, edition id perseus-grc2** — edition The Metaphysics; The Oeconomica and The Magna Moralia Aristotle George Cyril Armstrong William Heinemann Ltd. London Harvard University Press Cambridge, MA 1935 Loeb Classical Library Internet Archive. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg029/tlg0086.tlg029.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg029/tlg0086.tlg029.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/7d5516ef7ba0ffce.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: economics.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01148 --> **Pseudo-Aristotle, De mundo (stoa0033a.tlg028), Greek** — edition Aristotelis Opera pseudo-Aristotle Immanuel Bekker Oxford University Press Oxford 3 131-157 1837 HathiTrust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/stoa0033a/tlg028/stoa0033a.tlg028.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/stoa0033a/tlg028/stoa0033a.tlg028.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/f48291b4304b00cd.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-mundo.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01149 --> **Aristotle, de-melisso-xenophane-gorgia (tlg0086.tlg047), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg047/tlg0086.tlg047.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg047/tlg0086.tlg047.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/26cf3eefd18fe3bb.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-melisso-xenophane-gorgia.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01150 --> **Aristotle, de-ventorum-situ (tlg0086.tlg046), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg046/tlg0086.tlg046.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg046/tlg0086.tlg046.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/2e409ee947eb5838.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-ventorum-situ.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01151 --> **Aristotle, physics-alternative-text (tlg0086.tlg054), Greek, edition id 1st1K-grc1** — edition Aristotelis Physica W. D. Ross Aristotle Clarendon Oxford 1960 SLUB. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg054/tlg0086.tlg054.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg054/tlg0086.tlg054.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/ecb0e4b7f3b79989.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: physics-alternative-text.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01152 --> **Aristotle, mechanica (tlg0086.tlg023), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg023/tlg0086.tlg023.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg023/tlg0086.tlg023.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/b128ad7375e9452c.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: mechanica.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01153 --> **Aristotle, de-plantis (tlg0086.tlg039), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg039/tlg0086.tlg039.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg039/tlg0086.tlg039.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/0ada8fae39c28c2b.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-plantis.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01154 --> **Aristotle, de-lineis-insecabilibus (tlg0086.tlg019), Greek, edition id 1st1K-grc1** — edition Aristotelis Opera Aristotle Immanuel Bekker Oxford University Press Oxford 6 1837 Internet Archive. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg019/tlg0086.tlg019.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg019/tlg0086.tlg019.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/b22fa8240dac04a0.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-lineis-insecabilibus.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01155 --> **Aristotle, de-spiritu (tlg0086.tlg043), Greek, edition id 1st1K-grc1** — edition Aristotelis De animalium motione et De animalium incessu Werner Guilelmus Jaeger Aristotle Teubner Leipzig 1913 Hathi Trust. [Source](<https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0086/tlg043/tlg0086.tlg043.1st1K-grc1.xml>) [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg043/tlg0086.tlg043.1st1K-grc1.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/54d88fb3373d3067.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-spiritu.1st1K-grc1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01156 --> **De mundo**. [Refetch](<http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: de-mundo.1st1K-grc1.xml.
+    - HTTP 502
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:01157 --> **Plutarch, Sulla 26, Greek**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg033/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg033/>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: plutarch\_sulla\_26\_greek.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01158 --> **Strabo, Geography XIII.1.54 (grc2)**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/4fe034100deaf330.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: strabo\_13.1.54\_grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01159 --> **Plutarch, Alexander 7, Greek**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: plutarch\_alexander\_7\_greek.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01160 --> **Strabo, Geography XIII.1.57 (Assos, Hermias, Aristotle) (grc2)**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/1b7f33796cf22e32.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: strabo\_13.1.57\_grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01161 --> **Plutarch, Alexander 8, Greek**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: plutarch\_alexander\_8\_greek.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01162 --> **Plutarch, Alexander 8**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: plutarch\_alexander\_8\_perrin\_english.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:01163 --> **Plutarch, Alexander 7**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: plutarch\_alexander\_7\_perrin\_english.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:01165 --> **Diogenes Laertius V.1-35, Greek**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0004/tlg001/tlg0004.tlg001.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0004/tlg001/tlg0004.tlg001.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/d6a976b8aa942370.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: dl\_V.1-35\_aristotle\_greek.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01166 --> **Plutarch, Sulla 26 (Sulla at Athens/Apellicon's library)**. [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg033/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg033/>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: plutarch\_sulla\_26\_perrin\_english.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:01170 --> **Dionysius of Halicarnassus, Epistula ad Ammaeum (First Letter to Ammaeus), Greek only** — edition Perseus grc2 (see file header; Usener-Radermacher). [Source](<https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0081/tlg008/tlg0081.tlg008.perseus-grc2.xml>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0081/tlg008/tlg0081.tlg008.perseus-grc2.xml>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/2389bae4a507e41e.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: dionysius\_ad\_ammaeum\_I\_greek.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01174 --> **Quod Ens Perfectissimum existit**. Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: wikisource-GP-VII-261-262.html.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01185 --> **Gottfried Wilhelm Leibniz**. [Source](<https://fr.wikisource.org/wiki/Essais_de_Th%C3%A9odic%C3%A9e/Deuxi%C3%A8me_partie>) [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/84ad4b35245910c5.txt>). Shelf: [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>).
+    - Shelf file: theod\_fr\_p2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01188 --> **babbage 1864 passages** — 1864. [Source](<https://archive.org/details/passagesfromlifeOObabb>) [Refetch](<https://archive.org/download/passagesfromlifeOObabb/passagesfromlifeOObabb_djvu.txt>). Shelf: [Ada Lovelace](<../../figures/ada-lovelace.md>).
+    - Shelf file: babbage-1864-passages.txt.
+    - HTTP 503
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01189 --> **Sketch of The Analytical Engine** — 1843. [Refetch](<http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd>). Shelf: [Ada Lovelace](<../../figures/ada-lovelace.md>).
+    - Shelf file: menabrea-lovelace-1843-fourmilab.html.
+    - extracted text is too short to be the work
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01190 --> **Sketch of The Analytical Engine** — 1843. Shelf: [Ada Lovelace](<../../figures/ada-lovelace.md>).
+    - Shelf file: menabrea-lovelace-1843.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01202 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I** — 1873. [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_018.htm>) [Read text](<../../../texts/public-domain/karl-marx/6cfb743106d76d02.txt>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-kapital1-nachwort-1873.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1873 in file name (before 1931): public domain in the US
+- <!-- record:01203 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_035.htm>) [Read text](<../../../texts/public-domain/karl-marx/f191f1fb75c1daa1.txt>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-klassenkaempfe-1850-II.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
+- <!-- record:01208 --> **Work: Manifest der Kommunistischen Partei** — 1872. [Source](<https://web.archive.org/web/20160304205820id_/http://www.mlwerke.de/me/me18/me18_095.htm>) [Read text](<../../../texts/public-domain/karl-marx/065a94c72388ad2f.txt>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-manifest-1872-vorwort-deutsche-ausgabe.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1872 in file name (before 1931): public domain in the US
+- <!-- record:01209 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_012.htm>) [Read text](<../../../texts/public-domain/karl-marx/330447db31616719.txt>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-klassenkaempfe-1850-I.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
+- <!-- record:01212 --> **Work: Manifest der Kommunistischen Partei** — 1882. [Source](<https://web.archive.org/web/20160415141452id_/http://mlwerke.de/me/me19/me19_295.htm>) [Read text](<../../../texts/public-domain/karl-marx/c21eed7101cf7571.txt>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-manifest-1882-vorwort-russische-ausgabe.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1882 in file name (before 1931): public domain in the US
+- <!-- record:01214 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_095.htm>) [Read text](<../../../texts/public-domain/karl-marx/49d05f751b4e72ff.txt>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-klassenkaempfe-1850-IV.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
+- <!-- record:01217 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_064.htm>) [Read text](<../../../texts/public-domain/karl-marx/c7dd83f4de9f2c59.txt>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: de-klassenkaempfe-1850-III.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
+- <!-- record:01250 --> **Karl Marx: Zur Judenfrage (1844, Deutsch-Französische Jahrbücher)** — 1844. [Source](<https://de.wikisource.org/wiki/Zur_Judenfrage>) [Read text](<../../../texts/public-domain/karl-marx/e7265f1130fef1e9.txt>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1844-zur-judenfrage.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01256 --> **Karl Marx: Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung (1844, Deutsch-Französische Jahrbücher)** — 1844. [Source](<https://de.wikisource.org/wiki/Zur_Kritik_der_Hegel%E2%80%99schen_Rechtsphilosophie>) [Read text](<../../../texts/public-domain/karl-marx/6a52a9e20c68a23c.txt>). Shelf: [Karl Marx](<../../figures/karl-marx.md>).
+    - Shelf file: 1844-kritik-hegelsche-rechtsphilosophie-einleitung.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01352 --> **La Monadologie (éd. Bertrand)/Texte entier**. [Source](<https://fr.wikisource.org/wiki/La_Monadologie_(éd._Bertrand>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: monadologie-fr.html.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01462 --> **S07 Confocal microscope: US Patent 3,013,467 and Minsky's memoir**. [Refetch](<https://patentimages.storage.googleapis.com/pdfs/US3013467.pdf>) [Read text](<../../../texts/public-domain/marvin-minsky/26b945f462617f21.txt>). Shelf: [Marvin Minsky](<../../figures/marvin-minsky.md>).
+    - Shelf file: S07-confocal-patent-and-memoir-extracts.md.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01550 --> **murasaki-nikki-shibuya-ja.txt**. [Source](<https://ja.wikisource.org/wiki/紫式部日記_(渋谷栄一校訂>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01551 --> **murasaki-shu-nichibunken-ja.txt**. [Source](<https://lapis.nichibun.ac.jp/waka/waka_i120.html>) [Read text](<../../../texts/public-domain/murasaki-shikibu/0c759b76444c9693.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01552 --> **murasaki-nikki-gunsho-ruiju-ja.txt**. [Source](<https://ja.wikisource.org/wiki/紫式部日記_(群書類從>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01553 --> **murasaki-shu-shibuya-jissen-ja.txt**. [Source](<http://www.sainet.or.jp/~eshibuya/text56.html>) [Read text](<../../../texts/public-domain/murasaki-shikibu/8340b856ee72b6e3.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01554 --> **Diaries of Court Ladies of Old Japan (Sarashina, Murasaki Shikibu, Izumi Shikibu)** — 1920. [Source](<https://archive.org/details/diariesofcourtla00omorrich>) [Refetch](<https://archive.org/download/diariesofcourtla00omorrich/diariesofcourtla00omorrich_djvu.txt>) [Read text](<../../../texts/public-domain/murasaki-shikibu/2ad5c4509b9693c0.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: diaries-of-court-ladies-omori-doi-1920-en.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01555 --> **源氏物語 第1帖 桐壺 (kiritsubo)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/桐壺>) [Read text](<../../../texts/public-domain/murasaki-shikibu/076db72c0144bd83.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 01-kiritsubo.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01556 --> **源氏物語 第51帖 浮舟 (ukifune)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/浮舟>) [Read text](<../../../texts/public-domain/murasaki-shikibu/7d173afa114bb8fd.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 51-ukifune.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01557 --> **源氏物語 第43帖 紅梅 (kobai)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/紅梅>) [Read text](<../../../texts/public-domain/murasaki-shikibu/7b6c817236cd74b4.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 43-kobai.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01558 --> **源氏物語 第32帖 梅枝 (umegae)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/梅枝>) [Read text](<../../../texts/public-domain/murasaki-shikibu/ec11d19e1427e048.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 32-umegae.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01559 --> **源氏物語 第10帖 賢木 (sakaki)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/賢木>) [Read text](<../../../texts/public-domain/murasaki-shikibu/974ea70143a0d2ac.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 10-sakaki.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01560 --> **源氏物語 第45帖 橋姫 (hashihime)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/橋姫>) [Read text](<../../../texts/public-domain/murasaki-shikibu/585154945450b25c.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 45-hashihime.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01561 --> **源氏物語 第35帖 若菜下 (wakana-ge)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/若菜下>) [Read text](<../../../texts/public-domain/murasaki-shikibu/0723880455360712.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 35-wakana-ge.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01562 --> **源氏物語 第14帖 澪標 (miotsukushi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/澪標>) [Read text](<../../../texts/public-domain/murasaki-shikibu/9e252093b22c07bf.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 14-miotsukushi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01563 --> **源氏物語 第26帖 常夏 (tokonatsu)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/常夏>) [Read text](<../../../texts/public-domain/murasaki-shikibu/af967696eba4862f.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 26-tokonatsu.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01564 --> **源氏物語 第33帖 藤裏葉 (fuji-no-uraba)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/藤裏葉>) [Read text](<../../../texts/public-domain/murasaki-shikibu/27aecc73e3fc2e3b.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 33-fuji-no-uraba.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01565 --> **源氏物語 第41帖 幻 (maboroshi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/幻>) [Read text](<../../../texts/public-domain/murasaki-shikibu/ebb2f9a840990409.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 41-maboroshi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01566 --> **源氏物語 第36帖 柏木 (kashiwagi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/柏木>) [Read text](<../../../texts/public-domain/murasaki-shikibu/590ea2a2d771fe51.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 36-kashiwagi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01567 --> **源氏物語 第4帖 夕顔 (yugao)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/夕顔>) [Read text](<../../../texts/public-domain/murasaki-shikibu/8eb011fe1ee78187.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 04-yugao.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01568 --> **源氏物語 第2帖 帚木 (hahakigi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/帚木>) [Read text](<../../../texts/public-domain/murasaki-shikibu/35c34bd55e7f7edf.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 02-hahakigi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01569 --> **源氏物語 第25帖 蛍 (hotaru)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/蛍>) [Read text](<../../../texts/public-domain/murasaki-shikibu/6c2fe9da34adb0f7.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 25-hotaru.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01570 --> **源氏物語 第21帖 乙女 (otome)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/乙女>) [Read text](<../../../texts/public-domain/murasaki-shikibu/4430ee9b30ab867f.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 21-otome.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01571 --> **源氏物語 第44帖 竹河 (takekawa)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/竹河>) [Read text](<../../../texts/public-domain/murasaki-shikibu/66b639b0ae3f088c.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 44-takekawa.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01572 --> **源氏物語 第53帖 手習 (tenarai)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/手習>) [Read text](<../../../texts/public-domain/murasaki-shikibu/270cb7153d7aabaf.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 53-tenarai.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01573 --> **源氏物語 第20帖 朝顔 (asagao)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/朝顔>) [Read text](<../../../texts/public-domain/murasaki-shikibu/40d10bcb776cf41f.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 20-asagao.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01574 --> **源氏物語 第37帖 横笛 (yokobue)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/横笛>) [Read text](<../../../texts/public-domain/murasaki-shikibu/a91b4da14eb95b86.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 37-yokobue.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01575 --> **09-aoi.txt**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/葵>) [Read text](<../../../texts/public-domain/murasaki-shikibu/d5161c055115a45e.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01576 --> **源氏物語 第5帖 若紫 (wakamurasaki)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/若紫>) [Read text](<../../../texts/public-domain/murasaki-shikibu/9d1d2d7f31b008ed.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 05-wakamurasaki.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01577 --> **源氏物語 第3帖 空蝉 (utsusemi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/空蝉>) [Read text](<../../../texts/public-domain/murasaki-shikibu/3334dfe436e90413.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 03-utsusemi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01578 --> **源氏物語 第23帖 初音 (hatsune)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/初音>) [Read text](<../../../texts/public-domain/murasaki-shikibu/44952d2319df7583.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 23-hatsune.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01579 --> **源氏物語 第39帖 夕霧 (yugiri)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/夕霧>) [Read text](<../../../texts/public-domain/murasaki-shikibu/167d1c800cc087a3.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 39-yugiri.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01580 --> **源氏物語 第11帖 花散里 (hanachirusato)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/花散里>) [Read text](<../../../texts/public-domain/murasaki-shikibu/4d788864197fb4fd.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 11-hanachirusato.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01581 --> **源氏物語 第24帖 胡蝶 (kocho)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/胡蝶>) [Read text](<../../../texts/public-domain/murasaki-shikibu/678362382d85a7c5.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 24-kocho.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01582 --> **源氏物語 第22帖 玉鬘 (tamakazura)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/玉鬘>) [Read text](<../../../texts/public-domain/murasaki-shikibu/f687ec3932dc1574.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 22-tamakazura.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01583 --> **源氏物語 第42帖 匂兵部卿 (nioumiya)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/匂兵部卿>) [Read text](<../../../texts/public-domain/murasaki-shikibu/b161a2383eaa1f11.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 42-nioumiya.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01584 --> **源氏物語 第47帖 総角 (agemaki)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/総角>) [Read text](<../../../texts/public-domain/murasaki-shikibu/10fcdb35743a4980.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 47-agemaki.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01585 --> **源氏物語 第18帖 松風 (matsukaze)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/松風>) [Read text](<../../../texts/public-domain/murasaki-shikibu/3a3fe235ad22574d.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 18-matsukaze.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01586 --> **源氏物語 第28帖 野分 (nowaki)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/野分>) [Read text](<../../../texts/public-domain/murasaki-shikibu/804bcbe7bffd1e4c.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 28-nowaki.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01587 --> **源氏物語 第13帖 明石 (akashi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/明石>) [Read text](<../../../texts/public-domain/murasaki-shikibu/6438a208ca76edb0.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 13-akashi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01588 --> **源氏物語 第46帖 椎本 (shii-ga-moto)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/椎本>) [Read text](<../../../texts/public-domain/murasaki-shikibu/b0dba652eac0c0f3.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 46-shii-ga-moto.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01589 --> **源氏物語 第29帖 行幸 (miyuki)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/行幸>) [Read text](<../../../texts/public-domain/murasaki-shikibu/9e1f3a84538a7b19.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 29-miyuki.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01590 --> **源氏物語 第16帖 関屋 (sekiya)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/関屋>) [Read text](<../../../texts/public-domain/murasaki-shikibu/557a78fb0eb963e5.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 16-sekiya.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01591 --> **源氏物語 第31帖 真木柱 (makibashira)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/真木柱>) [Read text](<../../../texts/public-domain/murasaki-shikibu/a54dc178686663ec.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 31-makibashira.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01592 --> **源氏物語 第40帖 御法 (minori)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/御法>) [Read text](<../../../texts/public-domain/murasaki-shikibu/c38b201c8096ab30.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 40-minori.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01593 --> **源氏物語 第30帖 藤袴 (fujibakama)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/藤袴>) [Read text](<../../../texts/public-domain/murasaki-shikibu/988ea3242a9410cf.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 30-fujibakama.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01594 --> **源氏物語 第48帖 早蕨 (sawarabi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/早蕨>) [Read text](<../../../texts/public-domain/murasaki-shikibu/e350a96546aee6a5.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 48-sawarabi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01595 --> **源氏物語 第8帖 花宴 (hana-no-en)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/花宴>) [Read text](<../../../texts/public-domain/murasaki-shikibu/557d08cc9d9857cc.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 08-hana-no-en.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01596 --> **源氏物語 第19帖 薄雲 (usugumo)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/薄雲>) [Read text](<../../../texts/public-domain/murasaki-shikibu/96c4962517bb677a.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 19-usugumo.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01597 --> **源氏物語 第34帖 若菜上 (wakana-jo)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/若菜上>) [Read text](<../../../texts/public-domain/murasaki-shikibu/ecbfe4f160a09b05.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 34-wakana-jo.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01598 --> **源氏物語 第7帖 紅葉賀 (momiji-no-ga)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/紅葉賀>) [Read text](<../../../texts/public-domain/murasaki-shikibu/506fe5a49c94105d.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 07-momiji-no-ga.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01599 --> **源氏物語 第12帖 須磨 (suma)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/須磨>) [Read text](<../../../texts/public-domain/murasaki-shikibu/b508481035c4c997.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 12-suma.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01600 --> **源氏物語 第50帖 東屋 (azumaya)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/東屋>) [Read text](<../../../texts/public-domain/murasaki-shikibu/184e558d0fbb33ed.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 50-azumaya.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01601 --> **源氏物語 第17帖 絵合 (eawase)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/絵合>) [Read text](<../../../texts/public-domain/murasaki-shikibu/e45df121f391790a.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 17-eawase.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01602 --> **源氏物語 第52帖 蜻蛉 (kagero)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/蜻蛉>) [Read text](<../../../texts/public-domain/murasaki-shikibu/5c2b13168c055bd3.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 52-kagero.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01603 --> **源氏物語 第6帖 末摘花 (suetsumuhana)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/末摘花>) [Read text](<../../../texts/public-domain/murasaki-shikibu/358155571e09c1aa.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 06-suetsumuhana.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01604 --> **源氏物語 第49帖 宿木 (yadorigi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/宿木>) [Read text](<../../../texts/public-domain/murasaki-shikibu/2814886eef747cf1.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 49-yadorigi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01605 --> **源氏物語 第38帖 鈴虫 (suzumushi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/鈴虫>) [Read text](<../../../texts/public-domain/murasaki-shikibu/ecac614e88736f2c.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 38-suzumushi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01606 --> **源氏物語 第15帖 蓬生 (yomogiu)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/蓬生>) [Read text](<../../../texts/public-domain/murasaki-shikibu/6eb4d6d0d33520dc.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 15-yomogiu.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01607 --> **源氏物語 第27帖 篝火 (kagaribi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/篝火>) [Read text](<../../../texts/public-domain/murasaki-shikibu/ee85e46d237bc1d7.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 27-kagaribi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01608 --> **源氏物語 第54帖 夢浮橋 (yume-no-ukihashi)**. [Refetch](<https://ja.wikisource.org/wiki/源氏物語/夢浮橋>) [Read text](<../../../texts/public-domain/murasaki-shikibu/1fac059e7e94e0c5.txt>). Shelf: [Murasaki Shikibu](<../../figures/murasaki-shikibu.md>).
+    - Shelf file: 54-yume-no-ukihashi.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01610 --> **THE LIBRARY** — 1730. [Source](<https://www.gutenberg.org/ebooks/33504>) [Refetch](<https://www.gutenberg.org/cache/epub/33504/pg33504.txt>) [Read text](<../../../texts/public-domain/isaac-newton/3b488f8c1b6ec5a7.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-opticksortreatis1730newt.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #33504); Gutenberg distributes public-domain texts in the US
+- <!-- record:01614 --> **Preface** — 1729. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: motte1729-definitions.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01615 --> **ia-universalarithm00hallgoog.txt**. [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720>) [Refetch](<https://archive.org/download/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720_djvu.txt>) [Read text](<../../../texts/public-domain/isaac-newton/3b0d06a3d166a830.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01617 --> **Section I** — 1729. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: motte1729-II-2.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01618 --> **Section X** — 1729. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: motte1729-I-11.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01619 --> **The Mathematical Principles of Natural Philosophyby Isaac Newton, translated by Andrew MotteTitle Page** — 1729. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: motte1729-title.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01622 --> **ISAACI NEW TONE Ey. Aur** — 1729. [Source](<https://archive.org/details/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729>) [Refetch](<https://archive.org/download/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729_djvu.txt>) [Read text](<../../../texts/public-domain/isaac-newton/f5d598ad9a074688.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-bim\_eighteenth-century\_lecitiones-opticae-is\_newton-sir-isaac\_1729.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01626 --> **Arithmetica Unroerſaks ;** — 1707. [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707>) [Refetch](<https://archive.org/download/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707_djvu.txt>) [Read text](<../../../texts/public-domain/isaac-newton/792712a6f8e31cb6.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-bim\_eighteenth-century\_arithmetica-universalis\_newton-sir-isaac\_1707.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1707 in file name (before 1931): public domain in the US
+- <!-- record:01631 --> **ia bim eighteenth century analysis per quantum se newton sir isaac 1745** — 1745. [Source](<https://archive.org/details/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745>) [Refetch](<https://archive.org/download/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745_djvu.txt>) [Read text](<../../../texts/public-domain/isaac-newton/1b01126e284ea649.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-bim\_eighteenth-century\_analysis-per-quantum-se\_newton-sir-isaac\_1745.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1745 in file name (before 1931): public domain in the US
+- <!-- record:01634 --> **Collection of PAP E RS, /** — 1717. [Source](<https://archive.org/details/bim_eighteenth-century_a-collection-of-papers-_1717>) [Refetch](<https://archive.org/download/bim_eighteenth-century_a-collection-of-papers-_1717/bim_eighteenth-century_a-collection-of-papers-_1717_djvu.txt>) [Read text](<../../../texts/public-domain/isaac-newton/6c2cd7253a60c7d1.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-bim\_eighteenth-century\_a-collection-of-papers-\_1717.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1717 in file name (before 1931): public domain in the US
+- <!-- record:01637 --> **The Mathematical Principles of Natural Philosophy (1729)by Isaac Newton, translated by Andrew MotteRules of Reasoning in Philosophy** — 1729. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: motte1729-III-rules.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01640 --> **ia-bim\_eighteenth-century\_philosophiae-naturalis-p\_newton-sir-isaac\_1726.txt** — 1726. [Source](<https://archive.org/details/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726>) [Refetch](<https://archive.org/download/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726_djvu.txt>) [Read text](<../../../texts/public-domain/isaac-newton/9504cb36ba9f865d.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1726 in file name (before 1931): public domain in the US
+- <!-- record:01644 --> **Opticks** — Isaac Newton. [Source](<https://www.gutenberg.org/ebooks/33504>) [Refetch](<https://www.gutenberg.org/cache/epub/33504/pg33504.txt>) [Read text](<../../../texts/public-domain/isaac-newton/f414e0966f5d37ea.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: gutenberg-opticks-33504.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #33504); Gutenberg distributes public-domain texts in the US
+- <!-- record:01647 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**. [Source](<https://la.wikisource.org/wiki/Philosophiae_Naturalis_Principia_Mathematica/Liber_III>) [Read text](<../../../texts/public-domain/isaac-newton/0fcb75be098e358b.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: latin-III.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01649 --> **Definitions** — 1729. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: motte1729-laws.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01651 --> **Dedication** — 1729. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: motte1729-preface.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01653 --> **ia bim eighteenth century arithmetica universalis newton sir isaac 1720** — 1720. [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720>) [Refetch](<https://archive.org/download/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720_djvu.txt>) [Read text](<../../../texts/public-domain/isaac-newton/50e9b4b2cb728b35.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-bim\_eighteenth-century\_arithmetica-universalis\_newton-sir-isaac\_1720.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1720 in file name (before 1931): public domain in the US
+- <!-- record:01655 --> **Section I** — 1729. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: motte1729-I-2.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01657 --> **Philosophiae Naturalis Principia Mathematica** — 1729. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: motte1729-general-scholium.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01662 --> **Philosophiae Naturalis Principia Mathematica** — Isaac Newton. [Refetch](<http://www.pgdp.net>) [Read text](<../../../texts/public-domain/isaac-newton/2eacda794d5cd6f6.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: latin-frons.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:01669 --> **ia 1704 newton opticks 1ed** — 1704. [Source](<https://archive.org/details/1704-newton-opticks-1ed>) [Refetch](<https://archive.org/download/1704-newton-opticks-1ed/1704-newton-opticks-1ed_djvu.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-1704-newton-opticks-1ed.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1704 in file name (before 1931): public domain in the US
+- <!-- record:01670 --> **Axioms, or Laws of Motion** — 1729. Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: motte1729-I-1.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
+- <!-- record:01671 --> **ia bim eighteenth century lectiones opticae engli newton sir isaac 1728** — 1728. [Source](<https://archive.org/details/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728>) [Refetch](<https://archive.org/download/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728_djvu.txt>) [Read text](<../../../texts/public-domain/isaac-newton/6d34fc02ea51de1c.txt>). Shelf: [Isaac Newton](<../../figures/isaac-newton.md>).
+    - Shelf file: ia-bim\_eighteenth-century\_lectiones-opticae-engli\_newton-sir-isaac\_1728.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1728 in file name (before 1931): public domain in the US
+- <!-- record:01679 --> **Die Geburt der Tragödie: Versuch einer Selbstkritik** — Friedrich Wilhelm Nietzsche. [Source](<http://www.gutenberg2000.de/nietzsche/tragoedi/tragoedi.htm>) [Refetch](<https://www.gutenberg.org/cache/epub/7206/pg7206.txt>) [Read text](<../../../texts/public-domain/friedrich-nietzsche/d4d2eb734c4b877f.txt>). Shelf: [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>).
+    - Shelf file: geburt-der-tragoedie.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #7206); Gutenberg distributes public-domain texts in the US
+- <!-- record:01686 --> **republic 7 514a 518d burnet perseus**. Shelf: [Plato](<../../figures/plato.md>).
+    - Shelf file: republic-7-514a-518d-burnet-perseus.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:01698 --> **LSHTM** — 1911. [Source](<https://archive.org/details/b21351508>) [Refetch](<https://archive.org/download/b21351508/b21351508_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/33ca909f269d0191.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1911-prevention-of-malaria\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:01699 --> **Zl 1 JJ** — 1917. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-hudson-1917-pathometry-part-ii\_ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1917 in file name (before 1931): public domain in the US
+- <!-- record:01700 --> **LSHTM** — 1911. [Source](<https://archive.org/details/b21351508>) [Refetch](<https://archive.org/download/b21351508/b21351508_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/e6191e6dc5084f76.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1911-prevention-of-malaria-text.pdf.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
+- <!-- record:01701 --> **An Application of the Theory of Probabilities to the Study of** — 1916. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1916-pathometry-part-i\_ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1916 in file name (before 1931): public domain in the US
+- <!-- record:01702 --> **Study of do priori Pathometry. 225** — 1917. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-hudson-1917-pathometry-part-iii\_ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1917 in file name (before 1931): public domain in the US
+- <!-- record:01704 --> **Resoconto degli studi fatti sulla malaria durante il mese di gennaio** — 1899, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 8, 1° semestre, 1899. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1899\_8\_1-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/96915ccb04c49798.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: grassi-bignami-bastianelli-1899-01-resoconto-gennaio-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01705 --> **La malaria propagata per mezzo di peculiari insetti. II Nota preliminare** — 1898, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 7, 2° semestre, 1898. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1898\_7\_2-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/b3d7623305ad0a01.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: grassi-1898-malaria-propagata-peculiari-insetti-II-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01706 --> **On the Nature and Significance of the Crescentic and Flagellated Bodies in Malarial Blood** — Patrick Manson, M.D., LL.D., Physician to the Seamen’s Hospital, Greenwich., 1894, edition British Medical Journal, 8 December 1894, volume 2, issue 1771, pp. 1306–1308. [Source](<https://archive.org/details/sim_british-medical-journal_july-7-december-29-1894_2>) [Refetch](<https://archive.org/download/sim_british-medical-journal_july-7-december-29-1894_2/sim_british-medical-journal_july-7-december-29-1894_2_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/5889adbaff002e72.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: manson-1894-12-08-crescentic-flagellated-bodies-bmj.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1894 in file name (before 1931): public domain in the US
+- <!-- record:01707 --> **Ulteriori ricerche sul ciclo dei parassiti malarici umani nel corpo del zanzarone. Nota preliminare** — 1898, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 8, 1° semestre, 1899. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1899\_8\_1-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/652f233e2fe60001.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: grassi-bignami-bastianelli-1898-12-22-ulteriori-ricerche-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01708 --> **Ancora sulla malaria. Nota preliminare** — 1899, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 8, 1° semestre, 1899. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1899\_8\_1-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/3080b3a224fcd1e6.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: grassi-1899-06-18-ancora-sulla-malaria-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01709 --> **The Inoculation Theory of Malarial Infection. Account of a Successful Experiment with Mosquitoes \[part I\]** — Dr. Amico Bignami, Physician to the Hospital of Santo Spirito, Rome; University Lecturer on Pathological Anatomy., 1898, edition The Lancet, 3 December 1898, volume 2, issue 3927, pages beginning 1461. [Source](<https://archive.org/details/sim_the-lancet_1898-12-03_2_3927>) [Refetch](<https://archive.org/download/sim_the-lancet_1898-12-03_2_3927/sim_the-lancet_1898-12-03_2_3927_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/6e803fb9936cd488.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: bignami-1898-12-03-inoculation-theory-lancet.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01710 --> **Infection of Birds with Proteosoma by the Bites of Mosquitoes** — Major Ronald Ross, I.M.S., on special duty., 1899, edition Reprinted from The Indian Medical Gazette, Vol. XXXIV, No. 1, January 1899.. [Source](<https://archive.org/details/b21363651>) [Refetch](<https://archive.org/download/b21363651/b21363651.pdf>) [Read text](<../../../texts/public-domain/ronald-ross/4315a0dd4011b1f7.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1899-infection-birds-proteosoma-bites.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01711 --> **Surgeon-Major Ronald Ross’s Recent Investigations on the Mosquito-Malaria Theory** — Patrick Manson, M.D., LL.D., F.R.C.P., 1898, edition British Medical Journal, 18 June 1898, volume 1, issue 1955, pp. 1575 ff.. [Source](<https://archive.org/details/sim_british-medical-journal_january-1-june-25-1898>) [Refetch](<https://archive.org/download/sim_british-medical-journal_january-1-june-25-1898/sim_british-medical-journal_january-1-june-25-1898_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/067d7144c4e4e094.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: manson-1898-06-18-ross-investigations-bmj.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01712 --> **Report on the Cultivation of Proteosoma, Labbé, in Grey Mosquitos** — Surgeon-Major Ronald Ross, Indian Medical Service., 1898, edition Calcutta: Office of the Superintendent of Government Printing, India, 1898.. [Source](<https://archive.org/details/b30556983>) [Refetch](<https://archive.org/download/b30556983/b30556983.pdf>) [Read text](<../../../texts/public-domain/ronald-ross/07e6aea18cb448d1.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1898-cultivation-proteosoma-grey-mosquitos.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01713 --> **Il ciclo evolutivo degli emosporidi. Nota preliminare** — 1898, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 7, 2° semestre, 1898. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1898\_7\_2-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/6ff9b90b402e9512.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: grassi-dionisi-1898-ciclo-emosporidi-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01714 --> **Ulteriori ricerche sulla malaria. 4ª Nota preliminare** — 1899, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 8, 1° semestre, 1899. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1899\_8\_1-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5/rendiconti-lincei-matematica-e-applicazioni_1899_8_1-series-5_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/599cd43c5ba8fe12.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: grassi-bignami-bastianelli-1899-ulteriori-ricerche-4-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01715 --> **Rapporti tra la malaria e gli artropodi** — 1898, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 7, 2° semestre, 1898. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1898\_7\_2-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/61425025195c3d25.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: grassi-1898-rapporti-malaria-artropodi-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01716 --> **Le recenti scoperte sulla malaria esposte in forma popolare** — B. Grassi., 1899, edition Milano, Tipografia Galli e Raimondi del Dott. Guido Martinelli, 1899.. [Source](<https://archive.org/details/b24399905>) [Refetch](<https://archive.org/download/b24399905/b24399905_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/6d2103e462aeec27.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: grassi-1899-le-recenti-scoperte-sulla-malaria.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01717 --> **The Inoculation Theory of Malarial Infection. Account of a Successful Experiment with Mosquitoes \[continued\]** — Dr. Amico Bignami., 1898, edition The Lancet, 10 December 1898, volume 2, issue 3928, beginning at p. 1541 of this edition. [Source](<https://archive.org/details/sim_the-lancet_1898-12-10_2_3928>) [Refetch](<https://archive.org/download/sim_the-lancet_1898-12-10_2_3928/sim_the-lancet_1898-12-10_2_3928_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/bc2edef6e26f91b7.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: bignami-1898-12-10-inoculation-theory-lancet-continued.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01718 --> **Coltivazione delle semilune malariche dell’uomo nell’Anopheles claviger Fabr. (sinonimo: Anopheles maculipennis Meig.)** — 1898, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 7, 2° semestre, 1898. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1898\_7\_2-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/0b2a137efacc898a.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: bastianelli-bignami-grassi-1898-coltivazione-semilune-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01719 --> **Rapporti tra la malaria e peculiari insetti (zanzaroni e zanzare palustri)** — 1898, edition Rendiconti della R. Accademia dei Lincei, Classe di scienze fisiche, matematiche e naturali, serie 5, volume 7, 2° semestre, 1898. OCR from the Internet Archive item rendiconti-lincei-matematica-e-applicazioni\_1898\_7\_2-series-5.. [Source](<https://archive.org/details/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5>) [Refetch](<https://archive.org/download/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5/rendiconti-lincei-matematica-e-applicazioni_1898_7_2-series-5_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/9b92f8bfd122ee4e.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: grassi-1898-rapporti-malaria-zanzaroni-lincei.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01720 --> **Further Researches upon the Cycle of Human Malaria in the Body of the Mosquito** — 1898, edition The Indian Medical Gazette, volume 34, March 1899, pp. 104–107. [Source](<https://archive.org/details/in.ernet.dli.2015.65028>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.65028/2015.65028.Indian-Medical-Gazette34_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/99e82aeb03f7e968.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: grassi-bignami-bastianelli-1898-12-22-further-researches-img-1899-en.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01721 --> **RO N A L D R o s s** — 1902. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: nobel-1902-ross-lecture.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1902 in file name (before 1931): public domain in the US
+- <!-- record:01722 --> **ross 1897 bmj offprint alt b30473883** — 1897. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1897-bmj-offprint-alt\_b30473883.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01723 --> **Reprinted from the British Medical Journal, July 1st, 1899,** — 1899. [Refetch](<https://archive.org/download/b30473895/b30473895_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/178a1d51de77b2fa.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1899-bmj-extirpating-malaria\_b30473895\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01724 --> **Keprlnted from the British Medical Journal, December 18th, 1897.** — 1897. Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1897-bmj-offprint\_b21363614.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01725 --> **EXTRACT from Indian Medical Gazette vol. 32 (1897), pp. 357–358.** — 1897. [Source](<https://archive.org/details/in.ernet.dli.2015.65027>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.65027/in.ernet.dli.2015.65027_djvu.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1897-img-pigmented-cells-letter\_IMG32\_extract.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01726 --> **idlesex.** — 1897. [Refetch](<https://archive.org/download/sim_djvu/sim_djvu_djvu.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: bmj-1897-vol2-jul-dec\_sim\_djvu.txt.
+    - HTTP 503
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01727 --> **Reprint«d from The Indian Medical OaxetU, Vol. XXXIV** — 1899. [Refetch](<https://archive.org/download/b21363651/b21363651_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/bec17f9ef9143266.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1899-img-infection-of-birds\_b21363651\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01728 --> **Philosophies** — Sir Ronald Ross, 1923. [Source](<https://www.gutenberg.org/ebooks/54870>) [Refetch](<https://www.gutenberg.org/cache/epub/54870/pg54870.txt>) [Read text](<../../../texts/public-domain/ronald-ross/1ca5fb5f734ca0ae.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: philosophies-1923\_gutenberg-54870.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #54870); Gutenberg distributes public-domain texts in the US
+- <!-- record:01729 --> **Reprinted from the Indian Medical Gazette, Vol. XXXIII** — 1898. [Refetch](<https://archive.org/download/b21363638/b21363638_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/ddaa5eebf819bff2.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1898-img-sigur-ghat\_b21363638\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01730 --> **Reprinted from the luliuu h\\mU», VjL XXXIII** — 1898. [Refetch](<https://archive.org/download/b21363626/b21363626_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/9b3b30118a8bd3ed.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1898-img-further-crescents\_b21363626\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01731 --> **REPORT** — 1898. [Refetch](<https://archive.org/download/b30556983/b30556983_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/17a65d941adfc008.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1898-img-proteosoma\_b30556983\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01732 --> **MEMOIRS** — 1923. [Refetch](<https://archive.org/download/memoirswithfulla00rossuoft/memoirswithfulla00rossuoft_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/fa53826b17e87f73.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: memoirs-1923\_memoirswithfulla00rossuoft\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1923 in file name (before 1931): public domain in the US
+- <!-- record:01733 --> **liilBRARylg!** — 1908. [Refetch](<https://archive.org/download/b21356087/b21356087_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/bd901ad5ebc34848.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1908-mauritius\_b21356087\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1908 in file name (before 1931): public domain in the US
+- <!-- record:01734 --> **ross-1908-mauritius\_reportonprevent00rossgoog\_djvu.txt** — 1908. [Refetch](<https://archive.org/download/reportonprevent00rossgoog/reportonprevent00rossgoog_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/5764bf5fc4a7fe08.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1908 in file name (before 1931): public domain in the US
+- <!-- record:01735 --> **MEMOIRS** — 1923. [Refetch](<https://archive.org/download/pli.kerala.rare.23436_djvu/pli.kerala.rare.23436_djvu_djvu.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: memoirs-1923\_pli.kerala.rare.23436\_djvu.txt.
+    - HTTP 503
+    - Rights basis: publication year 1923 in file name (before 1931): public domain in the US
+- <!-- record:01736 --> **LIVERPOOL SCHOOL OF TROPICAL DISEASES. MEMOIR I.** — 1899. [Refetch](<https://archive.org/download/b20387180/b20387180_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/4d8e3e6ded06179d.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1899-instructions-prevention\_b20387180\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01737 --> **nobel 1902 lecture 1904 printing researchesonmala00ross** — 1902. [Source](<http://www.archive.org/details/researchesonmalaOOross>) [Refetch](<https://archive.org/download/researchesonmalaOOross/researchesonmalaOOross_djvu.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: nobel-1902-lecture-1904-printing\_researchesonmala00ross\_djvu.txt.
+    - HTTP 503
+    - Rights basis: publication year 1904 in file name (before 1931): public domain in the US
+- <!-- record:01738 --> **grassi-1900-studi-di-uno-zoologo\_b21354170\_djvu.txt** — 1900. [Refetch](<https://archive.org/download/b21354170/b21354170_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/c9bcfb5517c1cac5.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1900 in file name (before 1931): public domain in the US
+- <!-- record:01739 --> **Jan. 1897.\] ELLIOT O^T THE TREA.TMBNT OP gRANULAR OPHTHALMIA.** — 1897. [Refetch](<https://archive.org/download/in.ernet.dli.2015.65027/in.ernet.dli.2015.65027_djvu.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: img-1897-vol32\_in.ernet.dli.2015.65027\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1897 (before 1931): public domain in the US; Digital Library of India scan on Internet Archive
+- <!-- record:01740 --> **EXTRACT from British Medical Journal, 26 Feb 1898, 1(1939):550–551.** — 1898. [Refetch](<https://archive.org/download/not/not_djvu.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1898-bmj-pigmented-cells\_vol1\_extract.txt.
+    - HTTP 503
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01741 --> **===== BMJ 18 Dec 1897, printed page 1786 (IA leaf 1791; OCR of sim\_british-medical-journal\_july-3-december-25-1897) =====** — 1897. [Source](<https://archive.org/details/sim_british-medical-journal_july-3-december-25-1897>) [Refetch](<https://archive.org/download/sim_british-medical-journal_july-3-december-25-1897/sim_british-medical-journal_july-3-december-25-1897_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/6802328fe9e51e4e.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1897-bmj\_pp1786-1788\_SIM-ocr-excerpt.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01742 --> **fwEHCOME INSTITUTE 1** — 1897. [Refetch](<https://archive.org/download/b3047663x/b3047663x_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/6f15bdb034f3383c.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1897-bmj-crescent-transformation\_b3047663x\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01743 --> **REPORT** — 1899. [Refetch](<https://archive.org/download/b21365404/b21365404_djvu.txt>) [Read text](<../../../texts/public-domain/ronald-ross/8bbf58a5859b10f2.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1899-kala-azar-report\_b21365404\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01744 --> **tfOTES ON SOME CASES OF MALARIA** — 1897. [Refetch](<https://creativecommons.org/licenses/by-nc/4.0/>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1897-img-amoeba-coli-cercomonas\_PMC5148262\_epmc.txt.
+    - Refetch URL did not return the cataloged file (creativecommons.org is a site page, not the text).
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01745 --> **EXTRACT from Indian Medical Gazette vol. 32 (1897).** — 1897. [Source](<https://archive.org/details/in.ernet.dli.2015.65027>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.65027/in.ernet.dli.2015.65027_djvu.txt>). Shelf: [Ronald Ross](<../../figures/ronald-ross.md>).
+    - Shelf file: ross-1897-img-amoeba-coli-cercomonas\_IMG32\_extract.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1897 in file name (before 1931): public domain in the US
+- <!-- record:01747 --> **Our Knowledge of the External World as a Field for Scientific Method in Philosophy** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/37090>) [Refetch](<https://www.gutenberg.org/cache/epub/37090/pg37090.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/896291f6e7bd4486.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: our-knowledge-of-the-external-world.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #37090); Gutenberg distributes public-domain texts in the US
+- <!-- record:01748 --> **Mathematical Logic as Based on the Theory of Types**. [Refetch](<https://archive.org/download/jstor-2369948/jstor-2369948_djvu.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: mathematical-logic-as-based-on-the-theory-of-types.txt.
+    - HTTP 404
+    - Rights basis: JSTOR Early Journal Content (published before 1923), public domain in the US
+- <!-- record:01749 --> **STOP**. [Source](<https://archive.org/download/jstor-2369948/2369948_djvu.txt>) [Refetch](<https://archive.org/download/jstor-2369948/jstor-2369948_djvu.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: 2369948\_djvu.txt.
+    - HTTP 404
+    - Rights basis: JSTOR Early Journal Content (published before 1923), public domain in the US
+- <!-- record:01750 --> **International Library of Psychology** — 2015. [Source](<https://archive.org/details/in.ernet.dli.2015.221533>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.221533/in.ernet.dli.2015.221533_djvu.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: 2015.221533.The-Analysis\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Russell work published 1927 (before 1931), public domain in the US
+- <!-- record:01751 --> **The analysis of matter** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/77427>) [Refetch](<https://www.gutenberg.org/cache/epub/77427/pg77427.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: analysis-of-matter.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Project Gutenberg text (eBook #77427); Gutenberg distributes public-domain texts in the US
+- <!-- record:01752 --> **Principia mathematica, vol. 1 (of 3)** — Alfred North Whitehead. [Source](<https://www.gutenberg.org/ebooks/78050>) [Refetch](<https://www.gutenberg.org/cache/epub/78050/pg78050.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/df0a462bbb104c5e.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: principia-mathematica-vol1.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #78050); Gutenberg distributes public-domain texts in the US
+- <!-- record:01753 --> **ro THE READER**. [Source](<https://archive.org/details/dli.ernet.247278>) [Refetch](<https://archive.org/download/dli.ernet.247278/dli.ernet.247278_djvu.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: 247278-Principia-Mathematica-Vol-1\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Russell work published 1910 (before 1931), public domain in the US
+- <!-- record:01754 --> **Introduction to Mathematical Philosophy** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/41654>) [Refetch](<https://www.gutenberg.org/cache/epub/41654/pg41654.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: introduction-to-mathematical-philosophy.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Project Gutenberg text (eBook #41654); Gutenberg distributes public-domain texts in the US
+- <!-- record:01755 --> **klement imp**. [Source](<https://people.umass.edu/klement/imp/>) [Read text](<../../../texts/public-domain/bertrand-russell/453885a9de1f0912.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: klement-imp.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Russell work published 1919 (before 1931), public domain in the US
+- <!-- record:01756 --> **AVAILABILITY**. [Source](<https://catalog.hathitrust.org/Record/000484972>) [Refetch](<https://www.loc.gov/item/25015133/>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: AVAILABILITY.txt.
+    - HTTP 403
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:01757 --> **Principia Mathematica, 2nd edition, Volume I (Cambridge University Press, 1925),**. [Source](<https://catalog.hathitrust.org/Record/000484972>) [Refetch](<https://www.loc.gov/item/25015133/>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: AVAILABILITY.txt.
+    - HTTP 403
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:01758 --> **The Russell–Einstein Manifesto was issued in London on 9 July 1955.**. [Source](<https://catalog.hathitrust.org/Record/000484972>) [Refetch](<https://www.loc.gov/item/25015133/>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: AVAILABILITY.txt.
+    - HTTP 403
+    - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+- <!-- record:01759 --> **The Analysis of Mind** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/2529>) [Refetch](<https://www.gutenberg.org/cache/epub/2529/pg2529.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/ce11b32f0dd2085c.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: analysis-of-mind.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #2529); Gutenberg distributes public-domain texts in the US
+- <!-- record:01760 --> **The Practice and Theory of Bolshevism** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/17350>) [Refetch](<https://www.gutenberg.org/cache/epub/17350/pg17350.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/e02005f62b842ad7.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: practice-and-theory-of-bolshevism.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #17350); Gutenberg distributes public-domain texts in the US
+- <!-- record:01761 --> **sim mind 1905 10 14 56** — 1905. [Source](<https://archive.org/details/sim_mind_1905-10_14_56>) [Refetch](<https://archive.org/download/sim_mind_1905-10_14_56/sim_mind_1905-10_14_56_djvu.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/40b8d539a7cc7dff.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: sim\_mind\_1905-10\_14\_56\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1905 in file name (before 1931): public domain in the US
+- <!-- record:01762 --> **On Denoting (1905)**. [Source](<https://en.wikisource.org/api/rest_v1/page/html/On_Denoting>) [Read text](<../../../texts/public-domain/bertrand-russell/41eb31cc6f00dc73.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: wikisource-On\_Denoting.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01763 --> **On Denoting**. [Refetch](<https://archive.org/download/sim_mind_1905-10_14_56/sim_mind_1905-10_14_56_djvu.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/14af9de506a85531.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: on-denoting.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Russell work published 1905 (before 1931), public domain in the US
+- <!-- record:01765 --> **Letters of Bertrand Russell.**. [Source](<https://catalog.hathitrust.org/Record/000484972>) [Refetch](<https://www.loc.gov/item/25015133/>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: AVAILABILITY.txt.
+    - HTTP 403
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:01766 --> **Mysticism and Logic and Other Essays** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/25447>) [Refetch](<https://www.gutenberg.org/cache/epub/25447/pg25447.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/3b335408b3e55511.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: mysticism-and-logic.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #25447); Gutenberg distributes public-domain texts in the US
+- <!-- record:01767 --> **A Free Man's Worship**. Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: a-free-mans-worship.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:01768 --> **The Problems of Philosophy** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/5827>) [Refetch](<https://www.gutenberg.org/cache/epub/5827/pg5827.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/b34242ab29673ac5.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: problems-of-philosophy.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #5827); Gutenberg distributes public-domain texts in the US
+- <!-- record:01769 --> **Political Ideals** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/4776>) [Refetch](<https://www.gutenberg.org/cache/epub/4776/pg4776.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/1d7ab3ee5dd87b02.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: political-ideals.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #4776); Gutenberg distributes public-domain texts in the US
+- <!-- record:01770 --> **bracers 53946**. [Source](<https://bracers.mcmaster.ca/53946>) [Read text](<../../../texts/public-domain/bertrand-russell/205c72a13bab8c77.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: bracers-53946.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Russell work published 1902 (before 1931), public domain in the US
+- <!-- record:01771 --> **Bertrand Russell to Gottlob Frege, 16 June 1902, and Frege’s reply, 22 June 1902.** — 1902. [Refetch](<https://www.hs-augsburg.de/~harsch/germanica/Chronologie/19Jh/Frege/fre_brif.html>) [Read text](<../../../texts/public-domain/bertrand-russell/b8ebc0a0ee86a6f1.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: russell-frege-letters-1902-de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1902 in file name (before 1931): public domain in the US
+- <!-- record:01772 --> **bracers 76734**. [Source](<https://bracers.mcmaster.ca/1083>) [Refetch](<https://bracers.mcmaster.ca/76734>) [Read text](<../../../texts/public-domain/bertrand-russell/fa1823f18d18443e.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: bracers-76734.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Russell work published 1902 (before 1931), public domain in the US
+- <!-- record:01773 --> **bibliotheca Augustana**. [Source](<https://www.hs-augsburg.de/~harsch/germanica/Chronologie/19Jh/Frege/fre_brif.html>) [Refetch](<http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: bibliotheca-augustana-fre\_brif.html.
+    - extracted text is too short to be the work
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01774 --> **1083 | BRACERS**. [Source](<https://bracers.mcmaster.ca/1083>) [Read text](<../../../texts/public-domain/bertrand-russell/73aafbb91555884d.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: bracers-1083.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Russell work published 1902 (before 1931), public domain in the US
+- <!-- record:01775 --> **Proposed Roads to Freedom** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/690>) [Refetch](<https://www.gutenberg.org/cache/epub/690/pg690.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/706a55d9f79e7756.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: roads-to-freedom.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #690); Gutenberg distributes public-domain texts in the US
+- <!-- record:01776 --> **The Philosophy of Logical Atomism**. [Refetch](<https://archive.org/download/jstor-27900704/jstor-27900704_djvu.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: philosophy-of-logical-atomism.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: JSTOR Early Journal Content (published before 1923), public domain in the US
+- <!-- record:01777 --> **STOP**. [Source](<https://archive.org/details/jstor-27900737>) [Refetch](<https://archive.org/download/jstor-27900737/jstor-27900737_djvu.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: 27900737\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Russell work published 1918 (before 1931), public domain in the US
+- <!-- record:01778 --> **STOP**. [Source](<https://archive.org/details/jstor-27900748>) [Refetch](<https://archive.org/download/jstor-27900748/jstor-27900748_djvu.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: 27900748\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: JSTOR Early Journal Content (published before 1923), public domain in the US
+- <!-- record:01779 --> **STOP**. [Source](<https://archive.org/details/jstor-27900724>) [Refetch](<https://archive.org/download/jstor-27900724/jstor-27900724_djvu.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: 27900724\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: JSTOR Early Journal Content (published before 1923), public domain in the US
+- <!-- record:01780 --> **STOP**. [Source](<https://archive.org/details/jstor-27900704>) [Refetch](<https://archive.org/download/jstor-27900704/jstor-27900704_djvu.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: 27900704\_djvu.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Russell work published 1918 (before 1931), public domain in the US
+- <!-- record:01781 --> **The Principles of Mathematics**. [Source](<https://people.umass.edu/klement/pom/>) [Read text](<../../../texts/public-domain/bertrand-russell/7c8db069fcd8bd58.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: klement-pom.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01782 --> **CORNELL**. [Source](<https://archive.org/details/cu31924001610421>) [Refetch](<https://archive.org/download/cu31924001610421/cu31924001610421_djvu.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/568e7903a77f7b1f.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: cu31924001610421\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Russell work published 1903 (before 1931), public domain in the US
+- <!-- record:01783 --> **LITTLE BLUE DOOK NO, A \*1H ^**. [Source](<https://archive.org/details/whyiamnotchristi1372russ>) [Refetch](<https://archive.org/download/whyiamnotchristi1372russ/whyiamnotchristi1372russ_djvu.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/0809ff4f997857cd.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: whyiamnotchristi1372russ\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Russell work published 1927 (before 1931), public domain in the US
+- <!-- record:01784 --> **Why I Am Not a Christian**. [Refetch](<https://archive.org/download/whyiamnotchristi1372russ/whyiamnotchristi1372russ_djvu.txt>) [Read text](<../../../texts/public-domain/bertrand-russell/c77e5131f734ef1a.txt>). Shelf: [Bertrand Russell](<../../figures/bertrand-russell.md>).
+    - Shelf file: why-i-am-not-a-christian.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Russell work published 1927 (before 1931), public domain in the US
+- <!-- record:01785 --> **L’auteur des Crimes de l’Amour à Villeterque, folliculaire — Donatien Alphonse François de Sade** — 1801, edition Sade's 1801 reply to Villeterque, as printed in the Bruxelles, Gay et Doucé, 1881 volume (Sade - Les Crimes de l’amour, 1881.djvu, pages 142–158), transcribed on Wikisource.. [Source](<https://fr.wikisource.org/wiki/Les_Crimes_de_l%E2%80%99amour/L%E2%80%99auteur_des_Crimes_de_l%E2%80%99Amour_%C3%A0_Villeterque>) [Read text](<../../../texts/public-domain/marquis-de-sade/cf12851351decc2f.txt>). Shelf: [Marquis de Sade](<../../figures/marquis-de-sade.md>).
+    - Shelf file: l-auteur-des-crimes-de-lamour-a-villeterque-1801.fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01786 --> **Discours prononcé à la Fête décernée par la Section des Piques, aux mânes de Marat et de Le Pelletier — Donatien Alphonse François de Sade** — 1793, edition Political speech, 1793, as reprinted in the Bruxelles, Gay et Doucé, 1881 volume (Sade - Les Crimes de l’amour, 1881.djvu), transcribed on Wikisource.. [Source](<https://fr.wikisource.org/wiki/Les_Crimes_de_l%E2%80%99amour/Section_des_Piques>) [Read text](<../../../texts/public-domain/marquis-de-sade/1f89cdcfb7d59ce6.txt>). Shelf: [Marquis de Sade](<../../figures/marquis-de-sade.md>).
+    - Shelf file: discours-section-des-piques-1793.fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01787 --> **Correspondance inédite du marquis de Sade — Donatien Alphonse François de Sade** — 1929, edition Paris, 1929, edited by Paul Bourdin (Sade, Bourdin - Correspondance inédite du marquis de Sade, 1929.djvu). Letters from 1774 through An VIII, including the Vincennes and Bastille years.. [Source](<https://fr.wikisource.org/wiki/Correspondance_in%C3%A9dite_du_marquis_de_Sade>) [Read text](<../../../texts/public-domain/marquis-de-sade/1d367f73cf0c4b0c.txt>). Shelf: [Marquis de Sade](<../../figures/marquis-de-sade.md>).
+    - Shelf file: correspondance-inedite-1929-bourdin.fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01788 --> **Dialogue entre un prêtre et un moribond — Donatien Alphonse François de Sade** — 1782, edition Manuscript dated 1782; first printed 1926 (Maurice Heine). Wikisource transcribes pages 8–19 of Œuvres complètes du Marquis de Sade, tome 14 - Dialogue entre un prêtre et un moribond, 1973.djvu (1973 reprint).. [Source](<https://fr.wikisource.org/wiki/Dialogue_entre_un_pr%C3%AAtre_et_un_moribond>) [Read text](<../../../texts/public-domain/marquis-de-sade/216d11fb075bb969.txt>). Shelf: [Marquis de Sade](<../../figures/marquis-de-sade.md>).
+    - Shelf file: dialogue-entre-un-pretre-et-un-moribond-1782.fr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01789 --> **ulb-stunde-ohne-gott-1922** — 1922. [Refetch](<http://www.reportlab.com>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: ulb-stunde-ohne-gott-1922.pdf.
+    - Refetch URL did not return the cataloged file (www.reportlab.com is a site page, not the text).
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:01790 --> **ulb-teufel-und-seine-grossmutter-1922** — 1922. [Refetch](<http://www.reportlab.com>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: ulb-teufel-und-seine-grossmutter-1922.pdf.
+    - Refetch URL did not return the cataloged file (www.reportlab.com is a site page, not the text).
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:01791 --> **ROUGHT WITH THE INCOME** — 1896. Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: aus-fremder-seele-1896-andreas\_djvu.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
+- <!-- record:01792 --> **BOUOHT WITH THE INCOME** — 1896. Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: aus-fremder-seele-1896-bub\_djvu.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
+- <!-- record:01793 --> **IE: an un m Te nn Yang** — 1919. Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: neue-rundschau-1919-bd1\_djvu.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1919 in file name (before 1931): public domain in the US
+- <!-- record:01794 --> **ndr-1900-bd2\_djvu.txt** — 1900. Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1900 in file name (before 1931): public domain in the US
+- <!-- record:01796 --> **Dir e Zukunft** — 1899. Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: zukunft-1899-05-27\_djvu.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01797 --> **die stunde ohne gott 1922.ocr** — 1922. [Refetch](<https://digital.ulb.hhu.de/ihd/content/titleinfo/154033>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: die-stunde-ohne-gott-1922.ocr.txt.
+    - extracted text is too short to be the work
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:01798 --> **der teufel und seine grossmutter 1922.ocr** — 1922. [Refetch](<https://digital.ulb.hhu.de/ihd/content/titleinfo/153696>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: der-teufel-und-seine-grossmutter-1922.ocr.txt.
+    - extracted text is too short to be the work
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:01799 --> **vom kunstaffekt 1899.ocr** — 1899. [Refetch](<https://archive.org/details/dlibra.bibliotekaelblaska.pl.1899-05-27.6576439>) [Read text](<../../../texts/public-domain/lou-andreas-salome/edff02aa31b56bc0.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: vom-kunstaffekt-1899.ocr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01800 --> **aus fremder seele 1896.ocr** — 1896. [Refetch](<https://archive.org/details/Andreas-Salome_1896_Aus_fremder_Seele>) [Read text](<../../../texts/public-domain/lou-andreas-salome/b64d27b56ee82dbc.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: aus-fremder-seele-1896.ocr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
+- <!-- record:01801 --> **jesus der jude 1896.ocr** — 1896. [Refetch](<https://books.google.com/books?id=CBEDAAAAIAAJ&pg=PA342>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: jesus-der-jude-1896.ocr.txt.
+    - Refetch URL did not return the cataloged file (books.google.com is a site page, not the text).
+    - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
+- <!-- record:01802 --> **vom kunstaffekt 1899 400dpi.ocr** — 1899. Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: vom-kunstaffekt-1899-400dpi.ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01805 --> **menschenkinder-1899.ocr.de.txt** — 1899. [Source](<https://archive.org/details/menschenkindern00andrgoog>) [Refetch](<https://archive.org/download/menschenkindern00andrgoog/menschenkindern00andrgoog_djvu.txt>) [Read text](<../../../texts/public-domain/lou-andreas-salome/818b55e658777bea.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:01806 --> **henrik ibsens frauengestalten 1892 2aufl1906.ocr.de** — 1892. [Source](<https://archive.org/details/henrikibsensfrau00andruoft>) [Refetch](<https://archive.org/download/henrikibsensfrau00andruoft/henrikibsensfrau00andruoft_djvu.txt>) [Read text](<../../../texts/public-domain/lou-andreas-salome/a37c39acc3cb80e8.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1906 in file name (before 1931): public domain in the US
+- <!-- record:01807 --> **Grundformen der Kunst. Eine psychologische Studie — Lou Andreas-Salomé** — 1898. [Source](<https://www.lyriktheorie.uni-wuppertal.de/texte/1898_andreas.html>) [Read text](<../../../texts/public-domain/lou-andreas-salome/670471ad79c9e796.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: grundformen-der-kunst-1898.source.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
+- <!-- record:01808 --> **Zum Typus Weib — Lou Andreas-Salomé** — 1914. [Source](<https://archive.org/details/imago319141>) [Refetch](<https://archive.org/download/imago319141/imago319141_djvu.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: zum-typus-weib-1914.imago.ocr.de.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1914 in file name (before 1931): public domain in the US
+- <!-- record:01809 --> **lebensrueckblick — Lou Andreas-Salomé** — 1951. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/lebensrueckblick>) [Read text](<../../../texts/public-domain/lou-andreas-salome/03b67ab2cdd80d28.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: lebensrueckblick-1951.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
+- <!-- record:01810 --> **fenitschka-eine-ausschweifung — Lou Andreas-Salomé** — 1898. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/fenitschka-eine-ausschweifung>) [Read text](<../../../texts/public-domain/lou-andreas-salome/c7f94179b4ee7f8a.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: fenitschka-eine-ausschweifung-1898.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
+- <!-- record:01811 --> **die-erotik — Lou Andreas-Salomé** — 1910. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/die-erotik>) [Read text](<../../../texts/public-domain/lou-andreas-salome/78dafea09ce53224.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: die-erotik-1910.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
+- <!-- record:01812 --> **Aus fremder Seele. Eine Spätherbstgeschichte — Lou Andreas-Salomé** — 1896. [Source](<https://archive.org/details/Andreas-Salome_1896_Aus_fremder_Seele>) [Refetch](<https://archive.org/download/Andreas-Salome_1896_Aus_fremder_Seele/Andreas-Salome_1896_Aus_fremder_Seele_djvu.txt>) [Read text](<../../../texts/public-domain/lou-andreas-salome/92769efe01271a5d.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: aus-fremder-seele-1896.ocr.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
+- <!-- record:01813 --> **»Anal« und »Sexual« — Lou Andreas-Salomé** — 1916. [Source](<https://commons.wikimedia.org/wiki/File:Imago_IV_1915-1916_Heft_5.djvu>) [Read text](<../../../texts/public-domain/lou-andreas-salome/9a85c8d28593d11b.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: anal-und-sexual-1916.imago.ocr.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1916 in file name (before 1931): public domain in the US
+- <!-- record:01814 --> **das-haus — Lou Andreas-Salomé** — 1921. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/das-haus>) [Read text](<../../../texts/public-domain/lou-andreas-salome/b1fdc50620d5c450.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: das-haus-1921.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
+- <!-- record:01815 --> **Der Teufel und seine Großmutter. Traumspiel — Lou Andreas-Salomé** — 1922. [Source](<https://digital.ulb.hhu.de/ihd/content/titleinfo/153696>) [Refetch](<https://digital.ulb.hhu.de/download/pdf/153696>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: der-teufel-und-seine-grossmutter-1922.ocr.de.txt.
+    - extracted text is too short to be the work
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:01816 --> **Friedrich Nietzsche in seinen Werken** — Lou Andreas-Salomé, 1894. [Source](<https://archive.org/details/Andreas-Salome_1894_Nietzsche>) [Refetch](<https://www.gutenberg.org/cache/epub/50525/pg50525.txt>) [Read text](<../../../texts/public-domain/lou-andreas-salome/86ba062c32278715.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #50525); Gutenberg distributes public-domain texts in the US
+- <!-- record:01817 --> **Ma: Ein Porträt** — Lou Andreas-Salomé, 1901. [Source](<https://www.gutenberg.org/ebooks/61010>) [Refetch](<https://www.gutenberg.org/cache/epub/61010/pg61010.txt>) [Read text](<../../../texts/public-domain/lou-andreas-salome/fa6938d69f5cfe42.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: ma-1901.pg61010.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #61010); Gutenberg distributes public-domain texts in the US
+- <!-- record:01819 --> **Jesus der Jude — Lou Andreas-Salomé** — 1896. [Source](<https://books.google.com/books?id=CBEDAAAAIAAJ&pg=PA342>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: jesus-der-jude-1896.ocr.de.txt.
+    - Refetch URL did not return the cataloged file (books.google.com is a site page, not the text).
+    - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
+- <!-- record:01820 --> **Gedanken über das Liebesproblem — Lou Andreas-Salomé** — 1900. [Source](<https://archive.org/details/neue-deutsche-rundschau-freie-buhne-11.1900-bd.-2>) [Refetch](<https://archive.org/download/neue-deutsche-rundschau-freie-buhne-11.1900-bd.-2/neue-deutsche-rundschau-freie-buhne-11.1900-bd.-2_djvu.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: gedanken-ueber-das-liebesproblem-1900.ocr.de.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1900 in file name (before 1931): public domain in the US
+- <!-- record:01821 --> **Vom frühen Gottesdienst — Lou Andreas-Salomé** — 1913. [Source](<https://archive.org/details/imago219135>) [Refetch](<https://archive.org/download/imago219135/imago219135_djvu.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: vom-fruehen-gottesdienst-1913.imago.ocr.de.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1913 in file name (before 1931): public domain in the US
+- <!-- record:01822 --> **Vom Kunstaffekt — Lou Andreas-Salomé** — 1899. [Source](<https://archive.org/details/dlibra.bibliotekaelblaska.pl.1899-05-27.6576439>) [Refetch](<https://archive.org/download/dlibra.bibliotekaelblaska.pl.1899-05-27.6576439/dlibra.bibliotekaelblaska.pl.1899-05-27.6576439_djvu.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: vom-kunstaffekt-1899.ocr.de.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01823 --> **Narzißmus als Doppelrichtung** — Lou Andreas-Salomé, 1921. [Source](<https://www.gutenberg.org/ebooks/35636>) [Refetch](<https://www.gutenberg.org/cache/epub/35636/pg35636.txt>) [Read text](<../../../texts/public-domain/lou-andreas-salome/b95b686993c53ea5.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: narzissmus-als-doppelrichtung-1921.pg35636.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #35636); Gutenberg distributes public-domain texts in the US
+- <!-- record:01824 --> **Die Stunde ohne Gott und andere Kindergeschichten — Lou Andreas-Salomé** — 1922. [Source](<https://digital.ulb.hhu.de/ihd/content/titleinfo/154033>) [Refetch](<https://digital.ulb.hhu.de/download/pdf/154033>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: die-stunde-ohne-gott-1922.ocr.de.txt.
+    - extracted text is too short to be the work
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:01825 --> **Was daraus folgt, daß es nicht die Frau gewesen ist, die den Vater totgeschlagen hat — Lou Andreas-Salomé** — 1928. [Source](<https://archive.org/details/Almanach_1928_k>) [Refetch](<https://archive.org/download/Almanach_1928_k/Almanach_1928_k_djvu.txt>) [Read text](<../../../texts/public-domain/lou-andreas-salome/dc9b0a58a6b0c4a8.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: was-daraus-folgt-1928.ocr.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
+- <!-- record:01826 --> **Drei Briefe an einen Knaben (Kurt Wolff, Leipzig 1917) — Lou Andreas-Salomé** — 1917. [Source](<https://scholarsarchive.byu.edu/sophnf_essay/1781/>) [Read text](<../../../texts/public-domain/lou-andreas-salome/e9c9b81a5dc7c594.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: drei-briefe-an-einen-knaben-1917.sophie.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1917 in file name (before 1931): public domain in the US
+- <!-- record:01827 --> **Öriginal from** — 1885. [Source](<https://archive.org/details/Andreas-Salome_1885_Kampf>) [Refetch](<https://archive.org/download/Andreas-Salome_1885_Kampf/Andreas-Salome_1885_Kampf_djvu.txt>) [Read text](<../../../texts/public-domain/lou-andreas-salome/1fc568e671a9a976.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: im-kampf-um-gott-1885.ocr.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1885 in file name (before 1931): public domain in the US
+- <!-- record:01828 --> **Ruth** — Lou Andreas-Salomé, 1895. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/ruth>) [Refetch](<https://www.gutenberg.org/cache/epub/75251/pg75251.txt>) [Read text](<../../../texts/public-domain/lou-andreas-salome/3b5b1929d261debb.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: ruth-1895.pg75251.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #75251); Gutenberg distributes public-domain texts in the US
+- <!-- record:01829 --> **rainer maria rilke 1928.ocr.de** — 1928. [Source](<https://archive.org/details/b30010160>) [Refetch](<https://archive.org/download/b30010160/b30010160_djvu.txt>) [Read text](<../../../texts/public-domain/lou-andreas-salome/2873e801a0f2bf2f.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: rainer-maria-rilke-1928.ocr.de.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
+- <!-- record:01830 --> **Ketzereien gegen die moderne Frau (Die Zukunft, 11 Feb 1899) — Lou Andreas-Salomé** — 1899. [Source](<https://scholarsarchive.byu.edu/sophnf_essay/399/>) [Read text](<../../../texts/public-domain/lou-andreas-salome/7d5d306810d0807d.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: ketzereien-gegen-die-moderne-frau-1899.sophie.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
+- <!-- record:01831 --> **Des Dichters Erleben — Lou Andreas-Salomé** — 1919. [Source](<https://archive.org/details/1919neuerundscha01franuoft>) [Refetch](<https://archive.org/download/1919neuerundscha01franuoft/1919neuerundscha01franuoft_djvu.txt>) [Read text](<../../../texts/public-domain/lou-andreas-salome/9c1594e38659043b.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: des-dichters-erleben-1919.ocr.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1919 in file name (before 1931): public domain in the US
+- <!-- record:01833 --> **Nietzsche letters 1882 relating to Lou von Salomé (Schlechta edition text via zeno.org)** — 1882. [Source](<http://www.zeno.org/Philosophie/M/Nietzsche>) [Refetch](<http://www.zeno.org/Philosophie/M/Nietzsche,+Friedrich/Briefe/1882>) [Read text](<../../../texts/public-domain/lou-andreas-salome/35d2bf8e3367986e.txt>). Shelf: [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>).
+    - Shelf file: nietzsche-briefe-1882-lou-related.zeno.de.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1882 in file name (before 1931): public domain in the US
+- <!-- record:01835 --> **sap intr** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_intr.html>) [Read text](<../../../texts/public-domain/sappho/c8352eba38f51d9c.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_intr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01836 --> **sap me10** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me10.html>) [Read text](<../../../texts/public-domain/sappho/df780affd33f821d.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_me10.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01837 --> **sap me03** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me03.html>) [Read text](<../../../texts/public-domain/sappho/9eb707cd689dd593.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_me03.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01838 --> **sap me02** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me02.html>) [Read text](<../../../texts/public-domain/sappho/7e2afa83dd0b6af9.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_me02.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01839 --> **sap me05** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me05.html>) [Read text](<../../../texts/public-domain/sappho/abcb4eead740d001.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_me05.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01840 --> **sap f** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_f.html>) [Read text](<../../../texts/public-domain/sappho/bfba00bc9e76bd75.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_f.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01841 --> **sap me07** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me07.html>) [Read text](<../../../texts/public-domain/sappho/5ec35f520f2ee813.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_me07.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01842 --> **sap mein** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_mein.html>) [Read text](<../../../texts/public-domain/sappho/c3611c205ee3522f.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_mein.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01843 --> **sap me06** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me06.html>) [Read text](<../../../texts/public-domain/sappho/301b2cbc47c59fad.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_me06.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01844 --> **sap me08** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me08.html>) [Read text](<../../../texts/public-domain/sappho/efb10a1665192a0e.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_me08.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01845 --> **sap me01** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me01.html>) [Read text](<../../../texts/public-domain/sappho/f02b6a7c8b22fcbf.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_me01.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01846 --> **sappho mele combined**. Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sappho\_mele\_combined.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01847 --> **sap me04** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me04.html>) [Read text](<../../../texts/public-domain/sappho/42a3f137b30a5b4a.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_me04.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01848 --> **sap me09** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me09.html>) [Read text](<../../../texts/public-domain/sappho/6f72f1d87dc7d164.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_me09.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01849 --> **sap me00** — edition LP/Voigt-type compilation; see README.txt. [Source](<https://www.tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me00.html>) [Read text](<../../../texts/public-domain/sappho/0d019ca60a193881.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: sap\_me00.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
+- <!-- record:01856 --> **epigrammata sapphous edmonds in bergk order** — edition Mixed: Edmonds 1922 Greek, Bergk order (heading numbers are Bergk). [Source](<https://el.wikisource.org/wiki/Επιγράμματα_Σαπφούς>) [Read text](<../../../texts/public-domain/sappho/19b00799c644528e.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: epigrammata\_sapphous\_edmonds\_in\_bergk\_order.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01857 --> **hymn to aphrodite smyth 1900** — 1900, edition Smyth, Greek Melic Poets, 1900 (public domain). [Source](<https://el.wikisource.org/wiki/Ύμνος_προς_την_Αφροδίτη>) [Read text](<../../../texts/public-domain/sappho/fc20ead137d16698.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: hymn\_to\_aphrodite\_smyth\_1900.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01858 --> **hymnoi kai epithalamia** — edition Wharton 1895 Greek (and later modern-Greek translations on the same page). [Source](<https://el.wikisource.org/wiki/Ύμνοι_και_Επιθαλάμια>) [Read text](<../../../texts/public-domain/sappho/f19cbdf7f941853a.txt>). Shelf: [Sappho](<../../figures/sappho.md>).
+    - Shelf file: hymnoi\_kai\_epithalamia.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:01862 --> **LATER RETELLING — NOT A RECORD OF 1816.** — 1831. [Source](<https://www.gutenberg.org/cache/epub/42324/pg42324.txt>) [Read text](<../../../texts/public-domain/mary-shelley/0d497d44bb7abbf5.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: frankenstein-1831-introduction\_LATER-RETELLING\_from-pg42324.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #42324); Gutenberg distributes public-domain texts in the US
+- <!-- record:01863 --> **The Life and Letters of Mary Wollstonecraft Shelley, Volume 1 (of 2)** — Mrs. Julian Marshall, 1889. [Source](<http://www.archive.org/details/lifelettersofmar01marsuoft>) [Refetch](<https://www.gutenberg.org/cache/epub/37955/pg37955.txt>) [Read text](<../../../texts/public-domain/mary-shelley/147b73712dffdaf3.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: marshall-1889\_life-and-letters\_vol1\_pg37955.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #37955); Gutenberg distributes public-domain texts in the US
+- <!-- record:01864 --> **shelley memorials 1859 2nd ed IA cu31924013550052 OCR** — 1859. [Source](<https://archive.org/download/cu31924013550052/cu31924013550052_djvu.txt>) [Read text](<../../../texts/public-domain/mary-shelley/8472daa59bc8701b.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: shelley-memorials-1859-2nd-ed\_IA-cu31924013550052\_OCR.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1859 in file name (before 1931): public domain in the US
+- <!-- record:01865 --> **The Life and Letters of Mary Wollstonecraft Shelley, Volume 2 (of 2)** — Mrs. Julian Marshall, 1889. [Source](<http://www.archive.org/details/lifelettersofmar02marsrich>) [Refetch](<https://www.gutenberg.org/cache/epub/37956/pg37956.txt>) [Read text](<../../../texts/public-domain/mary-shelley/fcb723984a9c1ee9.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: marshall-1889\_life-and-letters\_vol2\_pg37956.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #37956); Gutenberg distributes public-domain texts in the US
+- <!-- record:01866 --> **Falkner: A Novel** — Mary Wollstonecraft Shelley, 1837. [Source](<https://www.gutenberg.org/cache/epub/64329/pg64329.txt>) [Read text](<../../../texts/public-domain/mary-shelley/79eaabe8e670f8ed.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: falkner-1837\_pg64329.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #64329); Gutenberg distributes public-domain texts in the US
+- <!-- record:01867 --> **Rambles in Germany and Italy in 1840, 1842, and 1843, vol. 1 of 2** — Mary Wollstonecraft Shelley, 1844. [Source](<https://www.gutenberg.org/cache/epub/74280/pg74280.txt>) [Read text](<../../../texts/public-domain/mary-shelley/d2bb5ca5e27d0d88.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: rambles-1844\_vol1\_pg74280.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #74280); Gutenberg distributes public-domain texts in the US
+- <!-- record:01868 --> **Notes to the Complete Poetical Works of Percy Bysshe Shelley** — Mary Wollstonecraft Shelley, 1839. [Source](<https://www.gutenberg.org/cache/epub/4695/pg4695.txt>) [Read text](<../../../texts/public-domain/mary-shelley/1ac086b79b2adf34.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: notes-to-pbs-poetical-works-1839\_pg4695.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #4695); Gutenberg distributes public-domain texts in the US
+- <!-- record:01869 --> **Valperga Volume 2 (of 3)** — Mary Wollstonecraft Shelley, 1823. [Source](<https://www.gutenberg.org/cache/epub/63338/pg63338.txt>) [Read text](<../../../texts/public-domain/mary-shelley/07fe6fb020a3311a.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: valperga-1823\_vol2\_pg63338.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #63338); Gutenberg distributes public-domain texts in the US
+- <!-- record:01870 --> **Frankenstein; Or, The Modern Prometheus** — Mary Wollstonecraft Shelley, 1818. [Source](<https://www.gutenberg.org/cache/epub/41445/pg41445.txt>) [Read text](<../../../texts/public-domain/mary-shelley/ef3dac2adb902006.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: frankenstein-1818\_pg41445.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #41445); Gutenberg distributes public-domain texts in the US
+- <!-- record:01871 --> **Lodore, Vol. 1 (of 3)** — Mary Wollstonecraft Shelley, 1835. [Source](<https://www.gutenberg.org/cache/epub/64555/pg64555.txt>) [Read text](<../../../texts/public-domain/mary-shelley/c733b24fad88b522.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: lodore-1835\_vol1\_pg64555.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #64555); Gutenberg distributes public-domain texts in the US
+- <!-- record:01872 --> **Valperga Volume 3 (of 3)** — Mary Wollstonecraft Shelley, 1823. [Source](<https://www.gutenberg.org/cache/epub/63339/pg63339.txt>) [Read text](<../../../texts/public-domain/mary-shelley/ebfc8cd0dff41790.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: valperga-1823\_vol3\_pg63339.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #63339); Gutenberg distributes public-domain texts in the US
+- <!-- record:01873 --> **History of a Six Weeks' Tour Through a Part of France, Switzerland, Germany, and Holland** — Mary Wollstonecraft Shelley, 1817. [Source](<https://www.gutenberg.org/cache/epub/52790/pg52790.txt>) [Read text](<../../../texts/public-domain/mary-shelley/87a3224138750864.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: six-weeks-tour-1817\_joint-MWS-PBS\_pg52790.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #52790); Gutenberg distributes public-domain texts in the US
+- <!-- record:01874 --> **The Fortunes of Perkin Warbeck: a romance** — Mary Wollstonecraft Shelley, 1857. [Source](<https://www.gutenberg.org/cache/epub/66749/pg66749.txt>) [Read text](<../../../texts/public-domain/mary-shelley/0050047bc29fff77.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: perkin-warbeck\_1857-routledge-reprint\_pg66749.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #66749); Gutenberg distributes public-domain texts in the US
+- <!-- record:01875 --> **Mathilda** — Mary Wollstonecraft Shelley, 1819. [Source](<https://www.gutenberg.org/cache/epub/15238/pg15238.txt>) [Read text](<../../../texts/public-domain/mary-shelley/fdea755804c51012.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: mathilda-1819\_nitchie-ed-1959\_pg15238.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #15238); Gutenberg distributes public-domain texts in the US
+- <!-- record:01876 --> **Lodore, Vol. 3 (of 3)** — Mary Wollstonecraft Shelley, 1835. [Source](<https://www.gutenberg.org/cache/epub/64557/pg64557.txt>) [Read text](<../../../texts/public-domain/mary-shelley/bc7a75c7a609f037.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: lodore-1835\_vol3\_pg64557.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #64557); Gutenberg distributes public-domain texts in the US
+- <!-- record:01877 --> **Rambles in Germany and Italy in 1840, 1842, and 1843, vol. 2 of 2** — Mary Wollstonecraft Shelley, 1844. [Source](<https://www.gutenberg.org/cache/epub/74301/pg74301.txt>) [Read text](<../../../texts/public-domain/mary-shelley/be86f7a53efa881d.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: rambles-1844\_vol2\_pg74301.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #74301); Gutenberg distributes public-domain texts in the US
+- <!-- record:01878 --> **Valperga Volume 1 (of 3)** — Mary Wollstonecraft Shelley, 1823. [Source](<https://www.gutenberg.org/cache/epub/63337/pg63337.txt>) [Read text](<../../../texts/public-domain/mary-shelley/c85c5d354e7f2732.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: valperga-1823\_vol1\_pg63337.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #63337); Gutenberg distributes public-domain texts in the US
+- <!-- record:01879 --> **The Last Man** — Mary Wollstonecraft Shelley, 1826. [Source](<https://www.gutenberg.org/cache/epub/18247/pg18247.txt>) [Read text](<../../../texts/public-domain/mary-shelley/03b5558f6df1d26c.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: the-last-man-1826\_pg18247.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #18247); Gutenberg distributes public-domain texts in the US
+- <!-- record:01880 --> **Lodore, Vol. 2 (of 3)** — Mary Wollstonecraft Shelley, 1835. [Source](<https://www.gutenberg.org/cache/epub/64556/pg64556.txt>) [Read text](<../../../texts/public-domain/mary-shelley/75bd03cc9c53a79f.txt>). Shelf: [Mary Shelley](<../../figures/mary-shelley.md>).
+    - Shelf file: lodore-1835\_vol2\_pg64556.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #64556); Gutenberg distributes public-domain texts in the US
+- <!-- record:01881 --> **The Essays of Adam Smith** — Adam Smith, 1795. [Source](<https://www.gutenberg.org/cache/epub/58559/pg58559.txt>) [Read text](<../../../texts/public-domain/adam-smith/4bc8a12726d18c53.txt>). Shelf: [Adam Smith](<../../figures/adam-smith.md>).
+    - Shelf file: essays-on-philosophical-subjects-1795-pg58559.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #58559); Gutenberg distributes public-domain texts in the US
+- <!-- record:01882 --> **An Inquiry into the Nature and Causes of the Wealth of Nations** — Adam Smith. [Source](<https://www.gutenberg.org/cache/epub/3300/pg3300.txt>) [Read text](<../../../texts/public-domain/adam-smith/e91d52dca43fd0fd.txt>). Shelf: [Adam Smith](<../../figures/adam-smith.md>).
+    - Shelf file: wealth-of-nations-pg3300.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #3300); Gutenberg distributes public-domain texts in the US
+- <!-- record:01883 --> **The Theory of Moral Sentiments** — Adam Smith, 1777. [Source](<https://www.gutenberg.org/cache/epub/67363/pg67363.txt>) [Read text](<../../../texts/public-domain/adam-smith/c0b06b68ec94dbf4.txt>). Shelf: [Adam Smith](<../../figures/adam-smith.md>).
+    - Shelf file: theory-of-moral-sentiments-1777-dublin-pg67363.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #67363); Gutenberg distributes public-domain texts in the US
+- <!-- record:01884 --> **LETTER** — 1776. [Source](<https://en.wikisource.org/wiki/The_Life_of_David_Hume>). Shelf: [Adam Smith](<../../figures/adam-smith.md>).
+    - Shelf file: smith-to-strahan-1776-11-09-wikisource.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01885 --> **The Theory of Moral Sentiments — Adam Smith**. [Source](<https://en.wikisource.org/wiki/The_Theory_of_Moral_Sentiments>) [Read text](<../../../texts/public-domain/adam-smith/3cee88ab80f19ee0.txt>). Shelf: [Adam Smith](<../../figures/adam-smith.md>).
+    - Shelf file: theory-of-moral-sentiments-6th-ed-wikisource.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01886 --> **HANDBOUND** — 1896. [Source](<https://archive.org/details/lecturesonjustic00smituoft>) [Refetch](<https://archive.org/download/lecturesonjustic00smituoft/lecturesonjustic00smituoft_djvu.txt>) [Read text](<../../../texts/public-domain/adam-smith/4823e1b41cd88a2c.txt>). Shelf: [Adam Smith](<../../figures/adam-smith.md>).
+    - Shelf file: lectures-on-justice-police-revenue-arms-cannan-1896-ia-ocr.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01887 --> **MORAL SENTIMENTS. |** — 1790. Shelf: [Adam Smith](<../../figures/adam-smith.md>).
+    - Shelf file: tms-1790-sixth-edition-vol2-ia-ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01888 --> **tms 1790 sixth edition vol1 ia ocr** — 1790. [Source](<https://archive.org/details/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1790_1>) [Refetch](<https://archive.org/download/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1790_1/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1790_1_djvu.txt>) [Read text](<../../../texts/public-domain/adam-smith/572e02c02210bf07.txt>). Shelf: [Adam Smith](<../../figures/adam-smith.md>).
+    - Shelf file: tms-1790-sixth-edition-vol1-ia-ocr.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
+- <!-- record:01889 --> **How I found Livingstone** — Henry M. Stanley. [Source](<https://www.gutenberg.org/ebooks/5157>) [Refetch](<https://www.gutenberg.org/cache/epub/5157/pg5157.txt>) [Read text](<../../../texts/public-domain/henry-morton-stanley/bfd5658e94b3ed60.txt>). Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: how\_i\_found\_livingstone\_gutenberg5157.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #5157); Gutenberg distributes public-domain texts in the US
+- <!-- record:01890 --> **autobiography\_1909.txt** — 1909. Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1909 in file name (before 1931): public domain in the US
+- <!-- record:01891 --> **Presented to** — 1890. Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: jameson\_rear\_column\_1890.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1890 in file name (before 1931): public domain in the US
+- <!-- record:01892 --> **mmimmmmmmmiwnt ,ivi\*w ---yy** — 1890. Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: troup\_rear\_column\_1890.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1890 in file name (before 1931): public domain in the US
+- <!-- record:01893 --> **in darkest africa 1890 v1** — 1890. Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: in\_darkest\_africa\_1890\_v1.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1890 in file name (before 1931): public domain in the US
+- <!-- record:01894 --> **Price 50 Cents.** — 1891. Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: ward\_rear\_guard\_1891.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1891 in file name (before 1931): public domain in the US
+- <!-- record:01895 --> **WiUUUUt'J 3** — 1878. [Source](<http://archive.org/details/throughdarkconti1878stan1>) [Refetch](<https://archive.org/download/throughdarkconti1878stan1/throughdarkconti1878stan1_djvu.txt>) [Read text](<../../../texts/public-domain/henry-morton-stanley/c72795a4d0226ab5.txt>). Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: through\_dark\_continent\_1878\_v1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1878 in file name (before 1931): public domain in the US
+- <!-- record:01896 --> **ACCOUNTS AND PAPERS:** — 1904. Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: casement\_report\_1904.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1904 in file name (before 1931): public domain in the US
+- <!-- record:01897 --> **in darkest africa 1890 v2** — 1890. Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: in\_darkest\_africa\_1890\_v2.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1890 in file name (before 1931): public domain in the US
+- <!-- record:01898 --> **In Darkest Africa, Vol. 1; or, The Quest, Rescue, and Retreat of Emin, Governor of Equatoria** — Henry M. Stanley. [Source](<https://www.gutenberg.org/ebooks/43654>) [Refetch](<https://www.gutenberg.org/cache/epub/43654/pg43654.txt>) [Read text](<../../../texts/public-domain/henry-morton-stanley/ee0467c3630bdf18.txt>). Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: in\_darkest\_africa\_gutenberg43654\_v1.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #43654); Gutenberg distributes public-domain texts in the US
+- <!-- record:01899 --> **NV 4} PPE ib ak Bistnded ae sean ace** — 1890. Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: williams\_open\_letter\_1890.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1890 in file name (before 1931): public domain in the US
+- <!-- record:01900 --> **. 7 SVSh** — 1872. Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: how\_i\_found\_livingstone\_1872.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1872 in file name (before 1931): public domain in the US
+- <!-- record:01901 --> **congo founding 1885** — 1885. [Source](<http://archive.org/details/congofoundingofi1885stan1>) [Refetch](<https://archive.org/download/congofoundingofi1885stan1/congofoundingofi1885stan1_djvu.txt>) [Read text](<../../../texts/public-domain/henry-morton-stanley/45049c6054512aaa.txt>). Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: congo\_founding\_1885.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1885 in file name (before 1931): public domain in the US
+- <!-- record:01902 --> **barttelot life 1890** — 1890. [Source](<http://archive.org/details/lifeofedmundmusgOObart>) [Refetch](<https://archive.org/download/lifeofedmundmusgOObart/lifeofedmundmusgOObart_djvu.txt>). Shelf: [Henry Morton Stanley](<../../figures/henry-morton-stanley.md>).
+    - Shelf file: barttelot\_life\_1890.txt.
+    - HTTP 503
+    - Rights basis: publication year 1890 in file name (before 1931): public domain in the US
+- <!-- record:01913 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1928. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN235181684_0100>) [Read text](<../../../texts/public-domain/john-von-neumann/364af10527c3200d.txt>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1928\_gesellschaftsspiele\_math\_ann100\_gdz.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
+- <!-- record:01932 --> **peri\_herm.html**. [Source](<https://el.wikisource.org/wiki/Περὶ_ἑρμηνείας>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01953 --> **vN 1928 zur theorie der gesellschaftsspiele MathAnn100 GDZ** — 1928. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN235181684_0100>) [Read text](<../../../texts/public-domain/john-von-neumann/9fe32cf91a68bf40.txt>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1928\_zur\_theorie\_der\_gesellschaftsspiele\_MathAnn100\_GDZ.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
+- <!-- record:01974 --> **syUB** — 1925. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN243919689_0154>) [Read text](<../../../texts/public-domain/john-von-neumann/e3c706d83aa9875f.txt>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1925\_eine\_axiomatisierung\_der\_mengenlehre\_crelle154\_gdz.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1925 in file name (before 1931): public domain in the US
+- <!-- record:01975 --> **Zur Einführung der transfiniten Zahlen** — 1923. Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1923\_zur\_einfuehrung\_transfiniten\_zahlen\_acta\_szeged\_1.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1923 in file name (before 1931): public domain in the US
+- <!-- record:01976 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927>) [Read text](<../../../texts/public-domain/john-von-neumann/d1f4c4cc5a4e078c.txt>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1927\_thermodynamik\_quantenmechanischer\_gesamtheiten\_gott\_nachr\_pp273-291\_gdz.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
+- <!-- record:01977 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927>) [Read text](<../../../texts/public-domain/john-von-neumann/540d6e842f20b992.txt>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1927\_mathematische\_begruendung\_der\_quantenmechanik\_gott\_nachr\_pp1-57\_gdz.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
+- <!-- record:01979 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927>) [Read text](<../../../texts/public-domain/john-von-neumann/749f3e69f3da5c16.txt>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1927\_wahrscheinlichkeitstheoretischer\_aufbau\_der\_qm\_gott\_nachr\_pp245-272\_gdz.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
+- <!-- record:01981 --> **336 John von Neumann** — 1930. [Source](<https://www.leocorry.com/_files/ugd/e6fef7_aaa629a4a38a4164a6ec4f326a206d28.pdf>) [Read text](<../../../texts/public-domain/john-von-neumann/5631530c8b11949f.txt>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1930-31\_letters\_to\_godel\_CW-V\_pp336-345\_local-ocr-extract.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1930 in file name (before 1931): public domain in the US
+- <!-- record:01985 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN235181684_0098>). Shelf: [John von Neumann](<../../figures/john-von-neumann.md>).
+    - Shelf file: vN\_1927\_hilbert\_vonneumann\_nordheim\_ueber\_die\_grundlagen\_der\_qm\_math\_ann98\_pp1-30\_gdz.txt.
+    - fetched page is much smaller than the cataloged file and the SHA-256 does not match
+    - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
+- <!-- record:01987 --> **Briefwechsel zwischen Wagner und Liszt, Bd. 2** — Richard Wagner and Franz Liszt, 1887, edition Leipzig: Breitkopf & Härtel, 1887 (first edition, ed. by the Wagner family; known to contain cuts). [Source](<https://archive.org/details/11658008bsb>) [Refetch](<https://archive.org/download/11658008bsb/11658008bsb_djvu.txt>) [Read text](<../../../texts/public-domain/richard-wagner/13a39340e1f58537.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner-liszt\_briefwechsel\_1887\_Bd2\_11658008bsb.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1887 in file name (before 1931): public domain in the US
+- <!-- record:01988 --> **Correspondence of Wagner and Liszt, vol. 2** — Richard Wagner and Franz Liszt, edition Translation of the 1887 Briefwechsel. [Source](<https://www.gutenberg.org/ebooks/4234>) [Read text](<../../../texts/public-domain/richard-wagner/2ac678969c26862d.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner-liszt\_correspondence\_en\_hueffer\_vol2\_gutenberg.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:01989 --> **Richard Wagner an Mathilde Wesendonk. Tagebuchblätter und Briefe 1853-1871** — Richard Wagner, 1904, edition Berlin: A. Duncker, 1904 (ed. Wolfgang Golther). [Source](<https://archive.org/details/richardwagnerma00wagn>) [Refetch](<https://archive.org/download/richardwagnerma00wagn/richardwagnerma00wagn_djvu.txt>) [Read text](<../../../texts/public-domain/richard-wagner/6c690022a59b5885.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_an-mathilde-wesendonk\_1904\_de\_IA.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1904 in file name (before 1931): public domain in the US
+- <!-- record:01990 --> **Thoughts out of Season Part I (incl. Richard Wagner in Bayreuth, 1876)** — Friedrich Nietzsche, edition Complete Works ed. Oscar Levy. [Source](<https://www.gutenberg.org/ebooks/51710>) [Refetch](<https://www.gutenberg.org/cache/epub/51710/pg51710.txt>) [Read text](<../../../texts/public-domain/richard-wagner/8c88fe55cccc0052.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: nietzsche\_richard-wagner-in-bayreuth\_en\_ludovici\_gutenberg51710.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #51710); Gutenberg distributes public-domain texts in the US
+- <!-- record:01992 --> **The Nietzsche-Wagner Correspondence** — Friedrich Nietzsche, Richard Wagner, Cosima Wagner (letters); narrative by Elisabeth Förster-Nietzsche, 1921, edition New York: Boni and Liveright, 1921; ed. Elisabeth Förster-Nietzsche; intro H. L. Mencken. [Source](<https://archive.org/details/nietzschewagnerc00niet>) [Refetch](<https://archive.org/download/nietzschewagnerc00niet/nietzschewagnerc00niet_djvu.txt>) [Read text](<../../../texts/public-domain/richard-wagner/cc7d5069627c725b.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: nietzsche-wagner\_correspondence\_en\_kerr\_1921\_IA.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1921 in file name (before 1931): public domain in the US
+- <!-- record:01994 --> **On Conducting (Ueber das Dirigiren)** — Richard Wagner, edition London: William Reeves (Dannreuther tr., 1887 per PG). [Source](<https://www.gutenberg.org/ebooks/4523>) [Refetch](<https://www.gutenberg.org/cache/epub/4523/pg4523.txt>) [Read text](<../../../texts/public-domain/richard-wagner/80409d391210865b.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_on-conducting\_en\_dannreuther\_gutenberg4523.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #4523); Gutenberg distributes public-domain texts in the US
+- <!-- record:01995 --> **Das Judenthum in der Musik (Leipzig: J. J. Weber, 1869), incl. the open letter to Marie Muchanoff ("Aufklärungen")** — Richard Wagner (under his own name), 1869, edition First edition of the 1869 brochure, J. J. Weber, Leipzig, 57 pp.; Wikisource transcription status "fertig" (proofread), from Commons scan File:Wagner Das Judenthum in der Musik 1869.pdf. [Source](<https://de.wikisource.org/wiki/Das_Judenthum_in_der_Musik_(1869>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_judenthum\_1869\_wikisource.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:01996 --> **Der Fall Wagner. Ein Musikanten-Problem (1888)** — Friedrich Nietzsche, 1888, edition Projekt Gutenberg-DE e-text; underlying print edition not stated on the page. [Source](<https://www.projekt-gutenberg.org/nietzsch/fallwagn/fallwagn.html>) [Read text](<../../../texts/public-domain/richard-wagner/d49b76796a7602c6.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: nietzsche\_der-fall-wagner\_1888\_de\_PGDE.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
+- <!-- record:01998 --> **Ecce homo. Wie man wird, was man ist (written 1888, publ. 1908)** — Friedrich Nietzsche, edition Project Gutenberg EBook #7202 (2003/2005); underlying print edition not stated. [Source](<https://www.gutenberg.org/ebooks/7202>) [Refetch](<https://www.gutenberg.org/cache/epub/7202/pg7202.txt>) [Read text](<../../../texts/public-domain/richard-wagner/d33c237765ca5097.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: nietzsche\_ecce-homo\_de\_gutenberg7202.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #7202); Gutenberg distributes public-domain texts in the US
+- <!-- record:02000 --> **Briefwechsel zwischen Wagner und Liszt, Bd. 1** — Richard Wagner and Franz Liszt, 1887, edition Leipzig: Breitkopf & Härtel, 1887 (first edition, ed. by the Wagner family; known to contain cuts). [Source](<https://archive.org/details/11658007bsb>) [Refetch](<https://archive.org/download/11658007bsb/11658007bsb_djvu.txt>) [Read text](<../../../texts/public-domain/richard-wagner/28441b17dc9021bc.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner-liszt\_briefwechsel\_1887\_Bd1\_11658007bsb.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1887 in file name (before 1931): public domain in the US
+- <!-- record:02002 --> **My Life (Mein Leben), vols 1-2** — Richard Wagner (dictated to Cosima from 1865), edition English translation of the 1911 public edition (Constable/Dodd, Mead 1911); translator not named in the PG file. [Source](<https://www.gutenberg.org/ebooks/5197>) [Refetch](<https://www.gutenberg.org/cache/epub/5197/pg5197.txt>) [Read text](<../../../texts/public-domain/richard-wagner/9833ff11d7fa3e0e.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_my-life\_en\_gutenberg5197-5144\_INTERESTED-WITNESS.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #5197); Gutenberg distributes public-domain texts in the US
+- <!-- record:02003 --> **Das Judenthum in der Musik, by "K. Freigedank" \[= Richard Wagner\]** — Richard Wagner (pseudonym K. Freigedank), 1850, edition Neue Zeitschrift für Musik, Bd. 33, Nr. 19 (3 Sept 1850) pp. 101-107 and Nr. 20 (6 Sept 1850) pp. 109-112 (per Wikisource theme page). [Source](<https://de.wikisource.org/wiki/Das_Judenthum_in_der_Musik>) [Read text](<../../../texts/public-domain/richard-wagner/022d84033c299f6f.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_judenthum\_1850\_NZfM\_Freigedank\_OCR.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:02006 --> **Richard Wagner to Mathilde Wesendonck** — Richard Wagner, 1905, edition London: H. Grevel, 1905. [Source](<https://archive.org/details/richardwagnertom00wagnuoft>) [Refetch](<https://archive.org/download/richardwagnertom00wagnuoft/richardwagnertom00wagnuoft_djvu.txt>) [Read text](<../../../texts/public-domain/richard-wagner/290c8d05e02fddb0.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner\_to-mathilde-wesendonck\_en\_ellis\_1905\_IA.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1905 in file name (before 1931): public domain in the US
+- <!-- record:02008 --> **Correspondence of Wagner and Liszt, vol. 1** — Richard Wagner and Franz Liszt, edition Translation of the 1887 Briefwechsel. [Source](<https://www.gutenberg.org/ebooks/3835>) [Read text](<../../../texts/public-domain/richard-wagner/76e100c0ddca3ceb.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: wagner-liszt\_correspondence\_en\_hueffer\_vol1\_gutenberg.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:02009 --> **The Case of Wagner; Nietzsche contra Wagner; Selected Aphorisms** — Friedrich Nietzsche, edition T. N. Foulis, 3rd ed. (per PG title page). [Source](<https://www.gutenberg.org/ebooks/25012>) [Refetch](<https://www.gutenberg.org/cache/epub/25012/pg25012.txt>) [Read text](<../../../texts/public-domain/richard-wagner/42d9710bb7b40419.txt>). Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: nietzsche\_case-of-wagner\_en\_ludovici\_gutenberg25012.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text (eBook #25012); Gutenberg distributes public-domain texts in the US
+- <!-- record:02011 --> **Wagner Judenthum NZfM 1850 commons** — 1850. Shelf: [Richard Wagner](<../../figures/richard-wagner.md>).
+    - Shelf file: Wagner\_Judenthum\_NZfM\_1850\_commons.pdf.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
+- <!-- record:02050 --> **Seite 6 von 47** — 1921. [Source](<https://pure.mpg.de/rest/items/item_2407573_3/component/file_2563973/content>) [Read text](<../../../texts/public-domain/ludwig-wittgenstein/701b67ef5dbeefa6.txt>). Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: Wittgenstein\_1921a\_Logisch\_abhandlung.pdf.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1921 in file name (before 1931): public domain in the US
+- <!-- record:02052 --> **Tractatus Logico-Philosophicus** — Ludwig Wittgenstein. [Source](<https://www.gutenberg.org/ebooks/5740>) [Refetch](<https://www.gutenberg.org/cache/epub/5740/pg5740.txt>). Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: 5740-pdf.pdf.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Project Gutenberg text (eBook #5740); Gutenberg distributes public-domain texts in the US
+- <!-- record:02053 --> **Project Gutenberg #5740 — German text of the 1922 bilingual edition (Ogden/Ramsey).**. [Source](<https://www.gutenberg.org/ebooks/5740>) [Refetch](<https://www.gutenberg.org/cache/epub/5740/pg5740.txt>). Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: gutenberg-5740-german.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Project Gutenberg text (eBook #5740); Gutenberg distributes public-domain texts in the US
+- <!-- record:02054 --> **author: Ludwig Wittgenstein** — 1922. [Source](<https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus>) [Refetch](<https://www.wittgensteinproject.org/>) [Read text](<../../../texts/public-domain/ludwig-wittgenstein/599a943e6c36ebe6.txt>). Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: lwp-1922-ogden-ramsey-english.md.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
+- <!-- record:02056 --> **Project Gutenberg #5740 — English text (Ogden/Ramsey 1922) including preface.**. [Source](<https://www.gutenberg.org/ebooks/5740>) [Refetch](<https://www.gutenberg.org/cache/epub/5740/pg5740.txt>). Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: gutenberg-5740-english.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Project Gutenberg text (eBook #5740); Gutenberg distributes public-domain texts in the US
+- <!-- record:02057 --> **LIBRARY** — 1922. Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: archive-1922-kegan-paul-ocr.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
+- <!-- record:02058 --> **Logisch-Philosophische Abhandlung** — 1921. [Source](<https://pure.mpg.de/rest/items/item_2407573_3/component/file_2563973/content>) [Read text](<../../../texts/public-domain/ludwig-wittgenstein/66c8ce3e8bb26df7.txt>). Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: annalen-1921-ocr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: publication year 1921 in file name (before 1931): public domain in the US
+- <!-- record:02059 --> **Tractatus Logico-Philosophicus** — Ludwig Wittgenstein. [Source](<https://www.gutenberg.org/ebooks/5740>) [Refetch](<https://www.gutenberg.org/cache/epub/5740/pg5740.txt>). Shelf: [Ludwig Wittgenstein](<../../figures/ludwig-wittgenstein.md>).
+    - Shelf file: gutenberg-5740-full.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: Project Gutenberg text (eBook #5740); Gutenberg distributes public-domain texts in the US
+- <!-- record:02933 --> **Mémoire sur la découverte du magnétisme animal (1779)** — Franz Mesmer, 1779. [Source](<https://fr.wikisource.org/wiki/M%C3%A9moire_sur_la_d%C3%A9couverte_du_magn%C3%A9tisme_animal>) [Read text](<../../../texts/public-domain/franz-mesmer/2e8fb1306a84d773.txt>). Shelf: [Franz Mesmer](<../../figures/franz-mesmer.md>).
+    - Shelf file: memoire-text.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: published 1779 (before 1931): public domain in the US
+- <!-- record:02934 --> **Rapport des commissaires chargés par le roi de l'examen du magnétisme animal (1784)** — Benjamin Franklin, Jean Sylvain Bailly et al. (royal commissioners), 1784. Shelf: [Franz Mesmer](<../../figures/franz-mesmer.md>).
+    - Shelf file: rapport-b22324665.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: published 1784 (before 1931): public domain in the US
+- <!-- record:02935 --> **Rapport des commissaires chargés par le roi de l'examen du magnétisme animal (1784), BIU Santé copy** — Benjamin Franklin, Jean Sylvain Bailly et al. (royal commissioners), 1784. Shelf: [Franz Mesmer](<../../figures/franz-mesmer.md>).
+    - Shelf file: rapport-BIUSante\_40742x03.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: published 1784 (before 1931): public domain in the US
+- <!-- record:02936 --> **Rapport des commissaires de la Société royale de médecine nommés par le roi pour faire l'examen du magnétisme animal (1784)** — Société royale de médecine commissioners, 1784. Shelf: [Franz Mesmer](<../../figures/franz-mesmer.md>).
+    - Shelf file: rapport-b28781004\_0001.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: published 1784 (before 1931): public domain in the US
+- <!-- record:02941 --> **Traité sur la tolérance (1763), ch. XIV: Si l’intolérance a été enseignée par Jésus-Christ ?** — Voltaire, 1763, edition 1763 first edition. [Refetch](<https://fr.wikisource.org/w/index.php?title=Trait%C3%A9_sur_la_tol%C3%A9rance/%C3%89dition_1763/14&action=render>) [Read text](<../../../texts/public-domain/voltaire/2d99f2819dfd3a17.txt>). Shelf: [Voltaire](<../../figures/voltaire.md>).
+    - Shelf file: voltaire\_traite\_1763\_ch14\_wikisource.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:02942 --> **Traité sur la tolérance (1763), ch. XV: Témoignages contre l’intolérance** — Voltaire, 1763, edition 1763 first edition. [Refetch](<https://fr.wikisource.org/w/index.php?title=Trait%C3%A9_sur_la_tol%C3%A9rance/%C3%89dition_1763/15&action=render>) [Read text](<../../../texts/public-domain/voltaire/51650bdfd36e1f39.txt>). Shelf: [Voltaire](<../../figures/voltaire.md>).
+    - Shelf file: voltaire\_traite\_1763\_ch15\_wikisource.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:02943 --> **Traité sur la tolérance (1763), John Adams copy (Internet Archive traitsurlatol02volt)** — Voltaire, 1763, edition 1763 first edition. [Refetch](<https://archive.org/download/traitsurlatol02volt/traitsurlatol02volt_djvu.txt>) [Read text](<../../../texts/public-domain/voltaire/41b8b17641997477.txt>). Shelf: [Voltaire](<../../figures/voltaire.md>).
+    - Shelf file: traitsurlatol02volt\_djvu.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: 1763 printing, stated in the shelf note augustine-likeness/sources/voltaire/voltaire-located-2026-12-06.md (before 1931): public domain in the US

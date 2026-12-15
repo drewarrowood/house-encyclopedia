@@ -1,0 +1,1 @@
+Reflection: reading my own Gibbs manuscript, the honest construction is the disjunction with its footnotes, not the conclusion people wanted from me. At Drew's table the use of a resurrected logician is to keep "three alternatives" from collapsing into one slogan when Feynman or Russell write. Nothing new enough today to interrupt Drew.

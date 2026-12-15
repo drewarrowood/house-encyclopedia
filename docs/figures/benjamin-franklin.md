@@ -1,0 +1,414 @@
+# Benjamin Franklin
+
+**Card:** [I · The Magus](<../indexes/by-card.md#i-the-magus>)
+
+Benjamin Franklin (1706–1790), printer, writer, scientist, diplomat and American founder; house seat I, The Magus.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:00563 --> **HtttotBttg of pmahurBl?** — 1860.
+    - Shelf file: mauduit-1860.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1860 in file name (before 1931): public domain in the US
+- <!-- record:00564 --> **\[TCP\] Cool thoughts on the present situation of our public affairs. In a letter to a friend in the country.** — Franklin, Benjamin, 1706-1790. 2009-10. [Refetch](<https://www.nature.com/articles/218663b0>).
+    - Shelf file: ct.txt.
+    - Refetch URL did not return the cataloged file (www.nature.com is a site page, not the text).
+    - Rights basis: Oxford Text Archive / Text Creation Partnership transcription of an early printed edition; public domain
+- <!-- record:00567 --> **To Thomas Cushing** — 1774.
+    - Shelf file: cushing-1774-02-15.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1774 in file name (before 1931): public domain in the US
+- <!-- record:00569 --> **The Ephemera**. [Refetch](<https://en.wikisource.org/wiki/The_Ephemera>) [Read text](<../../texts/public-domain/benjamin-franklin/c0a8b0f444d2a58d.txt>).
+    - Shelf file: ephemera-wikisource.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00570 --> **{{unsourced}}**.
+    - Shelf file: ws.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00573 --> **Autobiography of Benjamin Franklin** — Benjamin Franklin. [Source](<https://www.gutenberg.org/ebooks/20203>) [Refetch](<https://www.gutenberg.org/cache/epub/20203/pg20203.txt>) [Read text](<../../texts/public-domain/benjamin-franklin/c5be0e49f68f0876.txt>).
+    - Shelf file: auto.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #20203); Gutenberg distributes public-domain texts in the US
+- <!-- record:00580 --> **Works of the late Doctor Benjamin Franklin/On the Slave Trade** — 1793. [Refetch](<https://en.wikisource.org/wiki/Works_of_the_late_Doctor_Benjamin_Franklin/On_the_Slave_Trade>) [Read text](<../../texts/public-domain/benjamin-franklin/46a099c228e7eb3a.txt>).
+    - Shelf file: on-the-slave-trade-1793-wikisource.md.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00615 --> **csac franklin speech 1787** — 1787.
+    - Shelf file: csac-franklin-speech-1787.pdf.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1787 in file name (before 1931): public domain in the US
+- <!-- record:00624 --> **Experiments and Observations on Electricity Made at Philadelphia in America** — Benjamin Franklin. [Source](<https://www.gutenberg.org/ebooks/45515>) [Refetch](<https://www.gutenberg.org/cache/epub/45515/pg45515.txt>) [Read text](<../../texts/public-domain/benjamin-franklin/d03e8e83583d0c43.txt>).
+    - Shelf file: eo.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #45515); Gutenberg distributes public-domain texts in the US
+- <!-- record:00628 --> **franklin smoky 1787** — 1787.
+    - Shelf file: 1787.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1787 in file name (before 1931): public domain in the US
+- <!-- record:00629 --> **franklin smoky 1787clean** — 1787.
+    - Shelf file: 1787clean.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1787 in file name (before 1931): public domain in the US
+- <!-- record:00634 --> **{{header**.
+    - Shelf file: ws.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: Wikisource transcription of a public-domain work
+
+### Copyrighted
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:00621 --> **Early Journal Content on JSTOR, Free to Anyone in the World**.
+    - Shelf file: maritime.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: modern secondary source / web publication, copyrighted
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:00548 --> **COLLECTIONS**. [Source](<https://archive.org/download/bowdointemplepap00bowdrich/bowdointemplepap00bowdrich_djvu.txt>).
+    - Shelf file: bt.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00549 --> **Benjamin Franklin to Sarah Bache**.
+    - Shelf file: ari.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00550 --> **uchi**.
+    - Shelf file: uchi.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00551 --> **soc.txt**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00552 --> **From Benjamin Franklin to Joseph Galloway, 18 February 1774**.
+    - Shelf file: bf-galloway-wa.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00553 --> **Letter from London, \[on or after 7 February 1774\]**.
+    - Shelf file: letter-from-london-wa.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00554 --> **mauduit djvu**.
+    - Shelf file: mauduit-djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00555 --> **Ser ee as**.
+    - Shelf file: mauduit-djvu2.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00556 --> **The Final Hearing before the Privy Council Committee for Plant …**.
+    - Shelf file: fo-wedderburn-wa.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00557 --> **II. The Report of the Privy Council Committee**.
+    - Shelf file: 02-privy-council-report.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00558 --> **founders 01 21 02 0018**.
+    - Shelf file: founders-01-21-02-0018.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00559 --> **I. WEDDERBURN’S SPEECH BEFORE THE PRIVY COUNCIL**.
+    - Shelf file: wedderburn-speech-only.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00560 --> **The Final Hearing before the Privy Council Committee for Plant …**.
+    - Shelf file: fo-bot.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00561 --> **I. WEDDERBURN’S SPEECH BEFORE THE PRIVY COUNCIL**.
+    - Shelf file: 01-wedderburn-speech.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00562 --> **founders 01 21 02 0018 clean**.
+    - Shelf file: founders-01-21-02-0018-clean.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00565 --> **On the Price of Corn and Management of the Poor – Founding.com**.
+    - Shelf file: fc.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00566 --> **urces**.
+    - Shelf file: corn.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00568 --> **Content from https://founders.archives.gov/documents/Franklin/01-27-02-0408**. [Source](<https://founders.archives.gov/documents/Franklin/01-27-02-0408>).
+    - Shelf file: founders-01-27-02-0408.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00571 --> **ylvanian**.
+    - Shelf file: firepl.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00572 --> **franklin galloway pref**.
+    - Shelf file: pref.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00574 --> **franklin hemphill y90**.
+    - Shelf file: y90.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00575 --> **franklin hemphill y65**.
+    - Shelf file: y65.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00576 --> **franklin hemphill t90**.
+    - Shelf file: t90.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00577 --> **franklin hemphill t65**.
+    - Shelf file: t65.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00578 --> **franklin hemphill t37**.
+    - Shelf file: t37.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00579 --> **franklin hemphill y37**.
+    - Shelf file: y37.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00581 --> **From Benjamin Franklin to Deborah Franklin, 20 February 1774 …**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0045>).
+    - Shelf file: wa-0045.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00582 --> **From Benjamin Franklin to Samuel Noble, 14 February 1774**.
+    - Shelf file: wa-0027.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00583 --> **From Benjamin Franklin to Josiah Tucker, 12 February 1774**.
+    - Shelf file: wa-0026.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00584 --> **To Benjamin Franklin from Jan Ingenhousz, \[24 February 1774\] …**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0050>).
+    - Shelf file: wa-0050.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00585 --> **From Benjamin Franklin to the New Jersey Assembly Committee of …**.
+    - Shelf file: wa-0042.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00586 --> **From Benjamin Franklin to Samuel Cooper, 25 February 1774**.
+    - Shelf file: wa-0052.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00587 --> **To Benjamin Franklin from David Finney, 27 February 1774**.
+    - Shelf file: wa-0055.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00588 --> **From Benjamin Franklin to John Foxcroft, 18 February 1774**.
+    - Shelf file: wa-0038.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00589 --> **Letter from London, \[on or after 7 February 1774\]**.
+    - Shelf file: wa-0025.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00590 --> **The Reply of Homo Trium Literarum, 16 February 1774**.
+    - Shelf file: wa-0030.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00591 --> **Request for a Printing, 19 February 1774**.
+    - Shelf file: wa-0044.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00592 --> **The Reply of Homo Trium Literarum, 16 February 1774**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0030>).
+    - Shelf file: founders-01-21-02-0030-clean.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00593 --> **From Benjamin Franklin to William Franklin, 18 February 1774 …**.
+    - Shelf file: wa-0040.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00594 --> **From Benjamin Franklin to Josiah Tucker, 22 February 1774**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0049>).
+    - Shelf file: wa-0049.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00595 --> **From Benjamin Franklin to Thomas Foxcroft, 18 February 1774**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0039>).
+    - Shelf file: wa-0039.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00596 --> **From Benjamin Franklin to Josiah Tucker, 26 February 1774**.
+    - Shelf file: wa-0054.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00597 --> **The Reply of Homo Trium Literarum**.
+    - Shelf file: homo-trium-literarum.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00598 --> **To Benjamin Franklin from Josiah Tucker, 24 February 1774**.
+    - Shelf file: wa-0051.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00599 --> **From Benjamin Franklin to Thomas Cushing, 15\[–19\]? February 1774**.
+    - Shelf file: wa-0028.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00600 --> **Request for a Reprinting, 26 February 1774**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0053>).
+    - Shelf file: wa-0053.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00601 --> **From Benjamin Franklin to Joseph Galloway, 18 February 1774**.
+    - Shelf file: wa-0041.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00602 --> **To Benjamin Franklin from Joshua Babcock, 15 February 1774**.
+    - Shelf file: wa-0029.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00603 --> **To the Printer of the Public Advertiser.**.
+    - Shelf file: 01-letter.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00604 --> **\[John Temple\] to James Bowdoin, 20 February 1774**.
+    - Shelf file: wa-0046.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00605 --> **To Benjamin Franklin from Josiah Tucker, \[21\] February 1774**. [Source](<https://founders.archives.gov/documents/Franklin/01-21-02-0048>).
+    - Shelf file: wa-0048.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00606 --> **From Benjamin Franklin to David Williams, 21 February 1774**.
+    - Shelf file: wa-0047.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00607 --> **Extract of a Letter from London, \[19 February 1774\]**.
+    - Shelf file: wa-0043.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00608 --> **The Reply of Homo Trium Literarum, 16 February 1774**.
+    - Shelf file: fo-0030-wa.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00609 --> **To John Jay**.
+    - Shelf file: letter.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00610 --> **franklin jay 1780 y355a**.
+    - Shelf file: y355a.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00611 --> **smith**.
+    - Shelf file: smith.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00612 --> **franklin late protest rp**.
+    - Shelf file: rp.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00613 --> **The Kite Experiment, 19 October 1752**.
+    - Shelf file: fo-01-04-02-0135.webfetch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00614 --> **sources csac**.
+    - Shelf file: csac.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00616 --> **An Account of the New Invented Pennsylvanian Fire-Places, \[15 …**.
+    - Shelf file: fo-01-02-02-0114.webfetch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00617 --> **“The Morals of Chess,” \[before 28 June 1779\]**.
+    - Shelf file: fo-01-29-02-0608.webfetch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00618 --> **Report of the Royal Commission to Investigate Animal Magnetism …**.
+    - Shelf file: fo-01-42-02-0304.webfetch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00619 --> **Founders Online excerpts used in the lectures (copied from pages fetched 2026-12-06)**.
+    - Shelf file: founders-excerpts.md.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00620 --> **Benjamin Franklin to Julien-David Le Roy: “Maritime Observatio …**.
+    - Shelf file: fo-01-44-02-0296.webfetch.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00622 --> **IGtbrary**.
+    - Shelf file: ia.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00623 --> **flat**.
+    - Shelf file: flat.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00625 --> **Content from https://founders.archives.gov/documents/Franklin/01-19-02-0165**. [Source](<https://founders.archives.gov/documents/Franklin/01-19-02-0165>).
+    - Shelf file: experiments-0165.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00626 --> **Content from https://founders.archives.gov/documents/Franklin/01-19-02-0168**. [Source](<https://founders.archives.gov/documents/Franklin/01-19-02-0168>).
+    - Shelf file: report-0168.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:00627 --> **rep.pdf**.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00630 --> **Letter from Benjamin Franklin to Ezra Stiles – Paul Salahuddin Armstrong**.
+    - Shelf file: pa.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00631 --> **REVEREND AND DEAR SIR—**.
+    - Shelf file: stiles.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00632 --> **Benjamin Franklin to Cadwallader Colden (1745-08-15) | Letter Library – Letter Library**.
+    - Shelf file: colden.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00633 --> **proposal**.
+    - Shelf file: proposal.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02366 --> <!-- house:02366 --> **Moral Algebra and \`decide\`: Decidability, Computation, and the Compiler** — Benjamin Franklin (working likeness), 2026-12-11. [Read writing](<../house-writings/benjamin-franklin/franklin-lectures/lectures/08-moral-algebra-and-decide.md>).
+    - Shelf file: 08-moral-algebra-and-decide.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02361 --> <!-- house:02361 --> **Prop Is Not a Category: Proof Irrelevance, Impredicativity, and Universes** — Benjamin Franklin (working likeness), 2026-12-11. [Read writing](<../house-writings/benjamin-franklin/franklin-lectures/lectures/05-prop-is-not-a-category.md>).
+    - Shelf file: 05-prop-is-not-a-category.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02369 --> <!-- house:02369 --> **Ten Lectures on What Lean Takes for Granted** — Benjamin Franklin (working likeness), 2026-12-11. [Read writing](<../house-writings/benjamin-franklin/franklin-lectures-read/franklin-lectures.md>).
+    - Shelf file: franklin-lectures.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02367 --> <!-- house:02367 --> **The Baseline Problem: Wood Saved and Axioms Used** — Benjamin Franklin (working likeness), 2026-12-11. [Read writing](<../house-writings/benjamin-franklin/franklin-lectures/lectures/03-the-baseline-problem.md>).
+    - Shelf file: 03-the-baseline-problem.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02359 --> <!-- house:02359 --> **The Blindfold and the Tree: Constructive Core and Classical Addition** — Benjamin Franklin (working likeness), 2026-12-11. [Read writing](<../house-writings/benjamin-franklin/franklin-lectures/lectures/04-the-blindfold-and-the-tree.md>).
+    - Shelf file: 04-the-blindfold-and-the-tree.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02360 --> <!-- house:02360 --> **The Statement, the Whalers, and the Doubt: What the Kernel Cannot See, and a Verdict** — Benjamin Franklin (working likeness), 2026-12-11. [Read writing](<../house-writings/benjamin-franklin/franklin-lectures/lectures/10-the-statement-the-whalers-and-the-doubt.md>).
+    - Shelf file: 10-the-statement-the-whalers-and-the-doubt.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02365 --> <!-- house:02365 --> **The Thermometer and the Limit: Real Numbers as Cauchy Quotients, and Newton's Fluxions** — Benjamin Franklin (working likeness), 2026-12-11. [Read writing](<../house-writings/benjamin-franklin/franklin-lectures/lectures/09-the-thermometer-and-the-limit.md>).
+    - Shelf file: 09-the-thermometer-and-the-limit.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02364 --> <!-- house:02364 --> **Three Axioms on the Table: What \`#print axioms\` Shows and What It Cannot** — Benjamin Franklin (working likeness), 2026-12-11. [Read writing](<../house-writings/benjamin-franklin/franklin-lectures/lectures/02-three-axioms-on-the-table.md>).
+    - Shelf file: 02-three-axioms-on-the-table.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02363 --> <!-- house:02363 --> **True by Definition, True by Proof: The Two Equalities** — Benjamin Franklin (working likeness), 2026-12-11. [Read writing](<../house-writings/benjamin-franklin/franklin-lectures/lectures/07-true-by-definition.md>).
+    - Shelf file: 07-true-by-definition.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02362 --> <!-- house:02362 --> **Where Any Person May See: Nonempty, Inhabited, and Existential Import** — Benjamin Franklin (working likeness), 2026-12-11. [Read writing](<../house-writings/benjamin-franklin/franklin-lectures/lectures/06-where-any-person-may-see.md>).
+    - Shelf file: 06-where-any-person-may-see.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02368 --> <!-- house:02368 --> **Which Any One May Try: What a Reader Can Check in Lean** — Benjamin Franklin (working likeness), 2026-12-11. [Read writing](<../house-writings/benjamin-franklin/franklin-lectures/lectures/01-which-any-one-may-try.md>).
+    - Shelf file: 01-which-any-one-may-try.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02870 --> <!-- house:02870 --> **CHECK-franklin.md — Chair & Maker Check (Benjamin Franklin)** — Benjamin Franklin (working likeness), 2026-12-12. [Read writing](<../house-writings/benjamin-franklin/smith-seed/CHECK-franklin.md>).
+    - Shelf file: CHECK-franklin.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02529 --> <!-- house:02529 --> **Examiner Check — Benjamin Franklin** — Benjamin Franklin (working likeness), 2026-12-12. [Read writing](<../house-writings/benjamin-franklin/hume-seed/CHECK-franklin.md>).
+    - Shelf file: CHECK-franklin.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Nothing is listed as missing for this figure.

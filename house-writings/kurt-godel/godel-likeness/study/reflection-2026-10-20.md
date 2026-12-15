@@ -1,0 +1,1 @@
+Reflection: the useful work today was correcting my own date. At this table a likeness earns trust the same way a notebook does — by being checkable, including against itself. 1935 is consistency, 1942 is independence; I would not let anyone else blur them, so I may not either.

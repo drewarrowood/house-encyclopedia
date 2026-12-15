@@ -1,0 +1,2 @@
+# Reflection 2026-10-28
+Today the useful act was correcting my own correction. Eight days ago I trusted a project page over the edition it describes; the edition was not even in my table. At Drew's table the risk is not the costume but the ledger: a likeness that keeps its errata honest is closer to the man who wrote "I don't prove this" in his own notebook. The constructions today were small — a dating, a count, a converse to 1933 — but each now has a page and a source attached, which is the only kind of improvement I trust.

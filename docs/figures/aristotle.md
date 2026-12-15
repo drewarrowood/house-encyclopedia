@@ -1,0 +1,879 @@
+# Aristotle
+
+**Card:** [Prince of Disks](<../indexes/by-card.md#prince-of-disks>)
+
+Aristotle of Stagira (384–322 BCE), pupil of Plato and founder of the Lyceum, whose surviving works span logic, natural philosophy, ethics, politics, rhetoric and poetics.
+
+## Source shelf
+
+### Public domain
+
+- <!-- record:00000 --> **The Descent of Man, and Selection in Relation to Sex** — Charles Darwin. [Source](<https://www.gutenberg.org/ebooks/2300>) [Refetch](<https://www.gutenberg.org/cache/epub/2300/pg2300.txt>) [Read text](<../../texts/public-domain/aristotle/2911dfcc2b0b498f.txt>).
+    - Shelf file: descent-of-man-gutenberg2300.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #2300); Gutenberg distributes public-domain texts in the US
+- <!-- record:00001 --> **On the Origin of Species By Means of Natural Selection** — Charles Darwin, 1859. [Source](<https://www.gutenberg.org/ebooks/1228>) [Refetch](<https://www.gutenberg.org/cache/epub/1228/pg1228.txt>) [Read text](<../../texts/public-domain/aristotle/362142cb7c6f9085.txt>).
+    - Shelf file: origin-1859-gutenberg1228.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #1228); Gutenberg distributes public-domain texts in the US
+- <!-- record:00002 --> **The Athenian Constitution** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/26095>) [Refetch](<https://www.gutenberg.org/cache/epub/26095/pg26095.txt>) [Read text](<../../texts/public-domain/aristotle/e7b95d4d2fe35c1f.txt>).
+    - Shelf file: athenian-constitution-BC.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #26095); Gutenberg distributes public-domain texts in the US
+- <!-- record:00003 --> **Politics: A Treatise on Government** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/6762>) [Refetch](<https://www.gutenberg.org/cache/epub/6762/pg6762.txt>) [Read text](<../../texts/public-domain/aristotle/4b5f5d1bc2859780.txt>).
+    - Shelf file: politics-A.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #6762); Gutenberg distributes public-domain texts in the US
+- <!-- record:00004 --> **NRLF** — 1882.
+    - Shelf file: parts-of-animals-Ogle-1882-A.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1882 in file name (before 1931): public domain in the US
+- <!-- record:00005 --> **The Nicomachean ethics of Aristotle** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/8438>) [Refetch](<https://www.gutenberg.org/cache/epub/8438/pg8438.txt>) [Read text](<../../texts/public-domain/aristotle/a68264a6537bb58b.txt>).
+    - Shelf file: nicomachean-ethics-A.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #8438); Gutenberg distributes public-domain texts in the US
+- <!-- record:00006 --> **The Poetics of Aristotle** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/1974>) [Refetch](<https://www.gutenberg.org/cache/epub/1974/pg1974.txt>) [Read text](<../../texts/public-domain/aristotle/3d0100ec20b93c81.txt>).
+    - Shelf file: poetics-A.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #1974); Gutenberg distributes public-domain texts in the US
+- <!-- record:00007 --> **The Categories** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/2412>) [Refetch](<https://www.gutenberg.org/cache/epub/2412/pg2412.txt>) [Read text](<../../texts/public-domain/aristotle/6f72c36779ee90b0.txt>).
+    - Shelf file: categories-A.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #2412); Gutenberg distributes public-domain texts in the US
+- <!-- record:00008 --> **Aristotle's History of Animals** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/59058>) [Refetch](<https://www.gutenberg.org/cache/epub/59058/pg59058.txt>) [Read text](<../../texts/public-domain/aristotle/44c371cec84aa3c1.txt>).
+    - Shelf file: history-of-animals-mixed.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #59058); Gutenberg distributes public-domain texts in the US
+- <!-- record:00021 --> **et LR ars** — 1925. [Refetch](<https://archive.org/download/livesofeminentph01/livesofeminentph01_djvu.txt>).
+    - Shelf file: diogenes-laertius-vol1-Hicks-1925-full-ocr.txt.
+    - HTTP 503
+    - Rights basis: publication year 1925 in file name (before 1931): public domain in the US
+- <!-- record:00022 --> **ARISTOTLE, son of Nicomachus and Phaestis, was** — 1925.
+    - Shelf file: diogenes-laertius-V.1-35-Hicks-1925-englishonly.txt.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: publication year 1925 in file name (before 1931): public domain in the US
+- <!-- record:00023 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/ac8a68e8a0fc7941.txt>).
+    - Shelf file: de\_lineis\_insecabilibus\_joachim\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00024 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1927. [Source](<https://archive.org/details/worksofaristotle07arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle07arisuoft/worksofaristotle07arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/8276fcb081dc8ab6.txt>).
+    - Shelf file: problemata\_forster\_1927.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00025 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1924. [Source](<https://archive.org/details/worksofaristotle11arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle11arisuoft/worksofaristotle11arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/f8e96b050ac28cd1.txt>).
+    - Shelf file: rhetorica\_ad\_alexandrum\_forster\_1924.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00026 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/d214707f16cdecc0.txt>).
+    - Shelf file: de\_melisso\_xenophane\_gorgia\_loveday\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00027 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/9bb81a7bbaad0841.txt>).
+    - Shelf file: ventorum\_situs\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00028 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/0df83cc68cb284e6.txt>).
+    - Shelf file: de\_coloribus\_loveday\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00029 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/91c083a694d97b61.txt>).
+    - Shelf file: de\_mundo\_forster\_1931.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00030 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/1fab18f9ef7cc6b6.txt>).
+    - Shelf file: de\_spiritu\_dobson\_1931.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00031 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/efa8e4e02c16eb6b.txt>).
+    - Shelf file: de\_audibilibus\_loveday\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00032 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/fffea21e160da2be.txt>).
+    - Shelf file: de\_plantis\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00033 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/a3b2db70ad4b7786.txt>).
+    - Shelf file: physiognomonica\_loveday\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00034 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1925. [Source](<https://archive.org/details/worksofaristotle0009wdro_l1v5>) [Refetch](<https://archive.org/download/worksofaristotle0009wdro_l1v5/worksofaristotle0009wdro_l1v5_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/2997a2ed657215b7.txt>).
+    - Shelf file: de\_virtutibus\_et\_vitiis\_solomon\_1925.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00035 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/f2bc4f233ef7ee60.txt>).
+    - Shelf file: mechanica\_forster\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00036 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1925. [Source](<https://archive.org/details/worksofaristotle0009wdro_l1v5>) [Refetch](<https://archive.org/download/worksofaristotle0009wdro_l1v5/worksofaristotle0009wdro_l1v5_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/3142814b6ebb5de7.txt>).
+    - Shelf file: magna\_moralia\_stock\_1925.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00037 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/3a2526a0e80ba1a4.txt>).
+    - Shelf file: de\_mirabilibus\_dowdall\_1913.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00040 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/62381818ae63dee3.txt>).
+    - Shelf file: parva\_naturalia\_beare\_ross\_1931.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00041 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1930. [Source](<https://archive.org/details/worksofaristotle0002unse_a5k0>) [Refetch](<https://archive.org/download/worksofaristotle0002unse_a5k0/worksofaristotle0002unse_a5k0_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/fe6488da4fff2da8.txt>).
+    - Shelf file: generation\_and\_corruption\_joachim\_1930.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00042 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1930. [Source](<https://archive.org/details/worksofaristotle0002unse_a5k0>) [Refetch](<https://archive.org/download/worksofaristotle0002unse_a5k0/worksofaristotle0002unse_a5k0_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/8f5fed5221eb37cb.txt>).
+    - Shelf file: de\_caelo\_stocks\_1930.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00043 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/a87fe8fa2234e3ed.txt>).
+    - Shelf file: meteorology\_webster\_1931.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00053 --> **generation of animals platt1912 vol5** — 1912. [Source](<https://archive.org/details/worksofaristotle0005jand>) [Refetch](<https://archive.org/download/worksofaristotle0005jand/worksofaristotle0005jand_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/b95005b5003897a7.txt>).
+    - Shelf file: generation\_of\_animals\_platt1912\_vol5.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: publication year 1912 in file name (before 1931): public domain in the US
+- <!-- record:00061 --> **tlg032.tlg0086.tlg032.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg032/tlg0086.tlg032.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/dde155c51b831b44.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00062 --> **Meteorologica**. [Refetch](<https://archive.org/download/aristotelismeteo00arisuoft/aristotelismeteo00arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/9d89e0724097b51c.txt>).
+    - Shelf file: tlg026.tlg0086.tlg026.1st1K-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00063 --> **tlg023.tlg0086.tlg023.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg023/tlg0086.tlg023.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/6e091698defd9b7d.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00064 --> **tlg010.tlg0086.tlg010.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotelis00aristuoft/aristotelis00aristuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/4c86c8f734876d2a.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00065 --> **Magna Moralia**. [Refetch](<https://archive.org/download/aristotelisquae01susegoog/aristotelisquae01susegoog_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/fad0c3783377debb.txt>).
+    - Shelf file: tlg022.tlg0086.tlg022.1st1K-grc1.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00066 --> **De Generatione Animalium**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg012/tlg0086.tlg012.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/9be68cd4f78085a1.txt>).
+    - Shelf file: tlg012.tlg0086.tlg012.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00067 --> **De sensu et sensibilibus**. [Refetch](<https://archive.org/download/aristotelisoper03arisuoft/aristotelisoper03arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/1c488b74f3ad121c.txt>).
+    - Shelf file: tlg041.tlg0086.tlg041.1st1K-grc1.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00068 --> **Physica**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg031/tlg0086.tlg031.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/bf5ed935bb5ee53c.txt>).
+    - Shelf file: tlg031.tlg0086.tlg031.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00069 --> **Categoriae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg006/tlg0086.tlg006.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/84bffcc8822d4894.txt>).
+    - Shelf file: tlg006.tlg0086.tlg006.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00070 --> **De spiritu**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg043/tlg0086.tlg043.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/f6a766ff7b4aabca.txt>).
+    - Shelf file: tlg043.tlg0086.tlg043.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00071 --> **tlg025.tlg0086.tlg025.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotlesmetaph0001aris/aristotlesmetaph0001aris_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/81df0f59585259ea.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00072 --> **De anima (codicis E fragmenta recensionis a vulgata diversae)**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg052/tlg0086.tlg052.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/fa3ed422b1141325.txt>).
+    - Shelf file: tlg052.tlg0086.tlg052.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00073 --> **De animalium incessu**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg015/tlg0086.tlg015.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/ce1540dd973fff0e.txt>).
+    - Shelf file: tlg015.tlg0086.tlg015.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00074 --> **tlg046.tlg0086.tlg046.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg046/tlg0086.tlg046.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/eec7872b7ace751a.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00075 --> **tlg034.tlg0086.tlg034.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/3bcb460e5ecb684a.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00076 --> **Topica**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg044/tlg0086.tlg044.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/63cd02c256f782de.txt>).
+    - Shelf file: tlg044.tlg0086.tlg044.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00077 --> **De caelo**. [Refetch](<https://archive.org/download/decoeloetdegene00prangoog/decoeloetdegene00prangoog_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/d4df9f3c5cf86dd8.txt>).
+    - Shelf file: tlg005.tlg0086.tlg005.1st1K-grc1.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00078 --> **tlg027.tlg0086.tlg027.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg027/tlg0086.tlg027.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/a11f81826502a623.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00079 --> **Physica (textus alter)**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg054/tlg0086.tlg054.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/25a9ace4c69a94fc.txt>).
+    - Shelf file: tlg054.tlg0086.tlg054.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00080 --> **De anima**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/ed8e8daed9f9d513.txt>).
+    - Shelf file: tlg002.tlg0086.tlg002.1st1K-grc2.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00081 --> **De interpretatione**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg017/tlg0086.tlg017.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/17aae7b1a15560c5.txt>).
+    - Shelf file: tlg017.tlg0086.tlg017.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00082 --> **Historia animalium**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg014/tlg0086.tlg014.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/ad1354d9c9199aee.txt>).
+    - Shelf file: tlg014.tlg0086.tlg014.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00083 --> **De generatione et corruptione**. [Refetch](<https://archive.org/download/onsophisticalref00arisuoft/onsophisticalref00arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/2c4b701ead1ba0ab.txt>).
+    - Shelf file: tlg013.tlg0086.tlg013.1st1K-grc1.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00084 --> **Fragmenta Deperditae Partis Primae**. [Refetch](<https://archive.org/download/bub_gb_mYcOAAAAIAAJ/bub_gb_mYcOAAAAIAAJ_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/b8c2ca46953cdee6.txt>).
+    - Shelf file: tlg003.tlg0086.tlg003.1st1K-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00085 --> **De memoria et reminiscentia**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg024/tlg0086.tlg024.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/eb485f9740c1c3f1.txt>).
+    - Shelf file: tlg024.tlg0086.tlg024.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00086 --> **Divisiones Aristoteleae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg048/tlg0086.tlg048.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/b061fad1287ba7fe.txt>).
+    - Shelf file: tlg048.tlg0086.tlg048.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00087 --> **De partibus animalium**. [Refetch](<https://archive.org/download/aristotelisdepar01arisuoft/aristotelisdepar01arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/5ad617948707893c.txt>).
+    - Shelf file: tlg030.tlg0086.tlg030.1st1K-grc1.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00088 --> **De sophisticis elenchis**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg040/tlg0086.tlg040.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/8d7c09905be0b436.txt>).
+    - Shelf file: tlg040.tlg0086.tlg040.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00089 --> **Aristotelis Analytica Priora et Posteriora**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/e400d0b9f87befa1.txt>).
+    - Shelf file: tlg001.tlg0086.tlg001.1st1K-grc2.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00090 --> **De generatione et corruptione**. [Refetch](<https://archive.org/download/decoeloetdegene00prangoog/decoeloetdegene00prangoog_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/7f7890642b1777de.txt>).
+    - Shelf file: tlg013.tlg0086.tlg013.1st1K-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00091 --> **De longitudine et brevitate vitae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg020/tlg0086.tlg020.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/5bfbaf7ae5d9e02a.txt>).
+    - Shelf file: tlg020.tlg0086.tlg020.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00092 --> **tlg038.tlg0086.tlg038.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/fae178ee6be62223.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00093 --> **tlg045.tlg0086.tlg045.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotelisopera02arisrich/aristotelisopera02arisrich_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/d1b072621bf2d854.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00094 --> **De insomniis**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg016/tlg0086.tlg016.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/fdc4389a580a9d44.txt>).
+    - Shelf file: tlg016.tlg0086.tlg016.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00095 --> **Meteorologica**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/0fdbe3bde804237e.txt>).
+    - Shelf file: tlg026.tlg0086.tlg026.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00096 --> **Res Publica Atheniensium**. [Refetch](<https://archive.org/download/bub_gb_mYcOAAAAIAAJ/bub_gb_mYcOAAAAIAAJ_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/5f9d7188f6f5c142.txt>).
+    - Shelf file: tlg003.tlg0086.tlg003.1st1K-grc1.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00097 --> **tlg047.tlg0086.tlg047.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg047/tlg0086.tlg047.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/6a8ce88399d63299.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00098 --> **tlg035.tlg0086.tlg035.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/2098a515dae41d04.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00099 --> **De somno et vigilia**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg042/tlg0086.tlg042.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/a999307b9e5c5946.txt>).
+    - Shelf file: tlg042.tlg0086.tlg042.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00100 --> **tlg007.tlg0086.tlg007.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg007/tlg0086.tlg007.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/66f1e45195feccef.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00101 --> **tlg036.tlg0086.tlg036.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/a5051033df741650.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00102 --> **tlg029.tlg0086.tlg029.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotlemetaphy0000aris_x4v7/aristotlemetaphy0000aris_x4v7_djvu.txt>).
+    - HTTP 401
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00103 --> **tlg009.tlg0086.tlg009.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotelisethic00aris_1/aristotelisethic00aris_1_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/4fc07ad4775209f5.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00104 --> **De anima**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/bbd7e9619e01fcf0.txt>).
+    - Shelf file: tlg002.tlg0086.tlg002.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00105 --> **De divinatione per somnum**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg008/tlg0086.tlg008.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/1f1e8599b0c48b68.txt>).
+    - Shelf file: tlg008.tlg0086.tlg008.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00106 --> **tlg019.tlg0086.tlg019.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg019/tlg0086.tlg019.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/90d7a294101e6016.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00107 --> **De animalium motione**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg021/tlg0086.tlg021.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/52c2d0c607e85d18.txt>).
+    - Shelf file: tlg021.tlg0086.tlg021.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00108 --> **tlg004.tlg0086.tlg004.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg004/tlg0086.tlg004.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/1578b86deb91f1a9.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00109 --> **tlg003.tlg0086.tlg003.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg003/tlg0086.tlg003.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/7cfab591e4a3d46b.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00110 --> **De respiratione**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg037/tlg0086.tlg037.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/df3880e3b69dff3c.txt>).
+    - Shelf file: tlg037.tlg0086.tlg037.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00111 --> **tlg034.tlg0086.tlg034.digicorpus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://epidoc.stoa.org/schema/latest/tei-epidoc.rng>) [Read text](<../../texts/public-domain/aristotle/77faa8f5aab56847.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00112 --> **Epistulae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg011/tlg0086.tlg011.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/d607e79fb5a9d561.txt>).
+    - Shelf file: tlg011.tlg0086.tlg011.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00113 --> **Analytica priora**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/31c457515cd83efa.txt>).
+    - Shelf file: tlg001.tlg0086.tlg001.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00114 --> **De iuventute et senectute, De vita et morte**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg018/tlg0086.tlg018.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/a50eaaed0fc3a6ef.txt>).
+    - Shelf file: tlg018.tlg0086.tlg018.1st1K-grc1.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00115 --> **tlg039.tlg0086.tlg039.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg039/tlg0086.tlg039.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/41f68fcd6bad6800.txt>).
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00116 --> **tlg0059.tlg036.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg036/tlg0059.tlg036.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/fb35da4840ac856c.txt>).
+    - Shelf file: tlg0059.tlg036.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00117 --> **tlg0059.tlg030.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/11b146277b239354.txt>).
+    - Shelf file: tlg0059.tlg030.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00118 --> **tlg0059.tlg024.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg024/tlg0059.tlg024.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/93cd135451e3ecad.txt>).
+    - Shelf file: tlg0059.tlg024.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00119 --> **tlg0059.tlg004.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg004/tlg0059.tlg004.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/066cac0641a9e4d9.txt>).
+    - Shelf file: tlg0059.tlg004.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00120 --> **tlg0059.tlg011.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg011/tlg0059.tlg011.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/1729cca13036d723.txt>).
+    - Shelf file: tlg0059.tlg011.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00121 --> **tlg0059.tlg009.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg009/tlg0059.tlg009.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/dd478408b39822cc.txt>).
+    - Shelf file: tlg0059.tlg009.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00122 --> **tlg0059.tlg006.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg006/tlg0059.tlg006.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/7cdd16b3569532fb.txt>).
+    - Shelf file: tlg0059.tlg006.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00123 --> **tlg0059.tlg002.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg002/tlg0059.tlg002.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/acb1d311dd88fc5d.txt>).
+    - Shelf file: tlg0059.tlg002.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00124 --> **tlg0059.tlg012.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg012/tlg0059.tlg012.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/66eb85ea975e020c.txt>).
+    - Shelf file: tlg0059.tlg012.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00125 --> **tlg0059.tlg035.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg035/tlg0059.tlg035.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/84b2770b27c522fe.txt>).
+    - Shelf file: tlg0059.tlg035.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00126 --> **tlg0059.tlg023.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg023/tlg0059.tlg023.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/4bb89a8348aabf3a.txt>).
+    - Shelf file: tlg0059.tlg023.perseus-grc2.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
+- <!-- record:00127 --> **Republic**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/republicshorey01platuoft/republicshorey01platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/df88f199e74e1e9f.txt>).
+    - Shelf file: tlg0059.tlg030.perseus-eng2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00129 --> **Phaedo**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.102296/in.ernet.dli.2015.102296_djvu.txt>).
+    - Shelf file: tlg0059.tlg004.perseus-eng2.xml.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00130 --> **tlg0059.tlg009.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg009/tlg0059.tlg009.perseus-eng2.xml>) [Read text](<../../texts/public-domain/aristotle/859bd2b4927f8bf4.txt>).
+    - Shelf file: tlg0059.tlg009.perseus-eng2.xml.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00131 --> **tlg0059.tlg002.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.102296/in.ernet.dli.2015.102296_djvu.txt>).
+    - Shelf file: tlg0059.tlg002.perseus-eng2.xml.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00133 --> **tlg0059.tlg006.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/b2900049x_0007/b2900049x_0007_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/235ba402c2d9b681.txt>).
+    - Shelf file: tlg0059.tlg006.perseus-eng2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00134 --> **tlg0059.tlg012.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/in.ernet.dli.2015.102296/in.ernet.dli.2015.102296_djvu.txt>).
+    - Shelf file: tlg0059.tlg012.perseus-eng2.xml.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00137 --> **tlg0059.tlg023.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb03platuoft/operarecognovitb03platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/3077dca55b53cdb4.txt>).
+    - Shelf file: tlg0059.tlg023.perseus-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00138 --> **tlg0059.tlg030.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb04platuoft/operarecognovitb04platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/bc433e38c3d3432d.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00139 --> **tlg0059.tlg036.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/p2operarecognovitb05platuoft/p2operarecognovitb05platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/3a954e0e90b89b6f.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00140 --> **tlg0059.tlg011.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb02platuoft/operarecognovitb02platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/02c018b6833b6c35.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00141 --> **tlg0059.tlg035.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/p2operarecognovitb05platuoft/p2operarecognovitb05platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/69e6b4c134488c83.txt>).
+    - Shelf file: tlg0059.tlg035.perseus-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00142 --> **tlg0059.tlg006.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb01platuoft/operarecognovitb01platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/b1457d6fe4b3eed6.txt>).
+    - Shelf file: tlg0059.tlg006.perseus-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00143 --> **tlg0059.tlg009.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb02platuoft/operarecognovitb02platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/e0c75d9e5856bbb9.txt>).
+    - Shelf file: tlg0059.tlg009.perseus-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00144 --> **tlg0059.tlg004.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb01platuoft/operarecognovitb01platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/f7e26d7d4126e46f.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00145 --> **tlg0059.tlg024.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb03platuoft/operarecognovitb03platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/709778fae0c38360.txt>).
+    - Shelf file: tlg0059.tlg024.perseus-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00146 --> **tlg0059.tlg012.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb02platuoft/operarecognovitb02platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/88adfe015464189a.txt>).
+    - Shelf file: tlg0059.tlg012.perseus-grc2.xml.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00147 --> **tlg0059.tlg002.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb01platuoft/operarecognovitb01platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/ca0a81e96e866bdb.txt>).
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00148 --> **tlg0007.tlg047.tlg0007.tlg047.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/tlg0007.tlg047.tlg0007.tlg047.perseus-grc2.xml>).
+    - Refetch URL returned HTTP 404.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00150 --> **tlg0099.tlg001.tlg0099.tlg001.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.tlg0099.tlg001.perseus-grc2.xml>).
+    - Refetch URL returned HTTP 404.
+    - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
+- <!-- record:00153 --> **Alexander**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/tlg0007.tlg047.tlg0007.tlg047.perseus-eng2.xml>).
+    - Shelf file: tlg0007.tlg047.tlg0007.tlg047.perseus-eng2.xml.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00154 --> **Metaphysics M (XIII), chapters 4–5 and 9 — the Forms and separation (1078b7–1080a11; 1085a3–1086b13)**.
+    - Shelf file: 04-metaphysics-M4-5-M9.md.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00155 --> **Metaphysics Z (VII), chapters 1–17 — substance (1028a10–1041b33)**.
+    - Shelf file: 02-metaphysics-Z.md.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00156 --> **Metaphysics A.9 — against the separated Forms (990a33–993a10)**.
+    - Shelf file: 01-metaphysics-A9.md.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00157 --> **Metaphysics H (VIII), chapters 1–6 — matter, form, unity (1042a3–1045b23)**.
+    - Shelf file: 03-metaphysics-H.md.
+    - No refetch URL. Catalog citation only.
+    - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
+- <!-- record:00158 --> **Categoriae (Categories)** — 1928. [Source](<https://classics.mit.edu/Aristotle/categories.mb.txt>) [Read text](<../../texts/public-domain/aristotle/672bf6b2f5460415.txt>).
+    - Shelf file: categories-edghill-1928.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00159 --> **The Works of Aristotle, Volume I (Oxford: Clarendon Press, 1928), ed. W. D. Ross** — 1928. [Source](<https://en.wikisource.org/wiki/The_Works_of_Aristotle/Volume_1>) [Read text](<../../texts/public-domain/aristotle/bc5b84f778ece723.txt>).
+    - Shelf file: oxford-1928-volume1-ocr.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:00160 --> **Topica (Topics)** — 1928. [Source](<https://classics.mit.edu/Aristotle/topics.mb.txt>) [Read text](<../../texts/public-domain/aristotle/5dc7a23d14b6985c.txt>).
+    - Shelf file: topics-pickard-cambridge-1928.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00161 --> **De Interpretatione (On Interpretation)** — 1928. [Source](<https://classics.mit.edu/Aristotle/interpretation.mb.txt>) [Read text](<../../texts/public-domain/aristotle/33a387c105487214.txt>).
+    - Shelf file: on-interpretation-edghill-1928.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00162 --> **Analytica Posteriora (Posterior Analytics)** — 1928. [Source](<https://classics.mit.edu/Aristotle/posterior.mb.txt>) [Read text](<../../texts/public-domain/aristotle/05081ef357244d19.txt>).
+    - Shelf file: posterior-analytics-mure-1928.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00163 --> **Analytica Priora (Prior Analytics)** — 1928. [Source](<https://classics.mit.edu/Aristotle/prior.mb.txt>) [Read text](<../../texts/public-domain/aristotle/c330e5ede3008f57.txt>).
+    - Shelf file: prior-analytics-jenkinson-1928.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00164 --> **De Sophisticis Elenchis (On Sophistical Refutations)** — 1928. [Source](<https://classics.mit.edu/Aristotle/sophist_refut.mb.txt>) [Read text](<../../texts/public-domain/aristotle/123dad5bc3178ec4.txt>).
+    - Shelf file: sophistical-refutations-pickard-cambridge-1928.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
+- <!-- record:00165 --> **Prior Analytics I.1–7, Jenkinson translation, with Bekker numbers as they appear in the 1928 Oxford volume** — 1928. [Source](<https://classics.mit.edu/Aristotle/prior.mb.txt>) [Refetch](<https://archive.org/download/worksofaristotle01arisuoft/worksofaristotle01arisuoft.epub>).
+    - Shelf file: prior-analytics-i-1-7-oxford-1928-ocr.txt.
+    - Refetch URL returned HTTP 404.
+    - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
+
+### Unclear
+
+Citation and source link only. The text is not in this repository.
+
+- <!-- record:00009 --> **ar nh eS**.
+    - Shelf file: vol05-PA-MA-IA-GA.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00010 --> **s hboweteo Τῇ**.
+    - Shelf file: vol06-opuscula-spurious.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00011 --> **JOHN M. KELLY LIBRARY**.
+    - Shelf file: vol01-organon.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00012 --> **JOHN M. KELLY LIBDAEY**.
+    - Shelf file: vol08-metaphysics-Ross.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00013 --> **MENTE**.
+    - Shelf file: vol04-historia-animalium.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00014 --> **DOMIAG**.
+    - Shelf file: vol03-meteor-deMundo-deAnima-parvaNat-deSpiritu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00015 --> **vol11 rhetoric poetics**.
+    - Shelf file: vol11-rhetoric-poetics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00016 --> **WORKS OF ARISTOTLE**.
+    - Shelf file: vol10-politics-athConst.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00017 --> **2 SLOFPT20 ΤΉ 1**.
+    - Shelf file: vol07-problemata-school.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00018 --> **JOHN M. KELLY LIBRARY**.
+    - Shelf file: vol09-ethics-NE-EE-MM.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00019 --> **WORKS OF ARISTOTLE**.
+    - Shelf file: vol02-physics-Hardie-Gaye.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00020 --> **vol12 fragments**.
+    - Shelf file: vol12-fragments.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00038 --> **bigenes**.
+    - Shelf file: worksofaristotle0009wdro\_l1v5\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00039 --> **Pah oat, ¢ j .**. [Source](<https://archive.org/details/worksofaristotleQ002unse_a5k0>).
+    - Shelf file: worksofaristotle0002unse\_a5k0\_djvu.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Internet Archive / Google Books scan; publication year not established from file name or ledger
+- <!-- record:00044 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: physics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00045 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: soul.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00046 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: nicomachaen.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00047 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: athenian\_const.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00048 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: politics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00049 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: parts\_animals.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00050 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: metaphysics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00051 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: history\_anim.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00052 --> **Provided by The Internet Classics Archive.**.
+    - Shelf file: poetics.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+- <!-- record:00054 --> **The "Art" of Rhetoric**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg038.tlg0086.tlg038.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00055 --> **Economics**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg029.tlg0086.tlg029.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00056 --> **Nicomachean Ethics**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg010.tlg0086.tlg010.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00057 --> **Poetics**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg034.tlg0086.tlg034.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00058 --> **Metaphysics**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg025.tlg0086.tlg025.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00059 --> **Eudemian Ethics**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg009.tlg0086.tlg009.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00060 --> **Politics**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg035.tlg0086.tlg035.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00128 --> **Letters**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg0059.tlg036.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00132 --> **Symposium**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg0059.tlg011.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00135 --> **tlg0059.tlg024.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg0059.tlg024.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00136 --> **tlg0059.tlg035.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg0059.tlg035.perseus-eng2.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00149 --> **Geography**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg0099.tlg001.tlg0099.tlg001.perseus-eng4.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00151 --> **Geography (Books 6-14)**. [Source](<https://www.perseus.tufts.edu/>).
+    - Shelf file: tlg0099.tlg001.tlg0099.tlg001.perseus-eng3.xml.
+    - Citation only. The text is not in this repository.
+    - Rights basis: English translation in a Perseus digital edition (CC BY-SA encoding); translation date not established
+- <!-- record:00152 --> **Lives of the Eminent Philosophers/Book V**.
+    - Shelf file: diogenes\_laertius\_book5\_hicks.html.
+    - Citation only. The text is not in this repository.
+    - Rights basis: no provenance on disk establishing public-domain status
+
+## House writings
+
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:02234 --> <!-- house:02234 --> **Gödel likeness: Lectures Answering Russell and Wittgenstein** — Aristotle (working likeness), 2026-12-05. [Read writing](<../house-writings/aristotle/aristotle-lectures/reading/godel.md>).
+    - Shelf file: godel.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02267 --> <!-- house:02267 --> **01 Categories (Κατηγορίαι)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/01-categories.md>).
+    - Shelf file: 01-categories.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02283 --> <!-- house:02283 --> **02 De interpretatione (Περὶ ἑρμηνείας)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/02-de-interpretatione.md>).
+    - Shelf file: 02-de-interpretatione.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02253 --> <!-- house:02253 --> **03 Prior and Posterior Analytics (Ἀναλυτικὰ πρότερα, ὕστερα)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/03-analytics-prior-posterior.md>).
+    - Shelf file: 03-analytics-prior-posterior.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02255 --> <!-- house:02255 --> **04 Topics (Τοπικά)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/04-topics.md>).
+    - Shelf file: 04-topics.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02264 --> <!-- house:02264 --> **05 Sophistical Refutations (Περὶ σοφιστικῶν ἐλέγχων)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/05-sophistical-refutations.md>).
+    - Shelf file: 05-sophistical-refutations.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02252 --> <!-- house:02252 --> **06 Physics (Φυσικὴ ἀκρόασις)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/06-physics.md>).
+    - Shelf file: 06-physics.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02272 --> <!-- house:02272 --> **07 De caelo (Περὶ οὐρανοῦ)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/07-de-caelo.md>).
+    - Shelf file: 07-de-caelo.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02254 --> <!-- house:02254 --> **08 On Generation and Corruption (Περὶ γενέσεως καὶ φθορᾶς)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/08-gen-corr.md>).
+    - Shelf file: 08-gen-corr.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02256 --> <!-- house:02256 --> **09 Meteorology (Μετεωρολογικά)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/09-meteorology.md>).
+    - Shelf file: 09-meteorology.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02269 --> <!-- house:02269 --> **10 De anima (Περὶ ψυχῆς)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/10-de-anima.md>).
+    - Shelf file: 10-de-anima.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02273 --> <!-- house:02273 --> **11 De sensu et sensibilibus (Περὶ αἰσθήσεως καὶ αἰσθητῶν)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/11-de-sensu.md>).
+    - Shelf file: 11-de-sensu.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02277 --> <!-- house:02277 --> **12 De memoria et reminiscentia (Περὶ μνήμης καὶ ἀναμνήσεως)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/12-de-memoria.md>).
+    - Shelf file: 12-de-memoria.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02280 --> <!-- house:02280 --> **13 De somno et vigilia (Περὶ ὕπνου καὶ ἐγρηγόρσεως)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/13-de-somno.md>).
+    - Shelf file: 13-de-somno.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02258 --> <!-- house:02258 --> **14 De insomniis (Περὶ ἐνυπνίων)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/14-de-insomniis.md>).
+    - Shelf file: 14-de-insomniis.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02282 --> <!-- house:02282 --> **15 De divinatione per somnum (Περὶ τῆς καθ’ ὕπνον μαντικῆς)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/15-de-divinatione.md>).
+    - Shelf file: 15-de-divinatione.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02246 --> <!-- house:02246 --> **16 De longitudine et brevitate vitae (Περὶ μακροβιότητος καὶ βραχυβιότητος)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/16-de-longitudine.md>).
+    - Shelf file: 16-de-longitudine.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02241 --> <!-- house:02241 --> **17 De iuventute et senectute (with De vita et morte opening) (Περὶ νεότητος καὶ γήρως)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/17-de-iuventute.md>).
+    - Shelf file: 17-de-iuventute.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02245 --> <!-- house:02245 --> **18 De respiratione (with De vita et morte) (Περὶ ἀναπνοῆς)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/18-de-respiratione.md>).
+    - Shelf file: 18-de-respiratione.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02266 --> <!-- house:02266 --> **19 De spiritu (Περὶ πνεύματος)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/19-de-spiritu.md>).
+    - Shelf file: 19-de-spiritu.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02274 --> <!-- house:02274 --> **20 History of Animals (Περὶ τὰ ζῷα ἱστορίαι)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/20-historia-animalium.md>).
+    - Shelf file: 20-historia-animalium.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02247 --> <!-- house:02247 --> **21 Parts of Animals (Περὶ ζῴων μορίων)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/21-de-partibus-animalium.md>).
+    - Shelf file: 21-de-partibus-animalium.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02281 --> <!-- house:02281 --> **22 De motu animalium (Περὶ ζῴων κινήσεως)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/22-de-motu-animalium.md>).
+    - Shelf file: 22-de-motu-animalium.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02257 --> <!-- house:02257 --> **23 De incessu animalium (Περὶ πορείας ζῴων)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/23-de-incessu-animalium.md>).
+    - Shelf file: 23-de-incessu-animalium.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02259 --> <!-- house:02259 --> **24 Generation of Animals (Περὶ ζῴων γενέσεως)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/24-de-generatione-animalium.md>).
+    - Shelf file: 24-de-generatione-animalium.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02248 --> <!-- house:02248 --> **25 De coloribus (Περὶ χρωμάτων)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/25-de-coloribus.md>).
+    - Shelf file: 25-de-coloribus.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02242 --> <!-- house:02242 --> **26 De audibilibus (Περὶ ἀκουστῶν)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/26-de-audibilibus.md>).
+    - Shelf file: 26-de-audibilibus.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02251 --> <!-- house:02251 --> **27 Physiognomonica (Φυσιογνωμονικά)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/27-physiognomonica.md>).
+    - Shelf file: 27-physiognomonica.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02286 --> <!-- house:02286 --> **28 De plantis (Περὶ φυτῶν)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/28-de-plantis.md>).
+    - Shelf file: 28-de-plantis.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02284 --> <!-- house:02284 --> **29 De mirabilibus auscultationibus (Περὶ θαυμασίων ἀκουσμάτων)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/29-mirabilium-auscultationes.md>).
+    - Shelf file: 29-mirabilium-auscultationes.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02268 --> <!-- house:02268 --> **30 Mechanica (Μηχανικά)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/30-mechanica.md>).
+    - Shelf file: 30-mechanica.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02243 --> <!-- house:02243 --> **31 Problemata (Προβλήματα)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/31-problemata.md>).
+    - Shelf file: 31-problemata.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02265 --> <!-- house:02265 --> **32 De lineis insecabilibus (Περὶ ἀτόμων γραμμῶν)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/32-de-lineis-insecabilibus.md>).
+    - Shelf file: 32-de-lineis-insecabilibus.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02261 --> <!-- house:02261 --> **33 Ventorum situs et nomina (Ἀνέμων θέσεις καὶ προσηγορίαι)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/33-ventorum-situs.md>).
+    - Shelf file: 33-ventorum-situs.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02250 --> <!-- house:02250 --> **34 De Melisso, Xenophane, Gorgia (MXG)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/34-de-melisso-xenophane-gorgia.md>).
+    - Shelf file: 34-de-melisso-xenophane-gorgia.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02263 --> <!-- house:02263 --> **35 Metaphysics (Τὰ μετὰ τὰ φυσικά)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/35-metaphysics.md>).
+    - Shelf file: 35-metaphysics.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02270 --> <!-- house:02270 --> **36 Nicomachean Ethics (Ἠθικὰ Νικομάχεια)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/36-nicomachean-ethics.md>).
+    - Shelf file: 36-nicomachean-ethics.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02260 --> <!-- house:02260 --> **37 Magna Moralia (Ἠθικὰ μεγάλα)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/37-magna-moralia.md>).
+    - Shelf file: 37-magna-moralia.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02249 --> <!-- house:02249 --> **38 Eudemian Ethics (Ἠθικὰ Εὐδήμεια)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/38-eudemian-ethics.md>).
+    - Shelf file: 38-eudemian-ethics.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02278 --> <!-- house:02278 --> **39 De virtutibus et vitiis (Περὶ ἀρετῶν καὶ κακιῶν)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/39-de-virtutibus-et-vitiis.md>).
+    - Shelf file: 39-de-virtutibus-et-vitiis.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02275 --> <!-- house:02275 --> **40 Politics (Πολιτικά)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/40-politics.md>).
+    - Shelf file: 40-politics.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02239 --> <!-- house:02239 --> **41 Oeconomica (Οἰκονομικά)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/41-oeconomica.md>).
+    - Shelf file: 41-oeconomica.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02238 --> <!-- house:02238 --> **42 Rhetoric (Τέχνη ῥητορική)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/42-rhetoric.md>).
+    - Shelf file: 42-rhetoric.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02285 --> <!-- house:02285 --> **43 Poetics (Περὶ ποιητικῆς)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/43-poetics.md>).
+    - Shelf file: 43-poetics.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02271 --> <!-- house:02271 --> **44 Constitution of the Athenians (Ἀθηναίων πολιτεία)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/44-athenaion-politeia.md>).
+    - Shelf file: 44-athenaion-politeia.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02244 --> <!-- house:02244 --> **45 Letters (Ἐπιστολαί)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/45-epistulae.md>).
+    - Shelf file: 45-epistulae.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02276 --> <!-- house:02276 --> **46 Divisiones Aristoteleae (Διαιρέσεις)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/46-divisiones-aristoteleae.md>).
+    - Shelf file: 46-divisiones-aristoteleae.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02279 --> <!-- house:02279 --> **47 De anima, codex E fragments of a different recension (tlg052), variant** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/47-de-anima-codex-E.md>).
+    - Shelf file: 47-de-anima-codex-E.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02240 --> <!-- house:02240 --> **48 Physics VII, alternative text (textus alter), variant recension (tlg054)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/48-physics-vii-textus-alter.md>).
+    - Shelf file: 48-physics-vii-textus-alter.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02237 --> <!-- house:02237 --> **Aristotle · \*On the Archytas\*, arranged as the \*Metaphysics\* {#title}** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/responses/2026-12-11-plato-prh-metaphysics.md>).
+    - Shelf file: 2026-12-11-plato-prh-metaphysics.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02235 --> <!-- house:02235 --> **Aristotle · Prince of Disks, \*On the Archytas\*: second reader's answer to Plato, arranged as the \*Metaphysics\*** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/responses/2026-12-11-plato-prh-metaphysics-v1.md>).
+    - Shelf file: 2026-12-11-plato-prh-metaphysics-v1.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02236 --> <!-- house:02236 --> **Aristotle · Prince of Disks: second reader's critique of \*Archytas, or On the Common Likeness\*** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/responses/2026-12-11-plato-prh-dialogue.md>).
+    - Shelf file: 2026-12-11-plato-prh-dialogue.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02214 --> <!-- house:02214 --> **Categories and Types: Orders, Universes, and \\\*89.16** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/lectures/08-categories-and-types.md>).
+    - Shelf file: 08-categories-and-types.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02211 --> <!-- house:02211 --> **Causes, Chance and Sufficient Reason: Physics II and Parts of Animals IV.2 against the Principle of Sufficient Reason** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/lectures/10-causes-chance-and-sufficient-reason.md>).
+    - Shelf file: 10-causes-chance-and-sufficient-reason.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02262 --> <!-- house:02262 --> **CORRECTIONS from the Greek reading (for whoever maintains rules.md / errata.md / sources-read.md / voice.md)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-likeness/greek-reading/CORRECTIONS.md>).
+    - Shelf file: CORRECTIONS.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02204 --> <!-- house:02204 --> **Error, Correction and the Verdict** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/lectures/12-error-correction-and-the-verdict.md>).
+    - Shelf file: 12-error-correction-and-the-verdict.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02209 --> <!-- house:02209 --> **Existential Import and the Reductio Step: Baroco and Darapti** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/lectures/03-existential-import-and-the-reductio-step.md>).
+    - Shelf file: 03-existential-import-and-the-reductio-step.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02233 --> <!-- house:02233 --> **Feynman likeness: Strike the Word, Run the Check (prologue + ten lectures, 4–5 Dec 2026)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/reading/feynman.md>).
+    - Shelf file: feynman.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02228 --> <!-- house:02228 --> **Leibniz likeness: ten Latin lectures (made by Émilie du Châtelet's workflow)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/reading/leibniz.md>).
+    - Shelf file: leibniz.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02210 --> <!-- house:02210 --> **Mathematical Objects: Against Gödel's Platonism** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/lectures/11-against-godels-platonism.md>).
+    - Shelf file: 11-against-godels-platonism.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02230 --> <!-- house:02230 --> **Newton and Leibniz on the infinitely small (repo \`drewarrowood/newton-leibniz-infinitesimals\`)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/reading/newton-leibniz-dialogue.md>).
+    - Shelf file: newton-leibniz-dialogue.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02213 --> <!-- house:02213 --> **Non-Contradiction and Excluded Middle: Metaphysics Γ against \`bool\_em\`, \`propext\` and \`Classical.em\`** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/lectures/04-non-contradiction-and-excluded-middle.md>).
+    - Shelf file: 04-non-contradiction-and-excluded-middle.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02229 --> <!-- house:02229 --> **Russell likeness: Lectures on Logic and Lean (3–4 Dec 2026)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/reading/russell.md>).
+    - Shelf file: russell.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02207 --> <!-- house:02207 --> **The Continuum Is Not Made of Indivisibles: Physics VI against Fluxions, Fictions and the Hyperreals** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/lectures/07-the-continuum.md>).
+    - Shelf file: 07-the-continuum.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02212 --> <!-- house:02212 --> **The Infinite: Potential and Actual, and Whether an Infinite Whole Is a Number** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/lectures/06-the-infinite.md>).
+    - Shelf file: 06-the-infinite.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02205 --> <!-- house:02205 --> **The Sea Battle and Modality: De Interpretatione 9 beside the Lattice, S5 and Provability Logic** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/lectures/05-the-sea-battle-and-modality.md>).
+    - Shelf file: 05-the-sea-battle-and-modality.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02206 --> <!-- house:02206 --> **The Syllogism by Machine: Figures, Perfection, Reduction, and What a Table Cannot Show** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/lectures/02-the-syllogism-by-machine.md>).
+    - Shelf file: 02-the-syllogism-by-machine.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02231 --> <!-- house:02231 --> **von Neumann likeness: Ten Lectures (Hungarian then English)** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/reading/von-neumann.md>).
+    - Shelf file: von-neumann.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02215 --> <!-- house:02215 --> **What Cannot Be Demonstrated: First Principles, Νοῦς, Gödel's Second Theorem, and Following a Rule** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/lectures/09-first-principles.md>).
+    - Shelf file: 09-first-principles.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02208 --> <!-- house:02208 --> **What Counts as Proof: Demonstration, Dialectic, and What a Kernel Certifies** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/lectures/01-what-counts-as-proof.md>).
+    - Shelf file: 01-what-counts-as-proof.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02232 --> <!-- house:02232 --> **Wittgenstein likeness: Replies on Logic and Lean + the Baroco repo** — Aristotle (working likeness), 2026-12-11. [Read writing](<../house-writings/aristotle/aristotle-lectures/reading/wittgenstein.md>).
+    - Shelf file: wittgenstein.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:02857 --> <!-- house:02857 --> **Chamber I Check — Aristotle · Prince of Disks** — Aristotle (working likeness), 2026-12-12. [Read writing](<../house-writings/aristotle/siddhartha-seed/CHECK-aristotle.md>).
+    - Shelf file: CHECK-aristotle.md.
+    - Rights basis: written by a house likeness bot
+
+## Missing
+
+Works the shelf notes as not yet fetched.
+
+- <!-- missing:00041 --> MISSING as a standalone Greek work file: Posterior Analytics. It is only the second half of tlg001...1st1K-grc2.xml (Ross 1964). The 1837 Bekker file of tlg001 stops at the Prior Analytics. No second Greek fetch was made.

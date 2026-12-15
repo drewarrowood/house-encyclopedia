@@ -1,0 +1,298 @@
+HOUSE ENCYCLOPEDIA PROVENANCE
+Title: PAGE TITLE: Historical Documents - Office of the Historian
+Author: (not recorded)
+Figure: Lyndon B. Johnson
+Card: 4 of Disks · Power
+Date: (not recorded)
+Edition: (not recorded)
+Source URL: (not recorded)
+Refetch URL: https://history.state.gov/historicaldocuments/frus1964-68v01/d273
+Rights: public-domain
+Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
+Catalog SHA-256: 22a0e265ca2d03304818f40a51297511e7ff9092db3f476daa09f3e16fd36e7c
+Fetched SHA-256: 68de143df76ca123404bfccdf297aff1570a08437ddbacb58e858fcb3f98f0b9
+SHA-256 match: no
+Fetch date: 2026-12-15
+Stored form: text extracted from HTML
+Encoding: utf-8
+Note: Fetched bytes do not match the catalog SHA-256. The stored text is the fetched copy.
+END PROVENANCE
+Menu
+
+                        Menu
+
+                                Home
+
+                                Historical Documents
+
+                                        Foreign Relations of the United States
+
+                                    About the
+                                            Foreign Relations Series
+
+                                    Status
+                                        of the Foreign Relations Series
+
+                                    History of the
+                                            Foreign Relations Series
+
+                                    Ebooks Initiative
+
+                                    Quarterly
+                                        Releases
+
+                                Department History
+
+                                    Overview
+
+                                    Biographies
+                                        of the Secretaries of State
+
+                                    Principal Officers and Chiefs of Mission
+
+                                    Travels of
+                                        the Secretary of State
+
+                                    Travels of
+                                        the President
+
+                                    Visits by Foreign Heads
+                                        of State
+
+                                    World War I and the
+                                        Department
+
+                                    Buildings of the
+                                        Department of State
+
+                                    U.S.
+                                        Diplomatic Couriers
+
+                                    U.S.
+                                        Marine Corps
+
+                                Guide to Countries
+
+                                    Guide to Country Recognition and
+                                        Relations
+
+                                    World Wide Diplomatic Archives
+                                        Index
+
+                                More Resources
+
+                                    Browse Resources by Subject Tag
+
+                                    Conferences
+
+                                    Contact Us
+
+                                    Developer Resources & APIs
+
+                                    Educational Resources
+
+                                    Frequently Asked Questions
+
+                                    Key Milestones
+
+                                    Open Government Initiative
+
+                                    A Short History
+                                        of the Department
+
+                                About Us
+
+Home
+
+Historical Documents
+
+Foreign Relations of the United States, 1964–1968, Volume I, Vietnam, 1964
+
+Document 273
+
+Foreign Relations of the United States, 1964–1968, Volume I,
+                    Vietnam, 1964
+
+273. Editorial Note
+
+At 9:25 a.m., August 4, Secretary of Defense McNamara, Deputy Secretary of Defense Vance, and Lieutenant General David A.
+                            Burchinal, Director of the Joint Staff of the JCS, met at the Pentagon. The following account of the
+                            meeting is taken from the August 28 Top Secret chronology of the events
+                            of August 4–5 submitted to the President by McGeorge Bundy on September 4:
+
+“McNamara, Deputy
+                                    Secretary Vance, General
+                                    Burchinal, Colonel Jones, and Admiral Mustin of the Joint Staff
+                                    meet at the Pentagon beginning at 9:25 AM as reports of the
+                                    attack on the destroyers come in. As the situation grows more
+                                    intense, possible levels and time of retaliation are discussed,
+                                    and target folders are examined. High on the list are the PT boats and bases and supporting
+                                        POL installations, but other
+                                    targets such as airfields, industrial complexes and bridges are
+                                    also scrutinized. Captain Miller of the Navy, a mine expert, is
+                                    also asked to join the meeting and the possibility of mining one
+                                    or more of the North Vietnamese important Ports is discussed.
+                                    Here it is pointed out that the mines would have to be brought
+                                    to the carriers from Subic Bay, the Philippines. McNamara orders that mines be
+                                    brought to the carriers as soon as possible. Burchinal informs
+                                        McNamara that a
+                                    retaliatory attack can take place at first light. McNamara, during this time,
+                                    calls the President, informs him that a retaliatory attack is
+                                    being planned, and tells the President that he will call
+                                    Secretary Rusk and Presidential Assistant Bundy to join him in
+                                    preparing a number of options to be presented to the President
+                                    as soon as possible.*
+
+“During these discussions, McNamara develops four options for a sharp
+                                    limited blow and one option for continuous pressure against the
+                                    North Vietnamese. The four options for the sharp limited blow
+                                    are:
+“1. Air strikes against PT boats and their bases.
+
+“2. Air strikes against petroleum
+                                            installations.
+
+“3. Air strikes on bridges.
+
+“4. Air strikes on prestige targets, such as a steel
+                                            plant.
+
+“The option for continuing pressure against the North Vietnamese
+                                    is to mine important ports along their coastline.
+
+“McNamara, about 11:00
+                                    AM, summons Rusk, Bundy,
+                                    and the JCS and they arrive
+                                    shortly thereafter.” Johnson Library, National Security File,
+                                    Vietnam Country File, Gulf of Tonkin Misc. 1964)
+
+The asterisk footnote reads: “McNamara made three calls to the President during this
+                            period at 9:43, 10:53, and 11:06 AM.” For an account of the 9:43 a.m.
+                            call, see U.S. Senate, Committee on Foreign Relations, The U.S.
+                            Government and the Vietnam War, Executive and Legislative Roles and
+                            Relationships, Part 11, 1961–1964 (Washington: U.S. Government Printing
+                            Office, 1974), page 289. Regarding the 11 a.m. call, see Document 275.
+
+Contents
+
+            Preface
+
+            List of Sources
+
+            List of Abbreviations
+
+            List of Persons
+
+            Vietnam
+
+                  I. The Khanh Coup, January 1–31 (Documents 1–27)
+
+                  II. U.S. Assessment of the Khanh Government, February 1–March 4 (Documents 28–69)
+
+                  III. The McNamara-Taylor Mission To Vietnam and the
+                            McNamara Report, March 4–April
+                        3 (Documents 70–107)
+
+                  IV. The Rusk Mission To Vietnam,
+                        April 17–19, and Planning for Pressures Against the North, April 4–May
+                        7 (Documents 108–145)
+
+                  V. The Second McNamara-Taylor Mission To Vietnam And Planning
+                        Discussions, May 8–26 (Documents 146–180)
+
+                  VI. The Second Rusk Visit To Saigon;
+                        The Honolulu Meeting; The De
+                            Gaulle-Ball
+                        Conversation; Seaborn’s Discussions in Hanoi, May 26–June 25 (Documents 181–225)
+
+                  VII. Taylor’s First Month as Ambassador; the Increase in U.S. Advisory
+                        Forces in Vietnam, June 25–July 31 (Documents 226–254)
+
+                  VIII. U.S. Reaction To Events in the Gulf of Tonkin, August 1–10 (Documents 255–308)
+
+                  IX. Changes in the Government of South Vietnam, August 11–September
+                        5 (Documents 309–338)
+
+                  X. Ambassador Taylor’s Visit to Washington, September 6–10 (Documents 339–345)
+
+                  XI. U.S. Efforts To Strengthen the Government of South Vietnam, September
+                        11–October 31 (Documents 346–392)
+
+                  XII. Proceedings of the NSC Working Group on Vietnam, November 1–December
+                        7 (Documents 393–440)
+
+                  XIII. U.S. Response to the Governmental Crisis In South Vietnam, December
+                        8–31 (Documents 441–479)
+
+            Index
+
+Persons
+
+Bundy,
+                            McGeorgeMcNamara, Robert
+                                S.Rusk, DeanVance, Cyrus
+                            R.
+
+Abbreviations & Terms
+
+JCSPOLPT
+
+Historical Documents
+
+About the Foreign Relations Series
+
+Status of the Foreign Relations Series
+
+History of the Foreign Relations Series
+
+Foreign Relations Ebooks
+
+Other Electronic Resources
+
+Guide to Sources on Vietnam, 1969-1975
+
+Citing the Foreign Relations series
+
+Learn more
+
+                                Home
+
+                                Search
+
+                                FAQ
+
+Topics
+
+                                Historical Documents
+
+                                Department History
+
+                                Countries
+
+Contact
+
+                                About Us
+
+                                Contact Us
+
+Policies
+
+                                Accessibility Statement
+
+                                Privacy Policy
+
+                                External Link Policy
+
+                                Copyright
+                                    Information
+
+                                Content Warning
+
+Office of the Historian, Shared Knowledge Services, Bureau of Administration
+
+                                United States Department of
+                                State
+
+                                history@state.gov
+
+Report an issue on this page
