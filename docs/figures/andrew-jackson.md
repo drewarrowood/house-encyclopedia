@@ -8,39 +8,39 @@ Andrew Jackson (1767–1845), Tennessee lawyer, planter, general and seventh Pre
 
 ### Public domain
 
-- <!-- record:00807 --> **Farewell Address | The American Presidency Project**. [Refetch](<https://www.presidency.ucsb.edu/documents/farewell-address-0>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/andrew-jackson/01ddae446815d1e1.txt>).
+- <!-- record:00807 --> **Farewell Address | The American Presidency Project**. [Refetch](<https://www.presidency.ucsb.edu/documents/farewell-address-0>) [Read text](<../../texts/public-domain/andrew-jackson/01ddae446815d1e1.txt>).
     - Shelf file: farewell\_ucsb.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: presidential document of the 18th/19th century (public domain), American Presidency Project copy
-- <!-- record:00809 --> **Africans in America/Part 4/John Ross letter** — 1836. [Refetch](<https://www.pbs.org/wgbh/aia/part4/4h3083t.html>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/andrew-jackson/1e0c272179165d43.txt>).
+- <!-- record:00809 --> **Africans in America/Part 4/John Ross letter** — 1836. [Refetch](<https://www.pbs.org/wgbh/aia/part4/4h3083t.html>) [Read text](<../../texts/public-domain/andrew-jackson/1e0c272179165d43.txt>).
     - Shelf file: ross1836\_pbs.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1836 in file name (before 1931): public domain in the US
-- <!-- record:00812 --> **Veto Message | The American Presidency Project**. [Refetch](<https://www.presidency.ucsb.edu/documents/veto-message-the-house-representatives>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/andrew-jackson/a7fcf16c95f0524d.txt>).
+- <!-- record:00812 --> **Veto Message | The American Presidency Project**. [Refetch](<https://www.presidency.ucsb.edu/documents/veto-message-the-house-representatives>) [Read text](<../../texts/public-domain/andrew-jackson/a7fcf16c95f0524d.txt>).
     - Shelf file: maysville\_ucsb.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: presidential document of the 18th/19th century (public domain), American Presidency Project copy
-- <!-- record:00815 --> **Chief John Ross Protests the Treaty of New Echota (U.S. National Park Service)** — 1836. [Refetch](<https://www.nps.gov/articles/000/protest-treaty-of-new-echota.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/andrew-jackson/67d607d01c3086ea.txt>).
+- <!-- record:00815 --> **Chief John Ross Protests the Treaty of New Echota (U.S. National Park Service)** — 1836. [Refetch](<https://www.nps.gov/articles/000/protest-treaty-of-new-echota.htm>) [Read text](<../../texts/public-domain/andrew-jackson/67d607d01c3086ea.txt>).
     - Shelf file: ross1836\_nps.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1836 in file name (before 1931): public domain in the US
-- <!-- record:00818 --> **loc witherspoon**. [Source](<https://tile.loc.gov/storage-services/service/mss/maj/01065//01065_0057_0059.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/andrew-jackson/432c689603dc567e.txt>).
+- <!-- record:00818 --> **loc witherspoon**. [Source](<https://tile.loc.gov/storage-services/service/mss/maj/01065//01065_0057_0059.xml>) [Read text](<../../texts/public-domain/andrew-jackson/432c689603dc567e.txt>).
     - Shelf file: loc\_witherspoon.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
-- <!-- record:00821 --> **Proclamation 43—Regarding the Nullifying Laws of South Carolina | The American Presidency Project**. [Refetch](<https://www.presidency.ucsb.edu/documents/proclamation-43-regarding-the-nullifying-laws-south-carolina>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/andrew-jackson/a53230dba0112571.txt>).
+- <!-- record:00821 --> **Proclamation 43—Regarding the Nullifying Laws of South Carolina | The American Presidency Project**. [Refetch](<https://www.presidency.ucsb.edu/documents/proclamation-43-regarding-the-nullifying-laws-south-carolina>) [Read text](<../../texts/public-domain/andrew-jackson/a53230dba0112571.txt>).
     - Shelf file: nullif\_ucsb.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: presidential document of the 18th/19th century (public domain), American Presidency Project copy
-- <!-- record:00825 --> **Memorial of the Cherokee Nation, December 1829 | Teach US History** — 1829. [Refetch](<https://www.teachushistory.org/indian-removal/resources/memorial-cherokee-nation-december-1829>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/andrew-jackson/063c763b26b55ade.txt>).
+- <!-- record:00825 --> **Memorial of the Cherokee Nation, December 1829 | Teach US History** — 1829. [Refetch](<https://www.teachushistory.org/indian-removal/resources/memorial-cherokee-nation-december-1829>) [Read text](<../../texts/public-domain/andrew-jackson/063c763b26b55ade.txt>).
     - Shelf file: cher1829memorial\_tush.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1829 in file name (before 1931): public domain in the US
-- <!-- record:00835 --> **Second Annual Message | The American Presidency Project**. [Refetch](<https://www.presidency.ucsb.edu/documents/second-annual-message-3>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/andrew-jackson/3bba6d308516c861.txt>).
+- <!-- record:00835 --> **Second Annual Message | The American Presidency Project**. [Refetch](<https://www.presidency.ucsb.edu/documents/second-annual-message-3>) [Read text](<../../texts/public-domain/andrew-jackson/3bba6d308516c861.txt>).
     - Shelf file: annual2\_ucsb.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: presidential document of the 18th/19th century (public domain), American Presidency Project copy
-- <!-- record:00841 --> **Cherokee Phoenix** — 1830. [Refetch](<https://www.wcu.edu/library/DigitalCollections/CherokeePhoenix/Vol3/no99/address-page-1-column-1a-6a.html>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/andrew-jackson/ae7fac869705f968.txt>).
+- <!-- record:00841 --> **Cherokee Phoenix** — 1830. [Refetch](<https://www.wcu.edu/library/DigitalCollections/CherokeePhoenix/Vol3/no99/address-page-1-column-1a-6a.html>) [Read text](<../../texts/public-domain/andrew-jackson/ae7fac869705f968.txt>).
     - Shelf file: cher1830address\_wcu.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1830 in file name (before 1931): public domain in the US

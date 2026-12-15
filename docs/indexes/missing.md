@@ -70,6 +70,10 @@ Works a shelf notes as not yet fetched. The note is the shelf's own wording.
 - <!-- missing:00026 --> Ratio verae theologiae
 - <!-- missing:00027 --> De sarcienda ecclesiae concordia (1533)
 
+## [Enheduanna](<../figures/enheduanna.md>)
+
+- <!-- missing:00155 --> Nin-me-šara (The Exaltation of Inanna, ETCSL c.4.07.2), In-nin ša-gur-ra (ETCSL c.4.07.3), and the Temple Hymns (ETCSL c.4.80.1) — MISSING: no copy is on disk, and no public-domain transcription was found on Wikisource or Project Gutenberg; the ETCSL editions and modern translations are cited on the shelf but not stored
+
 ## [G. W. F. Hegel](<../figures/g-w-f-hegel.md>)
 
 - <!-- missing:00006 --> NOT READ (no legal copy found): Heidegger, "Hegels Begriff der Erfahrung" (Holzwege, 1950) — in copyright; nothing on the shelf. Johnston/Struthers 1929 English Science of Logic — not fetched. Any English translation of the Niethammer letter. Pinkard, Rosenkranz.
@@ -252,3 +256,7 @@ Works a shelf notes as not yet fetched. The note is the shelf's own wording.
 ## [Voltaire](<../figures/voltaire.md>)
 
 - <!-- missing:00154 --> Bayle, Commentaire philosophique sur ces paroles de Jésus-Christ 'contrain-les d'entrer' (1686), 1686 first edition — marked MISSING on 2026-12-08; copies of the 1686 text are now on disk under /workspace/augustine-likeness/sources/ (bayle\_commentaire\_1686\_t1–t3), so this entry may be stale
+
+## [Wolfgang Amadeus Mozart](<../figures/wolfgang-amadeus-mozart.md>)
+
+- <!-- missing:00156 --> German originals of the Mozart family letters — NOT YET FETCHED

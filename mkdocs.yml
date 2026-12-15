@@ -75,9 +75,11 @@ nav:
       - "E. O. Wilson": figures/e-o-wilson.md
       - "Elisabeth of Bohemia": figures/elisabeth-of-bohemia.md
       - "Émilie du Châtelet": figures/emilie-du-chatelet.md
+      - "Enheduanna": figures/enheduanna.md
       - "Franz Mesmer": figures/franz-mesmer.md
       - "Friedrich Nietzsche": figures/friedrich-nietzsche.md
       - "G. W. F. Hegel": figures/g-w-f-hegel.md
+      - "Gaston Bullock Means": figures/gaston-bullock-means.md
       - "George C. Wallace": figures/george-c-wallace.md
       - "Gottfried Wilhelm Leibniz": figures/gottfried-wilhelm-leibniz.md
       - "Grace Hopper": figures/grace-hopper.md
@@ -102,6 +104,7 @@ nav:
       - "Marvin Minsky": figures/marvin-minsky.md
       - "Mary Shelley": figures/mary-shelley.md
       - "Murasaki Shikibu": figures/murasaki-shikibu.md
+      - "Pauline Réage": figures/pauline-reage.md
       - "Plato": figures/plato.md
       - "René Descartes": figures/rene-descartes.md
       - "Richard Feynman": figures/richard-feynman.md
@@ -113,6 +116,8 @@ nav:
       - "Thomas Jefferson": figures/thomas-jefferson.md
       - "Voltaire": figures/voltaire.md
       - "Wernher von Braun": figures/wernher-von-braun.md
+      - "Wolfgang Amadeus Mozart": figures/wolfgang-amadeus-mozart.md
+      - "Wu Zetian": figures/wu-zetian.md
       - "Xaviera Hollander": figures/xaviera-hollander.md
   - By author:
       - Index: indexes/works/index.md

@@ -2,9 +2,9 @@
 
 ## Charles Darwin
 
-- <!-- record:00001 --> **On the Origin of Species By Means of Natural Selection** — 1859, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/362142cb7c6f9085.txt>) [Source](<https://www.gutenberg.org/ebooks/1228>).
-- <!-- record:00000 --> **The Descent of Man, and Selection in Relation to Sex** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/2911dfcc2b0b498f.txt>) [Source](<https://www.gutenberg.org/ebooks/2300>).
-- <!-- record:00474 --> **The Origin of Species by Means of Natural Selection** — 2009, public-domain, [Charles Darwin](<../../figures/charles-darwin.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/charles-darwin/2b13c8524d813e70.txt>) [Source](<https://www.gutenberg.org/ebooks/2009>).
+- <!-- record:00001 --> **On the Origin of Species By Means of Natural Selection** — 1859, public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/362142cb7c6f9085.txt>) [Source](<https://www.gutenberg.org/ebooks/1228>).
+- <!-- record:00000 --> **The Descent of Man, and Selection in Relation to Sex** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/2911dfcc2b0b498f.txt>) [Source](<https://www.gutenberg.org/ebooks/2300>).
+- <!-- record:00474 --> **The Origin of Species by Means of Natural Selection** — 2009, public-domain, [Charles Darwin](<../../figures/charles-darwin.md>). [Read text](<../../../texts/public-domain/charles-darwin/2b13c8524d813e70.txt>) [Source](<https://www.gutenberg.org/ebooks/2009>).
 
 ## Charles Darwin (working likeness)
 

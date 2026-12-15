@@ -12,23 +12,23 @@ Desiderius Erasmus of Rotterdam (c.1466–1536), humanist scholar, editor of the
     - Shelf file: la-ep.txt.
     - Refetch URL returned HTTP 404.
     - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
-- <!-- record:00493 --> **Eramus: The Praise of Folly**. [Refetch](<https://www.thelatinlibrary.com/erasmus/moriae.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/2a28b9fb54a7d81d.txt>).
+- <!-- record:00493 --> **Eramus: The Praise of Folly**. [Refetch](<https://www.thelatinlibrary.com/erasmus/moriae.shtml>) [Read text](<../../texts/public-domain/desiderius-erasmus/2a28b9fb54a7d81d.txt>).
     - Shelf file: la-moriae.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
-- <!-- record:00495 --> **Erasmus: Institutio**. [Source](<https://www.thelatinlibrary.com/erasmus/inst.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/6a2ab6f66e42378f.txt>).
+- <!-- record:00495 --> **Erasmus: Institutio**. [Source](<https://www.thelatinlibrary.com/erasmus/inst.shtml>) [Read text](<../../texts/public-domain/desiderius-erasmus/6a2ab6f66e42378f.txt>).
     - Shelf file: la-inst.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00496 --> **Eramus: Querela Pacis**. [Refetch](<https://www.thelatinlibrary.com/erasmus/querela.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/e6f1b835b03867db.txt>).
+- <!-- record:00496 --> **Eramus: Querela Pacis**. [Refetch](<https://www.thelatinlibrary.com/erasmus/querela.shtml>) [Read text](<../../texts/public-domain/desiderius-erasmus/e6f1b835b03867db.txt>).
     - Shelf file: la-querela.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
-- <!-- record:00497 --> **UT Back-in-Print Service** — 1908. [Source](<https://archive.org/details/ciceronianusorad00erasuoft>) [Refetch](<https://archive.org/download/ciceronianusorad00erasuoft/ciceronianusorad00erasuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/8b322e72a75c9d19.txt>).
+- <!-- record:00497 --> **UT Back-in-Print Service** — 1908. [Source](<https://archive.org/details/ciceronianusorad00erasuoft>) [Refetch](<https://archive.org/download/ciceronianusorad00erasuoft/ciceronianusorad00erasuoft_djvu.txt>) [Read text](<../../texts/public-domain/desiderius-erasmus/8b322e72a75c9d19.txt>).
     - Shelf file: ia-ciceronianus-scott-1908.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1908 in file name (before 1931): public domain in the US
-- <!-- record:00498 --> **ENCHIRIDION MILITIS CHRISTIANI** — 1905. [Source](<https://archive.org/details/bookcalledinlati00erasuoft>) [Refetch](<https://archive.org/download/bookcalledinlati00erasuoft/bookcalledinlati00erasuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/354502710cbd31a7.txt>).
+- <!-- record:00498 --> **ENCHIRIDION MILITIS CHRISTIANI** — 1905. [Source](<https://archive.org/details/bookcalledinlati00erasuoft>) [Refetch](<https://archive.org/download/bookcalledinlati00erasuoft/bookcalledinlati00erasuoft_djvu.txt>) [Read text](<../../texts/public-domain/desiderius-erasmus/354502710cbd31a7.txt>).
     - Shelf file: ia-enchiridion-1905.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1905 in file name (before 1931): public domain in the US
@@ -36,11 +36,11 @@ Desiderius Erasmus of Rotterdam (c.1466–1536), humanist scholar, editor of the
     - Shelf file: ia-enchiridion-la-1523.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1523 in file name (before 1931): public domain in the US
-- <!-- record:00501 --> **Digitized by tine Internet Arciiive** — 1917. [Source](<https://archive.org/details/complaintofpeace00eras>) [Refetch](<https://archive.org/download/complaintofpeace00eras/complaintofpeace00eras_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/14f9cd027bd332b3.txt>).
+- <!-- record:00501 --> **Digitized by tine Internet Arciiive** — 1917. [Source](<https://archive.org/details/complaintofpeace00eras>) [Refetch](<https://archive.org/download/complaintofpeace00eras/complaintofpeace00eras_djvu.txt>) [Read text](<../../texts/public-domain/desiderius-erasmus/14f9cd027bd332b3.txt>).
     - Shelf file: ia-complaint-1917.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1917 in file name (before 1931): public domain in the US
-- <!-- record:00503 --> **Eramus: Querela Pacis**. [Source](<https://www.thelatinlibrary.com/erasmus/querela.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/0545bdb960637f60.txt>).
+- <!-- record:00503 --> **Eramus: Querela Pacis**. [Source](<https://www.thelatinlibrary.com/erasmus/querela.shtml>) [Read text](<../../texts/public-domain/desiderius-erasmus/0545bdb960637f60.txt>).
     - Shelf file: la-querela.fold.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
@@ -48,27 +48,27 @@ Desiderius Erasmus of Rotterdam (c.1466–1536), humanist scholar, editor of the
     - Shelf file: la-coll.txt.
     - Refetch URL returned HTTP 404.
     - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
-- <!-- record:00505 --> **Eramus: The Praise of Folly**. [Source](<https://www.thelatinlibrary.com/erasmus/moriae.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/837b68e01a8a6809.txt>).
+- <!-- record:00505 --> **Eramus: The Praise of Folly**. [Source](<https://www.thelatinlibrary.com/erasmus/moriae.shtml>) [Read text](<../../texts/public-domain/desiderius-erasmus/837b68e01a8a6809.txt>).
     - Shelf file: la-moriae.fold.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00506 --> **Cicero: Philippic XIII**. [Refetch](<https://www.thelatinlibrary.com/cicero/phil13.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/ce955446a037203c.txt>).
+- <!-- record:00506 --> **Cicero: Philippic XIII**. [Refetch](<https://www.thelatinlibrary.com/cicero/phil13.shtml>) [Read text](<../../texts/public-domain/desiderius-erasmus/ce955446a037203c.txt>).
     - Shelf file: phil13.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: classical/Latin text (The Latin Library transcription style); the text itself is public domain
-- <!-- record:00507 --> **Cicero: Philippic VII**. [Source](<https://www.thelatinlibrary.com/cicero/phil7.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/0d0084a8653b0748.txt>).
+- <!-- record:00507 --> **Cicero: Philippic VII**. [Source](<https://www.thelatinlibrary.com/cicero/phil7.shtml>) [Read text](<../../texts/public-domain/desiderius-erasmus/0d0084a8653b0748.txt>).
     - Shelf file: phil7.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00508 --> **Cicero: ad Familiares VI**. [Source](<https://www.thelatinlibrary.com/cicero/fam6.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/0de74320965ad14b.txt>).
+- <!-- record:00508 --> **Cicero: ad Familiares VI**. [Source](<https://www.thelatinlibrary.com/cicero/fam6.shtml>) [Read text](<../../texts/public-domain/desiderius-erasmus/0de74320965ad14b.txt>).
     - Shelf file: fam6.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00509 --> **Cicero: Philippic II**. [Source](<https://www.thelatinlibrary.com/cicero/phil2.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/0fa9abfcd7749b1a.txt>).
+- <!-- record:00509 --> **Cicero: Philippic II**. [Source](<https://www.thelatinlibrary.com/cicero/phil2.shtml>) [Read text](<../../texts/public-domain/desiderius-erasmus/0fa9abfcd7749b1a.txt>).
     - Shelf file: phil2.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00510 --> **Cicero: ad Atticum VII**. [Source](<https://www.thelatinlibrary.com/cicero/att7.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/desiderius-erasmus/7b80e4101d246f03.txt>).
+- <!-- record:00510 --> **Cicero: ad Atticum VII**. [Source](<https://www.thelatinlibrary.com/cicero/att7.shtml>) [Read text](<../../texts/public-domain/desiderius-erasmus/7b80e4101d246f03.txt>).
     - Shelf file: att7.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)

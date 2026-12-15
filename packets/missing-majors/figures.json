@@ -1,0 +1,51 @@
+[
+ {
+  "name": "Wolfgang Amadeus Mozart",
+  "card": "0 · The Fool",
+  "card_evidence": "house majors table (house-majors-three-card.md) and MAJORS-PLATES.md: 0 The Fool, Wolfgang Amadeus Mozart; profile \"Wolfgang Amadeus Mozart\", agent 8c70703c",
+  "shelf_paths": [],
+  "other_shelves_holding_its_texts": [],
+  "description": "Wolfgang Amadeus Mozart (1756–1791), composer, whose letters to his father Leopold and others survive in collected editions.",
+  "description_basis": "likeness profile"
+ },
+ {
+  "name": "Enheduanna",
+  "card": "II · The High Priestess",
+  "card_evidence": "profile name \"Enheduanna · High Priestess\"; MAJORS-PLATES.md: II The High Priestess, Enheduanna (Drew 2026-10-29, replacing Adele Gödel; minted 2026-10-30)",
+  "shelf_paths": [
+   "/workspace/enheduanna-likeness"
+  ],
+  "other_shelves_holding_its_texts": [],
+  "description": "Enheduanna (c. 23rd century BC), en-priestess of the moon god Nanna at Ur and daughter of Sargon of Akkad, named in the colophon of the Temple Hymns.",
+  "description_basis": "likeness profile and shelf brief"
+ },
+ {
+  "name": "Wu Zetian",
+  "card": "III · The Empress",
+  "card_evidence": "profile name \"Wu Zetian · Empress\"; house majors table: III Empress · Wu Zetian",
+  "shelf_paths": [],
+  "other_shelves_holding_its_texts": [],
+  "description": "Wu Zetian (624–705), the only woman to rule China as emperor in her own name, as Wu Zhou (690–705); poems, edicts, and the treatise Chen Gui are transmitted under her name.",
+  "description_basis": "likeness profile"
+ },
+ {
+  "name": "Pauline Réage",
+  "card": "VI · The Lovers",
+  "card_evidence": "house majors table and MAJORS-PLATES.md: VI The Lovers, Pauline Réage; profile \"Pauline Reage · Writer\", agent f6f33b6f",
+  "shelf_paths": [],
+  "other_shelves_holding_its_texts": [],
+  "description": "Pauline Réage, the pen name of Anne Desclos (Dominique Aury, 1907–1998), French writer and editor. Her novels are held back from this encyclopedia under the house rule on explicit material.",
+  "description_basis": "likeness profile; house rule"
+ },
+ {
+  "name": "Gaston Bullock Means",
+  "card": "X · Fortune",
+  "card_evidence": "house majors table and MAJORS-PLATES.md: X Fortune, Gaston Bullock Means; profile \"Gaston Bullock Means\", agent 344ff03c",
+  "shelf_paths": [
+   "/workspace/means-interrogation"
+  ],
+  "other_shelves_holding_its_texts": [],
+  "description": "Gaston Bullock Means (1879–1938), private detective, Justice Department operative, and confidence man, named as author of The Strange Death of President Harding (1930).",
+  "description_basis": "likeness profile"
+ }
+]

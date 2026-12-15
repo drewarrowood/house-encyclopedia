@@ -8,7 +8,7 @@ Kurt Gödel (1906–1978), logician known for the completeness theorem, the inco
 
 ### Public domain
 
-- <!-- record:00645 --> **Australasian Journal of Logic** — 1928. [Source](<https://ojs.victoria.ac.nz/ajl/article/download/8098/8395/14809>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/kurt-godel/3846f0ab4b7abcca.txt>).
+- <!-- record:00645 --> **Australasian Journal of Logic** — 1928. [Source](<https://ojs.victoria.ac.nz/ajl/article/download/8098/8395/14809>) [Read text](<../../texts/public-domain/kurt-godel/3846f0ab4b7abcca.txt>).
     - Shelf file: orlov1928-ajl.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1928 in file name (before 1931): public domain in the US

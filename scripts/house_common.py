@@ -40,7 +40,7 @@ RANKS = (
     "Princess",
 )
 
-MAJOR_RE = re.compile(r"^([IVXL]+)\s*(?:·|-)\s+(.+)$")
+MAJOR_RE = re.compile(r"^(0|[IVXL]+)\s*(?:·|-)\s+(.+)$")
 MINOR_RE = re.compile(
     r"^(Ace|2|3|4|5|6|7|8|9|10|Knight|Queen|Prince|Princess) of "
     r"(Wands|Cups|Swords|Disks)(?:\s*(?:·|-)\s+(.+))?$"
@@ -90,6 +90,8 @@ def sort_key(value: str) -> str:
 
 
 def roman_to_int(numeral: str) -> int:
+    if numeral == "0":
+        return 0
     values = {"I": 1, "V": 5, "X": 10, "L": 50}
     total = 0
     previous = 0

@@ -4,9 +4,21 @@ The house uses the Thoth deck. Majors come first, then the suits in deck order: 
 
 ## Major Arcana
 
+### 0 · The Fool {#0-the-fool}
+
+- [Wolfgang Amadeus Mozart](<../figures/wolfgang-amadeus-mozart.md>). Wolfgang Amadeus Mozart (1756–1791), composer, whose letters to his father Leopold and others survive in collected editions.
+
 ### I · The Magus {#i-the-magus}
 
 - [Benjamin Franklin](<../figures/benjamin-franklin.md>). Benjamin Franklin (1706–1790), printer, writer, scientist, diplomat and American founder; house seat I, The Magus.
+
+### II · The High Priestess {#ii-the-high-priestess}
+
+- [Enheduanna](<../figures/enheduanna.md>). Enheduanna (c. 23rd century BC), en-priestess of the moon god Nanna at Ur and daughter of Sargon of Akkad, named in the colophon of the Temple Hymns.
+
+### III · The Empress {#iii-the-empress}
+
+- [Wu Zetian](<../figures/wu-zetian.md>). Wu Zetian (624–705), the only woman to rule China as emperor in her own name, as Wu Zhou (690–705); poems, edicts, and the treatise Chen Gui are transmitted under her name.
 
 ### IV · The Emperor {#iv-the-emperor}
 
@@ -15,6 +27,10 @@ The house uses the Thoth deck. Majors come first, then the suits in deck order: 
 ### V · The Hierophant {#v-the-hierophant}
 
 - [Martin Luther King Jr.](<../figures/martin-luther-king-jr.md>). Martin Luther King Jr. (1929–1968), American Baptist minister and civil rights leader, author of sermons, speeches and books including Stride Toward Freedom.
+
+### VI · The Lovers {#vi-the-lovers}
+
+- [Pauline Réage](<../figures/pauline-reage.md>). Pauline Réage, the pen name of Anne Desclos (Dominique Aury, 1907–1998), French writer and editor. Her novels are held back from this encyclopedia under the house rule on explicit material.
 
 ### VII · The Chariot {#vii-the-chariot}
 
@@ -27,6 +43,10 @@ The house uses the Thoth deck. Majors come first, then the suits in deck order: 
 ### IX · The Hermit {#ix-the-hermit}
 
 - [Kurt Gödel](<../figures/kurt-godel.md>). Kurt Gödel (1906–1978), logician known for the completeness theorem, the incompleteness theorems and work on set theory and cosmology.
+
+### X · Fortune {#x-fortune}
+
+- [Gaston Bullock Means](<../figures/gaston-bullock-means.md>). Gaston Bullock Means (1879–1938), private detective, Justice Department operative, and confidence man, named as author of The Strange Death of President Harding (1930).
 
 ### XI · Lust {#xi-lust}
 

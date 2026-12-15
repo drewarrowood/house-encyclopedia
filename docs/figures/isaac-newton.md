@@ -8,7 +8,7 @@ Isaac Newton (1642–1727), English mathematician and natural philosopher, autho
 
 ### Public domain
 
-- <!-- record:01610 --> **THE LIBRARY** — 1730. [Source](<https://www.gutenberg.org/ebooks/33504>) [Refetch](<https://www.gutenberg.org/cache/epub/33504/pg33504.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/isaac-newton/3b488f8c1b6ec5a7.txt>).
+- <!-- record:01610 --> **THE LIBRARY** — 1730. [Source](<https://www.gutenberg.org/ebooks/33504>) [Refetch](<https://www.gutenberg.org/cache/epub/33504/pg33504.txt>) [Read text](<../../texts/public-domain/isaac-newton/3b488f8c1b6ec5a7.txt>).
     - Shelf file: ia-opticksortreatis1730newt.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text (eBook #33504); Gutenberg distributes public-domain texts in the US
@@ -16,7 +16,7 @@ Isaac Newton (1642–1727), English mathematician and natural philosopher, autho
     - Shelf file: motte1729-definitions.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
-- <!-- record:01615 --> **ia-universalarithm00hallgoog.txt**. [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720>) [Refetch](<https://archive.org/download/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/isaac-newton/3b0d06a3d166a830.txt>).
+- <!-- record:01615 --> **ia-universalarithm00hallgoog.txt**. [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720>) [Refetch](<https://archive.org/download/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/3b0d06a3d166a830.txt>).
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
 - <!-- record:01617 --> **Section I** — 1729.
@@ -31,19 +31,19 @@ Isaac Newton (1642–1727), English mathematician and natural philosopher, autho
     - Shelf file: motte1729-title.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
-- <!-- record:01622 --> **ISAACI NEW TONE Ey. Aur** — 1729. [Source](<https://archive.org/details/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729>) [Refetch](<https://archive.org/download/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/isaac-newton/f5d598ad9a074688.txt>).
+- <!-- record:01622 --> **ISAACI NEW TONE Ey. Aur** — 1729. [Source](<https://archive.org/details/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729>) [Refetch](<https://archive.org/download/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729/bim_eighteenth-century_lecitiones-opticae-is_newton-sir-isaac_1729_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/f5d598ad9a074688.txt>).
     - Shelf file: ia-bim\_eighteenth-century\_lecitiones-opticae-is\_newton-sir-isaac\_1729.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
-- <!-- record:01626 --> **Arithmetica Unroerſaks ;** — 1707. [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707>) [Refetch](<https://archive.org/download/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/isaac-newton/792712a6f8e31cb6.txt>).
+- <!-- record:01626 --> **Arithmetica Unroerſaks ;** — 1707. [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707>) [Refetch](<https://archive.org/download/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/792712a6f8e31cb6.txt>).
     - Shelf file: ia-bim\_eighteenth-century\_arithmetica-universalis\_newton-sir-isaac\_1707.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1707 in file name (before 1931): public domain in the US
-- <!-- record:01631 --> **ia bim eighteenth century analysis per quantum se newton sir isaac 1745** — 1745. [Source](<https://archive.org/details/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745>) [Refetch](<https://archive.org/download/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/isaac-newton/1b01126e284ea649.txt>).
+- <!-- record:01631 --> **ia bim eighteenth century analysis per quantum se newton sir isaac 1745** — 1745. [Source](<https://archive.org/details/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745>) [Refetch](<https://archive.org/download/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745/bim_eighteenth-century_analysis-per-quantum-se_newton-sir-isaac_1745_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/1b01126e284ea649.txt>).
     - Shelf file: ia-bim\_eighteenth-century\_analysis-per-quantum-se\_newton-sir-isaac\_1745.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1745 in file name (before 1931): public domain in the US
-- <!-- record:01634 --> **Collection of PAP E RS, /** — 1717. [Source](<https://archive.org/details/bim_eighteenth-century_a-collection-of-papers-_1717>) [Refetch](<https://archive.org/download/bim_eighteenth-century_a-collection-of-papers-_1717/bim_eighteenth-century_a-collection-of-papers-_1717_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/isaac-newton/6c2cd7253a60c7d1.txt>).
+- <!-- record:01634 --> **Collection of PAP E RS, /** — 1717. [Source](<https://archive.org/details/bim_eighteenth-century_a-collection-of-papers-_1717>) [Refetch](<https://archive.org/download/bim_eighteenth-century_a-collection-of-papers-_1717/bim_eighteenth-century_a-collection-of-papers-_1717_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/6c2cd7253a60c7d1.txt>).
     - Shelf file: ia-bim\_eighteenth-century\_a-collection-of-papers-\_1717.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1717 in file name (before 1931): public domain in the US
@@ -51,14 +51,14 @@ Isaac Newton (1642–1727), English mathematician and natural philosopher, autho
     - Shelf file: motte1729-III-rules.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
-- <!-- record:01640 --> **ia-bim\_eighteenth-century\_philosophiae-naturalis-p\_newton-sir-isaac\_1726.txt** — 1726. [Source](<https://archive.org/details/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726>) [Refetch](<https://archive.org/download/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/isaac-newton/9504cb36ba9f865d.txt>).
+- <!-- record:01640 --> **ia-bim\_eighteenth-century\_philosophiae-naturalis-p\_newton-sir-isaac\_1726.txt** — 1726. [Source](<https://archive.org/details/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726>) [Refetch](<https://archive.org/download/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726/bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/9504cb36ba9f865d.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1726 in file name (before 1931): public domain in the US
-- <!-- record:01644 --> **Opticks** — Isaac Newton. [Source](<https://www.gutenberg.org/ebooks/33504>) [Refetch](<https://www.gutenberg.org/cache/epub/33504/pg33504.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/isaac-newton/f414e0966f5d37ea.txt>).
+- <!-- record:01644 --> **Opticks** — Isaac Newton. [Source](<https://www.gutenberg.org/ebooks/33504>) [Refetch](<https://www.gutenberg.org/cache/epub/33504/pg33504.txt>) [Read text](<../../texts/public-domain/isaac-newton/f414e0966f5d37ea.txt>).
     - Shelf file: gutenberg-opticks-33504.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text (eBook #33504); Gutenberg distributes public-domain texts in the US
-- <!-- record:01647 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**. [Source](<https://la.wikisource.org/wiki/Philosophiae_Naturalis_Principia_Mathematica/Liber_III>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/isaac-newton/0fcb75be098e358b.txt>).
+- <!-- record:01647 --> **Isaacus NewtonusPhilosophiae Naturalis Principia Mathematica01687**. [Source](<https://la.wikisource.org/wiki/Philosophiae_Naturalis_Principia_Mathematica/Liber_III>) [Read text](<../../texts/public-domain/isaac-newton/0fcb75be098e358b.txt>).
     - Shelf file: latin-III.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
@@ -70,7 +70,7 @@ Isaac Newton (1642–1727), English mathematician and natural philosopher, autho
     - Shelf file: motte1729-preface.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
-- <!-- record:01653 --> **ia bim eighteenth century arithmetica universalis newton sir isaac 1720** — 1720. [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720>) [Refetch](<https://archive.org/download/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/isaac-newton/50e9b4b2cb728b35.txt>).
+- <!-- record:01653 --> **ia bim eighteenth century arithmetica universalis newton sir isaac 1720** — 1720. [Source](<https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720>) [Refetch](<https://archive.org/download/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1720_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/50e9b4b2cb728b35.txt>).
     - Shelf file: ia-bim\_eighteenth-century\_arithmetica-universalis\_newton-sir-isaac\_1720.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1720 in file name (before 1931): public domain in the US
@@ -82,7 +82,7 @@ Isaac Newton (1642–1727), English mathematician and natural philosopher, autho
     - Shelf file: motte1729-general-scholium.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
-- <!-- record:01662 --> **Philosophiae Naturalis Principia Mathematica** — Isaac Newton. [Refetch](<http://www.pgdp.net>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/isaac-newton/2eacda794d5cd6f6.txt>).
+- <!-- record:01662 --> **Philosophiae Naturalis Principia Mathematica** — Isaac Newton. [Refetch](<http://www.pgdp.net>) [Read text](<../../texts/public-domain/isaac-newton/2eacda794d5cd6f6.txt>).
     - Shelf file: latin-frons.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
@@ -94,7 +94,7 @@ Isaac Newton (1642–1727), English mathematician and natural philosopher, autho
     - Shelf file: motte1729-I-1.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1729 in file name (before 1931): public domain in the US
-- <!-- record:01671 --> **ia bim eighteenth century lectiones opticae engli newton sir isaac 1728** — 1728. [Source](<https://archive.org/details/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728>) [Refetch](<https://archive.org/download/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/isaac-newton/6d34fc02ea51de1c.txt>).
+- <!-- record:01671 --> **ia bim eighteenth century lectiones opticae engli newton sir isaac 1728** — 1728. [Source](<https://archive.org/details/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728>) [Refetch](<https://archive.org/download/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728/bim_eighteenth-century_lectiones-opticae-engli_newton-sir-isaac_1728_djvu.txt>) [Read text](<../../texts/public-domain/isaac-newton/6d34fc02ea51de1c.txt>).
     - Shelf file: ia-bim\_eighteenth-century\_lectiones-opticae-engli\_newton-sir-isaac\_1728.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1728 in file name (before 1931): public domain in the US

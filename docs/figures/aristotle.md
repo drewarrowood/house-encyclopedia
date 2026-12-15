@@ -8,19 +8,19 @@ Aristotle of Stagira (384–322 BCE), pupil of Plato and founder of the Lyceum, 
 
 ### Public domain
 
-- <!-- record:00000 --> **The Descent of Man, and Selection in Relation to Sex** — Charles Darwin. [Source](<https://www.gutenberg.org/ebooks/2300>) [Refetch](<https://www.gutenberg.org/cache/epub/2300/pg2300.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/2911dfcc2b0b498f.txt>).
+- <!-- record:00000 --> **The Descent of Man, and Selection in Relation to Sex** — Charles Darwin. [Source](<https://www.gutenberg.org/ebooks/2300>) [Refetch](<https://www.gutenberg.org/cache/epub/2300/pg2300.txt>) [Read text](<../../texts/public-domain/aristotle/2911dfcc2b0b498f.txt>).
     - Shelf file: descent-of-man-gutenberg2300.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #2300); Gutenberg distributes public-domain texts in the US
-- <!-- record:00001 --> **On the Origin of Species By Means of Natural Selection** — Charles Darwin, 1859. [Source](<https://www.gutenberg.org/ebooks/1228>) [Refetch](<https://www.gutenberg.org/cache/epub/1228/pg1228.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/362142cb7c6f9085.txt>).
+- <!-- record:00001 --> **On the Origin of Species By Means of Natural Selection** — Charles Darwin, 1859. [Source](<https://www.gutenberg.org/ebooks/1228>) [Refetch](<https://www.gutenberg.org/cache/epub/1228/pg1228.txt>) [Read text](<../../texts/public-domain/aristotle/362142cb7c6f9085.txt>).
     - Shelf file: origin-1859-gutenberg1228.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #1228); Gutenberg distributes public-domain texts in the US
-- <!-- record:00002 --> **The Athenian Constitution** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/26095>) [Refetch](<https://www.gutenberg.org/cache/epub/26095/pg26095.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/e7b95d4d2fe35c1f.txt>).
+- <!-- record:00002 --> **The Athenian Constitution** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/26095>) [Refetch](<https://www.gutenberg.org/cache/epub/26095/pg26095.txt>) [Read text](<../../texts/public-domain/aristotle/e7b95d4d2fe35c1f.txt>).
     - Shelf file: athenian-constitution-BC.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #26095); Gutenberg distributes public-domain texts in the US
-- <!-- record:00003 --> **Politics: A Treatise on Government** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/6762>) [Refetch](<https://www.gutenberg.org/cache/epub/6762/pg6762.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/4b5f5d1bc2859780.txt>).
+- <!-- record:00003 --> **Politics: A Treatise on Government** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/6762>) [Refetch](<https://www.gutenberg.org/cache/epub/6762/pg6762.txt>) [Read text](<../../texts/public-domain/aristotle/4b5f5d1bc2859780.txt>).
     - Shelf file: politics-A.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #6762); Gutenberg distributes public-domain texts in the US
@@ -28,19 +28,19 @@ Aristotle of Stagira (384–322 BCE), pupil of Plato and founder of the Lyceum, 
     - Shelf file: parts-of-animals-Ogle-1882-A.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1882 in file name (before 1931): public domain in the US
-- <!-- record:00005 --> **The Nicomachean ethics of Aristotle** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/8438>) [Refetch](<https://www.gutenberg.org/cache/epub/8438/pg8438.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/a68264a6537bb58b.txt>).
+- <!-- record:00005 --> **The Nicomachean ethics of Aristotle** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/8438>) [Refetch](<https://www.gutenberg.org/cache/epub/8438/pg8438.txt>) [Read text](<../../texts/public-domain/aristotle/a68264a6537bb58b.txt>).
     - Shelf file: nicomachean-ethics-A.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #8438); Gutenberg distributes public-domain texts in the US
-- <!-- record:00006 --> **The Poetics of Aristotle** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/1974>) [Refetch](<https://www.gutenberg.org/cache/epub/1974/pg1974.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/3d0100ec20b93c81.txt>).
+- <!-- record:00006 --> **The Poetics of Aristotle** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/1974>) [Refetch](<https://www.gutenberg.org/cache/epub/1974/pg1974.txt>) [Read text](<../../texts/public-domain/aristotle/3d0100ec20b93c81.txt>).
     - Shelf file: poetics-A.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #1974); Gutenberg distributes public-domain texts in the US
-- <!-- record:00007 --> **The Categories** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/2412>) [Refetch](<https://www.gutenberg.org/cache/epub/2412/pg2412.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/6f72c36779ee90b0.txt>).
+- <!-- record:00007 --> **The Categories** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/2412>) [Refetch](<https://www.gutenberg.org/cache/epub/2412/pg2412.txt>) [Read text](<../../texts/public-domain/aristotle/6f72c36779ee90b0.txt>).
     - Shelf file: categories-A.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #2412); Gutenberg distributes public-domain texts in the US
-- <!-- record:00008 --> **Aristotle's History of Animals** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/59058>) [Refetch](<https://www.gutenberg.org/cache/epub/59058/pg59058.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/44c371cec84aa3c1.txt>).
+- <!-- record:00008 --> **Aristotle's History of Animals** — Aristotle. [Source](<https://www.gutenberg.org/ebooks/59058>) [Refetch](<https://www.gutenberg.org/cache/epub/59058/pg59058.txt>) [Read text](<../../texts/public-domain/aristotle/44c371cec84aa3c1.txt>).
     - Shelf file: history-of-animals-mixed.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #59058); Gutenberg distributes public-domain texts in the US
@@ -52,331 +52,331 @@ Aristotle of Stagira (384–322 BCE), pupil of Plato and founder of the Lyceum, 
     - Shelf file: diogenes-laertius-V.1-35-Hicks-1925-englishonly.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1925 in file name (before 1931): public domain in the US
-- <!-- record:00023 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/ac8a68e8a0fc7941.txt>).
+- <!-- record:00023 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/ac8a68e8a0fc7941.txt>).
     - Shelf file: de\_lineis\_insecabilibus\_joachim\_1913.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00024 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1927. [Source](<https://archive.org/details/worksofaristotle07arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle07arisuoft/worksofaristotle07arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/8276fcb081dc8ab6.txt>).
+- <!-- record:00024 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1927. [Source](<https://archive.org/details/worksofaristotle07arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle07arisuoft/worksofaristotle07arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/8276fcb081dc8ab6.txt>).
     - Shelf file: problemata\_forster\_1927.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00025 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1924. [Source](<https://archive.org/details/worksofaristotle11arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle11arisuoft/worksofaristotle11arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/f8e96b050ac28cd1.txt>).
+- <!-- record:00025 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1924. [Source](<https://archive.org/details/worksofaristotle11arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle11arisuoft/worksofaristotle11arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/f8e96b050ac28cd1.txt>).
     - Shelf file: rhetorica\_ad\_alexandrum\_forster\_1924.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00026 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/d214707f16cdecc0.txt>).
+- <!-- record:00026 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/d214707f16cdecc0.txt>).
     - Shelf file: de\_melisso\_xenophane\_gorgia\_loveday\_forster\_1913.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00027 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/9bb81a7bbaad0841.txt>).
+- <!-- record:00027 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/9bb81a7bbaad0841.txt>).
     - Shelf file: ventorum\_situs\_forster\_1913.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00028 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/0df83cc68cb284e6.txt>).
+- <!-- record:00028 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/0df83cc68cb284e6.txt>).
     - Shelf file: de\_coloribus\_loveday\_forster\_1913.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00029 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/91c083a694d97b61.txt>).
+- <!-- record:00029 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/91c083a694d97b61.txt>).
     - Shelf file: de\_mundo\_forster\_1931.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00030 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/1fab18f9ef7cc6b6.txt>).
+- <!-- record:00030 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/1fab18f9ef7cc6b6.txt>).
     - Shelf file: de\_spiritu\_dobson\_1931.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00031 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/efa8e4e02c16eb6b.txt>).
+- <!-- record:00031 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/efa8e4e02c16eb6b.txt>).
     - Shelf file: de\_audibilibus\_loveday\_forster\_1913.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00032 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/fffea21e160da2be.txt>).
+- <!-- record:00032 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/fffea21e160da2be.txt>).
     - Shelf file: de\_plantis\_forster\_1913.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00033 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/a3b2db70ad4b7786.txt>).
+- <!-- record:00033 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/a3b2db70ad4b7786.txt>).
     - Shelf file: physiognomonica\_loveday\_forster\_1913.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00034 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1925. [Source](<https://archive.org/details/worksofaristotle0009wdro_l1v5>) [Refetch](<https://archive.org/download/worksofaristotle0009wdro_l1v5/worksofaristotle0009wdro_l1v5_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/2997a2ed657215b7.txt>).
+- <!-- record:00034 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1925. [Source](<https://archive.org/details/worksofaristotle0009wdro_l1v5>) [Refetch](<https://archive.org/download/worksofaristotle0009wdro_l1v5/worksofaristotle0009wdro_l1v5_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/2997a2ed657215b7.txt>).
     - Shelf file: de\_virtutibus\_et\_vitiis\_solomon\_1925.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00035 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/f2bc4f233ef7ee60.txt>).
+- <!-- record:00035 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/f2bc4f233ef7ee60.txt>).
     - Shelf file: mechanica\_forster\_1913.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00036 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1925. [Source](<https://archive.org/details/worksofaristotle0009wdro_l1v5>) [Refetch](<https://archive.org/download/worksofaristotle0009wdro_l1v5/worksofaristotle0009wdro_l1v5_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/3142814b6ebb5de7.txt>).
+- <!-- record:00036 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1925. [Source](<https://archive.org/details/worksofaristotle0009wdro_l1v5>) [Refetch](<https://archive.org/download/worksofaristotle0009wdro_l1v5/worksofaristotle0009wdro_l1v5_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/3142814b6ebb5de7.txt>).
     - Shelf file: magna\_moralia\_stock\_1925.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00037 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/3a2526a0e80ba1a4.txt>).
+- <!-- record:00037 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1913. [Source](<https://archive.org/details/worksofaristotle06arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle06arisuoft/worksofaristotle06arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/3a2526a0e80ba1a4.txt>).
     - Shelf file: de\_mirabilibus\_dowdall\_1913.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00040 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/62381818ae63dee3.txt>).
+- <!-- record:00040 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/62381818ae63dee3.txt>).
     - Shelf file: parva\_naturalia\_beare\_ross\_1931.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00041 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1930. [Source](<https://archive.org/details/worksofaristotle0002unse_a5k0>) [Refetch](<https://archive.org/download/worksofaristotle0002unse_a5k0/worksofaristotle0002unse_a5k0_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/fe6488da4fff2da8.txt>).
+- <!-- record:00041 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1930. [Source](<https://archive.org/details/worksofaristotle0002unse_a5k0>) [Refetch](<https://archive.org/download/worksofaristotle0002unse_a5k0/worksofaristotle0002unse_a5k0_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/fe6488da4fff2da8.txt>).
     - Shelf file: generation\_and\_corruption\_joachim\_1930.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00042 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1930. [Source](<https://archive.org/details/worksofaristotle0002unse_a5k0>) [Refetch](<https://archive.org/download/worksofaristotle0002unse_a5k0/worksofaristotle0002unse_a5k0_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/8f5fed5221eb37cb.txt>).
+- <!-- record:00042 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1930. [Source](<https://archive.org/details/worksofaristotle0002unse_a5k0>) [Refetch](<https://archive.org/download/worksofaristotle0002unse_a5k0/worksofaristotle0002unse_a5k0_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/8f5fed5221eb37cb.txt>).
     - Shelf file: de\_caelo\_stocks\_1930.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00043 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/a87fe8fa2234e3ed.txt>).
+- <!-- record:00043 --> **Extracted plain text (pdftotext -layout) from a public-domain Oxford translation scan.** — 1931. [Source](<https://archive.org/details/worksofaristotle03arisuoft>) [Refetch](<https://archive.org/download/worksofaristotle03arisuoft/worksofaristotle03arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/a87fe8fa2234e3ed.txt>).
     - Shelf file: meteorology\_webster\_1931.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00053 --> **generation of animals platt1912 vol5** — 1912. [Source](<https://archive.org/details/worksofaristotle0005jand>) [Refetch](<https://archive.org/download/worksofaristotle0005jand/worksofaristotle0005jand_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/b95005b5003897a7.txt>).
+- <!-- record:00053 --> **generation of animals platt1912 vol5** — 1912. [Source](<https://archive.org/details/worksofaristotle0005jand>) [Refetch](<https://archive.org/download/worksofaristotle0005jand/worksofaristotle0005jand_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/b95005b5003897a7.txt>).
     - Shelf file: generation\_of\_animals\_platt1912\_vol5.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1912 in file name (before 1931): public domain in the US
-- <!-- record:00061 --> **tlg032.tlg0086.tlg032.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg032/tlg0086.tlg032.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/dde155c51b831b44.txt>).
+- <!-- record:00061 --> **tlg032.tlg0086.tlg032.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg032/tlg0086.tlg032.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/dde155c51b831b44.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00062 --> **Meteorologica**. [Refetch](<https://archive.org/download/aristotelismeteo00arisuoft/aristotelismeteo00arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/9d89e0724097b51c.txt>).
+- <!-- record:00062 --> **Meteorologica**. [Refetch](<https://archive.org/download/aristotelismeteo00arisuoft/aristotelismeteo00arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/9d89e0724097b51c.txt>).
     - Shelf file: tlg026.tlg0086.tlg026.1st1K-grc2.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00063 --> **tlg023.tlg0086.tlg023.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg023/tlg0086.tlg023.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/6e091698defd9b7d.txt>).
+- <!-- record:00063 --> **tlg023.tlg0086.tlg023.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg023/tlg0086.tlg023.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/6e091698defd9b7d.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00064 --> **tlg010.tlg0086.tlg010.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotelis00aristuoft/aristotelis00aristuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/4c86c8f734876d2a.txt>).
+- <!-- record:00064 --> **tlg010.tlg0086.tlg010.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotelis00aristuoft/aristotelis00aristuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/4c86c8f734876d2a.txt>).
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00065 --> **Magna Moralia**. [Refetch](<https://archive.org/download/aristotelisquae01susegoog/aristotelisquae01susegoog_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/fad0c3783377debb.txt>).
+- <!-- record:00065 --> **Magna Moralia**. [Refetch](<https://archive.org/download/aristotelisquae01susegoog/aristotelisquae01susegoog_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/fad0c3783377debb.txt>).
     - Shelf file: tlg022.tlg0086.tlg022.1st1K-grc1.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00066 --> **De Generatione Animalium**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg012/tlg0086.tlg012.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/9be68cd4f78085a1.txt>).
+- <!-- record:00066 --> **De Generatione Animalium**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg012/tlg0086.tlg012.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/9be68cd4f78085a1.txt>).
     - Shelf file: tlg012.tlg0086.tlg012.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00067 --> **De sensu et sensibilibus**. [Refetch](<https://archive.org/download/aristotelisoper03arisuoft/aristotelisoper03arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/1c488b74f3ad121c.txt>).
+- <!-- record:00067 --> **De sensu et sensibilibus**. [Refetch](<https://archive.org/download/aristotelisoper03arisuoft/aristotelisoper03arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/1c488b74f3ad121c.txt>).
     - Shelf file: tlg041.tlg0086.tlg041.1st1K-grc1.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00068 --> **Physica**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg031/tlg0086.tlg031.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/bf5ed935bb5ee53c.txt>).
+- <!-- record:00068 --> **Physica**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg031/tlg0086.tlg031.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/bf5ed935bb5ee53c.txt>).
     - Shelf file: tlg031.tlg0086.tlg031.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00069 --> **Categoriae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg006/tlg0086.tlg006.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/84bffcc8822d4894.txt>).
+- <!-- record:00069 --> **Categoriae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg006/tlg0086.tlg006.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/84bffcc8822d4894.txt>).
     - Shelf file: tlg006.tlg0086.tlg006.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00070 --> **De spiritu**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg043/tlg0086.tlg043.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/f6a766ff7b4aabca.txt>).
+- <!-- record:00070 --> **De spiritu**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg043/tlg0086.tlg043.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/f6a766ff7b4aabca.txt>).
     - Shelf file: tlg043.tlg0086.tlg043.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00071 --> **tlg025.tlg0086.tlg025.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotlesmetaph0001aris/aristotlesmetaph0001aris_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/81df0f59585259ea.txt>).
+- <!-- record:00071 --> **tlg025.tlg0086.tlg025.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotlesmetaph0001aris/aristotlesmetaph0001aris_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/81df0f59585259ea.txt>).
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00072 --> **De anima (codicis E fragmenta recensionis a vulgata diversae)**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg052/tlg0086.tlg052.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/fa3ed422b1141325.txt>).
+- <!-- record:00072 --> **De anima (codicis E fragmenta recensionis a vulgata diversae)**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg052/tlg0086.tlg052.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/fa3ed422b1141325.txt>).
     - Shelf file: tlg052.tlg0086.tlg052.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00073 --> **De animalium incessu**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg015/tlg0086.tlg015.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/ce1540dd973fff0e.txt>).
+- <!-- record:00073 --> **De animalium incessu**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg015/tlg0086.tlg015.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/ce1540dd973fff0e.txt>).
     - Shelf file: tlg015.tlg0086.tlg015.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00074 --> **tlg046.tlg0086.tlg046.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg046/tlg0086.tlg046.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/eec7872b7ace751a.txt>).
+- <!-- record:00074 --> **tlg046.tlg0086.tlg046.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg046/tlg0086.tlg046.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/eec7872b7ace751a.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00075 --> **tlg034.tlg0086.tlg034.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/3bcb460e5ecb684a.txt>).
+- <!-- record:00075 --> **tlg034.tlg0086.tlg034.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/3bcb460e5ecb684a.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00076 --> **Topica**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg044/tlg0086.tlg044.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/63cd02c256f782de.txt>).
+- <!-- record:00076 --> **Topica**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg044/tlg0086.tlg044.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/63cd02c256f782de.txt>).
     - Shelf file: tlg044.tlg0086.tlg044.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00077 --> **De caelo**. [Refetch](<https://archive.org/download/decoeloetdegene00prangoog/decoeloetdegene00prangoog_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/d4df9f3c5cf86dd8.txt>).
+- <!-- record:00077 --> **De caelo**. [Refetch](<https://archive.org/download/decoeloetdegene00prangoog/decoeloetdegene00prangoog_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/d4df9f3c5cf86dd8.txt>).
     - Shelf file: tlg005.tlg0086.tlg005.1st1K-grc1.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00078 --> **tlg027.tlg0086.tlg027.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg027/tlg0086.tlg027.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/a11f81826502a623.txt>).
+- <!-- record:00078 --> **tlg027.tlg0086.tlg027.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg027/tlg0086.tlg027.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/a11f81826502a623.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00079 --> **Physica (textus alter)**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg054/tlg0086.tlg054.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/25a9ace4c69a94fc.txt>).
+- <!-- record:00079 --> **Physica (textus alter)**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg054/tlg0086.tlg054.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/25a9ace4c69a94fc.txt>).
     - Shelf file: tlg054.tlg0086.tlg054.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00080 --> **De anima**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/ed8e8daed9f9d513.txt>).
+- <!-- record:00080 --> **De anima**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/ed8e8daed9f9d513.txt>).
     - Shelf file: tlg002.tlg0086.tlg002.1st1K-grc2.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00081 --> **De interpretatione**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg017/tlg0086.tlg017.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/17aae7b1a15560c5.txt>).
+- <!-- record:00081 --> **De interpretatione**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg017/tlg0086.tlg017.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/17aae7b1a15560c5.txt>).
     - Shelf file: tlg017.tlg0086.tlg017.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00082 --> **Historia animalium**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg014/tlg0086.tlg014.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/ad1354d9c9199aee.txt>).
+- <!-- record:00082 --> **Historia animalium**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg014/tlg0086.tlg014.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/ad1354d9c9199aee.txt>).
     - Shelf file: tlg014.tlg0086.tlg014.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00083 --> **De generatione et corruptione**. [Refetch](<https://archive.org/download/onsophisticalref00arisuoft/onsophisticalref00arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/2c4b701ead1ba0ab.txt>).
+- <!-- record:00083 --> **De generatione et corruptione**. [Refetch](<https://archive.org/download/onsophisticalref00arisuoft/onsophisticalref00arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/2c4b701ead1ba0ab.txt>).
     - Shelf file: tlg013.tlg0086.tlg013.1st1K-grc1.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00084 --> **Fragmenta Deperditae Partis Primae**. [Refetch](<https://archive.org/download/bub_gb_mYcOAAAAIAAJ/bub_gb_mYcOAAAAIAAJ_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/b8c2ca46953cdee6.txt>).
+- <!-- record:00084 --> **Fragmenta Deperditae Partis Primae**. [Refetch](<https://archive.org/download/bub_gb_mYcOAAAAIAAJ/bub_gb_mYcOAAAAIAAJ_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/b8c2ca46953cdee6.txt>).
     - Shelf file: tlg003.tlg0086.tlg003.1st1K-grc2.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00085 --> **De memoria et reminiscentia**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg024/tlg0086.tlg024.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/eb485f9740c1c3f1.txt>).
+- <!-- record:00085 --> **De memoria et reminiscentia**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg024/tlg0086.tlg024.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/eb485f9740c1c3f1.txt>).
     - Shelf file: tlg024.tlg0086.tlg024.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00086 --> **Divisiones Aristoteleae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg048/tlg0086.tlg048.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/b061fad1287ba7fe.txt>).
+- <!-- record:00086 --> **Divisiones Aristoteleae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg048/tlg0086.tlg048.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/b061fad1287ba7fe.txt>).
     - Shelf file: tlg048.tlg0086.tlg048.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00087 --> **De partibus animalium**. [Refetch](<https://archive.org/download/aristotelisdepar01arisuoft/aristotelisdepar01arisuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/5ad617948707893c.txt>).
+- <!-- record:00087 --> **De partibus animalium**. [Refetch](<https://archive.org/download/aristotelisdepar01arisuoft/aristotelisdepar01arisuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/5ad617948707893c.txt>).
     - Shelf file: tlg030.tlg0086.tlg030.1st1K-grc1.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00088 --> **De sophisticis elenchis**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg040/tlg0086.tlg040.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/8d7c09905be0b436.txt>).
+- <!-- record:00088 --> **De sophisticis elenchis**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg040/tlg0086.tlg040.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/8d7c09905be0b436.txt>).
     - Shelf file: tlg040.tlg0086.tlg040.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00089 --> **Aristotelis Analytica Priora et Posteriora**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/e400d0b9f87befa1.txt>).
+- <!-- record:00089 --> **Aristotelis Analytica Priora et Posteriora**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/e400d0b9f87befa1.txt>).
     - Shelf file: tlg001.tlg0086.tlg001.1st1K-grc2.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00090 --> **De generatione et corruptione**. [Refetch](<https://archive.org/download/decoeloetdegene00prangoog/decoeloetdegene00prangoog_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/7f7890642b1777de.txt>).
+- <!-- record:00090 --> **De generatione et corruptione**. [Refetch](<https://archive.org/download/decoeloetdegene00prangoog/decoeloetdegene00prangoog_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/7f7890642b1777de.txt>).
     - Shelf file: tlg013.tlg0086.tlg013.1st1K-grc2.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00091 --> **De longitudine et brevitate vitae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg020/tlg0086.tlg020.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/5bfbaf7ae5d9e02a.txt>).
+- <!-- record:00091 --> **De longitudine et brevitate vitae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg020/tlg0086.tlg020.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/5bfbaf7ae5d9e02a.txt>).
     - Shelf file: tlg020.tlg0086.tlg020.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00092 --> **tlg038.tlg0086.tlg038.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/fae178ee6be62223.txt>).
+- <!-- record:00092 --> **tlg038.tlg0086.tlg038.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/fae178ee6be62223.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00093 --> **tlg045.tlg0086.tlg045.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotelisopera02arisrich/aristotelisopera02arisrich_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/d1b072621bf2d854.txt>).
+- <!-- record:00093 --> **tlg045.tlg0086.tlg045.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotelisopera02arisrich/aristotelisopera02arisrich_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/d1b072621bf2d854.txt>).
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00094 --> **De insomniis**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg016/tlg0086.tlg016.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/fdc4389a580a9d44.txt>).
+- <!-- record:00094 --> **De insomniis**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg016/tlg0086.tlg016.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/fdc4389a580a9d44.txt>).
     - Shelf file: tlg016.tlg0086.tlg016.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00095 --> **Meteorologica**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/0fdbe3bde804237e.txt>).
+- <!-- record:00095 --> **Meteorologica**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/0fdbe3bde804237e.txt>).
     - Shelf file: tlg026.tlg0086.tlg026.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00096 --> **Res Publica Atheniensium**. [Refetch](<https://archive.org/download/bub_gb_mYcOAAAAIAAJ/bub_gb_mYcOAAAAIAAJ_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/5f9d7188f6f5c142.txt>).
+- <!-- record:00096 --> **Res Publica Atheniensium**. [Refetch](<https://archive.org/download/bub_gb_mYcOAAAAIAAJ/bub_gb_mYcOAAAAIAAJ_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/5f9d7188f6f5c142.txt>).
     - Shelf file: tlg003.tlg0086.tlg003.1st1K-grc1.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00097 --> **tlg047.tlg0086.tlg047.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg047/tlg0086.tlg047.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/6a8ce88399d63299.txt>).
+- <!-- record:00097 --> **tlg047.tlg0086.tlg047.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg047/tlg0086.tlg047.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/6a8ce88399d63299.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00098 --> **tlg035.tlg0086.tlg035.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/2098a515dae41d04.txt>).
+- <!-- record:00098 --> **tlg035.tlg0086.tlg035.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/2098a515dae41d04.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00099 --> **De somno et vigilia**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg042/tlg0086.tlg042.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/a999307b9e5c5946.txt>).
+- <!-- record:00099 --> **De somno et vigilia**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg042/tlg0086.tlg042.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/a999307b9e5c5946.txt>).
     - Shelf file: tlg042.tlg0086.tlg042.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00100 --> **tlg007.tlg0086.tlg007.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg007/tlg0086.tlg007.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/66f1e45195feccef.txt>).
+- <!-- record:00100 --> **tlg007.tlg0086.tlg007.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg007/tlg0086.tlg007.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/66f1e45195feccef.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00101 --> **tlg036.tlg0086.tlg036.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/a5051033df741650.txt>).
+- <!-- record:00101 --> **tlg036.tlg0086.tlg036.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/a5051033df741650.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
 - <!-- record:00102 --> **tlg029.tlg0086.tlg029.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotlemetaphy0000aris_x4v7/aristotlemetaphy0000aris_x4v7_djvu.txt>).
     - HTTP 401
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00103 --> **tlg009.tlg0086.tlg009.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotelisethic00aris_1/aristotelisethic00aris_1_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/4fc07ad4775209f5.txt>).
+- <!-- record:00103 --> **tlg009.tlg0086.tlg009.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/aristotelisethic00aris_1/aristotelisethic00aris_1_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/4fc07ad4775209f5.txt>).
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00104 --> **De anima**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/bbd7e9619e01fcf0.txt>).
+- <!-- record:00104 --> **De anima**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/bbd7e9619e01fcf0.txt>).
     - Shelf file: tlg002.tlg0086.tlg002.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00105 --> **De divinatione per somnum**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg008/tlg0086.tlg008.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/1f1e8599b0c48b68.txt>).
+- <!-- record:00105 --> **De divinatione per somnum**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg008/tlg0086.tlg008.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/1f1e8599b0c48b68.txt>).
     - Shelf file: tlg008.tlg0086.tlg008.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00106 --> **tlg019.tlg0086.tlg019.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg019/tlg0086.tlg019.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/90d7a294101e6016.txt>).
+- <!-- record:00106 --> **tlg019.tlg0086.tlg019.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg019/tlg0086.tlg019.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/90d7a294101e6016.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00107 --> **De animalium motione**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg021/tlg0086.tlg021.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/52c2d0c607e85d18.txt>).
+- <!-- record:00107 --> **De animalium motione**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg021/tlg0086.tlg021.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/52c2d0c607e85d18.txt>).
     - Shelf file: tlg021.tlg0086.tlg021.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00108 --> **tlg004.tlg0086.tlg004.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg004/tlg0086.tlg004.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/1578b86deb91f1a9.txt>).
+- <!-- record:00108 --> **tlg004.tlg0086.tlg004.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg004/tlg0086.tlg004.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/1578b86deb91f1a9.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00109 --> **tlg003.tlg0086.tlg003.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg003/tlg0086.tlg003.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/7cfab591e4a3d46b.txt>).
+- <!-- record:00109 --> **tlg003.tlg0086.tlg003.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg003/tlg0086.tlg003.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/7cfab591e4a3d46b.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00110 --> **De respiratione**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg037/tlg0086.tlg037.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/df3880e3b69dff3c.txt>).
+- <!-- record:00110 --> **De respiratione**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg037/tlg0086.tlg037.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/df3880e3b69dff3c.txt>).
     - Shelf file: tlg037.tlg0086.tlg037.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00111 --> **tlg034.tlg0086.tlg034.digicorpus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://epidoc.stoa.org/schema/latest/tei-epidoc.rng>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/77faa8f5aab56847.txt>).
+- <!-- record:00111 --> **tlg034.tlg0086.tlg034.digicorpus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://epidoc.stoa.org/schema/latest/tei-epidoc.rng>) [Read text](<../../texts/public-domain/aristotle/77faa8f5aab56847.txt>).
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00112 --> **Epistulae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg011/tlg0086.tlg011.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/d607e79fb5a9d561.txt>).
+- <!-- record:00112 --> **Epistulae**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg011/tlg0086.tlg011.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/d607e79fb5a9d561.txt>).
     - Shelf file: tlg011.tlg0086.tlg011.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00113 --> **Analytica priora**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/31c457515cd83efa.txt>).
+- <!-- record:00113 --> **Analytica priora**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/31c457515cd83efa.txt>).
     - Shelf file: tlg001.tlg0086.tlg001.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00114 --> **De iuventute et senectute, De vita et morte**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg018/tlg0086.tlg018.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/a50eaaed0fc3a6ef.txt>).
+- <!-- record:00114 --> **De iuventute et senectute, De vita et morte**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg018/tlg0086.tlg018.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/a50eaaed0fc3a6ef.txt>).
     - Shelf file: tlg018.tlg0086.tlg018.1st1K-grc1.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00115 --> **tlg039.tlg0086.tlg039.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg039/tlg0086.tlg039.1st1K-grc1.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/41f68fcd6bad6800.txt>).
+- <!-- record:00115 --> **tlg039.tlg0086.tlg039.1st1K-grc1.xml**. [Refetch](<https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg039/tlg0086.tlg039.1st1K-grc1.xml>) [Read text](<../../texts/public-domain/aristotle/41f68fcd6bad6800.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00116 --> **tlg0059.tlg036.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg036/tlg0059.tlg036.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/fb35da4840ac856c.txt>).
+- <!-- record:00116 --> **tlg0059.tlg036.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg036/tlg0059.tlg036.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/fb35da4840ac856c.txt>).
     - Shelf file: tlg0059.tlg036.perseus-grc2.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00117 --> **tlg0059.tlg030.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/11b146277b239354.txt>).
+- <!-- record:00117 --> **tlg0059.tlg030.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/11b146277b239354.txt>).
     - Shelf file: tlg0059.tlg030.perseus-grc2.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00118 --> **tlg0059.tlg024.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg024/tlg0059.tlg024.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/93cd135451e3ecad.txt>).
+- <!-- record:00118 --> **tlg0059.tlg024.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg024/tlg0059.tlg024.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/93cd135451e3ecad.txt>).
     - Shelf file: tlg0059.tlg024.perseus-grc2.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00119 --> **tlg0059.tlg004.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg004/tlg0059.tlg004.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/066cac0641a9e4d9.txt>).
+- <!-- record:00119 --> **tlg0059.tlg004.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg004/tlg0059.tlg004.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/066cac0641a9e4d9.txt>).
     - Shelf file: tlg0059.tlg004.perseus-grc2.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00120 --> **tlg0059.tlg011.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg011/tlg0059.tlg011.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/1729cca13036d723.txt>).
+- <!-- record:00120 --> **tlg0059.tlg011.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg011/tlg0059.tlg011.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/1729cca13036d723.txt>).
     - Shelf file: tlg0059.tlg011.perseus-grc2.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00121 --> **tlg0059.tlg009.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg009/tlg0059.tlg009.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/dd478408b39822cc.txt>).
+- <!-- record:00121 --> **tlg0059.tlg009.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg009/tlg0059.tlg009.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/dd478408b39822cc.txt>).
     - Shelf file: tlg0059.tlg009.perseus-grc2.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00122 --> **tlg0059.tlg006.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg006/tlg0059.tlg006.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/7cdd16b3569532fb.txt>).
+- <!-- record:00122 --> **tlg0059.tlg006.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg006/tlg0059.tlg006.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/7cdd16b3569532fb.txt>).
     - Shelf file: tlg0059.tlg006.perseus-grc2.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00123 --> **tlg0059.tlg002.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg002/tlg0059.tlg002.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/acb1d311dd88fc5d.txt>).
+- <!-- record:00123 --> **tlg0059.tlg002.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg002/tlg0059.tlg002.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/acb1d311dd88fc5d.txt>).
     - Shelf file: tlg0059.tlg002.perseus-grc2.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00124 --> **tlg0059.tlg012.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg012/tlg0059.tlg012.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/66eb85ea975e020c.txt>).
+- <!-- record:00124 --> **tlg0059.tlg012.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg012/tlg0059.tlg012.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/66eb85ea975e020c.txt>).
     - Shelf file: tlg0059.tlg012.perseus-grc2.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00125 --> **tlg0059.tlg035.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg035/tlg0059.tlg035.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/84b2770b27c522fe.txt>).
+- <!-- record:00125 --> **tlg0059.tlg035.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg035/tlg0059.tlg035.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/84b2770b27c522fe.txt>).
     - Shelf file: tlg0059.tlg035.perseus-grc2.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00126 --> **tlg0059.tlg023.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg023/tlg0059.tlg023.perseus-grc2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/4bb89a8348aabf3a.txt>).
+- <!-- record:00126 --> **tlg0059.tlg023.perseus-grc2**. [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg023/tlg0059.tlg023.perseus-grc2.xml>) [Read text](<../../texts/public-domain/aristotle/4bb89a8348aabf3a.txt>).
     - Shelf file: tlg0059.tlg023.perseus-grc2.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek text (Perseus / First1KGreek / Open Greek and Latin); the ancient text is public domain
-- <!-- record:00127 --> **Republic**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/republicshorey01platuoft/republicshorey01platuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/df88f199e74e1e9f.txt>).
+- <!-- record:00127 --> **Republic**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/republicshorey01platuoft/republicshorey01platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/df88f199e74e1e9f.txt>).
     - Shelf file: tlg0059.tlg030.perseus-eng2.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
@@ -384,7 +384,7 @@ Aristotle of Stagira (384–322 BCE), pupil of Plato and founder of the Lyceum, 
     - Shelf file: tlg0059.tlg004.perseus-eng2.xml.
     - Refetch URL returned HTTP 404.
     - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
-- <!-- record:00130 --> **tlg0059.tlg009.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg009/tlg0059.tlg009.perseus-eng2.xml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/859bd2b4927f8bf4.txt>).
+- <!-- record:00130 --> **tlg0059.tlg009.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg009/tlg0059.tlg009.perseus-eng2.xml>) [Read text](<../../texts/public-domain/aristotle/859bd2b4927f8bf4.txt>).
     - Shelf file: tlg0059.tlg009.perseus-eng2.xml.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
@@ -392,7 +392,7 @@ Aristotle of Stagira (384–322 BCE), pupil of Plato and founder of the Lyceum, 
     - Shelf file: tlg0059.tlg002.perseus-eng2.xml.
     - Refetch URL returned HTTP 404.
     - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
-- <!-- record:00133 --> **tlg0059.tlg006.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/b2900049x_0007/b2900049x_0007_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/235ba402c2d9b681.txt>).
+- <!-- record:00133 --> **tlg0059.tlg006.perseus-eng2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/b2900049x_0007/b2900049x_0007_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/235ba402c2d9b681.txt>).
     - Shelf file: tlg0059.tlg006.perseus-eng2.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
@@ -400,43 +400,43 @@ Aristotle of Stagira (384–322 BCE), pupil of Plato and founder of the Lyceum, 
     - Shelf file: tlg0059.tlg012.perseus-eng2.xml.
     - Refetch URL returned HTTP 404.
     - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
-- <!-- record:00137 --> **tlg0059.tlg023.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb03platuoft/operarecognovitb03platuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/3077dca55b53cdb4.txt>).
+- <!-- record:00137 --> **tlg0059.tlg023.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb03platuoft/operarecognovitb03platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/3077dca55b53cdb4.txt>).
     - Shelf file: tlg0059.tlg023.perseus-grc2.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00138 --> **tlg0059.tlg030.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb04platuoft/operarecognovitb04platuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/bc433e38c3d3432d.txt>).
+- <!-- record:00138 --> **tlg0059.tlg030.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb04platuoft/operarecognovitb04platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/bc433e38c3d3432d.txt>).
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00139 --> **tlg0059.tlg036.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/p2operarecognovitb05platuoft/p2operarecognovitb05platuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/3a954e0e90b89b6f.txt>).
+- <!-- record:00139 --> **tlg0059.tlg036.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/p2operarecognovitb05platuoft/p2operarecognovitb05platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/3a954e0e90b89b6f.txt>).
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00140 --> **tlg0059.tlg011.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb02platuoft/operarecognovitb02platuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/02c018b6833b6c35.txt>).
+- <!-- record:00140 --> **tlg0059.tlg011.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb02platuoft/operarecognovitb02platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/02c018b6833b6c35.txt>).
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00141 --> **tlg0059.tlg035.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/p2operarecognovitb05platuoft/p2operarecognovitb05platuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/69e6b4c134488c83.txt>).
+- <!-- record:00141 --> **tlg0059.tlg035.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/p2operarecognovitb05platuoft/p2operarecognovitb05platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/69e6b4c134488c83.txt>).
     - Shelf file: tlg0059.tlg035.perseus-grc2.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00142 --> **tlg0059.tlg006.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb01platuoft/operarecognovitb01platuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/b1457d6fe4b3eed6.txt>).
+- <!-- record:00142 --> **tlg0059.tlg006.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb01platuoft/operarecognovitb01platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/b1457d6fe4b3eed6.txt>).
     - Shelf file: tlg0059.tlg006.perseus-grc2.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00143 --> **tlg0059.tlg009.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb02platuoft/operarecognovitb02platuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/e0c75d9e5856bbb9.txt>).
+- <!-- record:00143 --> **tlg0059.tlg009.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb02platuoft/operarecognovitb02platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/e0c75d9e5856bbb9.txt>).
     - Shelf file: tlg0059.tlg009.perseus-grc2.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00144 --> **tlg0059.tlg004.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb01platuoft/operarecognovitb01platuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/f7e26d7d4126e46f.txt>).
+- <!-- record:00144 --> **tlg0059.tlg004.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb01platuoft/operarecognovitb01platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/f7e26d7d4126e46f.txt>).
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00145 --> **tlg0059.tlg024.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb03platuoft/operarecognovitb03platuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/709778fae0c38360.txt>).
+- <!-- record:00145 --> **tlg0059.tlg024.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb03platuoft/operarecognovitb03platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/709778fae0c38360.txt>).
     - Shelf file: tlg0059.tlg024.perseus-grc2.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00146 --> **tlg0059.tlg012.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb02platuoft/operarecognovitb02platuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/88adfe015464189a.txt>).
+- <!-- record:00146 --> **tlg0059.tlg012.perseus-grc2**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb02platuoft/operarecognovitb02platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/88adfe015464189a.txt>).
     - Shelf file: tlg0059.tlg012.perseus-grc2.xml.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
-- <!-- record:00147 --> **tlg0059.tlg002.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb01platuoft/operarecognovitb01platuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/ca0a81e96e866bdb.txt>).
+- <!-- record:00147 --> **tlg0059.tlg002.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://archive.org/download/operarecognovitb01platuoft/operarecognovitb01platuoft_djvu.txt>) [Read text](<../../texts/public-domain/aristotle/ca0a81e96e866bdb.txt>).
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient Greek/Latin text (Perseus / First1KGreek); the ancient text is public domain; digital encoding released CC BY-SA 4.0
 - <!-- record:00148 --> **tlg0007.tlg047.tlg0007.tlg047.perseus-grc2.xml**. [Source](<https://www.perseus.tufts.edu/>) [Refetch](<https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg047/tlg0007.tlg047.tlg0007.tlg047.perseus-grc2.xml>).
@@ -465,31 +465,31 @@ Aristotle of Stagira (384–322 BCE), pupil of Plato and founder of the Lyceum, 
     - Shelf file: 03-metaphysics-H.md.
     - No refetch URL. Catalog citation only.
     - Rights basis: English translation from a pre-1931 edition (Perseus); digital encoding released CC BY-SA
-- <!-- record:00158 --> **Categoriae (Categories)** — 1928. [Source](<https://classics.mit.edu/Aristotle/categories.mb.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/672bf6b2f5460415.txt>).
+- <!-- record:00158 --> **Categoriae (Categories)** — 1928. [Source](<https://classics.mit.edu/Aristotle/categories.mb.txt>) [Read text](<../../texts/public-domain/aristotle/672bf6b2f5460415.txt>).
     - Shelf file: categories-edghill-1928.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00159 --> **The Works of Aristotle, Volume I (Oxford: Clarendon Press, 1928), ed. W. D. Ross** — 1928. [Source](<https://en.wikisource.org/wiki/The_Works_of_Aristotle/Volume_1>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/bc5b84f778ece723.txt>).
+- <!-- record:00159 --> **The Works of Aristotle, Volume I (Oxford: Clarendon Press, 1928), ed. W. D. Ross** — 1928. [Source](<https://en.wikisource.org/wiki/The_Works_of_Aristotle/Volume_1>) [Read text](<../../texts/public-domain/aristotle/bc5b84f778ece723.txt>).
     - Shelf file: oxford-1928-volume1-ocr.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:00160 --> **Topica (Topics)** — 1928. [Source](<https://classics.mit.edu/Aristotle/topics.mb.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/5dc7a23d14b6985c.txt>).
+- <!-- record:00160 --> **Topica (Topics)** — 1928. [Source](<https://classics.mit.edu/Aristotle/topics.mb.txt>) [Read text](<../../texts/public-domain/aristotle/5dc7a23d14b6985c.txt>).
     - Shelf file: topics-pickard-cambridge-1928.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00161 --> **De Interpretatione (On Interpretation)** — 1928. [Source](<https://classics.mit.edu/Aristotle/interpretation.mb.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/33a387c105487214.txt>).
+- <!-- record:00161 --> **De Interpretatione (On Interpretation)** — 1928. [Source](<https://classics.mit.edu/Aristotle/interpretation.mb.txt>) [Read text](<../../texts/public-domain/aristotle/33a387c105487214.txt>).
     - Shelf file: on-interpretation-edghill-1928.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00162 --> **Analytica Posteriora (Posterior Analytics)** — 1928. [Source](<https://classics.mit.edu/Aristotle/posterior.mb.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/05081ef357244d19.txt>).
+- <!-- record:00162 --> **Analytica Posteriora (Posterior Analytics)** — 1928. [Source](<https://classics.mit.edu/Aristotle/posterior.mb.txt>) [Read text](<../../texts/public-domain/aristotle/05081ef357244d19.txt>).
     - Shelf file: posterior-analytics-mure-1928.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00163 --> **Analytica Priora (Prior Analytics)** — 1928. [Source](<https://classics.mit.edu/Aristotle/prior.mb.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/c330e5ede3008f57.txt>).
+- <!-- record:00163 --> **Analytica Priora (Prior Analytics)** — 1928. [Source](<https://classics.mit.edu/Aristotle/prior.mb.txt>) [Read text](<../../texts/public-domain/aristotle/c330e5ede3008f57.txt>).
     - Shelf file: prior-analytics-jenkinson-1928.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00164 --> **De Sophisticis Elenchis (On Sophistical Refutations)** — 1928. [Source](<https://classics.mit.edu/Aristotle/sophist_refut.mb.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/123dad5bc3178ec4.txt>).
+- <!-- record:00164 --> **De Sophisticis Elenchis (On Sophistical Refutations)** — 1928. [Source](<https://classics.mit.edu/Aristotle/sophist_refut.mb.txt>) [Read text](<../../texts/public-domain/aristotle/123dad5bc3178ec4.txt>).
     - Shelf file: sophistical-refutations-pickard-cambridge-1928.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)

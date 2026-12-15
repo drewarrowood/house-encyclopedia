@@ -2,7 +2,7 @@
 
 ## René Descartes
 
-- <!-- record:00477 --> **Selections from the Principles of Philosophy** — public-domain, [René Descartes](<../../figures/rene-descartes.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/rene-descartes/562a81e0587f5d1c.txt>) [Source](<https://www.gutenberg.org/ebooks/4391>).
+- <!-- record:00477 --> **Selections from the Principles of Philosophy** — public-domain, [René Descartes](<../../figures/rene-descartes.md>). [Read text](<../../../texts/public-domain/rene-descartes/562a81e0587f5d1c.txt>) [Source](<https://www.gutenberg.org/ebooks/4391>).
 
 ## René Descartes (working likeness)
 
@@ -42,18 +42,18 @@
 - <!-- record:02007 --> **Gesammelte Schriften und Dichtungen, 2. Aufl., Bd. 7: Tristan und Isolde; Die Meistersinger von Nürnberg (poems)** — unclear, [Richard Wagner](<../../figures/richard-wagner.md>). [Source](<https://archive.org/details/11673946bsb>).
 - <!-- record:02010 --> **Gesammelte Schriften und Dichtungen, 2. Aufl., Bd. 8: Über das Dirigiren; Aufklärungen über das Judenthum in der Musik** — unclear, [Richard Wagner](<../../figures/richard-wagner.md>). [Source](<https://archive.org/details/11673947bsb>).
 - <!-- record:01993 --> **Gesammelte Schriften und Dichtungen, 2. Aufl., Bd. 9: Beethoven (1870)** — unclear, [Richard Wagner](<../../figures/richard-wagner.md>). [Source](<https://archive.org/details/11673948bsb>).
-- <!-- record:01994 --> **On Conducting (Ueber das Dirigiren)** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/80409d391210865b.txt>) [Source](<https://www.gutenberg.org/ebooks/4523>).
-- <!-- record:01989 --> **Richard Wagner an Mathilde Wesendonk. Tagebuchblätter und Briefe 1853-1871** — 1904, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/6c690022a59b5885.txt>) [Source](<https://archive.org/details/richardwagnerma00wagn>).
-- <!-- record:02006 --> **Richard Wagner to Mathilde Wesendonck** — 1905, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/290c8d05e02fddb0.txt>) [Source](<https://archive.org/details/richardwagnertom00wagnuoft>).
+- <!-- record:01994 --> **On Conducting (Ueber das Dirigiren)** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/80409d391210865b.txt>) [Source](<https://www.gutenberg.org/ebooks/4523>).
+- <!-- record:01989 --> **Richard Wagner an Mathilde Wesendonk. Tagebuchblätter und Briefe 1853-1871** — 1904, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/6c690022a59b5885.txt>) [Source](<https://archive.org/details/richardwagnerma00wagn>).
+- <!-- record:02006 --> **Richard Wagner to Mathilde Wesendonck** — 1905, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/290c8d05e02fddb0.txt>) [Source](<https://archive.org/details/richardwagnertom00wagnuoft>).
 - <!-- record:01991 --> **Richard Wagner's Prose Works, vol. III: The Theatre (incl. 'Judaism in Music' and 'Some Explanations concerning Judaism in Music')** — unclear, [Richard Wagner](<../../figures/richard-wagner.md>). [Source](<https://archive.org/details/proseworks03wagnuoft>).
 
 ## Richard Wagner (dictated to Cosima from 1865)
 
-- <!-- record:02002 --> **My Life (Mein Leben), vols 1-2** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/9833ff11d7fa3e0e.txt>) [Source](<https://www.gutenberg.org/ebooks/5197>).
+- <!-- record:02002 --> **My Life (Mein Leben), vols 1-2** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/9833ff11d7fa3e0e.txt>) [Source](<https://www.gutenberg.org/ebooks/5197>).
 
 ## Richard Wagner (pseudonym K. Freigedank)
 
-- <!-- record:02003 --> **Das Judenthum in der Musik, by "K. Freigedank" \[= Richard Wagner\]** — 1850, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/022d84033c299f6f.txt>) [Source](<https://de.wikisource.org/wiki/Das_Judenthum_in_der_Musik>).
+- <!-- record:02003 --> **Das Judenthum in der Musik, by "K. Freigedank" \[= Richard Wagner\]** — 1850, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/022d84033c299f6f.txt>) [Source](<https://de.wikisource.org/wiki/Das_Judenthum_in_der_Musik>).
 
 ## Richard Wagner (under his own name)
 
@@ -65,10 +65,10 @@
 
 ## Richard Wagner and Franz Liszt
 
-- <!-- record:02000 --> **Briefwechsel zwischen Wagner und Liszt, Bd. 1** — 1887, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/28441b17dc9021bc.txt>) [Source](<https://archive.org/details/11658007bsb>).
-- <!-- record:01987 --> **Briefwechsel zwischen Wagner und Liszt, Bd. 2** — 1887, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/13a39340e1f58537.txt>) [Source](<https://archive.org/details/11658008bsb>).
-- <!-- record:02008 --> **Correspondence of Wagner and Liszt, vol. 1** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/76e100c0ddca3ceb.txt>) [Source](<https://www.gutenberg.org/ebooks/3835>).
-- <!-- record:01988 --> **Correspondence of Wagner and Liszt, vol. 2** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/2ac678969c26862d.txt>) [Source](<https://www.gutenberg.org/ebooks/4234>).
+- <!-- record:02000 --> **Briefwechsel zwischen Wagner und Liszt, Bd. 1** — 1887, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/28441b17dc9021bc.txt>) [Source](<https://archive.org/details/11658007bsb>).
+- <!-- record:01987 --> **Briefwechsel zwischen Wagner und Liszt, Bd. 2** — 1887, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/13a39340e1f58537.txt>) [Source](<https://archive.org/details/11658008bsb>).
+- <!-- record:02008 --> **Correspondence of Wagner and Liszt, vol. 1** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/76e100c0ddca3ceb.txt>) [Source](<https://www.gutenberg.org/ebooks/3835>).
+- <!-- record:01988 --> **Correspondence of Wagner and Liszt, vol. 2** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/2ac678969c26862d.txt>) [Source](<https://www.gutenberg.org/ebooks/4234>).
 
 ## Ronald Ross (working likeness)
 

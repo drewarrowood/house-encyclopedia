@@ -8,7 +8,7 @@ Aleister Crowley (1875–1947), English poet, writer and occultist, founder of T
 
 ### Public domain
 
-- <!-- record:00380 --> **\[This table may be quoted in official correspondence** — 1909. [Source](<https://keepsilence.org/the-equinox/777/table-of-correspondences_low.pdf>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aleister-crowley/637bbb1c2c04f0a4.txt>).
+- <!-- record:00380 --> **\[This table may be quoted in official correspondence** — 1909. [Source](<https://keepsilence.org/the-equinox/777/table-of-correspondences_low.pdf>) [Read text](<../../texts/public-domain/aleister-crowley/637bbb1c2c04f0a4.txt>).
     - Shelf file: 777-1909.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1909 in file name (before 1931): public domain in the US
@@ -16,11 +16,11 @@ Aleister Crowley (1875–1947), English poet, writer and occultist, founder of T
     - Shelf file: origin1859-darwin-online.txt.
     - refetch URL is the Darwin Online homepage, not the cataloged text
     - Rights basis: publication year 1859 in file name (before 1931): public domain in the US
-- <!-- record:00386 --> **\[This table may be quoted in official correspondence** — 1909. [Source](<https://keepsilence.org/the-equinox/777/table-of-correspondences_low.pdf>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aleister-crowley/6e8e2690698d9f28.txt>).
+- <!-- record:00386 --> **\[This table may be quoted in official correspondence** — 1909. [Source](<https://keepsilence.org/the-equinox/777/table-of-correspondences_low.pdf>) [Read text](<../../texts/public-domain/aleister-crowley/6e8e2690698d9f28.txt>).
     - Shelf file: 777-1909-table.pdf.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1909 in file name (before 1931): public domain in the US
-- <!-- record:00413 --> **THE CONFESSIONS OF** — 1929. [Source](<https://archive.org/download/in.ernet.dli.2015.172571/2015.172571.The-Confessions-Of-Aleister-Crowley-vol-I_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aleister-crowley/6b5c6a7713fc0377.txt>).
+- <!-- record:00413 --> **THE CONFESSIONS OF** — 1929. [Source](<https://archive.org/download/in.ernet.dli.2015.172571/2015.172571.The-Confessions-Of-Aleister-Crowley-vol-I_djvu.txt>) [Read text](<../../texts/public-domain/aleister-crowley/6b5c6a7713fc0377.txt>).
     - Shelf file: confessions-1929-vol1.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1929 in file name (before 1931): public domain in the US

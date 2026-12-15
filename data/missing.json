@@ -966,5 +966,17 @@
   "also_noted": [
    "/workspace/jefferson-seed/SEED.md:29"
   ]
+ },
+ {
+  "figure": "Enheduanna",
+  "work": "Nin-me-šara (The Exaltation of Inanna, ETCSL c.4.07.2), In-nin ša-gur-ra (ETCSL c.4.07.3), and the Temple Hymns (ETCSL c.4.80.1) — MISSING: no copy is on disk, and no public-domain transcription was found on Wikisource or Project Gutenberg; the ETCSL editions and modern translations are cited on the shelf but not stored",
+  "where_noted": "/workspace/enheduanna-likeness/shelf-v0.2.md",
+  "also_noted": []
+ },
+ {
+  "figure": "Wolfgang Amadeus Mozart",
+  "work": "German originals of the Mozart family letters — NOT YET FETCHED",
+  "where_noted": "likeness profile reading list",
+  "also_noted": []
  }
 ]

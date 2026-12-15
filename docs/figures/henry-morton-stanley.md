@@ -8,7 +8,7 @@ Henry Morton Stanley (1841–1904), Welsh-born journalist and explorer in Africa
 
 ### Public domain
 
-- <!-- record:01889 --> **How I found Livingstone** — Henry M. Stanley. [Source](<https://www.gutenberg.org/ebooks/5157>) [Refetch](<https://www.gutenberg.org/cache/epub/5157/pg5157.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/henry-morton-stanley/bfd5658e94b3ed60.txt>).
+- <!-- record:01889 --> **How I found Livingstone** — Henry M. Stanley. [Source](<https://www.gutenberg.org/ebooks/5157>) [Refetch](<https://www.gutenberg.org/cache/epub/5157/pg5157.txt>) [Read text](<../../texts/public-domain/henry-morton-stanley/bfd5658e94b3ed60.txt>).
     - Shelf file: how\_i\_found\_livingstone\_gutenberg5157.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #5157); Gutenberg distributes public-domain texts in the US
@@ -31,7 +31,7 @@ Henry Morton Stanley (1841–1904), Welsh-born journalist and explorer in Africa
     - Shelf file: ward\_rear\_guard\_1891.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1891 in file name (before 1931): public domain in the US
-- <!-- record:01895 --> **WiUUUUt'J 3** — 1878. [Source](<http://archive.org/details/throughdarkconti1878stan1>) [Refetch](<https://archive.org/download/throughdarkconti1878stan1/throughdarkconti1878stan1_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/henry-morton-stanley/c72795a4d0226ab5.txt>).
+- <!-- record:01895 --> **WiUUUUt'J 3** — 1878. [Source](<http://archive.org/details/throughdarkconti1878stan1>) [Refetch](<https://archive.org/download/throughdarkconti1878stan1/throughdarkconti1878stan1_djvu.txt>) [Read text](<../../texts/public-domain/henry-morton-stanley/c72795a4d0226ab5.txt>).
     - Shelf file: through\_dark\_continent\_1878\_v1.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1878 in file name (before 1931): public domain in the US
@@ -43,7 +43,7 @@ Henry Morton Stanley (1841–1904), Welsh-born journalist and explorer in Africa
     - Shelf file: in\_darkest\_africa\_1890\_v2.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1890 in file name (before 1931): public domain in the US
-- <!-- record:01898 --> **In Darkest Africa, Vol. 1; or, The Quest, Rescue, and Retreat of Emin, Governor of Equatoria** — Henry M. Stanley. [Source](<https://www.gutenberg.org/ebooks/43654>) [Refetch](<https://www.gutenberg.org/cache/epub/43654/pg43654.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/henry-morton-stanley/ee0467c3630bdf18.txt>).
+- <!-- record:01898 --> **In Darkest Africa, Vol. 1; or, The Quest, Rescue, and Retreat of Emin, Governor of Equatoria** — Henry M. Stanley. [Source](<https://www.gutenberg.org/ebooks/43654>) [Refetch](<https://www.gutenberg.org/cache/epub/43654/pg43654.txt>) [Read text](<../../texts/public-domain/henry-morton-stanley/ee0467c3630bdf18.txt>).
     - Shelf file: in\_darkest\_africa\_gutenberg43654\_v1.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #43654); Gutenberg distributes public-domain texts in the US
@@ -55,7 +55,7 @@ Henry Morton Stanley (1841–1904), Welsh-born journalist and explorer in Africa
     - Shelf file: how\_i\_found\_livingstone\_1872.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1872 in file name (before 1931): public domain in the US
-- <!-- record:01901 --> **congo founding 1885** — 1885. [Source](<http://archive.org/details/congofoundingofi1885stan1>) [Refetch](<https://archive.org/download/congofoundingofi1885stan1/congofoundingofi1885stan1_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/henry-morton-stanley/45049c6054512aaa.txt>).
+- <!-- record:01901 --> **congo founding 1885** — 1885. [Source](<http://archive.org/details/congofoundingofi1885stan1>) [Refetch](<https://archive.org/download/congofoundingofi1885stan1/congofoundingofi1885stan1_djvu.txt>) [Read text](<../../texts/public-domain/henry-morton-stanley/45049c6054512aaa.txt>).
     - Shelf file: congo\_founding\_1885.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1885 in file name (before 1931): public domain in the US

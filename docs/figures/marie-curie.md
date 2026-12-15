@@ -8,27 +8,27 @@ Marie Skłodowska-Curie (1867–1934), Polish-born physicist and chemist in Pari
 
 ### Public domain
 
-- <!-- record:00414 --> **Recherches sur les substances radioactives** — Marie Curie, 1903. [Source](<https://www.gutenberg.org/ebooks/43233>) [Refetch](<https://www.gutenberg.org/cache/epub/43233/pg43233.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/db0686262fb325ed.txt>).
+- <!-- record:00414 --> **Recherches sur les substances radioactives** — Marie Curie, 1903. [Source](<https://www.gutenberg.org/ebooks/43233>) [Refetch](<https://www.gutenberg.org/cache/epub/43233/pg43233.txt>) [Read text](<../../texts/public-domain/marie-curie/db0686262fb325ed.txt>).
     - Shelf file: gutenberg\_43233\_recherches\_substances\_radioactives\_1903.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #43233); Gutenberg distributes public-domain texts in the US
-- <!-- record:00415 --> **Pierre Curie** — Marie Curie, 1923. [Source](<https://www.gutenberg.org/ebooks/69617>) [Refetch](<https://www.gutenberg.org/cache/epub/69617/pg69617.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/defd99377da65f05.txt>).
+- <!-- record:00415 --> **Pierre Curie** — Marie Curie, 1923. [Source](<https://www.gutenberg.org/ebooks/69617>) [Refetch](<https://www.gutenberg.org/cache/epub/69617/pg69617.txt>) [Read text](<../../texts/public-domain/marie-curie/defd99377da65f05.txt>).
     - Shelf file: gutenberg\_69617\_pierre\_curie\_1923.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #69617); Gutenberg distributes public-domain texts in the US
-- <!-- record:00416 --> **Remarks of the President in Presenting to Madam Curie a Gift of Radium from the American People** — Warren G. Harding, 1921. [Source](<https://www.gutenberg.org/ebooks/60980>) [Refetch](<https://www.gutenberg.org/cache/epub/60980/pg60980.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/2da5d1c2ff4f22e6.txt>).
+- <!-- record:00416 --> **Remarks of the President in Presenting to Madam Curie a Gift of Radium from the American People** — Warren G. Harding, 1921. [Source](<https://www.gutenberg.org/ebooks/60980>) [Refetch](<https://www.gutenberg.org/cache/epub/60980/pg60980.txt>) [Read text](<../../texts/public-domain/marie-curie/2da5d1c2ff4f22e6.txt>).
     - Shelf file: gutenberg\_60980\_harding\_1921\_radium\_presentation.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #60980); Gutenberg distributes public-domain texts in the US
-- <!-- record:00417 --> **The Discovery of Radium** — Marie Curie, 1921. [Source](<https://www.gutenberg.org/ebooks/61622>) [Refetch](<https://www.gutenberg.org/cache/epub/61622/pg61622.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/fe96e9847c341cfc.txt>).
+- <!-- record:00417 --> **The Discovery of Radium** — Marie Curie, 1921. [Source](<https://www.gutenberg.org/ebooks/61622>) [Refetch](<https://www.gutenberg.org/cache/epub/61622/pg61622.txt>) [Read text](<../../texts/public-domain/marie-curie/fe96e9847c341cfc.txt>).
     - Shelf file: gutenberg\_61622\_discovery\_of\_radium\_vassar\_1921.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #61622); Gutenberg distributes public-domain texts in the US
-- <!-- record:00418 --> **La Radiologie et La Guerre** — Marie Curie, 1921. [Source](<https://www.gutenberg.org/ebooks/44098>) [Refetch](<https://www.gutenberg.org/cache/epub/44098/pg44098.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/adfb40c8cdf31384.txt>).
+- <!-- record:00418 --> **La Radiologie et La Guerre** — Marie Curie, 1921. [Source](<https://www.gutenberg.org/ebooks/44098>) [Refetch](<https://www.gutenberg.org/cache/epub/44098/pg44098.txt>) [Read text](<../../texts/public-domain/marie-curie/adfb40c8cdf31384.txt>).
     - Shelf file: gutenberg\_44098\_la\_radiologie\_et\_la\_guerre\_1921.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #44098); Gutenberg distributes public-domain texts in the US
-- <!-- record:00419 --> **Radio-Active Substances** — Marie Curie, 1904. [Source](<https://www.gutenberg.org/ebooks/60564>) [Refetch](<https://www.gutenberg.org/cache/epub/60564/pg60564.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/3da3ec5b29a3630e.txt>).
+- <!-- record:00419 --> **Radio-Active Substances** — Marie Curie, 1904. [Source](<https://www.gutenberg.org/ebooks/60564>) [Refetch](<https://www.gutenberg.org/cache/epub/60564/pg60564.txt>) [Read text](<../../texts/public-domain/marie-curie/3da3ec5b29a3630e.txt>).
     - Shelf file: gutenberg\_60564\_radio-active\_substances\_1904.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #60564); Gutenberg distributes public-domain texts in the US
@@ -36,15 +36,15 @@ Marie Skłodowska-Curie (1867–1934), Polish-born physicist and chemist in Pari
     - Shelf file: archive\_ocr\_EXTRACT\_CR127\_p175-178\_Curie\_and\_Curie\_polonium\_18July1898.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
-- <!-- record:00430 --> **Marie Curie**. [Source](<https://fr.wikisource.org/wiki/Rayons_émis_par_les_composés_de_l’uranium_et_du_thorium>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/f4bfb3e57dddce26.txt>).
+- <!-- record:00430 --> **Marie Curie**. [Source](<https://fr.wikisource.org/wiki/Rayons_émis_par_les_composés_de_l’uranium_et_du_thorium>) [Read text](<../../texts/public-domain/marie-curie/f4bfb3e57dddce26.txt>).
     - Shelf file: wikisource\_Rayons\_mis\_par\_les\_composs\_de\_l\_\_\_uranium\_et\_du\_thorium.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:00431 --> **Pierre Curie**. [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Pierre_Curie/23>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/1287d48853a5c81b.txt>).
+- <!-- record:00431 --> **Pierre Curie**. [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Pierre_Curie/23>) [Read text](<../../texts/public-domain/marie-curie/1287d48853a5c81b.txt>).
     - Shelf file: wikisource\_uvres\_de\_Pierre\_Curie\_23.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:00432 --> **archive\_cr127\_1898\_surunesubstancen127curi\_djvu.txt** — 1898. [Source](<http://www.archive.org/details/surunesubstancen127curi>) [Refetch](<https://archive.org/download/surunesubstancen127curi/surunesubstancen127curi_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/5c86eb8c76415cda.txt>).
+- <!-- record:00432 --> **archive\_cr127\_1898\_surunesubstancen127curi\_djvu.txt** — 1898. [Source](<http://www.archive.org/details/surunesubstancen127curi>) [Refetch](<https://archive.org/download/surunesubstancen127curi/surunesubstancen127curi_djvu.txt>) [Read text](<../../texts/public-domain/marie-curie/5c86eb8c76415cda.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
 - <!-- record:00433 --> **archive\_cr126\_1898\_rayonsmisparle00curi\_djvu.txt** — 1898. [Source](<http://www.archive.org/details/rayonsmisparleOOcuri>) [Refetch](<https://archive.org/download/rayonsmisparleOOcuri/rayonsmisparleOOcuri_djvu.txt>).
@@ -58,11 +58,11 @@ Marie Skłodowska-Curie (1867–1934), Polish-born physicist and chemist in Pari
     - Shelf file: archive\_ocr\_EXTRACT\_CR126\_p1101-1103\_Sklodowska-Curie\_12April1898.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
-- <!-- record:00436 --> **Pierre Curie**. [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Pierre_Curie/24>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/59e640cf8edeb65c.txt>).
+- <!-- record:00436 --> **Pierre Curie**. [Source](<https://fr.wikisource.org/wiki/Œuvres_de_Pierre_Curie/24>) [Read text](<../../texts/public-domain/marie-curie/59e640cf8edeb65c.txt>).
     - Shelf file: wikisource\_uvres\_de\_Pierre\_Curie\_24.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:00439 --> **ACADEMIE DES SCIENCES.** — 1910. [Source](<https://bcpw.bg.pw.edu.pl/Content/7295/comptes_rendus_1910_v151_s523.pdf>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/f422d4491140c56d.txt>).
+- <!-- record:00439 --> **ACADEMIE DES SCIENCES.** — 1910. [Source](<https://bcpw.bg.pw.edu.pl/Content/7295/comptes_rendus_1910_v151_s523.pdf>) [Read text](<../../texts/public-domain/marie-curie/f422d4491140c56d.txt>).
     - Shelf file: cr1910\_v151\_p523\_radium\_metallique.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1910 in file name (before 1931): public domain in the US
@@ -78,15 +78,15 @@ Marie Skłodowska-Curie (1867–1934), Polish-born physicist and chemist in Pari
     - Shelf file: 1911\_chem\_summary.html.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
-- <!-- record:00456 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1903. [Refetch](<https://www.nobelprize.org/prizes/physics/1903/ceremony-speech/>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/2d8296202ed01799.txt>).
+- <!-- record:00456 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1903. [Refetch](<https://www.nobelprize.org/prizes/physics/1903/ceremony-speech/>) [Read text](<../../texts/public-domain/marie-curie/2d8296202ed01799.txt>).
     - Shelf file: 1903\_phys\_ceremony\_speech.html.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1903 in file name (before 1931): public domain in the US
-- <!-- record:00457 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1903. [Refetch](<https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/6b6422136519b62e.txt>).
+- <!-- record:00457 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1903. [Refetch](<https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/>) [Read text](<../../texts/public-domain/marie-curie/6b6422136519b62e.txt>).
     - Shelf file: 1903\_phys\_biographical.html.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1903 in file name (before 1931): public domain in the US
-- <!-- record:00459 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911. [Refetch](<https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/0f196a85821e0d74.txt>).
+- <!-- record:00459 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911. [Refetch](<https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/>) [Read text](<../../texts/public-domain/marie-curie/0f196a85821e0d74.txt>).
     - Shelf file: 1911\_chem\_lecture.html.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
@@ -94,11 +94,11 @@ Marie Skłodowska-Curie (1867–1934), Polish-born physicist and chemist in Pari
     - Shelf file: 1903\_phys\_facts.html.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1903 in file name (before 1931): public domain in the US
-- <!-- record:00461 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911. [Refetch](<https://www.nobelprize.org/prizes/chemistry/1911/ceremony-speech/>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/d9a6bfacd70f4fd5.txt>).
+- <!-- record:00461 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911. [Refetch](<https://www.nobelprize.org/prizes/chemistry/1911/ceremony-speech/>) [Read text](<../../texts/public-domain/marie-curie/d9a6bfacd70f4fd5.txt>).
     - Shelf file: 1911\_chem\_ceremony\_speech.html.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1911 in file name (before 1931): public domain in the US
-- <!-- record:00463 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911. [Refetch](<https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/biographical/>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/85cfb18d07b059c0.txt>).
+- <!-- record:00463 --> **a,gX:()=\>i,iW:()=\>s});var n=\[\];function i(e){if(!e||s(e))return!1;if(0===n.length)return!0;if("\*"===n\[0\].hostname)return!1;for(var t=0;t** — 1911. [Refetch](<https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/biographical/>) [Read text](<../../texts/public-domain/marie-curie/85cfb18d07b059c0.txt>).
     - Shelf file: 1911\_chem\_biographical.html.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1911 in file name (before 1931): public domain in the US

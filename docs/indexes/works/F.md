@@ -6,7 +6,7 @@
 
 ## Franz Mesmer
 
-- <!-- record:02933 --> **Mémoire sur la découverte du magnétisme animal (1779)** — 1779, public-domain, [Franz Mesmer](<../../figures/franz-mesmer.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/franz-mesmer/2e8fb1306a84d773.txt>) [Source](<https://fr.wikisource.org/wiki/M%C3%A9moire_sur_la_d%C3%A9couverte_du_magn%C3%A9tisme_animal>).
+- <!-- record:02933 --> **Mémoire sur la découverte du magnétisme animal (1779)** — 1779, public-domain, [Franz Mesmer](<../../figures/franz-mesmer.md>). [Read text](<../../../texts/public-domain/franz-mesmer/2e8fb1306a84d773.txt>) [Source](<https://fr.wikisource.org/wiki/M%C3%A9moire_sur_la_d%C3%A9couverte_du_magn%C3%A9tisme_animal>).
 
 ## Franz Mesmer (working likeness)
 
@@ -17,14 +17,14 @@
 
 ## Freiherr von Gottfried Wilhelm Leibniz
 
-- <!-- record:01089 --> **Theodicy** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/gottfried-wilhelm-leibniz/6bdcbffcf7cbaad6.txt>) [Source](<https://www.gutenberg.org/cache/epub/17147/pg17147.txt>).
+- <!-- record:01089 --> **Theodicy** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<../../../texts/public-domain/gottfried-wilhelm-leibniz/6bdcbffcf7cbaad6.txt>) [Source](<https://www.gutenberg.org/cache/epub/17147/pg17147.txt>).
 
 ## Friedrich Nietzsche
 
-- <!-- record:01996 --> **Der Fall Wagner. Ein Musikanten-Problem (1888)** — 1888, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/d49b76796a7602c6.txt>) [Source](<https://www.projekt-gutenberg.org/nietzsch/fallwagn/fallwagn.html>).
-- <!-- record:01998 --> **Ecce homo. Wie man wird, was man ist (written 1888, publ. 1908)** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/d33c237765ca5097.txt>) [Source](<https://www.gutenberg.org/ebooks/7202>).
-- <!-- record:02009 --> **The Case of Wagner; Nietzsche contra Wagner; Selected Aphorisms** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/42d9710bb7b40419.txt>) [Source](<https://www.gutenberg.org/ebooks/25012>).
-- <!-- record:01990 --> **Thoughts out of Season Part I (incl. Richard Wagner in Bayreuth, 1876)** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/8c88fe55cccc0052.txt>) [Source](<https://www.gutenberg.org/ebooks/51710>).
+- <!-- record:01996 --> **Der Fall Wagner. Ein Musikanten-Problem (1888)** — 1888, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/d49b76796a7602c6.txt>) [Source](<https://www.projekt-gutenberg.org/nietzsch/fallwagn/fallwagn.html>).
+- <!-- record:01998 --> **Ecce homo. Wie man wird, was man ist (written 1888, publ. 1908)** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/d33c237765ca5097.txt>) [Source](<https://www.gutenberg.org/ebooks/7202>).
+- <!-- record:02009 --> **The Case of Wagner; Nietzsche contra Wagner; Selected Aphorisms** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/42d9710bb7b40419.txt>) [Source](<https://www.gutenberg.org/ebooks/25012>).
+- <!-- record:01990 --> **Thoughts out of Season Part I (incl. Richard Wagner in Bayreuth, 1876)** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/8c88fe55cccc0052.txt>) [Source](<https://www.gutenberg.org/ebooks/51710>).
 
 ## Friedrich Nietzsche (working likeness)
 
@@ -102,8 +102,8 @@
 
 ## Friedrich Nietzsche, Richard Wagner, Cosima Wagner (letters); narrative by Elisabeth Förster-Nietzsche
 
-- <!-- record:01992 --> **The Nietzsche-Wagner Correspondence** — 1921, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/cc7d5069627c725b.txt>) [Source](<https://archive.org/details/nietzschewagnerc00niet>).
+- <!-- record:01992 --> **The Nietzsche-Wagner Correspondence** — 1921, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<../../../texts/public-domain/richard-wagner/cc7d5069627c725b.txt>) [Source](<https://archive.org/details/nietzschewagnerc00niet>).
 
 ## Friedrich Wilhelm Nietzsche
 
-- <!-- record:01679 --> **Die Geburt der Tragödie: Versuch einer Selbstkritik** — public-domain, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/friedrich-nietzsche/d4d2eb734c4b877f.txt>) [Source](<http://www.gutenberg2000.de/nietzsche/tragoedi/tragoedi.htm>).
+- <!-- record:01679 --> **Die Geburt der Tragödie: Versuch einer Selbstkritik** — public-domain, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read text](<../../../texts/public-domain/friedrich-nietzsche/d4d2eb734c4b877f.txt>) [Source](<http://www.gutenberg2000.de/nietzsche/tragoedi/tragoedi.htm>).

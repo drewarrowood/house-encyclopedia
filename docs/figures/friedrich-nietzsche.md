@@ -8,7 +8,7 @@ Friedrich Nietzsche (1844–1900), German philologist and philosopher, author of
 
 ### Public domain
 
-- <!-- record:01679 --> **Die Geburt der Tragödie: Versuch einer Selbstkritik** — Friedrich Wilhelm Nietzsche. [Source](<http://www.gutenberg2000.de/nietzsche/tragoedi/tragoedi.htm>) [Refetch](<https://www.gutenberg.org/cache/epub/7206/pg7206.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/friedrich-nietzsche/d4d2eb734c4b877f.txt>).
+- <!-- record:01679 --> **Die Geburt der Tragödie: Versuch einer Selbstkritik** — Friedrich Wilhelm Nietzsche. [Source](<http://www.gutenberg2000.de/nietzsche/tragoedi/tragoedi.htm>) [Refetch](<https://www.gutenberg.org/cache/epub/7206/pg7206.txt>) [Read text](<../../texts/public-domain/friedrich-nietzsche/d4d2eb734c4b877f.txt>).
     - Shelf file: geburt-der-tragoedie.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #7206); Gutenberg distributes public-domain texts in the US

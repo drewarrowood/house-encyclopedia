@@ -9,10 +9,10 @@
 
 ## Lou Andreas-Salomé
 
-- <!-- record:01816 --> **Friedrich Nietzsche in seinen Werken** — 1894, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/86ba062c32278715.txt>) [Source](<https://archive.org/details/Andreas-Salome_1894_Nietzsche>).
-- <!-- record:01817 --> **Ma: Ein Porträt** — 1901, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/fa6938d69f5cfe42.txt>) [Source](<https://www.gutenberg.org/ebooks/61010>).
-- <!-- record:01823 --> **Narzißmus als Doppelrichtung** — 1921, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/b95b686993c53ea5.txt>) [Source](<https://www.gutenberg.org/ebooks/35636>).
-- <!-- record:01828 --> **Ruth** — 1895, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/3b5b1929d261debb.txt>) [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/ruth>).
+- <!-- record:01816 --> **Friedrich Nietzsche in seinen Werken** — 1894, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/86ba062c32278715.txt>) [Source](<https://archive.org/details/Andreas-Salome_1894_Nietzsche>).
+- <!-- record:01817 --> **Ma: Ein Porträt** — 1901, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/fa6938d69f5cfe42.txt>) [Source](<https://www.gutenberg.org/ebooks/61010>).
+- <!-- record:01823 --> **Narzißmus als Doppelrichtung** — 1921, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/b95b686993c53ea5.txt>) [Source](<https://www.gutenberg.org/ebooks/35636>).
+- <!-- record:01828 --> **Ruth** — 1895, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/3b5b1929d261debb.txt>) [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/ruth>).
 
 ## Lou Andreas-Salomé (working likeness)
 

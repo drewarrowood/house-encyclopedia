@@ -2,11 +2,11 @@
 
 Public-domain records only. Copyrighted and unclear texts are never fetched.
 
-Public-domain records: 998.
+Public-domain records: 1019.
 
-Stored in the repository: 782.
+Stored in the repository: 803.
 
-Stored copies whose raw SHA-256 matches the catalog: 178.
+Stored copies whose raw SHA-256 matches the catalog: 182.
 
 The file header on each stored text records the catalog hash, the fetched hash, the source URL, the edition, the rights basis, and the fetch date.
 
@@ -17,7 +17,7 @@ The file header on each stored text records the catalog hash, the fetched hash, 
 - skipped_bad_url: 1
 - skipped_no_url: 113
 - skipped_oversize: 6
-- stored: 782
+- stored: 803
 
 ## Not stored
 

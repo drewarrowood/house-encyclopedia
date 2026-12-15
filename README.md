@@ -89,14 +89,18 @@ Records in the packet that share a `sha256` with another figure's shelf replace 
 
 ## Counts
 
-As of the Voltaire packet: 56 figures, 2,948 catalog records (998 public-domain, 860 unclear, 353 copyrighted, 737 house-original), 155 missing notes. Augustine of Hippo's source shelf is 193 texts after the three *Traité sur la tolérance* records moved to Voltaire. House-writing files on disk: 735. The other two house-original records are the Wittgenstein editions named above, kept as citations only.
+As of the Voltaire packet: 56 figures, 2,948 catalog records (998 public-domain, 860 unclear, 353 copyrighted, 737 house-original), 155 missing notes.
+
+As of the missing-majors packet (`packets/missing-majors/`, 15 December 2026): the five Major Arcana holders that had no cataloged texts, and so had no page, are added: Wolfgang Amadeus Mozart (0 · The Fool), Enheduanna (II · The High Priestess), Wu Zetian (III · The Empress), Pauline Réage (VI · The Lovers), and Gaston Bullock Means (X · Fortune). Now 61 figures, 2,969 catalog records (1,019 public-domain, 860 unclear, 353 copyrighted, 737 house-original), 157 missing notes. The card sorter now reads "0 · The Fool" as a Major. Pauline Réage's novels are held back under the rule on explicit material, so her page lists the card only.
+
+Augustine of Hippo's source shelf is 193 texts after the three *Traité sur la tolérance* records moved to Voltaire. House-writing files on disk: 735. The other two house-original records are the Wittgenstein editions named above, kept as citations only.
 
 Public-domain fetch, 15 December 2026:
 
 | Result | Records |
 | --- | --- |
-| Stored in `texts/public-domain/` | 782 |
-| Of those, raw SHA-256 matches the catalog | 178 |
+| Stored in `texts/public-domain/` | 803 |
+| Of those, raw SHA-256 matches the catalog | 182 |
 | No refetch URL (citation only) | 113 |
 | Refetch did not return a keepable text | 76 |
 | Fetch failed (HTTP error after retries) | 20 |

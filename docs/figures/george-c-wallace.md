@@ -12,7 +12,7 @@ George Wallace (1919–1998), Alabama lawyer, judge, four-term governor and four
     - Shelf file: millercenter\_lbj\_1965\_03\_13.flat.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)
-- <!-- record:00959 --> **millercenter lbj 1965 03 15.flat** — 1965. [Source](<https://www.presidency.ucsb.edu/documents/special-message-the-congress-the-american-promise>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/george-c-wallace/18392a03ef8890c8.txt>).
+- <!-- record:00959 --> **millercenter lbj 1965 03 15.flat** — 1965. [Source](<https://www.presidency.ucsb.edu/documents/special-message-the-congress-the-american-promise>) [Read text](<../../texts/public-domain/george-c-wallace/18392a03ef8890c8.txt>).
     - Shelf file: millercenter\_lbj\_1965\_03\_15.flat.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: presidential papers/recordings of Lyndon B. Johnson held by the LBJ Library / National Archives (U.S. government records, public domain)

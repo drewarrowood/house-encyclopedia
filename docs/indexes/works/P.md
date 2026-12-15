@@ -2,11 +2,11 @@
 
 ## Patrick Manson, M.D., LL.D., F.R.C.P.
 
-- <!-- record:01711 --> **Surgeon-Major Ronald Ross’s Recent Investigations on the Mosquito-Malaria Theory** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/ronald-ross/067d7144c4e4e094.txt>) [Source](<https://archive.org/details/sim_british-medical-journal_january-1-june-25-1898>).
+- <!-- record:01711 --> **Surgeon-Major Ronald Ross’s Recent Investigations on the Mosquito-Malaria Theory** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/067d7144c4e4e094.txt>) [Source](<https://archive.org/details/sim_british-medical-journal_january-1-june-25-1898>).
 
 ## Patrick Manson, M.D., LL.D., Physician to the Seamen’s Hospital, Greenwich.
 
-- <!-- record:01706 --> **On the Nature and Significance of the Crescentic and Flagellated Bodies in Malarial Blood** — 1894, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/ronald-ross/5889adbaff002e72.txt>) [Source](<https://archive.org/details/sim_british-medical-journal_july-7-december-29-1894_2>).
+- <!-- record:01706 --> **On the Nature and Significance of the Crescentic and Flagellated Bodies in Malarial Blood** — 1894, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/5889adbaff002e72.txt>) [Source](<https://archive.org/details/sim_british-medical-journal_july-7-december-29-1894_2>).
 
 ## Plato (working likeness)
 

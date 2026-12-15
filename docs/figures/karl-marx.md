@@ -8,39 +8,39 @@ Karl Marx (1818–1883), German philosopher, economist and journalist, author of
 
 ### Public domain
 
-- <!-- record:01202 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I** — 1873. [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_018.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/karl-marx/6cfb743106d76d02.txt>).
+- <!-- record:01202 --> **Work: Das Kapital, Kritik der politischen Ökonomie, Bd. I** — 1873. [Source](<https://web.archive.org/web/20160304205417id_/http://www.mlwerke.de/me/me23/me23_018.htm>) [Read text](<../../texts/public-domain/karl-marx/6cfb743106d76d02.txt>).
     - Shelf file: de-kapital1-nachwort-1873.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1873 in file name (before 1931): public domain in the US
-- <!-- record:01203 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_035.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/karl-marx/f191f1fb75c1daa1.txt>).
+- <!-- record:01203 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_035.htm>) [Read text](<../../texts/public-domain/karl-marx/f191f1fb75c1daa1.txt>).
     - Shelf file: de-klassenkaempfe-1850-II.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
-- <!-- record:01208 --> **Work: Manifest der Kommunistischen Partei** — 1872. [Source](<https://web.archive.org/web/20160304205820id_/http://www.mlwerke.de/me/me18/me18_095.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/karl-marx/065a94c72388ad2f.txt>).
+- <!-- record:01208 --> **Work: Manifest der Kommunistischen Partei** — 1872. [Source](<https://web.archive.org/web/20160304205820id_/http://www.mlwerke.de/me/me18/me18_095.htm>) [Read text](<../../texts/public-domain/karl-marx/065a94c72388ad2f.txt>).
     - Shelf file: de-manifest-1872-vorwort-deutsche-ausgabe.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1872 in file name (before 1931): public domain in the US
-- <!-- record:01209 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_012.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/karl-marx/330447db31616719.txt>).
+- <!-- record:01209 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_012.htm>) [Read text](<../../texts/public-domain/karl-marx/330447db31616719.txt>).
     - Shelf file: de-klassenkaempfe-1850-I.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
-- <!-- record:01212 --> **Work: Manifest der Kommunistischen Partei** — 1882. [Source](<https://web.archive.org/web/20160415141452id_/http://mlwerke.de/me/me19/me19_295.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/karl-marx/c21eed7101cf7571.txt>).
+- <!-- record:01212 --> **Work: Manifest der Kommunistischen Partei** — 1882. [Source](<https://web.archive.org/web/20160415141452id_/http://mlwerke.de/me/me19/me19_295.htm>) [Read text](<../../texts/public-domain/karl-marx/c21eed7101cf7571.txt>).
     - Shelf file: de-manifest-1882-vorwort-russische-ausgabe.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1882 in file name (before 1931): public domain in the US
-- <!-- record:01214 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_095.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/karl-marx/49d05f751b4e72ff.txt>).
+- <!-- record:01214 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_095.htm>) [Read text](<../../texts/public-domain/karl-marx/49d05f751b4e72ff.txt>).
     - Shelf file: de-klassenkaempfe-1850-IV.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
-- <!-- record:01217 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_064.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/karl-marx/c7dd83f4de9f2c59.txt>).
+- <!-- record:01217 --> **Work: Die Klassenkämpfe in Frankreich 1848 bis 1850** — 1850. [Source](<https://web.archive.org/web/20160304191846id_/http://www.mlwerke.de/me/me07/me07_064.htm>) [Read text](<../../texts/public-domain/karl-marx/c7dd83f4de9f2c59.txt>).
     - Shelf file: de-klassenkaempfe-1850-III.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1850 in file name (before 1931): public domain in the US
-- <!-- record:01250 --> **Karl Marx: Zur Judenfrage (1844, Deutsch-Französische Jahrbücher)** — 1844. [Source](<https://de.wikisource.org/wiki/Zur_Judenfrage>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/karl-marx/e7265f1130fef1e9.txt>).
+- <!-- record:01250 --> **Karl Marx: Zur Judenfrage (1844, Deutsch-Französische Jahrbücher)** — 1844. [Source](<https://de.wikisource.org/wiki/Zur_Judenfrage>) [Read text](<../../texts/public-domain/karl-marx/e7265f1130fef1e9.txt>).
     - Shelf file: 1844-zur-judenfrage.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:01256 --> **Karl Marx: Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung (1844, Deutsch-Französische Jahrbücher)** — 1844. [Source](<https://de.wikisource.org/wiki/Zur_Kritik_der_Hegel%E2%80%99schen_Rechtsphilosophie>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/karl-marx/6a52a9e20c68a23c.txt>).
+- <!-- record:01256 --> **Karl Marx: Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung (1844, Deutsch-Französische Jahrbücher)** — 1844. [Source](<https://de.wikisource.org/wiki/Zur_Kritik_der_Hegel%E2%80%99schen_Rechtsphilosophie>) [Read text](<../../texts/public-domain/karl-marx/6a52a9e20c68a23c.txt>).
     - Shelf file: 1844-kritik-hegelsche-rechtsphilosophie-einleitung.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
