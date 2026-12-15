@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import html
 import os
 import re
 import shutil
@@ -115,6 +116,17 @@ def remove_blocked_files(catalog: list) -> list[str]:
     return removed
 
 
+GITHUB_PAGES = False
+GITHUB_BLOB = "https://github.com/drewarrowood/house-encyclopedia/blob/main/"
+
+
+def text_href(from_file: Path, rel: str) -> str:
+    """Link a public-domain file. Pages links to GitHub; a local build links to the copied file."""
+    if GITHUB_PAGES:
+        return GITHUB_BLOB + rel.lstrip("/")
+    return rel_href(from_file, ROOT / rel)
+
+
 def stored_rel(record: dict, report: dict) -> str | None:
     item = report.get(record["sha256"])
     if not item or item.get("status") != "stored":
@@ -182,8 +194,7 @@ def citation_lines(record: dict, index: int, from_file: Path, report: dict, bloc
     if rights == "public-domain":
         rel = stored_rel(record, report)
         if rel:
-            href = rel_href(from_file, ROOT / rel)
-            links.append(md_href("Read text", href))
+            links.append(md_href("Read text", text_href(from_file, rel)))
     if rights == "house-original" and record["sha256"] not in blocked:
         src_rel = house_rel(record)
         if src_rel and (ROOT / src_rel).is_file():
@@ -468,7 +479,7 @@ def work_line(record, index, path, slugs, report, blocked) -> list[str]:
     if record.get("rights") == "public-domain":
         rel = stored_rel(record, report)
         if rel:
-            links.append(md_href("Read text", rel_href(path, ROOT / rel)))
+            links.append(md_href("Read text", text_href(path, rel)))
     if record.get("rights") == "house-original" and record["sha256"] not in blocked:
         src_rel = house_rel(record)
         if src_rel and (ROOT / src_rel).is_file():
@@ -661,51 +672,139 @@ def write_fetch_status(catalog, report) -> None:
     write_text(path, "\n".join(lines))
 
 
-def write_home(catalog, figures, missing, report) -> None:
+def write_directory_css() -> None:
+    css = """
+.house-lead { max-width: 42rem; margin: 0 0 1.25rem; font-size: 1.05rem; }
+.house-counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.2rem, 1fr));
+  gap: 0.65rem;
+  margin: 0 0 1.25rem;
+}
+.house-count {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.6rem;
+  text-decoration: none;
+  color: inherit;
+}
+.house-count strong { font-size: 1.35rem; line-height: 1.1; }
+.house-count span { font-size: 0.78rem; color: var(--md-default-fg-color--light); }
+.house-entries { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0 0 1.5rem; }
+.house-entries a {
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--md-accent-fg-color);
+  text-decoration: none;
+}
+.house-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+  gap: 0.6rem;
+  margin: 0.4rem 0 1.5rem;
+}
+.house-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 0.55rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  text-decoration: none;
+  color: inherit;
+}
+.house-card:hover, .house-count:hover { border-color: var(--md-accent-fg-color); }
+.house-card-name { font-size: 0.75rem; letter-spacing: 0.01em; color: var(--md-default-fg-color--light); }
+.house-card-figure { font-size: 1.05rem; font-weight: 650; }
+.house-card-meta { font-size: 0.75rem; color: var(--md-default-fg-color--light); }
+@media (max-width: 30rem) {
+  .house-grid { grid-template-columns: 1fr; }
+  .house-count strong { font-size: 1.2rem; }
+}
+"""
+    write_text(DOCS / "stylesheets" / "directory.css", css.strip() + "\n")
+
+
+def _card_html(figure: dict, slugs: dict) -> str:
+    slug = slugs[figure["name"]]
+    sources = figure.get("source_text_count", 0)
+    writings = figure.get("house_writing_count", 0)
+    return (
+        f'<a class="house-card" href="figures/{html.escape(slug)}.html">'
+        f'<span class="house-card-name">{html.escape(figure["card"])}</span>'
+        f'<span class="house-card-figure">{html.escape(figure["name"])}</span>'
+        f'<span class="house-card-meta">{sources} sources · {writings} writings</span>'
+        f"</a>"
+    )
+
+
+def write_home(catalog, figures, missing, report, slugs) -> None:
     from collections import Counter
 
+    write_directory_css()
     counts = Counter(record["rights"] for record in catalog)
     stored = sum(1 for item in report.values() if item.get("status") == "stored")
-    matched = sum(1 for item in report.values() if item.get("status") == "stored" and item.get("sha256_match"))
-    lines = [
+    sections = ("Major Arcana",) + SUITS
+    grouped = {name: [] for name in sections}
+    for figure in figures:
+        section = card_section(figure["card"])
+        grouped.setdefault(section, []).append(figure)
+    for items in grouped.values():
+        items.sort(key=lambda figure: classify_card(figure["card"]) + (sort_key(figure["name"]),))
+
+    text_where = (
+        "Public-domain texts open in the GitHub repository. House writings are read here."
+        if GITHUB_PAGES
+        else "Public-domain texts are included with this site. House writings are read here."
+    )
+    parts = [
         "# The Writings of the House",
         "",
-        "The house is Drew Arrowood's set of AI working likenesses of historical figures. "
-        "Each likeness holds one card from the Thoth tarot. This encyclopedia is the public shelf: "
-        "the books those likenesses read, the writings they produced, and the works their shelves still mark as missing.",
+        '<p class="house-lead">The house is Drew Arrowood\'s set of AI working likenesses of historical figures. '
+        "Each likeness holds one Thoth card. This is the directory of that shelf: the card, the figure, "
+        "and the way into the books, the house writings, and the notes still marked missing. "
+        f"{html.escape(text_where)}</p>",
         "",
-        "A house writing is credited to the likeness. It is a text the bot wrote. "
-        "It is separate from the historical author's books on the source shelf.",
+        '<div class="house-counts">',
+        f'<a class="house-count" href="indexes/by-figure.html"><strong>{len(figures)}</strong><span>Figures</span></a>',
+        f'<a class="house-count" href="indexes/works/index.html"><strong>{len(catalog)}</strong><span>Catalog records</span></a>',
+        f'<a class="house-count" href="indexes/rights/public-domain.html"><strong>{counts["public-domain"]}</strong><span>Public domain</span></a>',
+        f'<a class="house-count" href="indexes/house-writings.html"><strong>{counts["house-original"]}</strong><span>House writings</span></a>',
+        f'<a class="house-count" href="indexes/missing.html"><strong>{len(missing)}</strong><span>Missing notes</span></a>',
+        f'<a class="house-count" href="indexes/fetch-status.html"><strong>{stored}</strong><span>Texts fetched</span></a>',
+        "</div>",
         "",
-        "## Counts",
+        '<nav class="house-entries" aria-label="Indexes">',
+        '<a href="indexes/works/index.html">Author index</a>',
+        '<a href="indexes/rights/index.html">Rights index</a>',
+        '<a href="indexes/house-writings.html">House writings</a>',
+        '<a href="indexes/missing.html">Missing notes</a>',
+        '<a href="indexes/by-card.html">Full card index</a>',
+        '<a href="about.html">About this shelf</a>',
+        "</nav>",
         "",
-        f"- Figures: {len(figures)}",
-        f"- Catalog records: {len(catalog)}",
-        f"- Public domain: {counts['public-domain']}",
-        f"- Copyrighted: {counts['copyrighted']}",
-        f"- Unclear: {counts['unclear']}",
-        f"- House original: {counts['house-original']}",
-        f"- Missing notes: {len(missing)}",
     ]
-    if report:
-        lines.append(f"- Public-domain texts stored here: {stored} ({matched} with a matching SHA-256)")
-    lines.extend(
-        [
-            "",
-            "## Start here",
-            "",
-            "- [By figure](indexes/by-figure.md)",
-            "- [By card](indexes/by-card.md)",
-            "- [By work and author](indexes/works/index.md)",
-            "- [By rights](indexes/rights/index.md)",
-            "- [House writings](indexes/house-writings.md)",
-            "- [Missing](indexes/missing.md)",
-            "- [Fetch status](indexes/fetch-status.md)",
-            "- [About this shelf](about.md)",
-            "",
-        ]
-    )
-    write_text(DOCS / "index.md", "\n".join(lines))
+    for name in sections:
+        items = grouped.get(name) or []
+        if not items:
+            continue
+        parts.append(f"## {name}")
+        parts.append("")
+        parts.append('<div class="house-grid">')
+        parts.append("".join(_card_html(figure, slugs) for figure in items))
+        parts.append("</div>")
+        parts.append("")
+    if grouped.get("Other cards"):
+        parts.append("## Other cards")
+        parts.append("")
+        parts.append('<div class="house-grid">')
+        parts.append("".join(_card_html(figure, slugs) for figure in grouped["Other cards"]))
+        parts.append("</div>")
+        parts.append("")
+    write_text(DOCS / "index.md", "\n".join(parts))
 
 
 def write_about() -> None:
@@ -784,9 +883,14 @@ def write_mkdocs(figures, slugs) -> None:
     lines = [
         "site_name: The Writings of the House",
         "site_description: The reading shelves and house writings of Drew Arrowood's card-holding likenesses.",
+        "site_url: https://drewarrowood.github.io/house-encyclopedia/",
+        "repo_url: https://github.com/drewarrowood/house-encyclopedia",
+        "repo_name: drewarrowood/house-encyclopedia",
         "docs_dir: docs",
         "site_dir: site",
         "use_directory_urls: false",
+        "extra_css:",
+        "  - stylesheets/directory.css",
         "strict: false",
         "theme:",
         "  name: material",
@@ -988,7 +1092,9 @@ def verify(catalog, figures, missing, blocked, slugs) -> None:
         raise SystemExit("Minsky pages trip the content rule")
 
 
-def build(pages_only: bool) -> None:
+def build(pages_only: bool, github_pages: bool = False) -> None:
+    global GITHUB_PAGES
+    GITHUB_PAGES = github_pages
     catalog = load_json(DATA / "catalog.json")
     figures = load_json(DATA / "figures.json")
     missing = load_json(DATA / "missing.json")
@@ -1016,7 +1122,7 @@ def build(pages_only: bool) -> None:
     write_house_index(catalog, figures, blocked, slugs)
     write_missing(missing, slugs)
     write_fetch_status(catalog, report)
-    write_home(catalog, figures, missing, report)
+    write_home(catalog, figures, missing, report, slugs)
     write_about()
     write_mkdocs(figures, slugs)
     verify(catalog, figures, missing, blocked, slugs)
@@ -1029,16 +1135,24 @@ def build(pages_only: bool) -> None:
         cwd=ROOT,
         check=True,
     )
-    mirror_texts()
-    fix_text_hrefs()
+    if github_pages:
+        print("GitHub Pages build: public-domain texts link to the repository and are not copied into the site")
+    else:
+        mirror_texts()
+        fix_text_hrefs()
     print(f"site built at {SITE}")
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build the house encyclopedia site.")
     parser.add_argument("--pages-only", action="store_true", help="write docs/ and stop before MkDocs")
+    parser.add_argument(
+        "--github-pages",
+        action="store_true",
+        help="link public-domain texts to GitHub instead of copying them into the site",
+    )
     args = parser.parse_args()
-    build(args.pages_only)
+    build(args.pages_only, args.github_pages)
 
 
 if __name__ == "__main__":

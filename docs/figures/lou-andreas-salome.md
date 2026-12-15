@@ -43,11 +43,11 @@ Lou Andreas-Salomé (1861–1937), Russian-born German writer, critic and psycho
     - Shelf file: der-teufel-und-seine-grossmutter-1922.ocr.txt.
     - extracted text is too short to be the work
     - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
-- <!-- record:01799 --> **vom kunstaffekt 1899.ocr** — 1899. [Refetch](<https://archive.org/details/dlibra.bibliotekaelblaska.pl.1899-05-27.6576439>) [Read text](<../../texts/public-domain/lou-andreas-salome/edff02aa31b56bc0.txt>).
+- <!-- record:01799 --> **vom kunstaffekt 1899.ocr** — 1899. [Refetch](<https://archive.org/details/dlibra.bibliotekaelblaska.pl.1899-05-27.6576439>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/edff02aa31b56bc0.txt>).
     - Shelf file: vom-kunstaffekt-1899.ocr.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
-- <!-- record:01800 --> **aus fremder seele 1896.ocr** — 1896. [Refetch](<https://archive.org/details/Andreas-Salome_1896_Aus_fremder_Seele>) [Read text](<../../texts/public-domain/lou-andreas-salome/b64d27b56ee82dbc.txt>).
+- <!-- record:01800 --> **aus fremder seele 1896.ocr** — 1896. [Refetch](<https://archive.org/details/Andreas-Salome_1896_Aus_fremder_Seele>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/b64d27b56ee82dbc.txt>).
     - Shelf file: aus-fremder-seele-1896.ocr.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
@@ -59,14 +59,14 @@ Lou Andreas-Salomé (1861–1937), Russian-born German writer, critic and psycho
     - Shelf file: vom-kunstaffekt-1899-400dpi.ocr.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
-- <!-- record:01805 --> **menschenkinder-1899.ocr.de.txt** — 1899. [Source](<https://archive.org/details/menschenkindern00andrgoog>) [Refetch](<https://archive.org/download/menschenkindern00andrgoog/menschenkindern00andrgoog_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/818b55e658777bea.txt>).
+- <!-- record:01805 --> **menschenkinder-1899.ocr.de.txt** — 1899. [Source](<https://archive.org/details/menschenkindern00andrgoog>) [Refetch](<https://archive.org/download/menschenkindern00andrgoog/menschenkindern00andrgoog_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/818b55e658777bea.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:01806 --> **henrik ibsens frauengestalten 1892 2aufl1906.ocr.de** — 1892. [Source](<https://archive.org/details/henrikibsensfrau00andruoft>) [Refetch](<https://archive.org/download/henrikibsensfrau00andruoft/henrikibsensfrau00andruoft_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/a37c39acc3cb80e8.txt>).
+- <!-- record:01806 --> **henrik ibsens frauengestalten 1892 2aufl1906.ocr.de** — 1892. [Source](<https://archive.org/details/henrikibsensfrau00andruoft>) [Refetch](<https://archive.org/download/henrikibsensfrau00andruoft/henrikibsensfrau00andruoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/a37c39acc3cb80e8.txt>).
     - Shelf file: henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1906 in file name (before 1931): public domain in the US
-- <!-- record:01807 --> **Grundformen der Kunst. Eine psychologische Studie — Lou Andreas-Salomé** — 1898. [Source](<https://www.lyriktheorie.uni-wuppertal.de/texte/1898_andreas.html>) [Read text](<../../texts/public-domain/lou-andreas-salome/670471ad79c9e796.txt>).
+- <!-- record:01807 --> **Grundformen der Kunst. Eine psychologische Studie — Lou Andreas-Salomé** — 1898. [Source](<https://www.lyriktheorie.uni-wuppertal.de/texte/1898_andreas.html>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/670471ad79c9e796.txt>).
     - Shelf file: grundformen-der-kunst-1898.source.de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1898 in file name (before 1931): public domain in the US
@@ -74,27 +74,27 @@ Lou Andreas-Salomé (1861–1937), Russian-born German writer, critic and psycho
     - Shelf file: zum-typus-weib-1914.imago.ocr.de.txt.
     - Refetch URL returned HTTP 404.
     - Rights basis: publication year 1914 in file name (before 1931): public domain in the US
-- <!-- record:01809 --> **lebensrueckblick — Lou Andreas-Salomé** — 1951. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/lebensrueckblick>) [Read text](<../../texts/public-domain/lou-andreas-salome/03b67ab2cdd80d28.txt>).
+- <!-- record:01809 --> **lebensrueckblick — Lou Andreas-Salomé** — 1951. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/lebensrueckblick>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/03b67ab2cdd80d28.txt>).
     - Shelf file: lebensrueckblick-1951.de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
-- <!-- record:01810 --> **fenitschka-eine-ausschweifung — Lou Andreas-Salomé** — 1898. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/fenitschka-eine-ausschweifung>) [Read text](<../../texts/public-domain/lou-andreas-salome/c7f94179b4ee7f8a.txt>).
+- <!-- record:01810 --> **fenitschka-eine-ausschweifung — Lou Andreas-Salomé** — 1898. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/fenitschka-eine-ausschweifung>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/c7f94179b4ee7f8a.txt>).
     - Shelf file: fenitschka-eine-ausschweifung-1898.de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
-- <!-- record:01811 --> **die-erotik — Lou Andreas-Salomé** — 1910. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/die-erotik>) [Read text](<../../texts/public-domain/lou-andreas-salome/78dafea09ce53224.txt>).
+- <!-- record:01811 --> **die-erotik — Lou Andreas-Salomé** — 1910. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/die-erotik>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/78dafea09ce53224.txt>).
     - Shelf file: die-erotik-1910.de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
-- <!-- record:01812 --> **Aus fremder Seele. Eine Spätherbstgeschichte — Lou Andreas-Salomé** — 1896. [Source](<https://archive.org/details/Andreas-Salome_1896_Aus_fremder_Seele>) [Refetch](<https://archive.org/download/Andreas-Salome_1896_Aus_fremder_Seele/Andreas-Salome_1896_Aus_fremder_Seele_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/92769efe01271a5d.txt>).
+- <!-- record:01812 --> **Aus fremder Seele. Eine Spätherbstgeschichte — Lou Andreas-Salomé** — 1896. [Source](<https://archive.org/details/Andreas-Salome_1896_Aus_fremder_Seele>) [Refetch](<https://archive.org/download/Andreas-Salome_1896_Aus_fremder_Seele/Andreas-Salome_1896_Aus_fremder_Seele_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/92769efe01271a5d.txt>).
     - Shelf file: aus-fremder-seele-1896.ocr.de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1896 in file name (before 1931): public domain in the US
-- <!-- record:01813 --> **»Anal« und »Sexual« — Lou Andreas-Salomé** — 1916. [Source](<https://commons.wikimedia.org/wiki/File:Imago_IV_1915-1916_Heft_5.djvu>) [Read text](<../../texts/public-domain/lou-andreas-salome/9a85c8d28593d11b.txt>).
+- <!-- record:01813 --> **»Anal« und »Sexual« — Lou Andreas-Salomé** — 1916. [Source](<https://commons.wikimedia.org/wiki/File:Imago_IV_1915-1916_Heft_5.djvu>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/9a85c8d28593d11b.txt>).
     - Shelf file: anal-und-sexual-1916.imago.ocr.de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1916 in file name (before 1931): public domain in the US
-- <!-- record:01814 --> **das-haus — Lou Andreas-Salomé** — 1921. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/das-haus>) [Read text](<../../texts/public-domain/lou-andreas-salome/b1fdc50620d5c450.txt>).
+- <!-- record:01814 --> **das-haus — Lou Andreas-Salomé** — 1921. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/das-haus>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/b1fdc50620d5c450.txt>).
     - Shelf file: das-haus-1921.de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Projekt Gutenberg-DE transcription of a public-domain work
@@ -102,11 +102,11 @@ Lou Andreas-Salomé (1861–1937), Russian-born German writer, critic and psycho
     - Shelf file: der-teufel-und-seine-grossmutter-1922.ocr.de.txt.
     - extracted text is too short to be the work
     - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
-- <!-- record:01816 --> **Friedrich Nietzsche in seinen Werken** — Lou Andreas-Salomé, 1894. [Source](<https://archive.org/details/Andreas-Salome_1894_Nietzsche>) [Refetch](<https://www.gutenberg.org/cache/epub/50525/pg50525.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/86ba062c32278715.txt>).
+- <!-- record:01816 --> **Friedrich Nietzsche in seinen Werken** — Lou Andreas-Salomé, 1894. [Source](<https://archive.org/details/Andreas-Salome_1894_Nietzsche>) [Refetch](<https://www.gutenberg.org/cache/epub/50525/pg50525.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/86ba062c32278715.txt>).
     - Shelf file: friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #50525); Gutenberg distributes public-domain texts in the US
-- <!-- record:01817 --> **Ma: Ein Porträt** — Lou Andreas-Salomé, 1901. [Source](<https://www.gutenberg.org/ebooks/61010>) [Refetch](<https://www.gutenberg.org/cache/epub/61010/pg61010.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/fa6938d69f5cfe42.txt>).
+- <!-- record:01817 --> **Ma: Ein Porträt** — Lou Andreas-Salomé, 1901. [Source](<https://www.gutenberg.org/ebooks/61010>) [Refetch](<https://www.gutenberg.org/cache/epub/61010/pg61010.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/fa6938d69f5cfe42.txt>).
     - Shelf file: ma-1901.pg61010.de.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #61010); Gutenberg distributes public-domain texts in the US
@@ -126,7 +126,7 @@ Lou Andreas-Salomé (1861–1937), Russian-born German writer, critic and psycho
     - Shelf file: vom-kunstaffekt-1899.ocr.de.txt.
     - Refetch URL returned HTTP 404.
     - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
-- <!-- record:01823 --> **Narzißmus als Doppelrichtung** — Lou Andreas-Salomé, 1921. [Source](<https://www.gutenberg.org/ebooks/35636>) [Refetch](<https://www.gutenberg.org/cache/epub/35636/pg35636.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/b95b686993c53ea5.txt>).
+- <!-- record:01823 --> **Narzißmus als Doppelrichtung** — Lou Andreas-Salomé, 1921. [Source](<https://www.gutenberg.org/ebooks/35636>) [Refetch](<https://www.gutenberg.org/cache/epub/35636/pg35636.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/b95b686993c53ea5.txt>).
     - Shelf file: narzissmus-als-doppelrichtung-1921.pg35636.de.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #35636); Gutenberg distributes public-domain texts in the US
@@ -134,35 +134,35 @@ Lou Andreas-Salomé (1861–1937), Russian-born German writer, critic and psycho
     - Shelf file: die-stunde-ohne-gott-1922.ocr.de.txt.
     - extracted text is too short to be the work
     - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
-- <!-- record:01825 --> **Was daraus folgt, daß es nicht die Frau gewesen ist, die den Vater totgeschlagen hat — Lou Andreas-Salomé** — 1928. [Source](<https://archive.org/details/Almanach_1928_k>) [Refetch](<https://archive.org/download/Almanach_1928_k/Almanach_1928_k_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/dc9b0a58a6b0c4a8.txt>).
+- <!-- record:01825 --> **Was daraus folgt, daß es nicht die Frau gewesen ist, die den Vater totgeschlagen hat — Lou Andreas-Salomé** — 1928. [Source](<https://archive.org/details/Almanach_1928_k>) [Refetch](<https://archive.org/download/Almanach_1928_k/Almanach_1928_k_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/dc9b0a58a6b0c4a8.txt>).
     - Shelf file: was-daraus-folgt-1928.ocr.de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
-- <!-- record:01826 --> **Drei Briefe an einen Knaben (Kurt Wolff, Leipzig 1917) — Lou Andreas-Salomé** — 1917. [Source](<https://scholarsarchive.byu.edu/sophnf_essay/1781/>) [Read text](<../../texts/public-domain/lou-andreas-salome/e9c9b81a5dc7c594.txt>).
+- <!-- record:01826 --> **Drei Briefe an einen Knaben (Kurt Wolff, Leipzig 1917) — Lou Andreas-Salomé** — 1917. [Source](<https://scholarsarchive.byu.edu/sophnf_essay/1781/>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/e9c9b81a5dc7c594.txt>).
     - Shelf file: drei-briefe-an-einen-knaben-1917.sophie.de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1917 in file name (before 1931): public domain in the US
-- <!-- record:01827 --> **Öriginal from** — 1885. [Source](<https://archive.org/details/Andreas-Salome_1885_Kampf>) [Refetch](<https://archive.org/download/Andreas-Salome_1885_Kampf/Andreas-Salome_1885_Kampf_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/1fc568e671a9a976.txt>).
+- <!-- record:01827 --> **Öriginal from** — 1885. [Source](<https://archive.org/details/Andreas-Salome_1885_Kampf>) [Refetch](<https://archive.org/download/Andreas-Salome_1885_Kampf/Andreas-Salome_1885_Kampf_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/1fc568e671a9a976.txt>).
     - Shelf file: im-kampf-um-gott-1885.ocr.de.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1885 in file name (before 1931): public domain in the US
-- <!-- record:01828 --> **Ruth** — Lou Andreas-Salomé, 1895. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/ruth>) [Refetch](<https://www.gutenberg.org/cache/epub/75251/pg75251.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/3b5b1929d261debb.txt>).
+- <!-- record:01828 --> **Ruth** — Lou Andreas-Salomé, 1895. [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/ruth>) [Refetch](<https://www.gutenberg.org/cache/epub/75251/pg75251.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/3b5b1929d261debb.txt>).
     - Shelf file: ruth-1895.pg75251.de.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #75251); Gutenberg distributes public-domain texts in the US
-- <!-- record:01829 --> **rainer maria rilke 1928.ocr.de** — 1928. [Source](<https://archive.org/details/b30010160>) [Refetch](<https://archive.org/download/b30010160/b30010160_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/2873e801a0f2bf2f.txt>).
+- <!-- record:01829 --> **rainer maria rilke 1928.ocr.de** — 1928. [Source](<https://archive.org/details/b30010160>) [Refetch](<https://archive.org/download/b30010160/b30010160_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/2873e801a0f2bf2f.txt>).
     - Shelf file: rainer-maria-rilke-1928.ocr.de.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
-- <!-- record:01830 --> **Ketzereien gegen die moderne Frau (Die Zukunft, 11 Feb 1899) — Lou Andreas-Salomé** — 1899. [Source](<https://scholarsarchive.byu.edu/sophnf_essay/399/>) [Read text](<../../texts/public-domain/lou-andreas-salome/7d5d306810d0807d.txt>).
+- <!-- record:01830 --> **Ketzereien gegen die moderne Frau (Die Zukunft, 11 Feb 1899) — Lou Andreas-Salomé** — 1899. [Source](<https://scholarsarchive.byu.edu/sophnf_essay/399/>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/7d5d306810d0807d.txt>).
     - Shelf file: ketzereien-gegen-die-moderne-frau-1899.sophie.de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1899 in file name (before 1931): public domain in the US
-- <!-- record:01831 --> **Des Dichters Erleben — Lou Andreas-Salomé** — 1919. [Source](<https://archive.org/details/1919neuerundscha01franuoft>) [Refetch](<https://archive.org/download/1919neuerundscha01franuoft/1919neuerundscha01franuoft_djvu.txt>) [Read text](<../../texts/public-domain/lou-andreas-salome/9c1594e38659043b.txt>).
+- <!-- record:01831 --> **Des Dichters Erleben — Lou Andreas-Salomé** — 1919. [Source](<https://archive.org/details/1919neuerundscha01franuoft>) [Refetch](<https://archive.org/download/1919neuerundscha01franuoft/1919neuerundscha01franuoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/9c1594e38659043b.txt>).
     - Shelf file: des-dichters-erleben-1919.ocr.de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1919 in file name (before 1931): public domain in the US
-- <!-- record:01833 --> **Nietzsche letters 1882 relating to Lou von Salomé (Schlechta edition text via zeno.org)** — 1882. [Source](<http://www.zeno.org/Philosophie/M/Nietzsche>) [Refetch](<http://www.zeno.org/Philosophie/M/Nietzsche,+Friedrich/Briefe/1882>) [Read text](<../../texts/public-domain/lou-andreas-salome/35d2bf8e3367986e.txt>).
+- <!-- record:01833 --> **Nietzsche letters 1882 relating to Lou von Salomé (Schlechta edition text via zeno.org)** — 1882. [Source](<http://www.zeno.org/Philosophie/M/Nietzsche>) [Refetch](<http://www.zeno.org/Philosophie/M/Nietzsche,+Friedrich/Briefe/1882>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/35d2bf8e3367986e.txt>).
     - Shelf file: nietzsche-briefe-1882-lou-related.zeno.de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1882 in file name (before 1931): public domain in the US

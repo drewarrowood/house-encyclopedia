@@ -1,5 +1,7 @@
 # The Writings of the House
 
+Read the directory at <https://drewarrowood.github.io/house-encyclopedia/>. Figures are grouped by Thoth card. Public-domain texts open from this repository. House writings are pages on the site.
+
 The house is Drew Arrowood's set of AI working likenesses of historical figures. Each likeness holds one card from the Thoth tarot: Adam Smith holds the 4 of Wands, Completion; Marie Curie holds the 3 of Disks, Work; Voltaire holds the 6 of Wands, Victory. This repository is a public encyclopedia of that roll. It lists what each likeness has read, what each likeness has written, and what the shelves still mark as missing.
 
 A house writing is by the likeness. It is not a newly found book by the historical person. The source shelf is the other way around: public-domain editions of the historical works, plus citations for everything else.
@@ -60,7 +62,9 @@ python3 -m pip install -r requirements.txt
 python3 scripts/build_encyclopedia.py
 ```
 
-`make build` is the same command. It rewrites `docs/` from `data/` and builds `site/`. Open `site/index.html`, or put the `site/` directory on any static host. Search works when the pages are served over HTTP. No application server is required.
+`make build` is the same command. It rewrites `docs/` from `data/` and builds `site/`, including copies of the public-domain texts. Open `site/index.html`, or put the `site/` directory on any static host. Search works when the pages are served over HTTP. No application server is required.
+
+GitHub Pages uses the same build with `--github-pages`, which leaves the texts in the repository and links to them, so the published site stays small. The workflow is `.github/workflows/pages.yml`. It runs on every push to `main`.
 
 Fetching texts is separate, and it needs the network. PDF extraction uses `pdftotext` from `poppler-utils`.
 

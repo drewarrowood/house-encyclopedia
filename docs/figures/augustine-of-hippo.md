@@ -8,315 +8,315 @@ Augustine of Hippo (354–430), rhetor and later bishop of Hippo Regius, author 
 
 ### Public domain
 
-- <!-- record:00167 --> **CHURCH FATHERS: Letter 185 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102185.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/75c62a54f70ab0b6.txt>).
+- <!-- record:00167 --> **CHURCH FATHERS: Letter 185 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102185.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/75c62a54f70ab0b6.txt>).
     - Shelf file: schaff\_ep185.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00168 --> **Augustine: Confessions XIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf13.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/54554601a79f1cac.txt>).
+- <!-- record:00168 --> **Augustine: Confessions XIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf13.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/54554601a79f1cac.txt>).
     - Shelf file: conf13\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00169 --> **Augustinus Hipponensis - In Psalmum 138 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_196_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/6999dacb8153e110.txt>).
+- <!-- record:00169 --> **Augustinus Hipponensis - In Psalmum 138 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_196_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/6999dacb8153e110.txt>).
     - Shelf file: en\_ps138\_latin\_augustinus-it\_file196.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00170 --> **CHURCH FATHERS: On Nature and Grace (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1503.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/28fa702feddce8c8.txt>).
+- <!-- record:00170 --> **CHURCH FATHERS: On Nature and Grace (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1503.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/28fa702feddce8c8.txt>).
     - Shelf file: schaff\_natura\_gratia.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00171 --> **LIBER OCTAVUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_08_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/3439a537fc85bfb4.txt>).
+- <!-- record:00171 --> **LIBER OCTAVUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_08_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/3439a537fc85bfb4.txt>).
     - Shelf file: conf08\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00172 --> **Augustine: Confessions VIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf8.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/9b79428108692235.txt>).
+- <!-- record:00172 --> **Augustine: Confessions VIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf8.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/9b79428108692235.txt>).
     - Shelf file: conf08\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00173 --> **LIBER SECUNDUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_02_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/3d31dec9a1d2e067.txt>).
+- <!-- record:00173 --> **LIBER SECUNDUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_02_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/3d31dec9a1d2e067.txt>).
     - Shelf file: conf02\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00174 --> **Augustinus Hipponensis - Epistola 105**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_106_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/8cd4bcbf72ecdf5d.txt>).
+- <!-- record:00174 --> **Augustinus Hipponensis - Epistola 105**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_106_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/8cd4bcbf72ecdf5d.txt>).
     - Shelf file: ep105\_latin\_augustinus-it\_lettera\_106.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00175 --> **Augustinus Hipponensis - De Civitate Dei - Liber 14**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_14_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/b7e2614d617c2078.txt>).
+- <!-- record:00175 --> **Augustinus Hipponensis - De Civitate Dei - Liber 14**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_14_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/b7e2614d617c2078.txt>).
     - Shelf file: civ14\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00176 --> **Augustinus Hipponensis - Contra Gaudentium Donatistarum episcopum libri duo**. [Refetch](<https://www.augustinus.it/latino/contro_gaudenzio/contro_gaudenzio_1_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/d988cb2b85e64f1c.txt>).
+- <!-- record:00176 --> **Augustinus Hipponensis - Contra Gaudentium Donatistarum episcopum libri duo**. [Refetch](<https://www.augustinus.it/latino/contro_gaudenzio/contro_gaudenzio_1_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/d988cb2b85e64f1c.txt>).
     - Shelf file: c\_gaudentium\_1\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00177 --> **Augustinus Hipponensis - De Trinitate - Liber 09**. [Refetch](<https://www.augustinus.it/latino/trinita/trinita_09_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/5ed1932fcaf0dab5.txt>).
+- <!-- record:00177 --> **Augustinus Hipponensis - De Trinitate - Liber 09**. [Refetch](<https://www.augustinus.it/latino/trinita/trinita_09_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/5ed1932fcaf0dab5.txt>).
     - Shelf file: trin09\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00178 --> **VITA SANCTI AURELII AUGUSTINI, HIPPONENSIS EPISCOPI**. [Refetch](<https://www.augustinus.it/latino/vita_possidio/vita_possidio.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/da30a3caf3507e53.txt>).
+- <!-- record:00178 --> **VITA SANCTI AURELII AUGUSTINI, HIPPONENSIS EPISCOPI**. [Refetch](<https://www.augustinus.it/latino/vita_possidio/vita_possidio.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/da30a3caf3507e53.txt>).
     - Shelf file: possidius\_vita\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00179 --> **Augustinus Hipponensis - De Civitate Dei - Liber 02**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_02_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/31367e214808bafd.txt>).
+- <!-- record:00179 --> **Augustinus Hipponensis - De Civitate Dei - Liber 02**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_02_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/31367e214808bafd.txt>).
     - Shelf file: civ02\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00180 --> **Augustinus Hipponensis - Contra litteras Petiliani donatistae libri tres**. [Refetch](<https://www.augustinus.it/latino/contro_petiliano/contro_petiliano_2_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/e878d5da23354000.txt>).
+- <!-- record:00180 --> **Augustinus Hipponensis - Contra litteras Petiliani donatistae libri tres**. [Refetch](<https://www.augustinus.it/latino/contro_petiliano/contro_petiliano_2_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/e878d5da23354000.txt>).
     - Shelf file: c\_litt\_petil\_2\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00181 --> **Augustinus Hipponensis - De Civitate Dei - Liber 16**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_16_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/4ac6772fefcb5f50.txt>).
+- <!-- record:00181 --> **Augustinus Hipponensis - De Civitate Dei - Liber 16**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_16_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/4ac6772fefcb5f50.txt>).
     - Shelf file: civ16\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00182 --> **Augustine: De Civitate Dei Liber XX**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ20.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/93646b824a6984d0.txt>).
+- <!-- record:00182 --> **Augustine: De Civitate Dei Liber XX**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ20.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/93646b824a6984d0.txt>).
     - Shelf file: civ20\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00183 --> **CHURCH FATHERS: City of God, Book I (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120101.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/65edf89e590cd1a2.txt>).
+- <!-- record:00183 --> **CHURCH FATHERS: City of God, Book I (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120101.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/65edf89e590cd1a2.txt>).
     - Shelf file: dods\_civ01.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00184 --> **Augustinus Hipponensis - Epistola 130**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_131_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/db6c65f669c9d431.txt>).
+- <!-- record:00184 --> **Augustinus Hipponensis - Epistola 130**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_131_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/db6c65f669c9d431.txt>).
     - Shelf file: ep130\_latin\_augustinus-it\_lettera\_131.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00185 --> **LIBER QVINTUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_05_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/3670f007dd179013.txt>).
+- <!-- record:00185 --> **LIBER QVINTUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_05_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/3670f007dd179013.txt>).
     - Shelf file: conf05\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00186 --> **Augustinus Hipponensis - De Civitate Dei - Liber 10**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_10_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/b15b33526b2bc9c9.txt>).
+- <!-- record:00186 --> **Augustinus Hipponensis - De Civitate Dei - Liber 10**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_10_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/b15b33526b2bc9c9.txt>).
     - Shelf file: civ10\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00187 --> **CHURCH FATHERS: Homilies on First John (Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1702.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/b197b7467356d4a0.txt>).
+- <!-- record:00187 --> **CHURCH FATHERS: Homilies on First John (Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1702.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/b197b7467356d4a0.txt>).
     - Shelf file: schaff\_in\_ep\_io\_index.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00188 --> **Augustinus Hipponensis - De natura et gratia - Liber**. [Refetch](<https://www.augustinus.it/latino/natura_grazia/natura_grazia_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/9b4601fc9743bc2e.txt>).
+- <!-- record:00188 --> **Augustinus Hipponensis - De natura et gratia - Liber**. [Refetch](<https://www.augustinus.it/latino/natura_grazia/natura_grazia_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/9b4601fc9743bc2e.txt>).
     - Shelf file: natura\_gratia\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00189 --> **Augustinus Hipponensis - De Civitate Dei - Liber 22**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_22_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/13d3ed7d5ae3d44c.txt>).
+- <!-- record:00189 --> **Augustinus Hipponensis - De Civitate Dei - Liber 22**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_22_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/13d3ed7d5ae3d44c.txt>).
     - Shelf file: civ22\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00190 --> **Augustinus Hipponensis - Epistola 153**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_154_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/37a41a48f3caf5fa.txt>).
+- <!-- record:00190 --> **Augustinus Hipponensis - Epistola 153**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_154_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/37a41a48f3caf5fa.txt>).
     - Shelf file: ep153\_latin\_augustinus-it\_lettera\_154.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00191 --> **Augustine: De Civitate Dei Liber VI**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ6.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/53d13afceb264ebe.txt>).
+- <!-- record:00191 --> **Augustine: De Civitate Dei Liber VI**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ6.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/53d13afceb264ebe.txt>).
     - Shelf file: civ06\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00193 --> **Augustine: Confessions X**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf10.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/bf0cab07d25ff28a.txt>).
+- <!-- record:00193 --> **Augustine: Confessions X**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf10.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/bf0cab07d25ff28a.txt>).
     - Shelf file: conf10\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00194 --> **CHURCH FATHERS: On the Predestination of the Saints, Book I (Augustine)**. [Refetch](<https://www.newadvent.org/fathers/15121.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/5dd0532246758b7a.txt>).
+- <!-- record:00194 --> **CHURCH FATHERS: On the Predestination of the Saints, Book I (Augustine)**. [Refetch](<https://www.newadvent.org/fathers/15121.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/5dd0532246758b7a.txt>).
     - Shelf file: schaff\_dono\_persev\_ch.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00195 --> **Augustinus Hipponensis - De Civitate Dei - Liber 07**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_07_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/8ae3b297a8ebaae0.txt>).
+- <!-- record:00195 --> **Augustinus Hipponensis - De Civitate Dei - Liber 07**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_07_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/8ae3b297a8ebaae0.txt>).
     - Shelf file: civ07\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00196 --> **Augustine: Confessions II**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf2.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/fa80114c79a7dee3.txt>).
+- <!-- record:00196 --> **Augustine: Confessions II**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf2.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/fa80114c79a7dee3.txt>).
     - Shelf file: conf02\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00197 --> **Augustinus Hipponensis - De Trinitate - Liber 15**. [Refetch](<https://www.augustinus.it/latino/trinita/trinita_15_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/c07b5b7043fb34aa.txt>).
+- <!-- record:00197 --> **Augustinus Hipponensis - De Trinitate - Liber 15**. [Refetch](<https://www.augustinus.it/latino/trinita/trinita_15_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/c07b5b7043fb34aa.txt>).
     - Shelf file: trin15\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00198 --> **Augustine: De Civitate Dei Liber XIV**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ14.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/b8333eb8be3c6f15.txt>).
+- <!-- record:00198 --> **Augustine: De Civitate Dei Liber XIV**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ14.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/b8333eb8be3c6f15.txt>).
     - Shelf file: civ14\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00199 --> **Augustinus Hipponensis - Epistola 133**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_134_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/c6286b02f849dc9b.txt>).
+- <!-- record:00199 --> **Augustinus Hipponensis - Epistola 133**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_134_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/c6286b02f849dc9b.txt>).
     - Shelf file: ep133\_latin\_augustinus-it\_lettera\_134.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00200 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber I**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_1_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/32c17e02ff1b9105.txt>).
+- <!-- record:00200 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber I**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_1_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/32c17e02ff1b9105.txt>).
     - Shelf file: doctr\_chr\_1\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00201 --> **CHURCH FATHERS: Letter 89 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102089.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/08ccd9a17e7d2902.txt>).
+- <!-- record:00201 --> **CHURCH FATHERS: Letter 89 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102089.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/08ccd9a17e7d2902.txt>).
     - Shelf file: schaff\_ep089.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00202 --> **CHURCH FATHERS: Letter 173 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102173.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/b84f48ae5b18e62f.txt>).
+- <!-- record:00202 --> **CHURCH FATHERS: Letter 173 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102173.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/b84f48ae5b18e62f.txt>).
     - Shelf file: schaff\_ep173.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00203 --> **LIBER PRIMVS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_01_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/ce9d957d4259f5cc.txt>).
+- <!-- record:00203 --> **LIBER PRIMVS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_01_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/ce9d957d4259f5cc.txt>).
     - Shelf file: conf01\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00204 --> **Augustine: De Civitate Dei Liber I**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ1.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/0d2d19d7875ff6e0.txt>).
+- <!-- record:00204 --> **Augustine: De Civitate Dei Liber I**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ1.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/0d2d19d7875ff6e0.txt>).
     - Shelf file: civ01\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00205 --> **Augustine: De Civitate Dei Liber III**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ3.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/1d965c6110bab739.txt>).
+- <!-- record:00205 --> **Augustine: De Civitate Dei Liber III**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ3.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/1d965c6110bab739.txt>).
     - Shelf file: civ03\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00206 --> **Augustinus Hipponensis - De Civitate Dei - Liber 12**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_12_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/94f7ab8502d6b9cd.txt>).
+- <!-- record:00206 --> **Augustinus Hipponensis - De Civitate Dei - Liber 12**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_12_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/94f7ab8502d6b9cd.txt>).
     - Shelf file: civ12\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00207 --> **CHURCH FATHERS: On Rebuke and Grace (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1513.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/3f439ba8d386a911.txt>).
+- <!-- record:00207 --> **CHURCH FATHERS: On Rebuke and Grace (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1513.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/3f439ba8d386a911.txt>).
     - Shelf file: schaff\_correptione.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00208 --> **Augustinus: de Trinitate Liber X**. [Refetch](<https://www.thelatinlibrary.com/augustine/trin10.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/abe83908ccab8e62.txt>).
+- <!-- record:00208 --> **Augustinus: de Trinitate Liber X**. [Refetch](<https://www.thelatinlibrary.com/augustine/trin10.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/abe83908ccab8e62.txt>).
     - Shelf file: trin10\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00209 --> **Augustinus Hipponensis - De Civitate Dei - Liber 21**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_21_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/bf1ca42910025ca3.txt>).
+- <!-- record:00209 --> **Augustinus Hipponensis - De Civitate Dei - Liber 21**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_21_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/bf1ca42910025ca3.txt>).
     - Shelf file: civ21\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00210 --> **Augustine: De Civitate Dei Liber XVIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ18.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/eafabbcc41efb73f.txt>).
+- <!-- record:00210 --> **Augustine: De Civitate Dei Liber XVIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ18.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/eafabbcc41efb73f.txt>).
     - Shelf file: civ18\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00211 --> **Augustinus Hipponensis - Contra Mendacium liber unus**. [Refetch](<https://www.augustinus.it/latino/contro_menzogna/contro_menzogna_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/ee444e0738f13689.txt>).
+- <!-- record:00211 --> **Augustinus Hipponensis - Contra Mendacium liber unus**. [Refetch](<https://www.augustinus.it/latino/contro_menzogna/contro_menzogna_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/ee444e0738f13689.txt>).
     - Shelf file: contra\_mendacium\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00212 --> **Augustine: De Civitate Dei Liber XVII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ17.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/ebbd2f707776c123.txt>).
+- <!-- record:00212 --> **Augustine: De Civitate Dei Liber XVII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ17.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/ebbd2f707776c123.txt>).
     - Shelf file: civ17\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00213 --> **Augustine: De Civitate Dei Liber V**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ5.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/272c832db486547c.txt>).
+- <!-- record:00213 --> **Augustine: De Civitate Dei Liber V**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ5.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/272c832db486547c.txt>).
     - Shelf file: civ05\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00214 --> **Augustinus Hipponensis - Sermo 105**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_134_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/cf59489a913c111c.txt>).
+- <!-- record:00214 --> **Augustinus Hipponensis - Sermo 105**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_134_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/cf59489a913c111c.txt>).
     - Shelf file: sermo105\_latin\_augustinus-it\_discorso\_134.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00215 --> **LIBER TERTIUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_03_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/cf19c3d0e4563973.txt>).
+- <!-- record:00215 --> **LIBER TERTIUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_03_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/cf19c3d0e4563973.txt>).
     - Shelf file: conf03\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00216 --> **CHURCH FATHERS: City of God, Book XV (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120115.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/09cedae978a04a82.txt>).
+- <!-- record:00216 --> **CHURCH FATHERS: City of God, Book XV (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120115.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/09cedae978a04a82.txt>).
     - Shelf file: dods\_civ15.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00217 --> **Augustinus Hipponensis - Enchiridion de Fide, Spe et Charitate liber unus**. [Refetch](<https://www.augustinus.it/latino/enchiridion/enchiridion_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/db8943796fb3c04f.txt>).
+- <!-- record:00217 --> **Augustinus Hipponensis - Enchiridion de Fide, Spe et Charitate liber unus**. [Refetch](<https://www.augustinus.it/latino/enchiridion/enchiridion_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/db8943796fb3c04f.txt>).
     - Shelf file: enchiridion\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00218 --> **Augustinus Hipponensis - In Psalmum 61 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_078_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/f6a9e0d8fe9087cd.txt>).
+- <!-- record:00218 --> **Augustinus Hipponensis - In Psalmum 61 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_078_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/f6a9e0d8fe9087cd.txt>).
     - Shelf file: en\_ps061\_latin\_augustinus-it\_file078.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00219 --> **Augustine: De Civitate Dei Liber X**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ10.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/f23f1303eee7446c.txt>).
+- <!-- record:00219 --> **Augustine: De Civitate Dei Liber X**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ10.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/f23f1303eee7446c.txt>).
     - Shelf file: civ10\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00220 --> **Augustine: De Civitate Dei Liber XII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ12.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/3c5b88edd655cdac.txt>).
+- <!-- record:00220 --> **Augustine: De Civitate Dei Liber XII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ12.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/3c5b88edd655cdac.txt>).
     - Shelf file: civ12\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00221 --> **Augustinus Hipponensis - Contra litteras Petiliani donatistae libri tres**. [Refetch](<https://www.augustinus.it/latino/contro_petiliano/contro_petiliano_3_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/5a588c6442ef3aa4.txt>).
+- <!-- record:00221 --> **Augustinus Hipponensis - Contra litteras Petiliani donatistae libri tres**. [Refetch](<https://www.augustinus.it/latino/contro_petiliano/contro_petiliano_3_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/5a588c6442ef3aa4.txt>).
     - Shelf file: c\_litt\_petil\_3\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00222 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Prologus**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_0_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/87ece7237d30de4d.txt>).
+- <!-- record:00222 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Prologus**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_0_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/87ece7237d30de4d.txt>).
     - Shelf file: doctr\_chr\_0\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00223 --> **Augustinus Hipponensis - Retractationum libri duo - Liber I**. [Refetch](<https://www.augustinus.it/latino/ritrattazioni/ritrattazioni_1_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/8451a8ae938e0d08.txt>).
+- <!-- record:00223 --> **Augustinus Hipponensis - Retractationum libri duo - Liber I**. [Refetch](<https://www.augustinus.it/latino/ritrattazioni/ritrattazioni_1_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/8451a8ae938e0d08.txt>).
     - Shelf file: retr\_1\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00224 --> **CHURCH FATHERS: City of God, Book XIX (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120119.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/5a54acc7d049b093.txt>).
+- <!-- record:00224 --> **CHURCH FATHERS: City of God, Book XIX (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120119.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/5a54acc7d049b093.txt>).
     - Shelf file: dods\_civ19.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00225 --> **Augustine: De Civitate Dei Liber XIX**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ19.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/e4c464869449ee44.txt>).
+- <!-- record:00225 --> **Augustine: De Civitate Dei Liber XIX**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ19.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/e4c464869449ee44.txt>).
     - Shelf file: civ19\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00226 --> **Augustinus Hipponensis - De Civitate Dei - Liber 19**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_19_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/8fff01a46cd5b138.txt>).
+- <!-- record:00226 --> **Augustinus Hipponensis - De Civitate Dei - Liber 19**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_19_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/8fff01a46cd5b138.txt>).
     - Shelf file: civ19\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00227 --> **Augustinus Hipponensis - In Psalmum 99 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_120_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/55cb4618e94ddab1.txt>).
+- <!-- record:00227 --> **Augustinus Hipponensis - In Psalmum 99 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_120_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/55cb4618e94ddab1.txt>).
     - Shelf file: en\_ps099\_latin\_augustinus-it\_file120.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00228 --> **Augustinus Hipponensis - De Civitate Dei - Liber 06**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_06_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/e587df963168df6a.txt>).
+- <!-- record:00228 --> **Augustinus Hipponensis - De Civitate Dei - Liber 06**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_06_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/e587df963168df6a.txt>).
     - Shelf file: civ06\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00229 --> **Augustine: De Civitate Dei Liber XIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ13.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/9934a48b1e99761d.txt>).
+- <!-- record:00229 --> **Augustine: De Civitate Dei Liber XIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ13.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/9934a48b1e99761d.txt>).
     - Shelf file: civ13\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00230 --> **Augustinus Hipponensis - De dono perseverantiae liber unus**. [Refetch](<https://www.augustinus.it/latino/dono_perseveranza/dono_perseveranza_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/822b45377d03cf26.txt>).
+- <!-- record:00230 --> **Augustinus Hipponensis - De dono perseverantiae liber unus**. [Refetch](<https://www.augustinus.it/latino/dono_perseveranza/dono_perseveranza_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/822b45377d03cf26.txt>).
     - Shelf file: dono\_persev\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00231 --> **CHURCH FATHERS: Letter 139 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102139.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/d820b2dca8c83ee8.txt>).
+- <!-- record:00231 --> **CHURCH FATHERS: Letter 139 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102139.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/d820b2dca8c83ee8.txt>).
     - Shelf file: schaff\_ep139.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00232 --> **Augustine: De Civitate Dei Liber XV**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ15.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/659082fee9f76371.txt>).
+- <!-- record:00232 --> **Augustine: De Civitate Dei Liber XV**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ15.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/659082fee9f76371.txt>).
     - Shelf file: civ15\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00233 --> **CHURCH FATHERS: City of God, Book XII (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120112.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/363bd3d1a55dcd0e.txt>).
+- <!-- record:00233 --> **CHURCH FATHERS: City of God, Book XII (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120112.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/363bd3d1a55dcd0e.txt>).
     - Shelf file: dods\_civ12.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00234 --> **Augustinus Hipponensis - De Trinitate - Liber 08**. [Refetch](<https://www.augustinus.it/latino/trinita/trinita_08_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/fe5770782ae1d5b3.txt>).
+- <!-- record:00234 --> **Augustinus Hipponensis - De Trinitate - Liber 08**. [Refetch](<https://www.augustinus.it/latino/trinita/trinita_08_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/fe5770782ae1d5b3.txt>).
     - Shelf file: trin08\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00235 --> **LIBER QVARTUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_04_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/6b66e309cafba6e7.txt>).
+- <!-- record:00235 --> **LIBER QVARTUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_04_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/6b66e309cafba6e7.txt>).
     - Shelf file: conf04\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00236 --> **Augustinus Hipponensis - Epistola 134**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_135_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/dc0b394f006a0482.txt>).
+- <!-- record:00236 --> **Augustinus Hipponensis - Epistola 134**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_135_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/dc0b394f006a0482.txt>).
     - Shelf file: ep134\_latin\_augustinus-it\_lettera\_135.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00237 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber II**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_2_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/1616067aee5b242c.txt>).
+- <!-- record:00237 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber II**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_2_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/1616067aee5b242c.txt>).
     - Shelf file: doctr\_chr\_2\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00238 --> **Augustinus Hipponensis - De mendacio liber unus**. [Refetch](<https://www.augustinus.it/latino/menzogna/menzogna_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/5f144318c13a85ed.txt>).
+- <!-- record:00238 --> **Augustinus Hipponensis - De mendacio liber unus**. [Refetch](<https://www.augustinus.it/latino/menzogna/menzogna_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/5f144318c13a85ed.txt>).
     - Shelf file: mendacio\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00239 --> **Augustinus Hipponensis - De Trinitate - Liber 10**. [Refetch](<https://www.augustinus.it/latino/trinita/trinita_10_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/4d1ca967a6e2730e.txt>).
+- <!-- record:00239 --> **Augustinus Hipponensis - De Trinitate - Liber 10**. [Refetch](<https://www.augustinus.it/latino/trinita/trinita_10_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/4d1ca967a6e2730e.txt>).
     - Shelf file: trin10\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00240 --> **Augustinus Hipponensis - Epistola 100**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_101_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/15b734e6da6e9670.txt>).
+- <!-- record:00240 --> **Augustinus Hipponensis - Epistola 100**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_101_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/15b734e6da6e9670.txt>).
     - Shelf file: ep100\_latin\_augustinus-it\_lettera\_101.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00241 --> **Augustinus Hipponensis - De Civitate Dei - Liber 20**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_20_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/8f97c59ac4b411cb.txt>).
+- <!-- record:00241 --> **Augustinus Hipponensis - De Civitate Dei - Liber 20**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_20_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/8f97c59ac4b411cb.txt>).
     - Shelf file: civ20\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00242 --> **Augustine: Confessions IV**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf4.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/957cb6a1abf75946.txt>).
+- <!-- record:00242 --> **Augustine: Confessions IV**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf4.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/957cb6a1abf75946.txt>).
     - Shelf file: conf04\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00243 --> **CHURCH FATHERS: Letter 100 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102100.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/bff16c9616c9952b.txt>).
+- <!-- record:00243 --> **CHURCH FATHERS: Letter 100 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102100.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/bff16c9616c9952b.txt>).
     - Shelf file: schaff\_ep100.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00244 --> **CHURCH FATHERS: On Lying (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1312.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/3bd08a0bea87f1f9.txt>).
+- <!-- record:00244 --> **CHURCH FATHERS: On Lying (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1312.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/3bd08a0bea87f1f9.txt>).
     - Shelf file: schaff\_de\_mendacio.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00245 --> **Augustinus Hipponensis - Retractationum libri duo - Liber II**. [Refetch](<https://www.augustinus.it/latino/ritrattazioni/ritrattazioni_2_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/a50a68a1bdfc14af.txt>).
+- <!-- record:00245 --> **Augustinus Hipponensis - Retractationum libri duo - Liber II**. [Refetch](<https://www.augustinus.it/latino/ritrattazioni/ritrattazioni_2_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/a50a68a1bdfc14af.txt>).
     - Shelf file: retr\_2\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
@@ -324,79 +324,79 @@ Augustine of Hippo (354–430), rhetor and later bishop of Hippo Regius, author 
     - Shelf file: bayle\_commentaire\_1686\_t2\_archive-djvu.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1686 in file name (before 1931): public domain in the US
-- <!-- record:00247 --> **Augustine: Confessions IX**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf9.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/961d09882cb714d5.txt>).
+- <!-- record:00247 --> **Augustine: Confessions IX**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf9.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/961d09882cb714d5.txt>).
     - Shelf file: conf09\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00248 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber III**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_3_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/0f3c9e2314c962d9.txt>).
+- <!-- record:00248 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber III**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_3_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/0f3c9e2314c962d9.txt>).
     - Shelf file: doctr\_chr\_3\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00249 --> **Augustinus Hipponensis - De Libero Arbitrio libri tres - Liber I**. [Refetch](<https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_1_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/e12a76181105aa87.txt>).
+- <!-- record:00249 --> **Augustinus Hipponensis - De Libero Arbitrio libri tres - Liber I**. [Refetch](<https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_1_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/e12a76181105aa87.txt>).
     - Shelf file: lib\_arb\_I\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00250 --> **Augustinus Hipponensis - Sermo 356**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_519_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/52fd9d54ab8c3178.txt>).
+- <!-- record:00250 --> **Augustinus Hipponensis - Sermo 356**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_519_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/52fd9d54ab8c3178.txt>).
     - Shelf file: sermo356\_latin\_augustinus-it\_discorso\_519.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00251 --> **CHURCH FATHERS: Handbook on Faith, Hope and Love (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1302.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/ef8c48d13d265499.txt>).
+- <!-- record:00251 --> **CHURCH FATHERS: Handbook on Faith, Hope and Love (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1302.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/ef8c48d13d265499.txt>).
     - Shelf file: schaff\_enchiridion.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00252 --> **Augustinus: de Trinitate Liber VIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/trin8.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/48ac421a17f2718f.txt>).
+- <!-- record:00252 --> **Augustinus: de Trinitate Liber VIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/trin8.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/48ac421a17f2718f.txt>).
     - Shelf file: trin08\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00253 --> **LIBER DUODECIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_12_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/20bd5aeaba312690.txt>).
+- <!-- record:00253 --> **LIBER DUODECIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_12_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/20bd5aeaba312690.txt>).
     - Shelf file: conf12\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00254 --> **Augustinus: de Trinitate Liber XV**. [Refetch](<https://www.thelatinlibrary.com/augustine/trin15.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/0c0bd7ffdf16cf03.txt>).
+- <!-- record:00254 --> **Augustinus: de Trinitate Liber XV**. [Refetch](<https://www.thelatinlibrary.com/augustine/trin15.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/0c0bd7ffdf16cf03.txt>).
     - Shelf file: trin15\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00255 --> **Augustinus Hipponensis - De Vera Religione liber unus - Liber**. [Refetch](<https://www.augustinus.it/latino/vera_religione/vera_religione_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/9dd6cb6ac2d265f0.txt>).
+- <!-- record:00255 --> **Augustinus Hipponensis - De Vera Religione liber unus - Liber**. [Refetch](<https://www.augustinus.it/latino/vera_religione/vera_religione_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/9dd6cb6ac2d265f0.txt>).
     - Shelf file: vera\_religione\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00256 --> **Augustinus Hipponensis - Sermo 340**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_493_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/351bf65d6f084f28.txt>).
+- <!-- record:00256 --> **Augustinus Hipponensis - Sermo 340**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_493_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/351bf65d6f084f28.txt>).
     - Shelf file: sermo340\_latin\_augustinus-it\_discorso\_493.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00257 --> **Augustinus Hipponensis - De Civitate Dei - Liber 05**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_05_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/329cac58b725407f.txt>).
+- <!-- record:00257 --> **Augustinus Hipponensis - De Civitate Dei - Liber 05**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_05_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/329cac58b725407f.txt>).
     - Shelf file: civ05\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00258 --> **CHURCH FATHERS: On the Predestination of the Saints (Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1512.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/e977af732e7dd427.txt>).
+- <!-- record:00258 --> **CHURCH FATHERS: On the Predestination of the Saints (Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1512.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/e977af732e7dd427.txt>).
     - Shelf file: schaff\_dono\_persev.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00259 --> **Augustine: De Civitate Dei Liber IV**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ4.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/589206e989648a67.txt>).
+- <!-- record:00259 --> **Augustine: De Civitate Dei Liber IV**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ4.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/589206e989648a67.txt>).
     - Shelf file: civ04\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00260 --> **Augustine: Confessions I**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf1.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/a58842bc031c139c.txt>).
+- <!-- record:00260 --> **Augustine: Confessions I**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf1.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/a58842bc031c139c.txt>).
     - Shelf file: conf01\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00261 --> **CHURCH FATHERS: City of God, Book IV (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120104.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/0cb7238a3ec4162d.txt>).
+- <!-- record:00261 --> **CHURCH FATHERS: City of God, Book IV (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120104.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/0cb7238a3ec4162d.txt>).
     - Shelf file: dods\_civ04.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00262 --> **LIBER DECIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_10_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/063baa72ee321027.txt>).
+- <!-- record:00262 --> **LIBER DECIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_10_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/063baa72ee321027.txt>).
     - Shelf file: conf10\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00263 --> **Augustinus Hipponensis - In Psalmum 64 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_081_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/c48a89b3e829cd0f.txt>).
+- <!-- record:00263 --> **Augustinus Hipponensis - In Psalmum 64 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_081_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/c48a89b3e829cd0f.txt>).
     - Shelf file: en\_ps064\_latin\_augustinus-it\_file081.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00264 --> **Augustinus Hipponensis - Sermo 43**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_054_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/237230f4d89457d4.txt>).
+- <!-- record:00264 --> **Augustinus Hipponensis - Sermo 43**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_054_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/237230f4d89457d4.txt>).
     - Shelf file: sermo043\_latin\_augustinus-it\_discorso\_054.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00265 --> **CHURCH FATHERS: Homily 7 on First John (Augustine)**. [Refetch](<https://www.newadvent.org/fathers/170207.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/6ea86484786bb4d1.txt>).
+- <!-- record:00265 --> **CHURCH FATHERS: Homily 7 on First John (Augustine)**. [Refetch](<https://www.newadvent.org/fathers/170207.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/6ea86484786bb4d1.txt>).
     - Shelf file: schaff\_in\_ep\_io\_tr07.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
@@ -404,79 +404,79 @@ Augustine of Hippo (354–430), rhetor and later bishop of Hippo Regius, author 
     - Shelf file: contra\_iulianum\_PL\_wikisource.txt.
     - extracted text is too short to be the work
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:00267 --> **CHURCH FATHERS: On Grace and Free Will (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1510.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/6357681c03674391.txt>).
+- <!-- record:00267 --> **CHURCH FATHERS: On Grace and Free Will (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1510.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/6357681c03674391.txt>).
     - Shelf file: schaff\_gratia\_lib\_arb.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00268 --> **Augustinus Hipponensis - Epistola 87**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_087_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/e829462a4c3e2923.txt>).
+- <!-- record:00268 --> **Augustinus Hipponensis - Epistola 87**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_087_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/e829462a4c3e2923.txt>).
     - Shelf file: ep087\_latin\_augustinus-it\_lettera\_087.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00269 --> **CHURCH FATHERS: Letter 87 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102087.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/3d186ff276f269f1.txt>).
+- <!-- record:00269 --> **CHURCH FATHERS: Letter 87 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102087.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/3d186ff276f269f1.txt>).
     - Shelf file: schaff\_ep087.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00270 --> **Augustine: De Civitate Dei Liber XVI**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ16.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/de04b0bad0b6db99.txt>).
+- <!-- record:00270 --> **Augustine: De Civitate Dei Liber XVI**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ16.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/de04b0bad0b6db99.txt>).
     - Shelf file: civ16\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00271 --> **Augustinus Hipponensis - De Spiritu et littera liber unus - Liber**. [Refetch](<https://www.augustinus.it/latino/spirito_lettera/spirito_lettera_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/22165515eb0c9d8a.txt>).
+- <!-- record:00271 --> **Augustinus Hipponensis - De Spiritu et littera liber unus - Liber**. [Refetch](<https://www.augustinus.it/latino/spirito_lettera/spirito_lettera_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/22165515eb0c9d8a.txt>).
     - Shelf file: spiritu\_littera\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00272 --> **Augustinus Hipponensis - Retractationum libri duo - Prologus**. [Refetch](<https://www.augustinus.it/latino/ritrattazioni/ritrattazioni_0_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/08d286d4613e7dd0.txt>).
+- <!-- record:00272 --> **Augustinus Hipponensis - Retractationum libri duo - Prologus**. [Refetch](<https://www.augustinus.it/latino/ritrattazioni/ritrattazioni_0_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/08d286d4613e7dd0.txt>).
     - Shelf file: retr\_0\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00273 --> **Augustinus Hipponensis - Sermo 117**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_152_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/fe416cd5649ace74.txt>).
+- <!-- record:00273 --> **Augustinus Hipponensis - Sermo 117**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_152_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/fe416cd5649ace74.txt>).
     - Shelf file: sermo117\_latin\_augustinus-it\_discorso\_152.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00274 --> **Augustine: Confessions VI**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf6.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/24b016daf77fb1c4.txt>).
+- <!-- record:00274 --> **Augustine: Confessions VI**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf6.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/24b016daf77fb1c4.txt>).
     - Shelf file: conf06\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00275 --> **Augustinus Hipponensis - In Psalmum 86 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_105_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/b8e89039402ea4e3.txt>).
+- <!-- record:00275 --> **Augustinus Hipponensis - In Psalmum 86 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_105_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/b8e89039402ea4e3.txt>).
     - Shelf file: en\_ps086\_latin\_augustinus-it\_file105.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00276 --> **Augustinus Hipponensis - In Psalmum 136 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_194_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/a97ce2ef60c7ce40.txt>).
+- <!-- record:00276 --> **Augustinus Hipponensis - In Psalmum 136 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_194_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/a97ce2ef60c7ce40.txt>).
     - Shelf file: en\_ps136\_latin\_augustinus-it\_file194.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00277 --> **LIBER SEXTUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_06_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/7bb44a2be979899a.txt>).
+- <!-- record:00277 --> **LIBER SEXTUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_06_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/7bb44a2be979899a.txt>).
     - Shelf file: conf06\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00278 --> **CHURCH FATHERS: To Consentius, Against Lying (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1313.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/29618c720c24f588.txt>).
+- <!-- record:00278 --> **CHURCH FATHERS: To Consentius, Against Lying (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1313.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/29618c720c24f588.txt>).
     - Shelf file: schaff\_contra\_mendacium.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00279 --> **Augustinus Hipponensis - De Civitate Dei - Liber 04**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_04_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/baa73f940a3d5a15.txt>).
+- <!-- record:00279 --> **Augustinus Hipponensis - De Civitate Dei - Liber 04**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_04_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/baa73f940a3d5a15.txt>).
     - Shelf file: civ04\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00280 --> **Augustinus Hipponensis - Epistola 139**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_140_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/837bf33a116e2162.txt>).
+- <!-- record:00280 --> **Augustinus Hipponensis - Epistola 139**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_140_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/837bf33a116e2162.txt>).
     - Shelf file: ep139\_latin\_augustinus-it\_lettera\_140.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00281 --> **Augustinus Hipponensis - De Civitate Dei - Liber 09**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_09_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/326fd36b865f968a.txt>).
+- <!-- record:00281 --> **Augustinus Hipponensis - De Civitate Dei - Liber 09**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_09_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/326fd36b865f968a.txt>).
     - Shelf file: civ09\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00282 --> **Augustinus Hipponensis - In Psalmum 41 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_056_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/fac35135bd825a78.txt>).
+- <!-- record:00282 --> **Augustinus Hipponensis - In Psalmum 41 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_056_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/fac35135bd825a78.txt>).
     - Shelf file: en\_ps041\_latin\_augustinus-it\_file056.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00283 --> **Augustine: De Civitate Dei Liber XXII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ22.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/85fa18ad9bf87202.txt>).
+- <!-- record:00283 --> **Augustine: De Civitate Dei Liber XXII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ22.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/85fa18ad9bf87202.txt>).
     - Shelf file: civ22\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00284 --> **CHURCH FATHERS: Letter 93 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102093.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/3b08491abdcd60b9.txt>).
+- <!-- record:00284 --> **CHURCH FATHERS: Letter 93 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102093.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/3b08491abdcd60b9.txt>).
     - Shelf file: schaff\_ep093.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00285 --> **Augustinus Hipponensis - Epistola 173**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_175_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/b7d25ecb4c508cbe.txt>).
+- <!-- record:00285 --> **Augustinus Hipponensis - Epistola 173**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_175_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/b7d25ecb4c508cbe.txt>).
     - Shelf file: ep173\_latin\_augustinus-it\_lettera\_175.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
@@ -484,159 +484,159 @@ Augustine of Hippo (354–430), rhetor and later bishop of Hippo Regius, author 
     - Shelf file: bayle\_commentaire\_1686\_t1\_archive-djvu.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1686 in file name (before 1931): public domain in the US
-- <!-- record:00287 --> **Augustinus Hipponensis - De Civitate Dei - Liber 17**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_17_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/65015b6d7d94222a.txt>).
+- <!-- record:00287 --> **Augustinus Hipponensis - De Civitate Dei - Liber 17**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_17_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/65015b6d7d94222a.txt>).
     - Shelf file: civ17\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00288 --> **Augustinus Hipponensis - De Civitate Dei - Liber 08**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_08_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/47924c78e4f5f1c4.txt>).
+- <!-- record:00288 --> **Augustinus Hipponensis - De Civitate Dei - Liber 08**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_08_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/47924c78e4f5f1c4.txt>).
     - Shelf file: civ08\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00289 --> **Augustinus Hipponensis - Epistola 204**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_210_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/457603799582f211.txt>).
+- <!-- record:00289 --> **Augustinus Hipponensis - Epistola 204**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_210_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/457603799582f211.txt>).
     - Shelf file: ep204\_latin\_augustinus-it\_lettera\_210.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00290 --> **CHURCH FATHERS: On the Spirit and the Letter (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1502.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/76305f084c83c86c.txt>).
+- <!-- record:00290 --> **CHURCH FATHERS: On the Spirit and the Letter (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1502.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/76305f084c83c86c.txt>).
     - Shelf file: schaff\_spiritu\_littera.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00291 --> **Augustine: Confessions III**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf3.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/c2d0061c3b8cfea9.txt>).
+- <!-- record:00291 --> **Augustine: Confessions III**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf3.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/c2d0061c3b8cfea9.txt>).
     - Shelf file: conf03\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00292 --> **CHURCH FATHERS: Letter 130 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102130.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/f3bef993b62998ce.txt>).
+- <!-- record:00292 --> **CHURCH FATHERS: Letter 130 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102130.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/f3bef993b62998ce.txt>).
     - Shelf file: schaff\_ep130.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00293 --> **Augustine: De Civitate Dei Liber XXI**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ21.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/dda6754fbb0d3f4b.txt>).
+- <!-- record:00293 --> **Augustine: De Civitate Dei Liber XXI**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ21.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/dda6754fbb0d3f4b.txt>).
     - Shelf file: civ21\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00294 --> **Augustinus Hipponensis - Epistola 89**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_089_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/c780692cb37dd3a2.txt>).
+- <!-- record:00294 --> **Augustinus Hipponensis - Epistola 89**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_089_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/c780692cb37dd3a2.txt>).
     - Shelf file: ep089\_latin\_augustinus-it\_lettera\_089.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00295 --> **Augustinus Hipponensis - In Psalmum 32 enarratio II**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_042_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/29baaac4a965fa4f.txt>).
+- <!-- record:00295 --> **Augustinus Hipponensis - In Psalmum 32 enarratio II**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_042_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/29baaac4a965fa4f.txt>).
     - Shelf file: en\_ps032II\_latin\_augustinus-it\_file042.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00296 --> **Augustine: De Civitate Dei Liber XI**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ11.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/98058ce985c69ca5.txt>).
+- <!-- record:00296 --> **Augustine: De Civitate Dei Liber XI**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ11.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/98058ce985c69ca5.txt>).
     - Shelf file: civ11\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00297 --> **Augustine: De Civitate Dei Liber IX**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ9.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/45df8edb846ad8c1.txt>).
+- <!-- record:00297 --> **Augustine: De Civitate Dei Liber IX**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ9.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/45df8edb846ad8c1.txt>).
     - Shelf file: civ09\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00298 --> **Augustinus Hipponensis - De Civitate Dei - Liber 03**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_03_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/80ea62ad2fd9b7d0.txt>).
+- <!-- record:00298 --> **Augustinus Hipponensis - De Civitate Dei - Liber 03**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_03_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/80ea62ad2fd9b7d0.txt>).
     - Shelf file: civ03\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00299 --> **Augustinus Hipponensis - Contra litteras Petiliani donatistae libri tres**. [Refetch](<https://www.augustinus.it/latino/contro_petiliano/contro_petiliano_1_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/849b126148d41818.txt>).
+- <!-- record:00299 --> **Augustinus Hipponensis - Contra litteras Petiliani donatistae libri tres**. [Refetch](<https://www.augustinus.it/latino/contro_petiliano/contro_petiliano_1_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/849b126148d41818.txt>).
     - Shelf file: c\_litt\_petil\_1\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00300 --> **Augustine: De Civitate Dei Liber II**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ2.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/d31b8ecb92d2e94e.txt>).
+- <!-- record:00300 --> **Augustine: De Civitate Dei Liber II**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ2.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/d31b8ecb92d2e94e.txt>).
     - Shelf file: civ02\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00301 --> **Augustinus Hipponensis - In Psalmum 37 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_052_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/ebe6a485233b1bb0.txt>).
+- <!-- record:00301 --> **Augustinus Hipponensis - In Psalmum 37 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_052_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/ebe6a485233b1bb0.txt>).
     - Shelf file: en\_ps037\_latin\_augustinus-it\_file052.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00302 --> **Augustinus Hipponensis - Epistola 93**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_094_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/411719b66d8a5872.txt>).
+- <!-- record:00302 --> **Augustinus Hipponensis - Epistola 93**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_094_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/411719b66d8a5872.txt>).
     - Shelf file: ep093\_latin\_augustinus-it\_lettera\_094.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00303 --> **Augustinus Hipponensis - De Civitate Dei - Liber 01**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_01_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/9453f515e8f887ea.txt>).
+- <!-- record:00303 --> **Augustinus Hipponensis - De Civitate Dei - Liber 01**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_01_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/9453f515e8f887ea.txt>).
     - Shelf file: civ01\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00304 --> **Augustinus Hipponensis - De Civitate Dei - Liber 15**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_15_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/9bd54563561045bb.txt>).
+- <!-- record:00304 --> **Augustinus Hipponensis - De Civitate Dei - Liber 15**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_15_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/9bd54563561045bb.txt>).
     - Shelf file: civ15\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00305 --> **LIBER UNDECIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_11_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/8c92bfa23cc5d4a2.txt>).
+- <!-- record:00305 --> **LIBER UNDECIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_11_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/8c92bfa23cc5d4a2.txt>).
     - Shelf file: conf11\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00306 --> **Augustine: Confessions XI**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf11.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/d8ec987bf5ce2fa5.txt>).
+- <!-- record:00306 --> **Augustine: Confessions XI**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf11.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/d8ec987bf5ce2fa5.txt>).
     - Shelf file: conf11\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00307 --> **CHURCH FATHERS: Letter 133 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102133.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/3dcc0aea39a49f01.txt>).
+- <!-- record:00307 --> **CHURCH FATHERS: Letter 133 (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/1102133.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/3dcc0aea39a49f01.txt>).
     - Shelf file: schaff\_ep133.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00308 --> **LIBER NONUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_09_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/29c374f7f1a6e2d5.txt>).
+- <!-- record:00308 --> **LIBER NONUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_09_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/29c374f7f1a6e2d5.txt>).
     - Shelf file: conf09\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00309 --> **Augustinus Hipponensis - De correptione et gratia liber unus**. [Refetch](<https://www.augustinus.it/latino/correzione_grazia/correzione_grazia_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/9eb7cf151b2c7f4c.txt>).
+- <!-- record:00309 --> **Augustinus Hipponensis - De correptione et gratia liber unus**. [Refetch](<https://www.augustinus.it/latino/correzione_grazia/correzione_grazia_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/9eb7cf151b2c7f4c.txt>).
     - Shelf file: correptione\_gratia\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00310 --> **LIBER SEPTIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_07_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/9fb601975e3dbca5.txt>).
+- <!-- record:00310 --> **LIBER SEPTIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_07_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/9fb601975e3dbca5.txt>).
     - Shelf file: conf07\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00311 --> **The Confessions of St. Augustine** — Saint of Hippo Augustine. [Source](<https://www.gutenberg.org/ebooks/3296>) [Refetch](<https://www.gutenberg.org/cache/epub/3296/pg3296.txt>) [Read text](<../../texts/public-domain/augustine-of-hippo/2fe901ff0159a02a.txt>).
+- <!-- record:00311 --> **The Confessions of St. Augustine** — Saint of Hippo Augustine. [Source](<https://www.gutenberg.org/ebooks/3296>) [Refetch](<https://www.gutenberg.org/cache/epub/3296/pg3296.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/2fe901ff0159a02a.txt>).
     - Shelf file: conf\_pusey\_gutenberg.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text (eBook #3296); Gutenberg distributes public-domain texts in the US
-- <!-- record:00312 --> **Augustinus Hipponensis - Sermo 169**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_220_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/4b192d55c829a998.txt>).
+- <!-- record:00312 --> **Augustinus Hipponensis - Sermo 169**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_220_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/4b192d55c829a998.txt>).
     - Shelf file: sermo169\_latin\_augustinus-it\_discorso\_220.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00313 --> **Augustine: Confessions VII**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf7.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/66554868bf0e96a4.txt>).
+- <!-- record:00313 --> **Augustine: Confessions VII**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf7.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/66554868bf0e96a4.txt>).
     - Shelf file: conf07\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00314 --> **Augustinus Hipponensis - Contra Gaudentium Donatistarum episcopum libri duo**. [Refetch](<https://www.augustinus.it/latino/contro_gaudenzio/contro_gaudenzio_2_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/06424998ee382f98.txt>).
+- <!-- record:00314 --> **Augustinus Hipponensis - Contra Gaudentium Donatistarum episcopum libri duo**. [Refetch](<https://www.augustinus.it/latino/contro_gaudenzio/contro_gaudenzio_2_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/06424998ee382f98.txt>).
     - Shelf file: c\_gaudentium\_2\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00315 --> **Augustine: De Civitate Dei Liber VII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ7.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/eda4eca919da285d.txt>).
+- <!-- record:00315 --> **Augustine: De Civitate Dei Liber VII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ7.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/eda4eca919da285d.txt>).
     - Shelf file: civ07\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00316 --> **Augustinus Hipponensis - De Civitate Dei - Liber 11**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_11_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/5ed3bf2498767465.txt>).
+- <!-- record:00316 --> **Augustinus Hipponensis - De Civitate Dei - Liber 11**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_11_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/5ed3bf2498767465.txt>).
     - Shelf file: civ11\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00317 --> **Augustine: De Civitate Dei Liber VIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ8.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/bc2e79a0123e11a9.txt>).
+- <!-- record:00317 --> **Augustine: De Civitate Dei Liber VIII**. [Refetch](<https://www.thelatinlibrary.com/augustine/civ8.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/bc2e79a0123e11a9.txt>).
     - Shelf file: civ08\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00318 --> **Augustinus Hipponensis - In Psalmum 127 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_185_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/794c862a8652edc1.txt>).
+- <!-- record:00318 --> **Augustinus Hipponensis - In Psalmum 127 enarratio**. [Refetch](<https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_185_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/794c862a8652edc1.txt>).
     - Shelf file: en\_ps127\_latin\_augustinus-it\_file185.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00319 --> **LIBER TERTIUS DECIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_13_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/d9c445ac6c07f0ca.txt>).
+- <!-- record:00319 --> **LIBER TERTIUS DECIMUS**. [Refetch](<https://www.augustinus.it/latino/confessioni/conf_13_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/d9c445ac6c07f0ca.txt>).
     - Shelf file: conf13\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00320 --> **Augustinus Hipponensis - Sermo 355**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_518_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/37ba8272b41a390e.txt>).
+- <!-- record:00320 --> **Augustinus Hipponensis - Sermo 355**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_518_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/37ba8272b41a390e.txt>).
     - Shelf file: sermo355\_latin\_augustinus-it\_discorso\_518.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00321 --> **Augustinus Hipponensis - De Gratia et libero arbitrio liber unus**. [Refetch](<https://www.augustinus.it/latino/grazia_libero_arbitrio/grazia_libero_arbitrio_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/b3c4cbf8a95508bc.txt>).
+- <!-- record:00321 --> **Augustinus Hipponensis - De Gratia et libero arbitrio liber unus**. [Refetch](<https://www.augustinus.it/latino/grazia_libero_arbitrio/grazia_libero_arbitrio_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/b3c4cbf8a95508bc.txt>).
     - Shelf file: gratia\_lib\_arb\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00322 --> **CHURCH FATHERS: Confessions, Book X (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/110110.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/68948e7d4ff785bd.txt>).
+- <!-- record:00322 --> **CHURCH FATHERS: Confessions, Book X (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/110110.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/68948e7d4ff785bd.txt>).
     - Shelf file: schaff\_conf\_pilkington\_book10.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00323 --> **Augustinus Hipponensis - Epistola 185**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_189_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/5600b89c17d50678.txt>).
+- <!-- record:00323 --> **Augustinus Hipponensis - Epistola 185**. [Refetch](<https://www.augustinus.it/latino/lettere/lettera_189_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/5600b89c17d50678.txt>).
     - Shelf file: ep185\_latin\_augustinus-it\_lettera\_189.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00324 --> **Augustinus Hipponensis - Sermo 52**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_064_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/053c57c17205cca0.txt>).
+- <!-- record:00324 --> **Augustinus Hipponensis - Sermo 52**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_064_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/053c57c17205cca0.txt>).
     - Shelf file: sermo052\_latin\_augustinus-it\_discorso\_064.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00325 --> **Augustinus Hipponensis - In Epistolam Ioannis ad Parthos tractatus decem - 7**. [Refetch](<https://www.augustinus.it/latino/commento_lsg/omelia_07_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/b03f04ee3679a8db.txt>).
+- <!-- record:00325 --> **Augustinus Hipponensis - In Epistolam Ioannis ad Parthos tractatus decem - 7**. [Refetch](<https://www.augustinus.it/latino/commento_lsg/omelia_07_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/b03f04ee3679a8db.txt>).
     - Shelf file: in\_ep\_io\_tr07\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
@@ -644,58 +644,58 @@ Augustine of Hippo (354–430), rhetor and later bishop of Hippo Regius, author 
     - Shelf file: bayle\_commentaire\_1686\_t3\_archive-djvu.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1686 in file name (before 1931): public domain in the US
-- <!-- record:00327 --> **Augustinus Hipponensis - Sermo 81**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_108_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/ba71ed4b41aa69df.txt>).
+- <!-- record:00327 --> **Augustinus Hipponensis - Sermo 81**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_108_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/ba71ed4b41aa69df.txt>).
     - Shelf file: sermo081\_latin\_augustinus-it\_discorso\_108.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00328 --> **Augustinus Hipponensis - Sermo 80**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_107_testo.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/f8f1136b8f0aae9d.txt>).
+- <!-- record:00328 --> **Augustinus Hipponensis - Sermo 80**. [Refetch](<https://www.augustinus.it/latino/discorsi/discorso_107_testo.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/f8f1136b8f0aae9d.txt>).
     - Shelf file: sermo080\_latin\_augustinus-it\_discorso\_107.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00329 --> **Augustine: Confessions XII**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf12.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/d99deeaaf66f9e0e.txt>).
+- <!-- record:00329 --> **Augustine: Confessions XII**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf12.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/d99deeaaf66f9e0e.txt>).
     - Shelf file: conf12\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00330 --> **Augustinus Hipponensis - De Civitate Dei - Liber 18**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_18_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/c268127a333d3eb7.txt>).
+- <!-- record:00330 --> **Augustinus Hipponensis - De Civitate Dei - Liber 18**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_18_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/c268127a333d3eb7.txt>).
     - Shelf file: civ18\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00331 --> **Augustinus Hipponensis - De Civitate Dei - Liber 13**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_13_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/7b7fcda97cee49c1.txt>).
+- <!-- record:00331 --> **Augustinus Hipponensis - De Civitate Dei - Liber 13**. [Refetch](<https://www.augustinus.it/latino/cdd/cdd_13_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/7b7fcda97cee49c1.txt>).
     - Shelf file: civ13\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00332 --> **Augustine: Confessions V**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf5.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/7c03be8dd94b5391.txt>).
+- <!-- record:00332 --> **Augustine: Confessions V**. [Refetch](<https://www.thelatinlibrary.com/augustine/conf5.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/7c03be8dd94b5391.txt>).
     - Shelf file: conf05\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00333 --> **Augustinus: de Trinitate Liber IX**. [Refetch](<https://www.thelatinlibrary.com/augustine/trin9.shtml>) [Read text](<../../texts/public-domain/augustine-of-hippo/1041f5436608f583.txt>).
+- <!-- record:00333 --> **Augustinus: de Trinitate Liber IX**. [Refetch](<https://www.thelatinlibrary.com/augustine/trin9.shtml>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/1041f5436608f583.txt>).
     - Shelf file: trin09\_latin\_thelatinlibrary.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00334 --> **CHURCH FATHERS: City of God, Book XIV (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120114.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/833f2d92ea9c4c46.txt>).
+- <!-- record:00334 --> **CHURCH FATHERS: City of God, Book XIV (St. Augustine)**. [Refetch](<https://www.newadvent.org/fathers/120114.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/833f2d92ea9c4c46.txt>).
     - Shelf file: dods\_civ14.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: 19th-century English translation (Nicene and Post-Nicene Fathers, ed. Schaff, 1886-1890; or Dods, City of God, 1871), public domain in the US
-- <!-- record:00335 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber IV**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_4_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/cf0e08d7f51d0f76.txt>).
+- <!-- record:00335 --> **Augustinus Hipponensis - De Doctrina Christiana libri quatuor - Liber IV**. [Refetch](<https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_4_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/cf0e08d7f51d0f76.txt>).
     - Shelf file: doctr\_chr\_4\_latin\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:00342 --> **to make the world's books discoverable online.**. [Refetch](<https://archive.org/download/savreliavgvstin01goldgoog/savreliavgvstin01goldgoog_djvu.txt>) [Read text](<../../texts/public-domain/augustine-of-hippo/3cd9e1f00ec47084.txt>).
+- <!-- record:00342 --> **to make the world's books discoverable online.**. [Refetch](<https://archive.org/download/savreliavgvstin01goldgoog/savreliavgvstin01goldgoog_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/3cd9e1f00ec47084.txt>).
     - Shelf file: savreliavgvstin01goldgoog\_djvu.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00350 --> **Oigitized by** — 1571. [Refetch](<https://archive.org/download/bub_gb_5DE1gTqOKQMC/bub_gb_5DE1gTqOKQMC_djvu.txt>) [Read text](<../../texts/public-domain/augustine-of-hippo/f48c7d0ae35d40f9.txt>).
+- <!-- record:00350 --> **Oigitized by** — 1571. [Refetch](<https://archive.org/download/bub_gb_5DE1gTqOKQMC/bub_gb_5DE1gTqOKQMC_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/f48c7d0ae35d40f9.txt>).
     - Shelf file: opera1571\_t1\_bub\_gb\_5DE1gTqOKQMC\_djvu.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1571 in file name (before 1931): public domain in the US
-- <!-- record:00351 --> **port-royal-logique-1878-p289** — 1878. [Refetch](<https://fr.wikisource.org/w/index.php?title=Page:Arnauld_et_Nicole_-_Logique_de_Port-Royal,_Belin,_1878.djvu/289&action=raw>) [Read text](<../../texts/public-domain/augustine-of-hippo/43c9559ab64c798a.txt>).
+- <!-- record:00351 --> **port-royal-logique-1878-p289** — 1878. [Refetch](<https://fr.wikisource.org/w/index.php?title=Page:Arnauld_et_Nicole_-_Logique_de_Port-Royal,_Belin,_1878.djvu/289&action=raw>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/43c9559ab64c798a.txt>).
     - Shelf file: port-royal-logique-1878-p289.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1878 in file name (before 1931): public domain in the US
-- <!-- record:00353 --> **BayleOeuvDiv1737t2\_djvu.txt** — 1737. [Refetch](<https://archive.org/download/BayleOeuvDiv1737t2/BayleOeuvDiv1737t2_djvu.txt>) [Read text](<../../texts/public-domain/augustine-of-hippo/9f5ec08c0fd28003.txt>).
+- <!-- record:00353 --> **BayleOeuvDiv1737t2\_djvu.txt** — 1737. [Refetch](<https://archive.org/download/BayleOeuvDiv1737t2/BayleOeuvDiv1737t2_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/9f5ec08c0fd28003.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1737 in file name (before 1931): public domain in the US
-- <!-- record:00357 --> **Augustinus Hipponensis - De Libero Arbitrio libri tres - Liber I**. [Refetch](<https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_1_libro.htm>) [Read text](<../../texts/public-domain/augustine-of-hippo/45b7bba3db8df6f5.txt>).
+- <!-- record:00357 --> **Augustinus Hipponensis - De Libero Arbitrio libri tres - Liber I**. [Refetch](<https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_1_libro.htm>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/45b7bba3db8df6f5.txt>).
     - Shelf file: de-libero-arbitrio-I\_augustinus-it.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)

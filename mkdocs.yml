@@ -1,8 +1,13 @@
 site_name: The Writings of the House
 site_description: The reading shelves and house writings of Drew Arrowood's card-holding likenesses.
+site_url: https://drewarrowood.github.io/house-encyclopedia/
+repo_url: https://github.com/drewarrowood/house-encyclopedia
+repo_name: drewarrowood/house-encyclopedia
 docs_dir: docs
 site_dir: site
 use_directory_urls: false
+extra_css:
+  - stylesheets/directory.css
 strict: false
 theme:
   name: material

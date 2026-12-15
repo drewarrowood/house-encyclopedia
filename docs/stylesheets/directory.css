@@ -1,0 +1,50 @@
+.house-lead { max-width: 42rem; margin: 0 0 1.25rem; font-size: 1.05rem; }
+.house-counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.2rem, 1fr));
+  gap: 0.65rem;
+  margin: 0 0 1.25rem;
+}
+.house-count {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.6rem;
+  text-decoration: none;
+  color: inherit;
+}
+.house-count strong { font-size: 1.35rem; line-height: 1.1; }
+.house-count span { font-size: 0.78rem; color: var(--md-default-fg-color--light); }
+.house-entries { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0 0 1.5rem; }
+.house-entries a {
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--md-accent-fg-color);
+  text-decoration: none;
+}
+.house-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+  gap: 0.6rem;
+  margin: 0.4rem 0 1.5rem;
+}
+.house-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 0.55rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  text-decoration: none;
+  color: inherit;
+}
+.house-card:hover, .house-count:hover { border-color: var(--md-accent-fg-color); }
+.house-card-name { font-size: 0.75rem; letter-spacing: 0.01em; color: var(--md-default-fg-color--light); }
+.house-card-figure { font-size: 1.05rem; font-weight: 650; }
+.house-card-meta { font-size: 0.75rem; color: var(--md-default-fg-color--light); }
+@media (max-width: 30rem) {
+  .house-grid { grid-template-columns: 1fr; }
+  .house-count strong { font-size: 1.2rem; }
+}

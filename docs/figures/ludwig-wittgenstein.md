@@ -8,7 +8,7 @@ Ludwig Wittgenstein (1889–1951), Austrian-born philosopher, author of the Trac
 
 ### Public domain
 
-- <!-- record:02050 --> **Seite 6 von 47** — 1921. [Source](<https://pure.mpg.de/rest/items/item_2407573_3/component/file_2563973/content>) [Read text](<../../texts/public-domain/ludwig-wittgenstein/701b67ef5dbeefa6.txt>).
+- <!-- record:02050 --> **Seite 6 von 47** — 1921. [Source](<https://pure.mpg.de/rest/items/item_2407573_3/component/file_2563973/content>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/ludwig-wittgenstein/701b67ef5dbeefa6.txt>).
     - Shelf file: Wittgenstein\_1921a\_Logisch\_abhandlung.pdf.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1921 in file name (before 1931): public domain in the US
@@ -20,7 +20,7 @@ Ludwig Wittgenstein (1889–1951), Austrian-born philosopher, author of the Trac
     - Shelf file: gutenberg-5740-german.txt.
     - Refetch URL returned HTTP 404.
     - Rights basis: Project Gutenberg text (eBook #5740); Gutenberg distributes public-domain texts in the US
-- <!-- record:02054 --> **author: Ludwig Wittgenstein** — 1922. [Source](<https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus>) [Refetch](<https://www.wittgensteinproject.org/>) [Read text](<../../texts/public-domain/ludwig-wittgenstein/599a943e6c36ebe6.txt>).
+- <!-- record:02054 --> **author: Ludwig Wittgenstein** — 1922. [Source](<https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus>) [Refetch](<https://www.wittgensteinproject.org/>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/ludwig-wittgenstein/599a943e6c36ebe6.txt>).
     - Shelf file: lwp-1922-ogden-ramsey-english.md.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
@@ -32,7 +32,7 @@ Ludwig Wittgenstein (1889–1951), Austrian-born philosopher, author of the Trac
     - Shelf file: archive-1922-kegan-paul-ocr.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1922 in file name (before 1931): public domain in the US
-- <!-- record:02058 --> **Logisch-Philosophische Abhandlung** — 1921. [Source](<https://pure.mpg.de/rest/items/item_2407573_3/component/file_2563973/content>) [Read text](<../../texts/public-domain/ludwig-wittgenstein/66c8ce3e8bb26df7.txt>).
+- <!-- record:02058 --> **Logisch-Philosophische Abhandlung** — 1921. [Source](<https://pure.mpg.de/rest/items/item_2407573_3/component/file_2563973/content>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/ludwig-wittgenstein/66c8ce3e8bb26df7.txt>).
     - Shelf file: annalen-1921-ocr.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1921 in file name (before 1931): public domain in the US

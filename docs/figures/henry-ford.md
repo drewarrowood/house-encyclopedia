@@ -16,7 +16,7 @@ Henry Ford (1863–1947), American manufacturer, founder of the Ford Motor Compa
     - Shelf file: niebuhr-1927.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
-- <!-- record:00537 --> **Historic, archived document** — 1926. [Source](<https://archive.org/details/pathologicalsurv1380weir>) [Refetch](<https://archive.org/download/pathologicalsurv1380weir/pathologicalsurv1380weir_djvu.txt>) [Read text](<../../texts/public-domain/henry-ford/916b868312ee56e1.txt>).
+- <!-- record:00537 --> **Historic, archived document** — 1926. [Source](<https://archive.org/details/pathologicalsurv1380weir>) [Refetch](<https://archive.org/download/pathologicalsurv1380weir/pathologicalsurv1380weir_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/henry-ford/916b868312ee56e1.txt>).
     - Shelf file: weir-1926-bulletin1380.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1926 in file name (before 1931): public domain in the US
@@ -24,14 +24,14 @@ Henry Ford (1863–1947), American manufacturer, founder of the Ford Motor Compa
     - Shelf file: ww1926.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:00540 --> **My Life and Work** — Henry Ford. [Source](<https://www.gutenberg.org/ebooks/7213>) [Refetch](<https://www.gutenberg.org/cache/epub/7213/pg7213.txt>) [Read text](<../../texts/public-domain/henry-ford/f01c925ba4a15ccc.txt>).
+- <!-- record:00540 --> **My Life and Work** — Henry Ford. [Source](<https://www.gutenberg.org/ebooks/7213>) [Refetch](<https://www.gutenberg.org/cache/epub/7213/pg7213.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/henry-ford/f01c925ba4a15ccc.txt>).
     - Shelf file: my-life-and-work.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #7213); Gutenberg distributes public-domain texts in the US
-- <!-- record:00541 --> **arnold-faurote-1915.txt** — 1915. [Source](<https://archive.org/details/fordmethodsandf00faurgoog>) [Refetch](<https://archive.org/download/fordmethodsandf00faurgoog/fordmethodsandf00faurgoog_djvu.txt>) [Read text](<../../texts/public-domain/henry-ford/0a0c6cc1d6360390.txt>).
+- <!-- record:00541 --> **arnold-faurote-1915.txt** — 1915. [Source](<https://archive.org/details/fordmethodsandf00faurgoog>) [Refetch](<https://archive.org/download/fordmethodsandf00faurgoog/fordmethodsandf00faurgoog_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/henry-ford/0a0c6cc1d6360390.txt>).
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:00542 --> **National Transportation Safety Board**. [Source](<https://www.ntsb.gov/safety/safety-recs/recletters/H-26-001-006.pdf>) [Refetch](<http://www.ntsb.gov>) [Read text](<../../texts/public-domain/henry-ford/1647674819f3294a.txt>).
+- <!-- record:00542 --> **National Transportation Safety Board**. [Source](<https://www.ntsb.gov/safety/safety-recs/recletters/H-26-001-006.pdf>) [Refetch](<http://www.ntsb.gov>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/henry-ford/1647674819f3294a.txt>).
     - Shelf file: ntsb-H-26-001-006.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
@@ -43,7 +43,7 @@ Henry Ford (1863–1947), American manufacturer, founder of the Ford Motor Compa
     - Shelf file: FLAT\_INV.txt.
     - Cataloged file is 50 MB or larger and was not fetched.
     - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
-- <!-- record:00545 --> **January 6, 2026**. [Source](<https://static.nhtsa.gov/odi/inv/2025/INIM-EA25001-34975.pdf>) [Read text](<../../texts/public-domain/henry-ford/43d0e220067decd8.txt>).
+- <!-- record:00545 --> **January 6, 2026**. [Source](<https://static.nhtsa.gov/odi/inv/2025/INIM-EA25001-34975.pdf>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/henry-ford/43d0e220067decd8.txt>).
     - Shelf file: INIM-EA25001-34975.pdf.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
@@ -51,7 +51,7 @@ Henry Ford (1863–1947), American manufacturer, founder of the Ford Motor Compa
     - Shelf file: ntsb2.pdf.
     - No refetch URL. Catalog citation only.
     - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US
-- <!-- record:00547 --> **January 6, 2026** — 2026. [Source](<https://static.nhtsa.gov/odi/inv/2025/INIM-EA25001-34975.pdf>) [Read text](<../../texts/public-domain/henry-ford/9f67742a7c347d44.txt>).
+- <!-- record:00547 --> **January 6, 2026** — 2026. [Source](<https://static.nhtsa.gov/odi/inv/2025/INIM-EA25001-34975.pdf>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/henry-ford/9f67742a7c347d44.txt>).
     - Shelf file: ir-2026-01-06.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: U.S. federal government work (agency decision, executive order, Federal Register, congressional record/report), public domain in the US

@@ -36,7 +36,7 @@ Charles Darwin (1809–1882), English naturalist of the Beagle voyage and author
     - Shelf file: origin1859.pdf.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1859 in file name (before 1931): public domain in the US
-- <!-- record:00474 --> **The Origin of Species by Means of Natural Selection** — Charles Darwin, 2009. [Source](<https://www.gutenberg.org/ebooks/2009>) [Refetch](<https://www.gutenberg.org/cache/epub/2009/pg2009.txt>) [Read text](<../../texts/public-domain/charles-darwin/2b13c8524d813e70.txt>).
+- <!-- record:00474 --> **The Origin of Species by Means of Natural Selection** — Charles Darwin, 2009. [Source](<https://www.gutenberg.org/ebooks/2009>) [Refetch](<https://www.gutenberg.org/cache/epub/2009/pg2009.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/charles-darwin/2b13c8524d813e70.txt>).
     - Shelf file: origin-6th-pg2009.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #2009); Gutenberg distributes public-domain texts in the US

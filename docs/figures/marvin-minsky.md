@@ -12,7 +12,7 @@ Marvin Minsky (1927–2016), American cognitive scientist and co-founder of arti
     - Shelf file: monadologie-fr.html.
     - Refetch URL returned HTTP 404.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:01462 --> **S07 Confocal microscope: US Patent 3,013,467 and Minsky's memoir**. [Refetch](<https://patentimages.storage.googleapis.com/pdfs/US3013467.pdf>) [Read text](<../../texts/public-domain/marvin-minsky/26b945f462617f21.txt>).
+- <!-- record:01462 --> **S07 Confocal microscope: US Patent 3,013,467 and Minsky's memoir**. [Refetch](<https://patentimages.storage.googleapis.com/pdfs/US3013467.pdf>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marvin-minsky/26b945f462617f21.txt>).
     - Shelf file: S07-confocal-patent-and-memoir-extracts.md.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
