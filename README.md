@@ -93,14 +93,16 @@ As of the Voltaire packet: 56 figures, 2,948 catalog records (998 public-domain,
 
 As of the missing-majors packet (`packets/missing-majors/`, 15 December 2026): the five Major Arcana holders that had no cataloged texts, and so had no page, are added: Wolfgang Amadeus Mozart (0 · The Fool), Enheduanna (II · The High Priestess), Wu Zetian (III · The Empress), Pauline Réage (VI · The Lovers), and Gaston Bullock Means (X · Fortune). Now 61 figures, 2,969 catalog records (1,019 public-domain, 860 unclear, 353 copyrighted, 737 house-original), 157 missing notes. The card sorter now reads "0 · The Fool" as a Major. Pauline Réage's novels are held back under the rule on explicit material, so her page lists the card only.
 
-Augustine of Hippo's source shelf is 193 texts after the three *Traité sur la tolérance* records moved to Voltaire. House-writing files on disk: 735. The other two house-original records are the Wittgenstein editions named above, kept as citations only.
+As of the missing-minors packet (`packets/missing-minors/`, 15 December 2026): eight more card-holders that had no cataloged texts are added: Richard Francis Burton (3 of Wands · Virtue), Niccolò Machiavelli (5 of Wands · Strife), Anaïs Nin (6 of Cups · Pleasure), Frida Kahlo (Princess of Cups), Napoleon Bonaparte (5 of Swords · Defeat), J. Edgar Hoover (7 of Swords · Futility), George Washington (8 of Disks · Prudence), and Elsa Schiaparelli (9 of Disks · Gain). Now 69 figures, 3,030 catalog records (1,072 public-domain, 865 unclear, 353 copyrighted, 740 house-original), 161 missing notes. Burton's erotological translations and Nin's erotica are held back under the rule on explicit material and are not listed. Washington's Founders Online excerpts and Avalon Project copies are cataloged as unclear, citation only.
+
+Augustine of Hippo's source shelf is 193 texts after the three *Traité sur la tolérance* records moved to Voltaire. House-writing files on disk: 738. The other two house-original records are the Wittgenstein editions named above, kept as citations only.
 
 Public-domain fetch, 15 December 2026:
 
 | Result | Records |
 | --- | --- |
-| Stored in `texts/public-domain/` | 803 |
-| Of those, raw SHA-256 matches the catalog | 182 |
+| Stored in `texts/public-domain/` | 856 |
+| Of those, raw SHA-256 matches the catalog | 222 |
 | No refetch URL (citation only) | 113 |
 | Refetch did not return a keepable text | 76 |
 | Fetch failed (HTTP error after retries) | 20 |

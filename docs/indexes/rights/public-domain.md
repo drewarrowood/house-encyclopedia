@@ -4022,3 +4022,215 @@ These records are marked public-domain in the catalog. Where a text file is in t
     - Shelf file: 674fd9a1766e3662.html.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Chinese Wikisource transcription of a Tang-dynasty work; PD-old / Tang-dynasty work tag on the page
+- <!-- record:02969 --> **Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 1** — Richard Francis Burton, edition Project Gutenberg eBook #4657. [Source](<https://www.gutenberg.org/ebooks/4657>) [Refetch](<https://www.gutenberg.org/cache/epub/4657/pg4657.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/91764fa18f0fd272.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg4657.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #4657); Gutenberg distributes public-domain texts in the US
+- <!-- record:02970 --> **Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 2** — Richard Francis Burton, edition Project Gutenberg eBook #4658. [Source](<https://www.gutenberg.org/ebooks/4658>) [Refetch](<https://www.gutenberg.org/cache/epub/4658/pg4658.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/1b4e54665bef07bf.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg4658.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #4658); Gutenberg distributes public-domain texts in the US
+- <!-- record:02971 --> **First Footsteps in East Africa** — Richard Francis Burton, edition Project Gutenberg eBook #6886. [Source](<https://www.gutenberg.org/ebooks/6886>) [Refetch](<https://www.gutenberg.org/cache/epub/6886/pg6886.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/9bd02520d1049aef.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg6886.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #6886); Gutenberg distributes public-domain texts in the US
+- <!-- record:02972 --> **The Lake Regions of Central Africa: A Picture of Exploration, Vol. 1** — Richard Francis Burton, edition Project Gutenberg eBook #66812. [Source](<https://www.gutenberg.org/ebooks/66812>) [Refetch](<https://www.gutenberg.org/cache/epub/66812/pg66812.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/c7a9fc4ad23e4150.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg66812.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #66812); Gutenberg distributes public-domain texts in the US
+- <!-- record:02973 --> **The Lake Regions of Central Africa: A Picture of Exploration, Vol. 2** — Richard Francis Burton, edition Project Gutenberg eBook #66813. [Source](<https://www.gutenberg.org/ebooks/66813>) [Refetch](<https://www.gutenberg.org/cache/epub/66813/pg66813.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/c8c07688d1c4fcc4.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg66813.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #66813); Gutenberg distributes public-domain texts in the US
+- <!-- record:02974 --> **Two Trips to Gorilla Land and the Cataracts of the Congo, Volume 1** — Richard Francis Burton, edition Project Gutenberg eBook #5760. [Source](<https://www.gutenberg.org/ebooks/5760>) [Refetch](<https://www.gutenberg.org/cache/epub/5760/pg5760.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/17efa738e9344e9c.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg5760.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #5760); Gutenberg distributes public-domain texts in the US
+- <!-- record:02975 --> **Two Trips to Gorilla Land and the Cataracts of the Congo, Volume 2** — Richard Francis Burton, edition Project Gutenberg eBook #5761. [Source](<https://www.gutenberg.org/ebooks/5761>) [Refetch](<https://www.gutenberg.org/cache/epub/5761/pg5761.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/959f868ea32424fe.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg5761.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #5761); Gutenberg distributes public-domain texts in the US
+- <!-- record:02976 --> **A mission to Gelele, King of Dahome, Vol. 1 (of 2)** — Richard Francis Burton, edition Project Gutenberg eBook #78570. [Source](<https://www.gutenberg.org/ebooks/78570>) [Refetch](<https://www.gutenberg.org/cache/epub/78570/pg78570.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/e10d6c3ed2a4542c.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg78570.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #78570); Gutenberg distributes public-domain texts in the US
+- <!-- record:02977 --> **A mission to Gelele, King of Dahome, Vol. 2 (of 2)** — Richard Francis Burton, edition Project Gutenberg eBook #78571. [Source](<https://www.gutenberg.org/ebooks/78571>) [Refetch](<https://www.gutenberg.org/cache/epub/78571/pg78571.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/2a8eadb46142fdd3.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg78571.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #78571); Gutenberg distributes public-domain texts in the US
+- <!-- record:02978 --> **Zanzibar; city, island, and coast. Vol. 1 (of 2)** — Richard Francis Burton, edition Project Gutenberg eBook #69270. [Source](<https://www.gutenberg.org/ebooks/69270>) [Refetch](<https://www.gutenberg.org/cache/epub/69270/pg69270.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/a8e010f396cd5aa9.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg69270.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #69270); Gutenberg distributes public-domain texts in the US
+- <!-- record:02979 --> **Zanzibar; city, island, and coast. Vol. 2 (of 2)** — Richard Francis Burton, edition Project Gutenberg eBook #70032. [Source](<https://www.gutenberg.org/ebooks/70032>) [Refetch](<https://www.gutenberg.org/cache/epub/70032/pg70032.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/4ea1deddfa329a2e.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg70032.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #70032); Gutenberg distributes public-domain texts in the US
+- <!-- record:02980 --> **Abeokuta and the Camaroons Mountains, Vol. 1 (of 2)** — Richard Francis Burton, edition Project Gutenberg eBook #79409. [Source](<https://www.gutenberg.org/ebooks/79409>) [Refetch](<https://www.gutenberg.org/cache/epub/79409/pg79409.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/4e210674017f348c.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg79409.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #79409); Gutenberg distributes public-domain texts in the US
+- <!-- record:02981 --> **Abeokuta and the Camaroons Mountains, Vol. 2 (of 2)** — Richard Francis Burton, edition Project Gutenberg eBook #79410. [Source](<https://www.gutenberg.org/ebooks/79410>) [Refetch](<https://www.gutenberg.org/cache/epub/79410/pg79410.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/8086889cf64bce15.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg79410.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #79410); Gutenberg distributes public-domain texts in the US
+- <!-- record:02982 --> **Goa and the Blue Mountains; or, Six months of sick leave** — Richard Francis Burton, edition Project Gutenberg eBook #69510. [Source](<https://www.gutenberg.org/ebooks/69510>) [Refetch](<https://www.gutenberg.org/cache/epub/69510/pg69510.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/b6061c5f277efff4.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg69510.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #69510); Gutenberg distributes public-domain texts in the US
+- <!-- record:02983 --> **The City of the Saints, and Across the Rocky Mountains to California** — Richard Francis Burton, edition Project Gutenberg eBook #66791. [Source](<https://www.gutenberg.org/ebooks/66791>) [Refetch](<https://www.gutenberg.org/cache/epub/66791/pg66791.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/bf8678dc492a125f.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg66791.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #66791); Gutenberg distributes public-domain texts in the US
+- <!-- record:02984 --> **The Land of Midian (Revisited) — Volume 1** — Richard Francis Burton, edition Project Gutenberg eBook #7111. [Source](<https://www.gutenberg.org/ebooks/7111>) [Refetch](<https://www.gutenberg.org/cache/epub/7111/pg7111.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/3647b94460075bf4.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg7111.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #7111); Gutenberg distributes public-domain texts in the US
+- <!-- record:02985 --> **The Land of Midian (Revisited) — Volume 2** — Richard Francis Burton, edition Project Gutenberg eBook #7113. [Source](<https://www.gutenberg.org/ebooks/7113>) [Refetch](<https://www.gutenberg.org/cache/epub/7113/pg7113.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/0d09092fb3bdc7e1.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg7113.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #7113); Gutenberg distributes public-domain texts in the US
+- <!-- record:02986 --> **Ultima Thule; or, A Summer in Iceland. vol. 1/2** — Richard Francis Burton, edition Project Gutenberg eBook #59584. [Source](<https://www.gutenberg.org/ebooks/59584>) [Refetch](<https://www.gutenberg.org/cache/epub/59584/pg59584.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/0d982eeffcc85809.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg59584.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #59584); Gutenberg distributes public-domain texts in the US
+- <!-- record:02987 --> **Ultima Thule; or, A Summer in Iceland. vol. 2/2** — Richard Francis Burton, edition Project Gutenberg eBook #59585. [Source](<https://www.gutenberg.org/ebooks/59585>) [Refetch](<https://www.gutenberg.org/cache/epub/59585/pg59585.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/efade673bcc09597.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg59585.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #59585); Gutenberg distributes public-domain texts in the US
+- <!-- record:02988 --> **To The Gold Coast for Gold: A Personal Narrative. Vol. I** — Richard Francis Burton, edition Project Gutenberg eBook #8821. [Source](<https://www.gutenberg.org/ebooks/8821>) [Refetch](<https://www.gutenberg.org/cache/epub/8821/pg8821.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/e3c2bed5c30fb2f5.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg8821.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #8821); Gutenberg distributes public-domain texts in the US
+- <!-- record:02989 --> **To The Gold Coast for Gold: A Personal Narrative. Vol. II** — Richard Francis Burton, edition Project Gutenberg eBook #18506. [Source](<https://www.gutenberg.org/ebooks/18506>) [Refetch](<https://www.gutenberg.org/cache/epub/18506/pg18506.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/26d10db9a27ac75b.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg18506.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #18506); Gutenberg distributes public-domain texts in the US
+- <!-- record:02990 --> **Wanderings in Three Continents** — Richard Francis Burton, edition Project Gutenberg eBook #67003. [Source](<https://www.gutenberg.org/ebooks/67003>) [Refetch](<https://www.gutenberg.org/cache/epub/67003/pg67003.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/ed5b8330fa2b7458.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg67003.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #67003); Gutenberg distributes public-domain texts in the US
+- <!-- record:02991 --> **The Jew, The Gypsy and El Islam** — Richard Francis Burton, edition Project Gutenberg eBook #57208. [Source](<https://www.gutenberg.org/ebooks/57208>) [Refetch](<https://www.gutenberg.org/cache/epub/57208/pg57208.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/6fd54b65b3d9656d.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg57208.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #57208); Gutenberg distributes public-domain texts in the US
+- <!-- record:02992 --> **Vikram and the Vampire: Classic Hindu Tales of Adventure, Magic, and Romance** — Richard Francis Burton, edition Project Gutenberg eBook #2400. [Source](<https://www.gutenberg.org/ebooks/2400>) [Refetch](<https://www.gutenberg.org/cache/epub/2400/pg2400.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/755ebff558856cd1.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg2400.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #2400); Gutenberg distributes public-domain texts in the US
+- <!-- record:02993 --> **The Kasîdah of Hâjî Abdû El-Yezdî** — Richard Francis Burton, edition Project Gutenberg eBook #6036. [Source](<https://www.gutenberg.org/ebooks/6036>) [Refetch](<https://www.gutenberg.org/cache/epub/6036/pg6036.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/c53655f0de554f49.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg6036.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #6036); Gutenberg distributes public-domain texts in the US
+- <!-- record:02994 --> **The Book of the Sword** — Richard Francis Burton, edition Project Gutenberg eBook #61751. [Source](<https://www.gutenberg.org/ebooks/61751>) [Refetch](<https://www.gutenberg.org/cache/epub/61751/pg61751.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/3bffd9f64b2215cc.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg61751.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #61751); Gutenberg distributes public-domain texts in the US
+- <!-- record:02995 --> **A New System of Sword Exercise for Infantry** — Richard Francis Burton, edition Project Gutenberg eBook #59336. [Source](<https://www.gutenberg.org/ebooks/59336>) [Refetch](<https://www.gutenberg.org/cache/epub/59336/pg59336.txt>) [Read text](<../../../texts/public-domain/richard-francis-burton/6276b830af305138.txt>). Shelf: [Richard Francis Burton](<../../figures/richard-francis-burton.md>).
+    - Shelf file: pg59336.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #59336); Gutenberg distributes public-domain texts in the US
+- <!-- record:02996 --> **The Prince (translated by W. K. Marriott)** — Niccolò Machiavelli, edition Project Gutenberg eBook #1232. [Source](<https://www.gutenberg.org/ebooks/1232>) [Refetch](<https://www.gutenberg.org/cache/epub/1232/pg1232.txt>) [Read text](<../../../texts/public-domain/niccolo-machiavelli/33496a305f7a4b93.txt>). Shelf: [Niccolò Machiavelli](<../../figures/niccolo-machiavelli.md>).
+    - Shelf file: pg1232.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #1232); Gutenberg distributes public-domain texts in the US
+- <!-- record:02997 --> **Discourses on the First Decade of Titus Livius (translated by Ninian Hill Thomson)** — Niccolò Machiavelli, edition Project Gutenberg eBook #10827. [Source](<https://www.gutenberg.org/ebooks/10827>) [Refetch](<https://www.gutenberg.org/cache/epub/10827/pg10827.txt>) [Read text](<../../../texts/public-domain/niccolo-machiavelli/493418264546852a.txt>). Shelf: [Niccolò Machiavelli](<../../figures/niccolo-machiavelli.md>).
+    - Shelf file: pg10827.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #10827); Gutenberg distributes public-domain texts in the US
+- <!-- record:02998 --> **History of Florence and of the Affairs of Italy** — Niccolò Machiavelli, edition Project Gutenberg eBook #2464. [Source](<https://www.gutenberg.org/ebooks/2464>) [Refetch](<https://www.gutenberg.org/cache/epub/2464/pg2464.txt>) [Read text](<../../../texts/public-domain/niccolo-machiavelli/9bab21d44264c668.txt>). Shelf: [Niccolò Machiavelli](<../../figures/niccolo-machiavelli.md>).
+    - Shelf file: pg2464.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #2464); Gutenberg distributes public-domain texts in the US
+- <!-- record:02999 --> **Machiavelli, Volume I (translated by Edward Dacres Peter Whitehorne)** — Niccolò Machiavelli, edition Project Gutenberg eBook #15772. [Source](<https://www.gutenberg.org/ebooks/15772>) [Refetch](<https://www.gutenberg.org/cache/epub/15772/pg15772.txt>) [Read text](<../../../texts/public-domain/niccolo-machiavelli/b4b62b0f12f533d6.txt>). Shelf: [Niccolò Machiavelli](<../../figures/niccolo-machiavelli.md>).
+    - Shelf file: pg15772.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #15772); Gutenberg distributes public-domain texts in the US
+- <!-- record:03000 --> **La mandragola - La Clizia - Belfagor** — Niccolò Machiavelli, edition Project Gutenberg eBook #56498. [Source](<https://www.gutenberg.org/ebooks/56498>) [Refetch](<https://www.gutenberg.org/cache/epub/56498/pg56498.txt>) [Read text](<../../../texts/public-domain/niccolo-machiavelli/b149ce46461b057e.txt>). Shelf: [Niccolò Machiavelli](<../../figures/niccolo-machiavelli.md>).
+    - Shelf file: pg56498.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #56498); Gutenberg distributes public-domain texts in the US
+- <!-- record:03001 --> **Napoleon's Letters to Josephine, 1796-1812** — Napoleon I, Emperor of the French, edition Project Gutenberg eBook #37499. [Source](<https://www.gutenberg.org/ebooks/37499>) [Refetch](<https://www.gutenberg.org/cache/epub/37499/pg37499.txt>) [Read text](<../../../texts/public-domain/napoleon-bonaparte/8dec93dbfc0312e4.txt>). Shelf: [Napoleon Bonaparte](<../../figures/napoleon-bonaparte.md>).
+    - Shelf file: pg37499.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #37499); Gutenberg distributes public-domain texts in the US
+- <!-- record:03002 --> **The Officer's Manual: Napoleon's Maxims of War (translated by Sir G. C. D'Aguilar)** — Napoleon I, Emperor of the French, edition Project Gutenberg eBook #50750. [Source](<https://www.gutenberg.org/ebooks/50750>) [Refetch](<https://www.gutenberg.org/cache/epub/50750/pg50750.txt>) [Read text](<../../../texts/public-domain/napoleon-bonaparte/b9c8182acb817c25.txt>). Shelf: [Napoleon Bonaparte](<../../figures/napoleon-bonaparte.md>).
+    - Shelf file: pg50750.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #50750); Gutenberg distributes public-domain texts in the US
+- <!-- record:03003 --> **Masters of deceit The story of Communism in America and how to fight it** — J. Edgar Hoover, 1958, edition Project Gutenberg eBook #75796. [Source](<https://www.gutenberg.org/ebooks/75796>) [Refetch](<https://www.gutenberg.org/cache/epub/75796/pg75796.txt>) [Read text](<../../../texts/public-domain/j-edgar-hoover/906d22a4eb8d0364.txt>). Shelf: [J. Edgar Hoover](<../../figures/j-edgar-hoover.md>).
+    - Shelf file: pg75796.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg eBook #75796, which states 'Public domain in the USA' (1958 book; copyright not renewed)
+- <!-- record:03004 --> **George Washington's Rules of Civility** — George Washington, edition Project Gutenberg eBook #12029. [Source](<https://www.gutenberg.org/ebooks/12029>) [Refetch](<https://www.gutenberg.org/cache/epub/12029/pg12029.txt>) [Read text](<../../../texts/public-domain/george-washington/7d9bce683fe879ba.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: pg12029.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #12029); Gutenberg distributes public-domain texts in the US
+- <!-- record:03005 --> **Washington's Masonic Correspondence** — George Washington, edition Project Gutenberg eBook #29949. [Source](<https://www.gutenberg.org/ebooks/29949>) [Refetch](<https://www.gutenberg.org/cache/epub/29949/pg29949.txt>) [Read text](<../../../texts/public-domain/george-washington/86e03d83b08621fa.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: pg29949.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #29949); Gutenberg distributes public-domain texts in the US
+- <!-- record:03006 --> **Journal of my journey over the mountains** — George Washington, edition Project Gutenberg eBook #52395. [Source](<https://www.gutenberg.org/ebooks/52395>) [Refetch](<https://www.gutenberg.org/cache/epub/52395/pg52395.txt>) [Read text](<../../../texts/public-domain/george-washington/f52396f92d253564.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: pg52395.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #52395); Gutenberg distributes public-domain texts in the US
+- <!-- record:03007 --> **State of the Union Addresses** — George Washington, edition Project Gutenberg eBook #5010. [Source](<https://www.gutenberg.org/ebooks/5010>) [Refetch](<https://www.gutenberg.org/cache/epub/5010/pg5010.txt>) [Read text](<../../../texts/public-domain/george-washington/caa9f1fb74f71e5e.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: pg5010.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #5010); Gutenberg distributes public-domain texts in the US
+- <!-- record:03008 --> **A Compilation of the Messages and Papers of the Presidents. Volume 1, part 1: George Washington** — George Washington, edition Project Gutenberg eBook #11314. [Source](<https://www.gutenberg.org/ebooks/11314>) [Refetch](<https://www.gutenberg.org/cache/epub/11314/pg11314.txt>) [Read text](<../../../texts/public-domain/george-washington/fd62bc25e24d7474.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: pg11314.txt.
+    - Fetched SHA-256 matches the cataloged file.
+    - Rights basis: Project Gutenberg text (eBook #11314); Gutenberg distributes public-domain texts in the US
+- <!-- record:03009 --> **Letter to Lewis Nicola, 22 May 1782** — George Washington, 1782, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/General_Washington%27s_letter_to_Colonel_Nichola%2C_22_May_1782>) [Read text](<../../../texts/public-domain/george-washington/96552f47f22c8907.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 1782-05-22-to-nicola.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03010 --> **Newburgh Address, 15 March 1783** — George Washington, 1783, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/Newburgh_address>) [Read text](<../../../texts/public-domain/george-washington/b57f5185a5d0dee8.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 1783-03-15-newburgh-address.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03011 --> **On Maintaining an Army (letter to John Hancock, 24 September 1776)** — George Washington, 1776, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/On_Maintaining_an_Army>) [Read text](<../../../texts/public-domain/george-washington/1a4045779044f1e3.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 1776-09-24-to-hancock-militia-standing-army.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03012 --> **Resignation as Commander-in-Chief, 23 December 1783** — George Washington, 1783, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/Resignation_as_commander-in-chief_of_the_Continental_Army>) [Read text](<../../../texts/public-domain/george-washington/d2fb3380a3a4fdb0.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 1783-12-23-resignation.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03013 --> **Last Will and Testament, 9 July 1799** — George Washington, 1799, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/Last_Will_and_Testament_of_George_Washington>) [Read text](<../../../texts/public-domain/george-washington/af37830bf093ed2a.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 1799-07-09-last-will.txt.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03014 --> **George Washington's Farewell Address** — George Washington, 1796, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/George_Washington%27s_Farewell_Address>) [Read text](<../../../texts/public-domain/george-washington/3681b268fe231c23.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 3681b268fe231c23.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03015 --> **George Washington's First Inaugural Address** — George Washington, 1789, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/George_Washington%27s_First_Inaugural_Address>) [Read text](<../../../texts/public-domain/george-washington/fc20ab0fe48a7907.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: fc20ab0fe48a7907.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03016 --> **George Washington's Second Inaugural Address** — George Washington, 1793, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/George_Washington%27s_Second_Inaugural_Address>) [Read text](<../../../texts/public-domain/george-washington/823b9f01dd84c2c3.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 823b9f01dd84c2c3.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03017 --> **Circular to the States** — George Washington, 1783, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/Circular_to_the_States>) [Read text](<../../../texts/public-domain/george-washington/4aabb252a45ebf35.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 4aabb252a45ebf35.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03018 --> **Proclamation of Neutrality** — George Washington, 1793, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/Proclamation_of_Neutrality>) [Read text](<../../../texts/public-domain/george-washington/c547803469ba9e92.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: c547803469ba9e92.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03019 --> **Letter to Touro Synagogue** — George Washington, 1790, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/Letter_to_Touro_Synagogue>) [Read text](<../../../texts/public-domain/george-washington/8f9298518390dd76.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 8f9298518390dd76.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03020 --> **Acceptance of Command of the Continental Army (1775)** — George Washington, 1775, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/Acceptence_of_Command_of_the_Continental_Army>) [Read text](<../../../texts/public-domain/george-washington/11544761eeabd96b.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 11544761eeabd96b.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03021 --> **A Circular Letter from his Excellency George Washington** — George Washington, 1783, edition Wikisource transcription. [Source](<https://en.wikisource.org/wiki/A_Circular_Letter_from_his_Excellency_George_Washington>) [Read text](<../../../texts/public-domain/george-washington/a066a31660939f19.txt>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: a066a31660939f19.html.
+    - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
+    - Rights basis: Wikisource transcription of a public-domain work

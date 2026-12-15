@@ -5,6 +5,7 @@ Fifty-six working likenesses, each holding one Thoth card. The count of source t
 - [Ada Lovelace](<../figures/ada-lovelace.md>) — Princess of Wands. 4 source texts, 2 house writings, 9 missing, 3 public-domain.
 - [Adam Smith](<../figures/adam-smith.md>) — 4 of Wands · Completion. 8 source texts, 2 house writings, 5 missing, 8 public-domain.
 - [Aleister Crowley](<../figures/aleister-crowley.md>) — XV · The Devil. 34 source texts, 1 house writings, 1 missing, 4 public-domain.
+- [Anaïs Nin](<../figures/anais-nin.md>) — 6 of Cups · Pleasure. 0 source texts, 0 house writings, 1 missing.
 - [Andrew Jackson](<../figures/andrew-jackson.md>) — Knight of Wands. 39 source texts, 0 house writings, 6 missing, 9 public-domain.
 - [Andrey Kolmogorov](<../figures/andrey-kolmogorov.md>) — XX · The Aeon / Judgement. 1 source texts, 2 house writings.
 - [Aristotle](<../figures/aristotle.md>) — Prince of Disks. 166 source texts, 72 house writings, 1 missing, 129 public-domain.
@@ -18,19 +19,23 @@ Fifty-six working likenesses, each holding one Thoth card. The count of source t
 - [Desiderius Erasmus](<../figures/desiderius-erasmus.md>) — 2 of Swords · Peace. 29 source texts, 1 house writings, 7 missing, 16 public-domain.
 - [E. O. Wilson](<../figures/e-o-wilson.md>) — XVII · The Star. 0 source texts, 3 house writings.
 - [Elisabeth of Bohemia](<../figures/elisabeth-of-bohemia.md>) — Princess of Swords. 0 source texts, 1 house writings.
+- [Elsa Schiaparelli](<../figures/elsa-schiaparelli.md>) — 9 of Disks · Gain. 0 source texts, 0 house writings, 1 missing.
 - [Émilie du Châtelet](<../figures/emilie-du-chatelet.md>) — Queen of Swords. 1 source texts, 8 house writings, 1 public-domain.
 - [Enheduanna](<../figures/enheduanna.md>) — II · The High Priestess. 0 source texts, 0 house writings, 1 missing.
 - [Franz Mesmer](<../figures/franz-mesmer.md>) — XVIII · The Moon. 4 source texts, 4 house writings, 4 public-domain.
+- [Frida Kahlo](<../figures/frida-kahlo.md>) — Princess of Cups. 0 source texts, 0 house writings, 1 missing.
 - [Friedrich Nietzsche](<../figures/friedrich-nietzsche.md>) — 9 of Swords · Cruelty. 7 source texts, 71 house writings, 1 public-domain.
 - [G. W. F. Hegel](<../figures/g-w-f-hegel.md>) — XIV · Art. 72 source texts, 9 house writings, 1 missing, 60 public-domain.
 - [Gaston Bullock Means](<../figures/gaston-bullock-means.md>) — X · Fortune. 1 source texts, 0 house writings, 1 public-domain.
 - [George C. Wallace](<../figures/george-c-wallace.md>) — 7 of Disks · Failure. 2 source texts, 0 house writings, 2 public-domain.
+- [George Washington](<../figures/george-washington.md>) — 8 of Disks · Prudence. 23 source texts, 0 house writings, 1 missing, 18 public-domain.
 - [Gottfried Wilhelm Leibniz](<../figures/gottfried-wilhelm-leibniz.md>) — Ace of Swords. 196 source texts, 27 house writings, 5 missing, 94 public-domain.
 - [Grace Hopper](<../figures/grace-hopper.md>) — 6 of Disks · Success. 1 source texts, 0 house writings.
 - [Hannah Arendt](<../figures/hannah-arendt.md>) — VIII · Adjustment. 0 source texts, 2 house writings, 3 missing.
 - [Henry Ford](<../figures/henry-ford.md>) — Knight of Disks. 16 source texts, 0 house writings, 12 public-domain.
 - [Henry Morton Stanley](<../figures/henry-morton-stanley.md>) — 10 of Wands · Oppression. 14 source texts, 0 house writings, 14 public-domain.
 - [Isaac Newton](<../figures/isaac-newton.md>) — Ace of Disks. 70 source texts, 21 house writings, 6 missing, 23 public-domain.
+- [J. Edgar Hoover](<../figures/j-edgar-hoover.md>) — 7 of Swords · Futility. 1 source texts, 1 house writings, 1 public-domain.
 - [John von Neumann](<../figures/john-von-neumann.md>) — 10 of Swords · Ruin. 76 source texts, 39 house writings, 10 public-domain.
 - [Karl Marx](<../figures/karl-marx.md>) — 10 of Disks · Wealth. 73 source texts, 2 house writings, 3 missing, 9 public-domain.
 - [Kary Mullis](<../figures/kary-mullis.md>) — 6 of Swords · Science. 82 source texts, 0 house writings, 2 missing.
@@ -48,10 +53,13 @@ Fifty-six working likenesses, each holding one Thoth card. The count of source t
 - [Marvin Minsky](<../figures/marvin-minsky.md>) — 8 of Swords · Interference. 203 source texts, 27 house writings, 2 public-domain.
 - [Mary Shelley](<../figures/mary-shelley.md>) — 3 of Swords · Sorrow. 22 source texts, 3 house writings, 3 missing, 19 public-domain.
 - [Murasaki Shikibu](<../figures/murasaki-shikibu.md>) — 4 of Cups · Luxury. 59 source texts, 3 house writings, 6 missing, 59 public-domain.
+- [Napoleon Bonaparte](<../figures/napoleon-bonaparte.md>) — 5 of Swords · Defeat. 2 source texts, 1 house writings, 2 public-domain.
+- [Niccolò Machiavelli](<../figures/niccolo-machiavelli.md>) — 5 of Wands · Strife. 5 source texts, 1 house writings, 5 public-domain.
 - [Pauline Réage](<../figures/pauline-reage.md>) — VI · The Lovers. 0 source texts, 0 house writings.
 - [Plato](<../figures/plato.md>) — 2 of Cups · Love. 1 source texts, 5 house writings, 1 public-domain.
 - [René Descartes](<../figures/rene-descartes.md>) — Prince of Wands. 11 source texts, 2 house writings, 11 missing, 11 public-domain.
 - [Richard Feynman](<../figures/richard-feynman.md>) — XIX · The Sun. 16 source texts, 20 house writings.
+- [Richard Francis Burton](<../figures/richard-francis-burton.md>) — 3 of Wands · Virtue. 27 source texts, 0 house writings, 27 public-domain.
 - [Richard Wagner](<../figures/richard-wagner.md>) — Knight of Cups. 25 source texts, 1 house writings, 7 missing, 16 public-domain.
 - [Ronald Ross](<../figures/ronald-ross.md>) — 8 of Cups · Indolence. 60 source texts, 16 house writings, 6 missing, 47 public-domain.
 - [Sappho](<../figures/sappho.md>) — Queen of Cups. 25 source texts, 1 house writings, 1 missing, 18 public-domain.

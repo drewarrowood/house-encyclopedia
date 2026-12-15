@@ -3379,3 +3379,23 @@ Rights are not established. Citation and source link only. Full text is not in t
     - Shelf file: ms-175.html.
     - Citation only. The text is not in this repository.
     - Rights basis: Wittgenstein Nachlass transcription (Wittgenstein d. 1951; Nachlass editions carry editorial rights); public-domain status not established
+- <!-- record:03022 --> **George Washington to John Hancock, 8 September 1776 (Founders Online excerpt)** — George Washington, 1776, edition Founders Online excerpt. [Source](<https://founders.archives.gov/documents/Washington/03-06-02-0203>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 1776-09-08-to-hancock-war-of-posts.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:03023 --> **George Washington to Henry Laurens, 23 December 1777 (Founders Online excerpt)** — George Washington, 1777, edition Founders Online excerpt. [Source](<https://founders.archives.gov/documents/Washington/03-12-02-0628>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 1777-12-23-to-laurens-valley-forge.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Founders Online copy: 18th-century text is public domain, but the site edition includes editorial apparatus under the publisher's copyright
+- <!-- record:03024 --> **Farewell Address, 19 September 1796 (Avalon Project copy)** — George Washington, 1796, edition Avalon Project copy. [Source](<https://avalon.law.yale.edu/18th_century/washing.asp>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 1796-09-19-farewell-address.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Avalon Project copy; page carries a Yale Law Library copyright notice and no provenance on disk establishes public-domain status of the transcription
+- <!-- record:03025 --> **Proclamation on the Whiskey Rebellion, 7 August 1794 (Avalon Project copy)** — George Washington, 1794, edition Avalon Project copy. [Source](<https://avalon.law.yale.edu/18th_century/gwproc03.asp>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 1794-08-07-whiskey-proclamation.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Avalon Project copy; page carries a Yale Law Library copyright notice and no provenance on disk establishes public-domain status of the transcription
+- <!-- record:03026 --> **Proclamation on the Potomac district, 24 January 1791 (Avalon Project copy)** — George Washington, 1791, edition Avalon Project copy. [Source](<https://avalon.law.yale.edu/18th_century/gwproc04.asp>). Shelf: [George Washington](<../../figures/george-washington.md>).
+    - Shelf file: 1791-01-24-potomac-district-proclamation.txt.
+    - Citation only. The text is not in this repository.
+    - Rights basis: Avalon Project copy; page carries a Yale Law Library copyright notice and no provenance on disk establishes public-domain status of the transcription

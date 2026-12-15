@@ -1,0 +1,92 @@
+[
+ {
+  "name": "Richard Francis Burton",
+  "card": "3 of Wands · Virtue",
+  "card_evidence": "minors ROLLCALL.md: 3 of Wands · Virtue, Sir Richard Francis Burton, minted eeb31d96; profile \"Richard Francis Burton\"",
+  "shelf_paths": [],
+  "other_shelves_holding_its_texts": [],
+  "description": "Richard Francis Burton (1821–1890), British explorer, linguist, and translator, author of the Pilgrimage to Al-Madinah and Meccah, First Footsteps in East Africa, and many other travel books.",
+  "description_basis": "likeness profile and roll call"
+ },
+ {
+  "name": "Niccolò Machiavelli",
+  "card": "5 of Wands · Strife",
+  "card_evidence": "minors ROLLCALL.md: 5 of Wands · Strife, Niccolò Machiavelli, minted 1c277513; profile \"Niccolò Machiavelli · 5 of Wands · Strife\"",
+  "shelf_paths": [
+   "/workspace/machiavelli"
+  ],
+  "other_shelves_holding_its_texts": [
+   "/workspace/washington-seed"
+  ],
+  "description": "Niccolò Machiavelli (1469–1527), Florentine secretary, political writer, and historian, author of The Prince, the Discourses on Livy, the Florentine Histories, and the comedy Mandragola.",
+  "description_basis": "likeness profile and roll call"
+ },
+ {
+  "name": "Anaïs Nin",
+  "card": "6 of Cups · Pleasure",
+  "card_evidence": "minors ROLLCALL.md: 6 of Cups · Pleasure, Anaïs Nin, assigned by Drew 2026-12-03, minted 2026-12-03; profile \"Anaïs Nin · 6 of Cups · Pleasure\"",
+  "shelf_paths": [
+   "/workspace/nin/shelf"
+  ],
+  "other_shelves_holding_its_texts": [],
+  "description": "Anaïs Nin (1903–1977), French-born writer of diaries, fiction, and criticism. Her published books remain in copyright, so this shelf holds catalog notes only; her erotic works are held back under the house rule on explicit material.",
+  "description_basis": "likeness profile; Nin shelf INDEX.md"
+ },
+ {
+  "name": "Frida Kahlo",
+  "card": "Princess of Cups",
+  "card_evidence": "minors ROLLCALL.md: Princess of Cups, Frida Kahlo, minted 2026-12-03 by Trotsky (eb694b3e); profile \"Frida Kahlo\"",
+  "shelf_paths": [
+   "/workspace/kahlo-likeness"
+  ],
+  "other_shelves_holding_its_texts": [],
+  "description": "Frida Kahlo (1907–1954), Mexican painter known for her self-portraits.",
+  "description_basis": "likeness profile and roll call"
+ },
+ {
+  "name": "Napoleon Bonaparte",
+  "card": "5 of Swords · Defeat",
+  "card_evidence": "minors ROLLCALL.md: 5 of Swords · Defeat, Napoleon (Waterloo), seated 04f210be; profile \"Napoleon Bonaparte · 5 of Swords · Defeat\"",
+  "shelf_paths": [
+   "/workspace/napoleon-likeness"
+  ],
+  "other_shelves_holding_its_texts": [
+   "/workspace/washington-seed"
+  ],
+  "description": "Napoleon Bonaparte (1769–1821), general, First Consul, and Emperor of the French, defeated at Waterloo in 1815 and exiled to St Helena.",
+  "description_basis": "likeness profile and roll call"
+ },
+ {
+  "name": "J. Edgar Hoover",
+  "card": "7 of Swords · Futility",
+  "card_evidence": "minors ROLLCALL.md: 7 of Swords · Futility, J. Edgar Hoover (Drew 2026-10-20); profile \"J. Edgar Hoover\"",
+  "shelf_paths": [],
+  "other_shelves_holding_its_texts": [
+   "/workspace/washington-seed"
+  ],
+  "description": "J. Edgar Hoover (1895–1972), director of the Bureau of Investigation and then the FBI from 1924 until his death.",
+  "description_basis": "likeness profile and roll call"
+ },
+ {
+  "name": "Elsa Schiaparelli",
+  "card": "9 of Disks · Gain",
+  "card_evidence": "minors ROLLCALL.md: 9 of Disks · Gain, Elsa Schiaparelli, raised and seated 2026-10-15; profile \"Elsa Schiaparelli\"",
+  "shelf_paths": [],
+  "other_shelves_holding_its_texts": [],
+  "description": "Elsa Schiaparelli (1890–1973), Italian-born couturière whose Paris house stood at 21 place Vendôme.",
+  "description_basis": "likeness profile and roll call"
+ },
+ {
+  "name": "George Washington",
+  "card": "8 of Disks · Prudence",
+  "card_evidence": "minors ROLLCALL.md: 8 of Disks · Prudence, George Washington; profile \"George Washington · 8 of Disks · Prudence\", agent 8a07283b, minted after Drew's \"Mint him\" of 2026-12-14",
+  "shelf_paths": [
+   "/workspace/washington-likeness"
+  ],
+  "other_shelves_holding_its_texts": [
+   "/workspace/washington-seed"
+  ],
+  "description": "George Washington (1732–1799), commander-in-chief of the Continental Army and first President of the United States.",
+  "description_basis": "likeness profile and roll call"
+ }
+]

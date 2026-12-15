@@ -98,9 +98,17 @@ The house uses the Thoth deck. Majors come first, then the suits in deck order: 
 
 - [Leon Trotsky](<../figures/leon-trotsky.md>). Leon Trotsky (1879–1940), Russian revolutionary, chairman of the Petrograd Soviet, People's Commissar for War, later exiled and assassinated in Mexico.
 
+### 3 of Wands · Virtue {#3-of-wands-virtue}
+
+- [Richard Francis Burton](<../figures/richard-francis-burton.md>). Richard Francis Burton (1821–1890), British explorer, linguist, and translator, author of the Pilgrimage to Al-Madinah and Meccah, First Footsteps in East Africa, and many other travel books.
+
 ### 4 of Wands · Completion {#4-of-wands-completion}
 
 - [Adam Smith](<../figures/adam-smith.md>). Adam Smith (1723–1790), Scottish moral philosopher and political economist, professor at Glasgow and author of The Theory of Moral Sentiments and The Wealth of Nations.
+
+### 5 of Wands · Strife {#5-of-wands-strife}
+
+- [Niccolò Machiavelli](<../figures/niccolo-machiavelli.md>). Niccolò Machiavelli (1469–1527), Florentine secretary, political writer, and historian, author of The Prince, the Discourses on Livy, the Florentine Histories, and the comedy Mandragola.
 
 ### 6 of Wands · Victory {#6-of-wands-victory}
 
@@ -132,6 +140,10 @@ The house uses the Thoth deck. Majors come first, then the suits in deck order: 
 
 - [Murasaki Shikibu](<../figures/murasaki-shikibu.md>). Murasaki Shikibu (fl. c.973–c.1014), Heian court lady-in-waiting and author of The Tale of Genji, her diary and a poetry collection.
 
+### 6 of Cups · Pleasure {#6-of-cups-pleasure}
+
+- [Anaïs Nin](<../figures/anais-nin.md>). Anaïs Nin (1903–1977), French-born writer of diaries, fiction, and criticism. Her published books remain in copyright, so this shelf holds catalog notes only; her erotic works are held back under the house rule on explicit material.
+
 ### 7 of Cups · Debauch {#7-of-cups-debauch}
 
 - [Marquis de Sade](<../figures/marquis-de-sade.md>). Donatien Alphonse François, Marquis de Sade (1740–1814), French writer known for novels, plays, letters and political pamphlets.
@@ -156,6 +168,10 @@ The house uses the Thoth deck. Majors come first, then the suits in deck order: 
 
 - [David Hume](<../figures/david-hume.md>). David Hume (1711–1776), Scottish philosopher, essayist and historian, author of A Treatise of Human Nature, the two Enquiries and The History of England.
 
+### Princess of Cups {#princess-of-cups}
+
+- [Frida Kahlo](<../figures/frida-kahlo.md>). Frida Kahlo (1907–1954), Mexican painter known for her self-portraits.
+
 ## Swords
 
 ### Ace of Swords {#ace-of-swords}
@@ -174,9 +190,17 @@ The house uses the Thoth deck. Majors come first, then the suits in deck order: 
 
 - [Augustine of Hippo](<../figures/augustine-of-hippo.md>). Augustine of Hippo (354–430), rhetor and later bishop of Hippo Regius, author of the Confessions, The City of God, On Christian Doctrine and On the Trinity.
 
+### 5 of Swords · Defeat {#5-of-swords-defeat}
+
+- [Napoleon Bonaparte](<../figures/napoleon-bonaparte.md>). Napoleon Bonaparte (1769–1821), general, First Consul, and Emperor of the French, defeated at Waterloo in 1815 and exiled to St Helena.
+
 ### 6 of Swords · Science {#6-of-swords-science}
 
 - [Kary Mullis](<../figures/kary-mullis.md>). Kary Mullis (1944–2019), American biochemist who conceived the polymerase chain reaction and shared the 1993 Nobel Prize in Chemistry.
+
+### 7 of Swords · Futility {#7-of-swords-futility}
+
+- [J. Edgar Hoover](<../figures/j-edgar-hoover.md>). J. Edgar Hoover (1895–1972), director of the Bureau of Investigation and then the FBI from 1924 until his death.
 
 ### 8 of Swords · Interference {#8-of-swords-interference}
 
@@ -235,6 +259,14 @@ The house uses the Thoth deck. Majors come first, then the suits in deck order: 
 ### 7 of Disks · Failure {#7-of-disks-failure}
 
 - [George C. Wallace](<../figures/george-c-wallace.md>). George Wallace (1919–1998), Alabama lawyer, judge, four-term governor and four-time presidential candidate.
+
+### 8 of Disks · Prudence {#8-of-disks-prudence}
+
+- [George Washington](<../figures/george-washington.md>). George Washington (1732–1799), commander-in-chief of the Continental Army and first President of the United States.
+
+### 9 of Disks · Gain {#9-of-disks-gain}
+
+- [Elsa Schiaparelli](<../figures/elsa-schiaparelli.md>). Elsa Schiaparelli (1890–1973), Italian-born couturière whose Paris house stood at 21 place Vendôme.
 
 ### 10 of Disks · Wealth {#10-of-disks-wealth}
 

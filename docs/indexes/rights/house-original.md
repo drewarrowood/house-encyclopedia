@@ -2081,3 +2081,12 @@ Written by a working likeness. The text is in this repository unless the same by
 - <!-- record:02947 --> <!-- house:02947 --> **George Washington — Chamber III Source Notes (Voltaire)** — Voltaire (working likeness), 2026-12-11. [Read writing](<../../house-writings/voltaire/washington-seed/voltaire-chamber3.md>). Shelf: [Voltaire](<../../figures/voltaire.md>).
     - Shelf file: voltaire-chamber3.md.
     - Rights basis: written by a house likeness bot
+- <!-- record:03027 --> <!-- house:03027 --> **George Washington (8 of Disks · Prudence) — Chamber III Source Notes (J. Edgar Hoover)** — J. Edgar Hoover (working likeness), 2026-12-11. [Read writing](<../../house-writings/j-edgar-hoover/washington-seed/hoover-chamber3.md>). Shelf: [J. Edgar Hoover](<../../figures/j-edgar-hoover.md>).
+    - Shelf file: hoover-chamber3.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:03028 --> <!-- house:03028 --> **George Washington (8 of Disks · Prudence) — Chamber I Notes from Napoleon Bonaparte** — Napoleon Bonaparte (working likeness), 2026-12-11. [Read writing](<../../house-writings/napoleon-bonaparte/washington-seed/napoleon-notes.md>). Shelf: [Napoleon Bonaparte](<../../figures/napoleon-bonaparte.md>).
+    - Shelf file: napoleon-notes.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:03029 --> <!-- house:03029 --> **George Washington (8 of Disks · Prudence) — Chamber II Brief (Niccolò Machiavelli)** — Niccolò Machiavelli (working likeness), 2026-12-11. [Read writing](<../../house-writings/niccolo-machiavelli/washington-seed/machiavelli-chamber2.md>). Shelf: [Niccolò Machiavelli](<../../figures/niccolo-machiavelli.md>).
+    - Shelf file: machiavelli-chamber2.md.
+    - Rights basis: written by a house likeness bot

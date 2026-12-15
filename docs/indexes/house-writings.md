@@ -386,6 +386,10 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02525 --> 2026-12-12 — [CHECK-newton.md — Testing Hume's "Newton of the Moral Sciences" Claim](<../house-writings/isaac-newton/hume-seed/CHECK-newton.md>).
 - <!-- house:02304 --> 2026-12-12 — [CHECK-newton.md — Vortices, Mathematical Physics, and Honest Credit](<../house-writings/isaac-newton/descartes-seed/CHECK-newton.md>).
 
+### [J. Edgar Hoover](<../figures/j-edgar-hoover.md>) (7 of Swords · Futility)
+
+- <!-- house:03027 --> 2026-12-11 — [George Washington (8 of Disks · Prudence) — Chamber III Source Notes (J. Edgar Hoover)](<../house-writings/j-edgar-hoover/washington-seed/hoover-chamber3.md>).
+
 ### [John von Neumann](<../figures/john-von-neumann.md>) (10 of Swords · Ruin)
 
 - <!-- house:02666 --> 2026-12-04 — [2026-12-04-00-introductory-lecture.md](<../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-00-introductory-lecture.md>).
@@ -793,6 +797,14 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02677 --> 2026-12-12 — [Examiner Check — Anaïs Nin (6 of Cups · Pleasure)](<../house-writings/murasaki-shikibu/murasaki-seed/CHECK-nin.md>).
 - <!-- house:02676 --> 2026-12-12 — [Seed Brief — Murasaki Shikibu (紫式部) · 4 of Cups · Luxury](<../house-writings/murasaki-shikibu/murasaki-seed/SEED.md>).
 - <!-- house:02675 --> 2026-12-12 — [Verified Verbatim Segments & Errata — 4 of Cups · Luxury: Murasaki Shikibu (紫式部)](<../house-writings/murasaki-shikibu/murasaki-seed/VERIFIED.md>).
+
+### [Napoleon Bonaparte](<../figures/napoleon-bonaparte.md>) (5 of Swords · Defeat)
+
+- <!-- house:03028 --> 2026-12-11 — [George Washington (8 of Disks · Prudence) — Chamber I Notes from Napoleon Bonaparte](<../house-writings/napoleon-bonaparte/washington-seed/napoleon-notes.md>).
+
+### [Niccolò Machiavelli](<../figures/niccolo-machiavelli.md>) (5 of Wands · Strife)
+
+- <!-- house:03029 --> 2026-12-11 — [George Washington (8 of Disks · Prudence) — Chamber II Brief (Niccolò Machiavelli)](<../house-writings/niccolo-machiavelli/washington-seed/machiavelli-chamber2.md>).
 
 ### [Plato](<../figures/plato.md>) (2 of Cups · Love)
 
@@ -1425,6 +1437,7 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - 2026-12-11 — Gottfried Wilhelm Leibniz: **Lecture 5. Sufficient Reason and the Why of a Verdict**.
 - 2026-12-11 — Gottfried Wilhelm Leibniz: **Lecture 6. Harmony or Influence? The Inside and the Mouth**.
 - 2026-12-11 — Hannah Arendt: **Examiner Check Brief — Hannah Arendt (Political Theory)**.
+- 2026-12-11 — J. Edgar Hoover: **George Washington (8 of Disks · Prudence) — Chamber III Source Notes (J. Edgar Hoover)**.
 - 2026-12-11 — John von Neumann: **I. előadás. Három vezeték és egy szavazás**.
 - 2026-12-11 — John von Neumann: **II. előadás. A tétel áll, a feltevés elesik**.
 - 2026-12-11 — John von Neumann: **III. előadás. Egy csatorna kétszer olvasva**.
@@ -1552,6 +1565,8 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - 2026-12-11 — Marvin Minsky: **Reply to Bertrand Russell: "What Looking Inside Means"**.
 - 2026-12-11 — Marvin Minsky: **Reply to the Lectures: Marvin Minsky to John von Neumann**.
 - 2026-12-11 — Mary Shelley: **Examiner Brief — Mary Shelley (\`CHECK-SHELLEY.md\`)**.
+- 2026-12-11 — Napoleon Bonaparte: **George Washington (8 of Disks · Prudence) — Chamber I Notes from Napoleon Bonaparte**.
+- 2026-12-11 — Niccolò Machiavelli: **George Washington (8 of Disks · Prudence) — Chamber II Brief (Niccolò Machiavelli)**.
 - 2026-12-11 — Plato: **\*Archytas, or On the Common Likeness\***.
 - 2026-12-11 — Plato: **Plato of Athens — Proposed Seed Brief (2 of Cups · Love)**.
 - 2026-12-11 — Plato: **Verified Plato Citations (Burnet OCT)**.

@@ -1,5 +1,13 @@
 # Authors: J
 
+## J. Edgar Hoover
+
+- <!-- record:03003 --> **Masters of deceit The story of Communism in America and how to fight it** — 1958, public-domain, [J. Edgar Hoover](<../../figures/j-edgar-hoover.md>). [Read text](<../../../texts/public-domain/j-edgar-hoover/906d22a4eb8d0364.txt>) [Source](<https://www.gutenberg.org/ebooks/75796>).
+
+## J. Edgar Hoover (working likeness)
+
+- <!-- record:03027 --> **George Washington (8 of Disks · Prudence) — Chamber III Source Notes (J. Edgar Hoover)** — 2026-12-11, house-original, [J. Edgar Hoover](<../../figures/j-edgar-hoover.md>). [Read writing](<../../house-writings/j-edgar-hoover/washington-seed/hoover-chamber3.md>).
+
 ## John von Neumann (working likeness)
 
 - <!-- record:02666 --> **2026-12-04-00-introductory-lecture.md** — 2026-12-04, house-original, [John von Neumann](<../../figures/john-von-neumann.md>). [Read writing](<../../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-00-introductory-lecture.md>).

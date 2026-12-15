@@ -61,6 +61,7 @@ nav:
       - "Ada Lovelace": figures/ada-lovelace.md
       - "Adam Smith": figures/adam-smith.md
       - "Aleister Crowley": figures/aleister-crowley.md
+      - "Anaïs Nin": figures/anais-nin.md
       - "Andrew Jackson": figures/andrew-jackson.md
       - "Andrey Kolmogorov": figures/andrey-kolmogorov.md
       - "Aristotle": figures/aristotle.md
@@ -74,19 +75,23 @@ nav:
       - "Desiderius Erasmus": figures/desiderius-erasmus.md
       - "E. O. Wilson": figures/e-o-wilson.md
       - "Elisabeth of Bohemia": figures/elisabeth-of-bohemia.md
+      - "Elsa Schiaparelli": figures/elsa-schiaparelli.md
       - "Émilie du Châtelet": figures/emilie-du-chatelet.md
       - "Enheduanna": figures/enheduanna.md
       - "Franz Mesmer": figures/franz-mesmer.md
+      - "Frida Kahlo": figures/frida-kahlo.md
       - "Friedrich Nietzsche": figures/friedrich-nietzsche.md
       - "G. W. F. Hegel": figures/g-w-f-hegel.md
       - "Gaston Bullock Means": figures/gaston-bullock-means.md
       - "George C. Wallace": figures/george-c-wallace.md
+      - "George Washington": figures/george-washington.md
       - "Gottfried Wilhelm Leibniz": figures/gottfried-wilhelm-leibniz.md
       - "Grace Hopper": figures/grace-hopper.md
       - "Hannah Arendt": figures/hannah-arendt.md
       - "Henry Ford": figures/henry-ford.md
       - "Henry Morton Stanley": figures/henry-morton-stanley.md
       - "Isaac Newton": figures/isaac-newton.md
+      - "J. Edgar Hoover": figures/j-edgar-hoover.md
       - "John von Neumann": figures/john-von-neumann.md
       - "Karl Marx": figures/karl-marx.md
       - "Kary Mullis": figures/kary-mullis.md
@@ -104,10 +109,13 @@ nav:
       - "Marvin Minsky": figures/marvin-minsky.md
       - "Mary Shelley": figures/mary-shelley.md
       - "Murasaki Shikibu": figures/murasaki-shikibu.md
+      - "Napoleon Bonaparte": figures/napoleon-bonaparte.md
+      - "Niccolò Machiavelli": figures/niccolo-machiavelli.md
       - "Pauline Réage": figures/pauline-reage.md
       - "Plato": figures/plato.md
       - "René Descartes": figures/rene-descartes.md
       - "Richard Feynman": figures/richard-feynman.md
+      - "Richard Francis Burton": figures/richard-francis-burton.md
       - "Richard Wagner": figures/richard-wagner.md
       - "Ronald Ross": figures/ronald-ross.md
       - "Sappho": figures/sappho.md
@@ -134,6 +142,7 @@ nav:
       - "K": indexes/works/K.md
       - "L": indexes/works/L.md
       - "M": indexes/works/M.md
+      - "N": indexes/works/N.md
       - "P": indexes/works/P.md
       - "R": indexes/works/R.md
       - "S": indexes/works/S.md

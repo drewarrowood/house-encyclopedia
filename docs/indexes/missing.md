@@ -26,6 +26,10 @@ Works a shelf notes as not yet fetched. The note is the shelf's own wording.
 
 - <!-- missing:00010 --> The Confessions: not fetched, not quoted.
 
+## [Anaïs Nin](<../figures/anais-nin.md>)
+
+- <!-- missing:00157 --> Nin's published books (in copyright in the US): no openly downloadable lawful full text was found by the Nin shelf; catalog only. Her erotic works are held back under the house rule and are not listed.
+
 ## [Andrew Jackson](<../figures/andrew-jackson.md>)
 
 - <!-- missing:00074 --> Buell (1904), which was not fetched. Its contents are reported via Hamilton.
@@ -70,13 +74,25 @@ Works a shelf notes as not yet fetched. The note is the shelf's own wording.
 - <!-- missing:00026 --> Ratio verae theologiae
 - <!-- missing:00027 --> De sarcienda ecclesiae concordia (1533)
 
+## [Elsa Schiaparelli](<../figures/elsa-schiaparelli.md>)
+
+- <!-- missing:00159 --> Shocking Life (1954), Schiaparelli's autobiography: in copyright; no lawful full text located. MISSING.
+
 ## [Enheduanna](<../figures/enheduanna.md>)
 
 - <!-- missing:00155 --> Nin-me-šara (The Exaltation of Inanna, ETCSL c.4.07.2), In-nin ša-gur-ra (ETCSL c.4.07.3), and the Temple Hymns (ETCSL c.4.80.1) — MISSING: no copy is on disk, and no public-domain transcription was found on Wikisource or Project Gutenberg; the ETCSL editions and modern translations are cited on the shelf but not stored
 
+## [Frida Kahlo](<../figures/frida-kahlo.md>)
+
+- <!-- missing:00158 --> Kahlo's letters and diary: MISSING. No public-domain text was located; modern editions and translations are in copyright.
+
 ## [G. W. F. Hegel](<../figures/g-w-f-hegel.md>)
 
 - <!-- missing:00006 --> NOT READ (no legal copy found): Heidegger, "Hegels Begriff der Erfahrung" (Holzwege, 1950) — in copyright; nothing on the shelf. Johnston/Struthers 1929 English Science of Logic — not fetched. Any English translation of the Niethammer letter. Pinkard, Rosenkranz.
+
+## [George Washington](<../figures/george-washington.md>)
+
+- <!-- missing:00160 --> Items the Washington shelf marks NOT ON DISK, including the letters to Tobias Lear (12 Apr 1791) and Joseph Whipple (28 Nov 1796), the orders to Sullivan (31 May 1779), and the drafts of the Farewell Address.
 
 ## [Gottfried Wilhelm Leibniz](<../figures/gottfried-wilhelm-leibniz.md>)
 
