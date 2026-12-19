@@ -2,10 +2,11 @@
 
 ## J. Edgar Hoover
 
-- <!-- record:03003 --> **Masters of deceit The story of Communism in America and how to fight it** — 1958, public-domain, [J. Edgar Hoover](<../../figures/j-edgar-hoover.md>). [Read text](<../../../texts/public-domain/j-edgar-hoover/906d22a4eb8d0364.txt>) [Source](<https://www.gutenberg.org/ebooks/75796>).
+- <!-- record:03003 --> **Masters of deceit The story of Communism in America and how to fight it** — 1958, public-domain, [J. Edgar Hoover](<../../figures/j-edgar-hoover.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/j-edgar-hoover/906d22a4eb8d0364.txt>) [Source](<https://www.gutenberg.org/ebooks/75796>).
 
 ## J. Edgar Hoover (working likeness)
 
+- <!-- record:03033 --> **Bureau & Federal File Check: Timothy Leary (8 of Wands · Raising Leary)** — 2026-12-19, house-original, [J. Edgar Hoover](<../../figures/j-edgar-hoover.md>). [Read writing](<../../house-writings/j-edgar-hoover/leary-raising/hoover-bureau-record.md>).
 - <!-- record:03027 --> **George Washington (8 of Disks · Prudence) — Chamber III Source Notes (J. Edgar Hoover)** — 2026-12-11, house-original, [J. Edgar Hoover](<../../figures/j-edgar-hoover.md>). [Read writing](<../../house-writings/j-edgar-hoover/washington-seed/hoover-chamber3.md>).
 
 ## John von Neumann (working likeness)

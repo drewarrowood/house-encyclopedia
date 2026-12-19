@@ -8,15 +8,15 @@ Voltaire (François-Marie Arouet, 1694–1778), French writer and philosopher, a
 
 ### Public domain
 
-- <!-- record:02941 --> **Traité sur la tolérance (1763), ch. XIV: Si l’intolérance a été enseignée par Jésus-Christ ?** — Voltaire, 1763, edition 1763 first edition. [Refetch](<https://fr.wikisource.org/w/index.php?title=Trait%C3%A9_sur_la_tol%C3%A9rance/%C3%89dition_1763/14&action=render>) [Read text](<../../texts/public-domain/voltaire/2d99f2819dfd3a17.txt>).
+- <!-- record:02941 --> **Traité sur la tolérance (1763), ch. XIV: Si l’intolérance a été enseignée par Jésus-Christ ?** — Voltaire, 1763, edition 1763 first edition. [Refetch](<https://fr.wikisource.org/w/index.php?title=Trait%C3%A9_sur_la_tol%C3%A9rance/%C3%89dition_1763/14&action=render>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/voltaire/2d99f2819dfd3a17.txt>).
     - Shelf file: voltaire\_traite\_1763\_ch14\_wikisource.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:02942 --> **Traité sur la tolérance (1763), ch. XV: Témoignages contre l’intolérance** — Voltaire, 1763, edition 1763 first edition. [Refetch](<https://fr.wikisource.org/w/index.php?title=Trait%C3%A9_sur_la_tol%C3%A9rance/%C3%89dition_1763/15&action=render>) [Read text](<../../texts/public-domain/voltaire/51650bdfd36e1f39.txt>).
+- <!-- record:02942 --> **Traité sur la tolérance (1763), ch. XV: Témoignages contre l’intolérance** — Voltaire, 1763, edition 1763 first edition. [Refetch](<https://fr.wikisource.org/w/index.php?title=Trait%C3%A9_sur_la_tol%C3%A9rance/%C3%89dition_1763/15&action=render>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/voltaire/51650bdfd36e1f39.txt>).
     - Shelf file: voltaire\_traite\_1763\_ch15\_wikisource.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:02943 --> **Traité sur la tolérance (1763), John Adams copy (Internet Archive traitsurlatol02volt)** — Voltaire, 1763, edition 1763 first edition. [Refetch](<https://archive.org/download/traitsurlatol02volt/traitsurlatol02volt_djvu.txt>) [Read text](<../../texts/public-domain/voltaire/41b8b17641997477.txt>).
+- <!-- record:02943 --> **Traité sur la tolérance (1763), John Adams copy (Internet Archive traitsurlatol02volt)** — Voltaire, 1763, edition 1763 first edition. [Refetch](<https://archive.org/download/traitsurlatol02volt/traitsurlatol02volt_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/voltaire/41b8b17641997477.txt>).
     - Shelf file: traitsurlatol02volt\_djvu.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: 1763 printing, stated in the shelf note augustine-likeness/sources/voltaire/voltaire-located-2026-12-06.md (before 1931): public domain in the US

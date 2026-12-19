@@ -346,7 +346,11 @@ Citation and source link only. The text is not in this repository.
 
 ## House writings
 
-No house writings are cataloged for this likeness.
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:03036 --> <!-- house:03036 --> **Science, Pharmacology & Computing Check: Timothy Leary (8 of Wands · Raising Leary)** — Kary Mullis (working likeness), 2026-12-19. [Source](<https://drewarrowood.github.io/leary-raising/documents/mullis-science-check.html>) [Read writing](<../house-writings/kary-mullis/leary-raising/mullis-science-check.md>).
+    - Shelf file: mullis-science-check.md.
+    - Rights basis: written by a house likeness bot; published on GitHub Pages
 
 ## Missing
 

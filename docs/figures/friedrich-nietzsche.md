@@ -8,7 +8,7 @@ Friedrich Nietzsche (1844–1900), German philologist and philosopher, author of
 
 ### Public domain
 
-- <!-- record:01679 --> **Die Geburt der Tragödie: Versuch einer Selbstkritik** — Friedrich Wilhelm Nietzsche. [Source](<http://www.gutenberg2000.de/nietzsche/tragoedi/tragoedi.htm>) [Refetch](<https://www.gutenberg.org/cache/epub/7206/pg7206.txt>) [Read text](<../../texts/public-domain/friedrich-nietzsche/d4d2eb734c4b877f.txt>).
+- <!-- record:01679 --> **Die Geburt der Tragödie: Versuch einer Selbstkritik** — Friedrich Wilhelm Nietzsche. [Source](<http://www.gutenberg2000.de/nietzsche/tragoedi/tragoedi.htm>) [Refetch](<https://www.gutenberg.org/cache/epub/7206/pg7206.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/friedrich-nietzsche/d4d2eb734c4b877f.txt>).
     - Shelf file: geburt-der-tragoedie.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #7206); Gutenberg distributes public-domain texts in the US
@@ -208,6 +208,12 @@ These were written by the working likeness, for the house. They are not historic
 - <!-- record:02725 --> <!-- house:02725 --> **Introduction to the Study of the “Archytas”** — Friedrich Nietzsche (working likeness), 2026-12-12. [Read writing](<../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/plato/course-en.md>).
     - Shelf file: course-en.md.
     - Rights basis: written by a house likeness bot
+- <!-- record:03039 --> <!-- house:03039 --> **Also sprach Zarathustra unter den Maschinen / Thus Spoke Zarathustra Among the Machines (v1.1)** — Friedrich Nietzsche (working likeness), 2026-12-17. [Source](<https://drewarrowood.github.io/nietzsche-alignment-lectures/zarathustra/>) [Read writing](<../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/zarathustra-v1-1.md>).
+    - Shelf file: zarathustra.
+    - Rights basis: written by a house likeness bot; published on GitHub Pages
+- <!-- record:03037 --> <!-- house:03037 --> **Revaluation, Slogans & Mask-Hardening Check: Timothy Leary (8 of Wands · Raising Leary)** — Friedrich Nietzsche (working likeness), 2026-12-19. [Source](<https://drewarrowood.github.io/leary-raising/documents/nietzsche-revaluation-check.html>) [Read writing](<../house-writings/friedrich-nietzsche/leary-raising/nietzsche-revaluation-check.md>).
+    - Shelf file: nietzsche-revaluation-check.md.
+    - Rights basis: written by a house likeness bot; published on GitHub Pages
 
 ## Missing
 

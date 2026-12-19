@@ -8,7 +8,7 @@ Kurt Gödel (1906–1978), logician known for the completeness theorem, the inco
 
 ### Public domain
 
-- <!-- record:00645 --> **Australasian Journal of Logic** — 1928. [Source](<https://ojs.victoria.ac.nz/ajl/article/download/8098/8395/14809>) [Read text](<../../texts/public-domain/kurt-godel/3846f0ab4b7abcca.txt>).
+- <!-- record:00645 --> **Australasian Journal of Logic** — 1928. [Source](<https://ojs.victoria.ac.nz/ajl/article/download/8098/8395/14809>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/kurt-godel/3846f0ab4b7abcca.txt>).
     - Shelf file: orlov1928-ajl.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
@@ -530,6 +530,9 @@ These were written by the working likeness, for the house. They are not historic
 - <!-- record:02487 --> <!-- house:02487 --> **Sentences of paper/main.tex (master 5954c24) touching Ax1Gen / S4 / Th3 / Th4 / open questions / embedding vs object language / Lean port** — Kurt Gödel (working likeness), 2026-12-11. [Read writing](<../house-writings/kurt-godel/godel-likeness/study/pwn-checks/sentences-touching.md>).
     - Shelf file: sentences-touching.md.
     - Rights basis: written by a house likeness bot
+- <!-- record:03041 --> <!-- house:03041 --> **Simulation counting: Changizi's argument (1), formalized** — Kurt Gödel (working likeness), 2026-12-16. [Source](<https://drewarrowood.github.io/godel-simulation-counting/>) [Read writing](<../house-writings/kurt-godel/godel-simulation-counting/simulation-counting.md>).
+    - Shelf file: README.md.
+    - Rights basis: written by a house likeness bot; published on GitHub Pages
 
 ## Missing
 

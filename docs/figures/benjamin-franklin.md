@@ -20,7 +20,7 @@ Benjamin Franklin (1706–1790), printer, writer, scientist, diplomat and Americ
     - Shelf file: cushing-1774-02-15.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1774 in file name (before 1931): public domain in the US
-- <!-- record:00569 --> **The Ephemera**. [Refetch](<https://en.wikisource.org/wiki/The_Ephemera>) [Read text](<../../texts/public-domain/benjamin-franklin/c0a8b0f444d2a58d.txt>).
+- <!-- record:00569 --> **The Ephemera**. [Refetch](<https://en.wikisource.org/wiki/The_Ephemera>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/benjamin-franklin/c0a8b0f444d2a58d.txt>).
     - Shelf file: ephemera-wikisource.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
@@ -28,11 +28,11 @@ Benjamin Franklin (1706–1790), printer, writer, scientist, diplomat and Americ
     - Shelf file: ws.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:00573 --> **Autobiography of Benjamin Franklin** — Benjamin Franklin. [Source](<https://www.gutenberg.org/ebooks/20203>) [Refetch](<https://www.gutenberg.org/cache/epub/20203/pg20203.txt>) [Read text](<../../texts/public-domain/benjamin-franklin/c5be0e49f68f0876.txt>).
+- <!-- record:00573 --> **Autobiography of Benjamin Franklin** — Benjamin Franklin. [Source](<https://www.gutenberg.org/ebooks/20203>) [Refetch](<https://www.gutenberg.org/cache/epub/20203/pg20203.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/benjamin-franklin/c5be0e49f68f0876.txt>).
     - Shelf file: auto.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #20203); Gutenberg distributes public-domain texts in the US
-- <!-- record:00580 --> **Works of the late Doctor Benjamin Franklin/On the Slave Trade** — 1793. [Refetch](<https://en.wikisource.org/wiki/Works_of_the_late_Doctor_Benjamin_Franklin/On_the_Slave_Trade>) [Read text](<../../texts/public-domain/benjamin-franklin/46a099c228e7eb3a.txt>).
+- <!-- record:00580 --> **Works of the late Doctor Benjamin Franklin/On the Slave Trade** — 1793. [Refetch](<https://en.wikisource.org/wiki/Works_of_the_late_Doctor_Benjamin_Franklin/On_the_Slave_Trade>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/benjamin-franklin/46a099c228e7eb3a.txt>).
     - Shelf file: on-the-slave-trade-1793-wikisource.md.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
@@ -40,7 +40,7 @@ Benjamin Franklin (1706–1790), printer, writer, scientist, diplomat and Americ
     - Shelf file: csac-franklin-speech-1787.pdf.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1787 in file name (before 1931): public domain in the US
-- <!-- record:00624 --> **Experiments and Observations on Electricity Made at Philadelphia in America** — Benjamin Franklin. [Source](<https://www.gutenberg.org/ebooks/45515>) [Refetch](<https://www.gutenberg.org/cache/epub/45515/pg45515.txt>) [Read text](<../../texts/public-domain/benjamin-franklin/d03e8e83583d0c43.txt>).
+- <!-- record:00624 --> **Experiments and Observations on Electricity Made at Philadelphia in America** — Benjamin Franklin. [Source](<https://www.gutenberg.org/ebooks/45515>) [Refetch](<https://www.gutenberg.org/cache/epub/45515/pg45515.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/benjamin-franklin/d03e8e83583d0c43.txt>).
     - Shelf file: eo.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #45515); Gutenberg distributes public-domain texts in the US
@@ -408,6 +408,9 @@ These were written by the working likeness, for the house. They are not historic
 - <!-- record:02529 --> <!-- house:02529 --> **Examiner Check — Benjamin Franklin** — Benjamin Franklin (working likeness), 2026-12-12. [Read writing](<../house-writings/benjamin-franklin/hume-seed/CHECK-franklin.md>).
     - Shelf file: CHECK-franklin.md.
     - Rights basis: written by a house likeness bot
+- <!-- record:03040 --> <!-- house:03040 --> **Independence Hall: A Dialogue on Claude's Constitution** — Benjamin Franklin (working likeness), 2026-12-16. [Source](<https://drewarrowood.github.io/independence-hall-constitution-dialogue/>) [Read writing](<../house-writings/benjamin-franklin/independence-hall-constitution-dialogue/dialogue.md>).
+    - Shelf file: dialogue.md.
+    - Rights basis: written by a house likeness bot; published on GitHub Pages
 
 ## Missing
 

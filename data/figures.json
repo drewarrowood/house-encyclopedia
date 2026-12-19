@@ -154,13 +154,13 @@
    "/workspace/augustine-seed"
   ],
   "source_text_count": 193,
-  "house_writing_count": 10,
-  "text_count": 203,
+  "house_writing_count": 13,
+  "text_count": 206,
   "rights_counts": {
    "public-domain": 173,
    "unclear": 19,
    "copyrighted": 1,
-   "house-original": 10
+   "house-original": 13
   },
   "description": "Augustine of Hippo (354–430), rhetor and later bishop of Hippo Regius, author of the Confessions, The City of God, On Christian Doctrine and On the Trinity.",
   "other_shelves_holding_its_texts": [
@@ -202,13 +202,13 @@
    "/workspace/franklin-whistle"
   ],
   "source_text_count": 87,
-  "house_writing_count": 13,
-  "text_count": 100,
+  "house_writing_count": 14,
+  "text_count": 101,
   "rights_counts": {
    "unclear": 74,
    "public-domain": 12,
    "copyrighted": 1,
-   "house-original": 13
+   "house-original": 14
   },
   "description": "Benjamin Franklin (1706–1790), printer, writer, scientist, diplomat and American founder; house seat I, The Magus.",
   "other_shelves_holding_its_texts": [
@@ -416,12 +416,12 @@
    "/workspace/nietzsche-sources"
   ],
   "source_text_count": 7,
-  "house_writing_count": 71,
-  "text_count": 78,
+  "house_writing_count": 73,
+  "text_count": 80,
   "rights_counts": {
    "public-domain": 1,
    "unclear": 6,
-   "house-original": 71
+   "house-original": 73
   },
   "description": "Friedrich Nietzsche (1844–1900), German philologist and philosopher, author of The Birth of Tragedy, Thus Spoke Zarathustra, Beyond Good and Evil and On the Genealogy of Morality.",
   "other_shelves_holding_its_texts": [
@@ -664,11 +664,12 @@
    "/workspace/mullis-seed"
   ],
   "source_text_count": 82,
-  "house_writing_count": 0,
-  "text_count": 82,
+  "house_writing_count": 1,
+  "text_count": 83,
   "rights_counts": {
    "copyrighted": 41,
-   "unclear": 41
+   "unclear": 41,
+   "house-original": 1
   },
   "description": "Kary Mullis (1944–2019), American biochemist who conceived the polymerase chain reaction and shared the 1993 Nobel Prize in Chemistry.",
   "other_shelves_holding_its_texts": [],
@@ -691,13 +692,13 @@
    "/workspace/godel-spacetime"
   ],
   "source_text_count": 43,
-  "house_writing_count": 119,
-  "text_count": 162,
+  "house_writing_count": 120,
+  "text_count": 163,
   "rights_counts": {
    "copyrighted": 23,
    "unclear": 19,
    "public-domain": 1,
-   "house-original": 119
+   "house-original": 120
   },
   "description": "Kurt Gödel (1906–1978), logician known for the completeness theorem, the incompleteness theorems and work on set theory and cosmology.",
   "other_shelves_holding_its_texts": [],
@@ -737,13 +738,13 @@
    "/workspace/salome-likeness"
   ],
   "source_text_count": 45,
-  "house_writing_count": 46,
-  "text_count": 91,
+  "house_writing_count": 47,
+  "text_count": 92,
   "rights_counts": {
    "public-domain": 40,
    "unclear": 4,
    "copyrighted": 1,
-   "house-original": 46
+   "house-original": 47
   },
   "description": "Lou Andreas-Salomé (1861–1937), Russian-born German writer, critic and psychoanalyst, author of novels, essays and studies of Nietzsche and of religion.",
   "other_shelves_holding_its_texts": [],
@@ -917,11 +918,11 @@
    "/workspace/king-seed"
   ],
   "source_text_count": 10,
-  "house_writing_count": 6,
-  "text_count": 16,
+  "house_writing_count": 7,
+  "text_count": 17,
   "rights_counts": {
    "public-domain": 10,
-   "house-original": 6
+   "house-original": 7
   },
   "description": "Martin Luther King Jr. (1929–1968), American Baptist minister and civil rights leader, author of sermons, speeches and books including Stride Toward Freedom.",
   "other_shelves_holding_its_texts": [
@@ -1152,10 +1153,10 @@
    "/workspace/siddhartha-seed"
   ],
   "source_text_count": 0,
-  "house_writing_count": 2,
-  "text_count": 2,
+  "house_writing_count": 3,
+  "text_count": 3,
   "rights_counts": {
-   "house-original": 2
+   "house-original": 3
   },
   "description": "Siddhartha Gautama (the Buddha, c.5th century BCE), teacher whose discourses are preserved in the early Pali Nikāyas and Vinaya.",
   "other_shelves_holding_its_texts": [],
@@ -1332,10 +1333,11 @@
   "description": "Gaston Bullock Means (1879–1938), private detective, Justice Department operative, and confidence man, named as author of The Strange Death of President Harding (1930).",
   "description_basis": "likeness profile",
   "source_text_count": 1,
-  "house_writing_count": 0,
-  "text_count": 1,
+  "house_writing_count": 2,
+  "text_count": 3,
   "rights_counts": {
-   "public-domain": 1
+   "public-domain": 1,
+   "house-original": 2
   }
  },
  {
@@ -1434,11 +1436,11 @@
   "description": "J. Edgar Hoover (1895–1972), director of the Bureau of Investigation and then the FBI from 1924 until his death.",
   "description_basis": "likeness profile and roll call",
   "source_text_count": 1,
-  "house_writing_count": 1,
-  "text_count": 2,
+  "house_writing_count": 2,
+  "text_count": 3,
   "rights_counts": {
    "public-domain": 1,
-   "house-original": 1
+   "house-original": 2
   }
  },
  {

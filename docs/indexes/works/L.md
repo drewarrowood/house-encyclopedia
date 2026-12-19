@@ -9,10 +9,10 @@
 
 ## Lou Andreas-Salomé
 
-- <!-- record:01816 --> **Friedrich Nietzsche in seinen Werken** — 1894, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/86ba062c32278715.txt>) [Source](<https://archive.org/details/Andreas-Salome_1894_Nietzsche>).
-- <!-- record:01817 --> **Ma: Ein Porträt** — 1901, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/fa6938d69f5cfe42.txt>) [Source](<https://www.gutenberg.org/ebooks/61010>).
-- <!-- record:01823 --> **Narzißmus als Doppelrichtung** — 1921, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/b95b686993c53ea5.txt>) [Source](<https://www.gutenberg.org/ebooks/35636>).
-- <!-- record:01828 --> **Ruth** — 1895, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<../../../texts/public-domain/lou-andreas-salome/3b5b1929d261debb.txt>) [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/ruth>).
+- <!-- record:01816 --> **Friedrich Nietzsche in seinen Werken** — 1894, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/86ba062c32278715.txt>) [Source](<https://archive.org/details/Andreas-Salome_1894_Nietzsche>).
+- <!-- record:01817 --> **Ma: Ein Porträt** — 1901, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/fa6938d69f5cfe42.txt>) [Source](<https://www.gutenberg.org/ebooks/61010>).
+- <!-- record:01823 --> **Narzißmus als Doppelrichtung** — 1921, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/b95b686993c53ea5.txt>) [Source](<https://www.gutenberg.org/ebooks/35636>).
+- <!-- record:01828 --> **Ruth** — 1895, public-domain, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/lou-andreas-salome/3b5b1929d261debb.txt>) [Source](<https://projekt-gutenberg.org/authors/lou-andreas-salome/books/ruth>).
 
 ## Lou Andreas-Salomé (working likeness)
 
@@ -60,6 +60,7 @@
 - <!-- record:02827 --> **Part One: The Nature of the Book** — 2026-12-11, house-original, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read writing](<../../house-writings/lou-andreas-salome/salome-beyond-reply/en/02-wer-hier-spricht.md>).
 - <!-- record:02818 --> **Part Three: The System** — 2026-12-11, house-original, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read writing](<../../house-writings/lou-andreas-salome/salome-beyond-reply/en/09-typus-weib.md>).
 - <!-- record:02823 --> **Part Two: The Transformations** — 2026-12-11, house-original, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read writing](<../../house-writings/lou-andreas-salome/salome-beyond-reply/en/05-nachtrieb.md>).
+- <!-- record:03034 --> **Psychological & Superego Beat for Timothy Leary (8 of Wands · Raising Leary)** — 2026-12-19, house-original, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read writing](<../../house-writings/lou-andreas-salome/leary-raising/lou-psychology.md>).
 - <!-- record:02848 --> **Vierter Teil: Prüfung** — 2026-12-11, house-original, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read writing](<../../house-writings/lou-andreas-salome/salome-beyond-reply/de/20-widerlegen.md>).
 - <!-- record:02846 --> **Zweiter Teil: Die Wandlungen** — 2026-12-11, house-original, [Lou Andreas-Salomé](<../../figures/lou-andreas-salome.md>). [Read writing](<../../house-writings/lou-andreas-salome/salome-beyond-reply/de/05-nachtrieb.md>).
 

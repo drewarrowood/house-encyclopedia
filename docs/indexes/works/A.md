@@ -7,9 +7,9 @@
 
 ## Adam Smith
 
-- <!-- record:01882 --> **An Inquiry into the Nature and Causes of the Wealth of Nations** — public-domain, [Adam Smith](<../../figures/adam-smith.md>). [Read text](<../../../texts/public-domain/adam-smith/e91d52dca43fd0fd.txt>) [Source](<https://www.gutenberg.org/cache/epub/3300/pg3300.txt>).
-- <!-- record:01881 --> **The Essays of Adam Smith** — 1795, public-domain, [Adam Smith](<../../figures/adam-smith.md>). [Read text](<../../../texts/public-domain/adam-smith/4bc8a12726d18c53.txt>) [Source](<https://www.gutenberg.org/cache/epub/58559/pg58559.txt>).
-- <!-- record:01883 --> **The Theory of Moral Sentiments** — 1777, public-domain, [Adam Smith](<../../figures/adam-smith.md>). [Read text](<../../../texts/public-domain/adam-smith/c0b06b68ec94dbf4.txt>) [Source](<https://www.gutenberg.org/cache/epub/67363/pg67363.txt>).
+- <!-- record:01882 --> **An Inquiry into the Nature and Causes of the Wealth of Nations** — public-domain, [Adam Smith](<../../figures/adam-smith.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/adam-smith/e91d52dca43fd0fd.txt>) [Source](<https://www.gutenberg.org/cache/epub/3300/pg3300.txt>).
+- <!-- record:01881 --> **The Essays of Adam Smith** — 1795, public-domain, [Adam Smith](<../../figures/adam-smith.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/adam-smith/4bc8a12726d18c53.txt>) [Source](<https://www.gutenberg.org/cache/epub/58559/pg58559.txt>).
+- <!-- record:01883 --> **The Theory of Moral Sentiments** — 1777, public-domain, [Adam Smith](<../../figures/adam-smith.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/adam-smith/c0b06b68ec94dbf4.txt>) [Source](<https://www.gutenberg.org/cache/epub/67363/pg67363.txt>).
 
 ## Adam Smith (working likeness)
 
@@ -22,7 +22,7 @@
 
 ## Alfred North Whitehead
 
-- <!-- record:01752 --> **Principia mathematica, vol. 1 (of 3)** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/df0a462bbb104c5e.txt>) [Source](<https://www.gutenberg.org/ebooks/78050>).
+- <!-- record:01752 --> **Principia mathematica, vol. 1 (of 3)** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/df0a462bbb104c5e.txt>) [Source](<https://www.gutenberg.org/ebooks/78050>).
 
 ## Andrey Kolmogorov (working likeness)
 
@@ -31,12 +31,12 @@
 
 ## Aristotle
 
-- <!-- record:00008 --> **Aristotle's History of Animals** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/44c371cec84aa3c1.txt>) [Source](<https://www.gutenberg.org/ebooks/59058>).
-- <!-- record:00003 --> **Politics: A Treatise on Government** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/4b5f5d1bc2859780.txt>) [Source](<https://www.gutenberg.org/ebooks/6762>).
-- <!-- record:00002 --> **The Athenian Constitution** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/e7b95d4d2fe35c1f.txt>) [Source](<https://www.gutenberg.org/ebooks/26095>).
-- <!-- record:00007 --> **The Categories** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/6f72c36779ee90b0.txt>) [Source](<https://www.gutenberg.org/ebooks/2412>).
-- <!-- record:00005 --> **The Nicomachean ethics of Aristotle** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/a68264a6537bb58b.txt>) [Source](<https://www.gutenberg.org/ebooks/8438>).
-- <!-- record:00006 --> **The Poetics of Aristotle** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<../../../texts/public-domain/aristotle/3d0100ec20b93c81.txt>) [Source](<https://www.gutenberg.org/ebooks/1974>).
+- <!-- record:00008 --> **Aristotle's History of Animals** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/44c371cec84aa3c1.txt>) [Source](<https://www.gutenberg.org/ebooks/59058>).
+- <!-- record:00003 --> **Politics: A Treatise on Government** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/4b5f5d1bc2859780.txt>) [Source](<https://www.gutenberg.org/ebooks/6762>).
+- <!-- record:00002 --> **The Athenian Constitution** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/e7b95d4d2fe35c1f.txt>) [Source](<https://www.gutenberg.org/ebooks/26095>).
+- <!-- record:00007 --> **The Categories** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/6f72c36779ee90b0.txt>) [Source](<https://www.gutenberg.org/ebooks/2412>).
+- <!-- record:00005 --> **The Nicomachean ethics of Aristotle** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/a68264a6537bb58b.txt>) [Source](<https://www.gutenberg.org/ebooks/8438>).
+- <!-- record:00006 --> **The Poetics of Aristotle** — public-domain, [Aristotle](<../../figures/aristotle.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/aristotle/3d0100ec20b93c81.txt>) [Source](<https://www.gutenberg.org/ebooks/1974>).
 
 ## Aristotle (working likeness)
 
@@ -128,6 +128,9 @@
 - <!-- record:02918 --> **CONFESSIONS ON THE REPRESENTATION CALLED PLATONIC — BOOK ONE** — 2026-12-12, house-original, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read writing](<../../house-writings/augustine-of-hippo/augustine-confessions-plato/books/book-01-en.md>).
 - <!-- record:02296 --> **DE CIVITATE DEI CONTRA PLATONICOS NUMERANTES — LIBER I** — 2026-12-12, house-original, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read writing](<../../house-writings/augustine-of-hippo/augustine-plato-response/books/book-01-la.md>).
 - <!-- record:02294 --> **DE CIVITATE DEI CONTRA PLATONICOS NUMERANTES — LIBER I — bilingual** — 2026-12-12, house-original, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read writing](<../../house-writings/augustine-of-hippo/augustine-plato-response/books/book-01-bilingual.md>).
+- <!-- record:03043 --> **De diis numeratis / On Gods Counted** — 2026-12-15, house-original, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read writing](<../../house-writings/augustine-of-hippo/augustine-schoch-gods/chapter-bilingual.md>).
+- <!-- record:03042 --> **De venia et de recusatione / On forgiveness and on a refusal** — 2026-12-16, house-original, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read writing](<../../house-writings/augustine-of-hippo/augustine-goddaughter-comment/comment-bilingual.md>).
 - <!-- record:02290 --> **Examiner Check — Augustine of Hippo (4 of Swords · Truce)** — 2026-12-11, house-original, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read writing](<../../house-writings/augustine-of-hippo/artemisia-seed/CHECK-AUGUSTINE.md>).
 - <!-- record:02293 --> **Reading Notes — Augustine's Reply on "Platonic" Representation (Phase 1)** — 2026-12-12, house-original, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read writing](<../../house-writings/augustine-of-hippo/augustine-plato-response/reading-notes.md>).
 - <!-- record:02295 --> **THE CITY OF GOD AGAINST THE PLATONISTS WHO COUNT — BOOK I** — 2026-12-12, house-original, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read writing](<../../house-writings/augustine-of-hippo/augustine-plato-response/books/book-01-en.md>).
+- <!-- record:03031 --> **Theological & Confessional Check: Timothy Leary (8 of Wands · Raising Leary)** — 2026-12-19, house-original, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read writing](<../../house-writings/augustine-of-hippo/leary-raising/augustine-check.md>).

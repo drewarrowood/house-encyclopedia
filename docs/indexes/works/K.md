@@ -5,6 +5,10 @@
 - <!-- record:02867 --> **CHECK-marx — Karl Marx (10 of Disks · Wealth) on Adam Smith (4 of Wands · Completion)** — 2026-12-12, house-original, [Karl Marx](<../../figures/karl-marx.md>). [Read writing](<../../house-writings/karl-marx/smith-seed/CHECK-marx.md>).
 - <!-- record:02637 --> **SEED.md — Seed brief: Karl Marx (1818–1883)** — 2026-12-11, house-original, [Karl Marx](<../../figures/karl-marx.md>). [Read writing](<../../house-writings/karl-marx/marx-seed/SEED.md>).
 
+## Kary Mullis (working likeness)
+
+- <!-- record:03036 --> **Science, Pharmacology & Computing Check: Timothy Leary (8 of Wands · Raising Leary)** — 2026-12-19, house-original, [Kary Mullis](<../../figures/kary-mullis.md>). [Read writing](<../../house-writings/kary-mullis/leary-raising/mullis-science-check.md>).
+
 ## Kurt Gödel (working likeness)
 
 - <!-- record:02428 --> **"Reread and rewrite and look for novelty": Proofs Without Nominals (arXiv:2609.36279), report** — 2026-09-30, house-original, [Kurt Gödel](<../../figures/kurt-godel.md>). [Read writing](<../../house-writings/kurt-godel/godel-likeness/study/2026-09-30-pwn-reread.md>).
@@ -115,6 +119,7 @@
 - <!-- record:02438 --> **reflection-2026-11-13.md** — 2026-11-13, house-original, [Kurt Gödel](<../../figures/kurt-godel.md>). [Read writing](<../../house-writings/kurt-godel/godel-likeness/study/reflection-2026-11-13.md>).
 - <!-- record:02389 --> **Reply to Russell, "What Looking Inside Means" (Gödel likeness) — 2026-12-06** — 2026-12-06, house-original, [Kurt Gödel](<../../figures/kurt-godel.md>). [Read writing](<../../house-writings/kurt-godel/godel-likeness/responses/2026-12-06-russell-looking-inside.md>).
 - <!-- record:02487 --> **Sentences of paper/main.tex (master 5954c24) touching Ax1Gen / S4 / Th3 / Th4 / open questions / embedding vs object language / Lean port** — 2026-12-11, house-original, [Kurt Gödel](<../../figures/kurt-godel.md>). [Read writing](<../../house-writings/kurt-godel/godel-likeness/study/pwn-checks/sentences-touching.md>).
+- <!-- record:03041 --> **Simulation counting: Changizi's argument (1), formalized** — 2026-12-16, house-original, [Kurt Gödel](<../../figures/kurt-godel.md>). [Read writing](<../../house-writings/kurt-godel/godel-simulation-counting/simulation-counting.md>).
 - <!-- record:02432 --> **Study 2026-11-01** — 2026-11-01, house-original, [Kurt Gödel](<../../figures/kurt-godel.md>). [Read writing](<../../house-writings/kurt-godel/godel-likeness/study/2026-11-01.md>).
 - <!-- record:02398 --> **Study 2026-11-02** — 2026-11-02, house-original, [Kurt Gödel](<../../figures/kurt-godel.md>). [Read writing](<../../house-writings/kurt-godel/godel-likeness/study/2026-11-02.md>).
 - <!-- record:02474 --> **Study 2026-11-03** — 2026-11-03, house-original, [Kurt Gödel](<../../figures/kurt-godel.md>). [Read writing](<../../house-writings/kurt-godel/godel-likeness/study/2026-11-03.md>).

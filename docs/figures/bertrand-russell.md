@@ -8,7 +8,7 @@ Bertrand Russell (1872–1970), British philosopher, logician and essayist, co-a
 
 ### Public domain
 
-- <!-- record:01747 --> **Our Knowledge of the External World as a Field for Scientific Method in Philosophy** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/37090>) [Refetch](<https://www.gutenberg.org/cache/epub/37090/pg37090.txt>) [Read text](<../../texts/public-domain/bertrand-russell/896291f6e7bd4486.txt>).
+- <!-- record:01747 --> **Our Knowledge of the External World as a Field for Scientific Method in Philosophy** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/37090>) [Refetch](<https://www.gutenberg.org/cache/epub/37090/pg37090.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/896291f6e7bd4486.txt>).
     - Shelf file: our-knowledge-of-the-external-world.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text (eBook #37090); Gutenberg distributes public-domain texts in the US
@@ -28,7 +28,7 @@ Bertrand Russell (1872–1970), British philosopher, logician and essayist, co-a
     - Shelf file: analysis-of-matter.txt.
     - Refetch URL returned HTTP 404.
     - Rights basis: Project Gutenberg text (eBook #77427); Gutenberg distributes public-domain texts in the US
-- <!-- record:01752 --> **Principia mathematica, vol. 1 (of 3)** — Alfred North Whitehead. [Source](<https://www.gutenberg.org/ebooks/78050>) [Refetch](<https://www.gutenberg.org/cache/epub/78050/pg78050.txt>) [Read text](<../../texts/public-domain/bertrand-russell/df0a462bbb104c5e.txt>).
+- <!-- record:01752 --> **Principia mathematica, vol. 1 (of 3)** — Alfred North Whitehead. [Source](<https://www.gutenberg.org/ebooks/78050>) [Refetch](<https://www.gutenberg.org/cache/epub/78050/pg78050.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/df0a462bbb104c5e.txt>).
     - Shelf file: principia-mathematica-vol1.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text (eBook #78050); Gutenberg distributes public-domain texts in the US
@@ -40,7 +40,7 @@ Bertrand Russell (1872–1970), British philosopher, logician and essayist, co-a
     - Shelf file: introduction-to-mathematical-philosophy.txt.
     - Refetch URL returned HTTP 404.
     - Rights basis: Project Gutenberg text (eBook #41654); Gutenberg distributes public-domain texts in the US
-- <!-- record:01755 --> **klement imp**. [Source](<https://people.umass.edu/klement/imp/>) [Read text](<../../texts/public-domain/bertrand-russell/453885a9de1f0912.txt>).
+- <!-- record:01755 --> **klement imp**. [Source](<https://people.umass.edu/klement/imp/>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/453885a9de1f0912.txt>).
     - Shelf file: klement-imp.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Russell work published 1919 (before 1931), public domain in the US
@@ -56,23 +56,23 @@ Bertrand Russell (1872–1970), British philosopher, logician and essayist, co-a
     - Shelf file: AVAILABILITY.txt.
     - HTTP 403
     - Rights basis: work of the U.S. federal government (public domain in the US) as hosted by the agency
-- <!-- record:01759 --> **The Analysis of Mind** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/2529>) [Refetch](<https://www.gutenberg.org/cache/epub/2529/pg2529.txt>) [Read text](<../../texts/public-domain/bertrand-russell/ce11b32f0dd2085c.txt>).
+- <!-- record:01759 --> **The Analysis of Mind** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/2529>) [Refetch](<https://www.gutenberg.org/cache/epub/2529/pg2529.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/ce11b32f0dd2085c.txt>).
     - Shelf file: analysis-of-mind.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text (eBook #2529); Gutenberg distributes public-domain texts in the US
-- <!-- record:01760 --> **The Practice and Theory of Bolshevism** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/17350>) [Refetch](<https://www.gutenberg.org/cache/epub/17350/pg17350.txt>) [Read text](<../../texts/public-domain/bertrand-russell/e02005f62b842ad7.txt>).
+- <!-- record:01760 --> **The Practice and Theory of Bolshevism** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/17350>) [Refetch](<https://www.gutenberg.org/cache/epub/17350/pg17350.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/e02005f62b842ad7.txt>).
     - Shelf file: practice-and-theory-of-bolshevism.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text (eBook #17350); Gutenberg distributes public-domain texts in the US
-- <!-- record:01761 --> **sim mind 1905 10 14 56** — 1905. [Source](<https://archive.org/details/sim_mind_1905-10_14_56>) [Refetch](<https://archive.org/download/sim_mind_1905-10_14_56/sim_mind_1905-10_14_56_djvu.txt>) [Read text](<../../texts/public-domain/bertrand-russell/40b8d539a7cc7dff.txt>).
+- <!-- record:01761 --> **sim mind 1905 10 14 56** — 1905. [Source](<https://archive.org/details/sim_mind_1905-10_14_56>) [Refetch](<https://archive.org/download/sim_mind_1905-10_14_56/sim_mind_1905-10_14_56_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/40b8d539a7cc7dff.txt>).
     - Shelf file: sim\_mind\_1905-10\_14\_56\_djvu.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: publication year 1905 in file name (before 1931): public domain in the US
-- <!-- record:01762 --> **On Denoting (1905)**. [Source](<https://en.wikisource.org/api/rest_v1/page/html/On_Denoting>) [Read text](<../../texts/public-domain/bertrand-russell/41eb31cc6f00dc73.txt>).
+- <!-- record:01762 --> **On Denoting (1905)**. [Source](<https://en.wikisource.org/api/rest_v1/page/html/On_Denoting>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/41eb31cc6f00dc73.txt>).
     - Shelf file: wikisource-On\_Denoting.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:01763 --> **On Denoting**. [Refetch](<https://archive.org/download/sim_mind_1905-10_14_56/sim_mind_1905-10_14_56_djvu.txt>) [Read text](<../../texts/public-domain/bertrand-russell/14af9de506a85531.txt>).
+- <!-- record:01763 --> **On Denoting**. [Refetch](<https://archive.org/download/sim_mind_1905-10_14_56/sim_mind_1905-10_14_56_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/14af9de506a85531.txt>).
     - Shelf file: on-denoting.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Russell work published 1905 (before 1931), public domain in the US
@@ -80,7 +80,7 @@ Bertrand Russell (1872–1970), British philosopher, logician and essayist, co-a
     - Shelf file: AVAILABILITY.txt.
     - HTTP 403
     - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
-- <!-- record:01766 --> **Mysticism and Logic and Other Essays** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/25447>) [Refetch](<https://www.gutenberg.org/cache/epub/25447/pg25447.txt>) [Read text](<../../texts/public-domain/bertrand-russell/3b335408b3e55511.txt>).
+- <!-- record:01766 --> **Mysticism and Logic and Other Essays** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/25447>) [Refetch](<https://www.gutenberg.org/cache/epub/25447/pg25447.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/3b335408b3e55511.txt>).
     - Shelf file: mysticism-and-logic.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text (eBook #25447); Gutenberg distributes public-domain texts in the US
@@ -88,23 +88,23 @@ Bertrand Russell (1872–1970), British philosopher, logician and essayist, co-a
     - Shelf file: a-free-mans-worship.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: Project Gutenberg text; Gutenberg distributes public-domain texts in the US
-- <!-- record:01768 --> **The Problems of Philosophy** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/5827>) [Refetch](<https://www.gutenberg.org/cache/epub/5827/pg5827.txt>) [Read text](<../../texts/public-domain/bertrand-russell/b34242ab29673ac5.txt>).
+- <!-- record:01768 --> **The Problems of Philosophy** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/5827>) [Refetch](<https://www.gutenberg.org/cache/epub/5827/pg5827.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/b34242ab29673ac5.txt>).
     - Shelf file: problems-of-philosophy.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text (eBook #5827); Gutenberg distributes public-domain texts in the US
-- <!-- record:01769 --> **Political Ideals** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/4776>) [Refetch](<https://www.gutenberg.org/cache/epub/4776/pg4776.txt>) [Read text](<../../texts/public-domain/bertrand-russell/1d7ab3ee5dd87b02.txt>).
+- <!-- record:01769 --> **Political Ideals** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/4776>) [Refetch](<https://www.gutenberg.org/cache/epub/4776/pg4776.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/1d7ab3ee5dd87b02.txt>).
     - Shelf file: political-ideals.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text (eBook #4776); Gutenberg distributes public-domain texts in the US
-- <!-- record:01770 --> **bracers 53946**. [Source](<https://bracers.mcmaster.ca/53946>) [Read text](<../../texts/public-domain/bertrand-russell/205c72a13bab8c77.txt>).
+- <!-- record:01770 --> **bracers 53946**. [Source](<https://bracers.mcmaster.ca/53946>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/205c72a13bab8c77.txt>).
     - Shelf file: bracers-53946.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Russell work published 1902 (before 1931), public domain in the US
-- <!-- record:01771 --> **Bertrand Russell to Gottlob Frege, 16 June 1902, and Frege’s reply, 22 June 1902.** — 1902. [Refetch](<https://www.hs-augsburg.de/~harsch/germanica/Chronologie/19Jh/Frege/fre_brif.html>) [Read text](<../../texts/public-domain/bertrand-russell/b8ebc0a0ee86a6f1.txt>).
+- <!-- record:01771 --> **Bertrand Russell to Gottlob Frege, 16 June 1902, and Frege’s reply, 22 June 1902.** — 1902. [Refetch](<https://www.hs-augsburg.de/~harsch/germanica/Chronologie/19Jh/Frege/fre_brif.html>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/b8ebc0a0ee86a6f1.txt>).
     - Shelf file: russell-frege-letters-1902-de.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1902 in file name (before 1931): public domain in the US
-- <!-- record:01772 --> **bracers 76734**. [Source](<https://bracers.mcmaster.ca/1083>) [Refetch](<https://bracers.mcmaster.ca/76734>) [Read text](<../../texts/public-domain/bertrand-russell/fa1823f18d18443e.txt>).
+- <!-- record:01772 --> **bracers 76734**. [Source](<https://bracers.mcmaster.ca/1083>) [Refetch](<https://bracers.mcmaster.ca/76734>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/fa1823f18d18443e.txt>).
     - Shelf file: bracers-76734.html.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Russell work published 1902 (before 1931), public domain in the US
@@ -112,11 +112,11 @@ Bertrand Russell (1872–1970), British philosopher, logician and essayist, co-a
     - Shelf file: bibliotheca-augustana-fre\_brif.html.
     - extracted text is too short to be the work
     - Rights basis: ancient/medieval Latin or Greek text from a transcription site; the text itself is public domain (site formatting not assessed)
-- <!-- record:01774 --> **1083 | BRACERS**. [Source](<https://bracers.mcmaster.ca/1083>) [Read text](<../../texts/public-domain/bertrand-russell/73aafbb91555884d.txt>).
+- <!-- record:01774 --> **1083 | BRACERS**. [Source](<https://bracers.mcmaster.ca/1083>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/73aafbb91555884d.txt>).
     - Shelf file: bracers-1083.html.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Russell work published 1902 (before 1931), public domain in the US
-- <!-- record:01775 --> **Proposed Roads to Freedom** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/690>) [Refetch](<https://www.gutenberg.org/cache/epub/690/pg690.txt>) [Read text](<../../texts/public-domain/bertrand-russell/706a55d9f79e7756.txt>).
+- <!-- record:01775 --> **Proposed Roads to Freedom** — Bertrand Russell. [Source](<https://www.gutenberg.org/ebooks/690>) [Refetch](<https://www.gutenberg.org/cache/epub/690/pg690.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/706a55d9f79e7756.txt>).
     - Shelf file: roads-to-freedom.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Project Gutenberg text (eBook #690); Gutenberg distributes public-domain texts in the US
@@ -140,19 +140,19 @@ Bertrand Russell (1872–1970), British philosopher, logician and essayist, co-a
     - Shelf file: 27900704\_djvu.txt.
     - Refetch URL returned HTTP 404.
     - Rights basis: Russell work published 1918 (before 1931), public domain in the US
-- <!-- record:01781 --> **The Principles of Mathematics**. [Source](<https://people.umass.edu/klement/pom/>) [Read text](<../../texts/public-domain/bertrand-russell/7c8db069fcd8bd58.txt>).
+- <!-- record:01781 --> **The Principles of Mathematics**. [Source](<https://people.umass.edu/klement/pom/>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/7c8db069fcd8bd58.txt>).
     - Shelf file: klement-pom.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (file header states public domain)
-- <!-- record:01782 --> **CORNELL**. [Source](<https://archive.org/details/cu31924001610421>) [Refetch](<https://archive.org/download/cu31924001610421/cu31924001610421_djvu.txt>) [Read text](<../../texts/public-domain/bertrand-russell/568e7903a77f7b1f.txt>).
+- <!-- record:01782 --> **CORNELL**. [Source](<https://archive.org/details/cu31924001610421>) [Refetch](<https://archive.org/download/cu31924001610421/cu31924001610421_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/568e7903a77f7b1f.txt>).
     - Shelf file: cu31924001610421\_djvu.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Russell work published 1903 (before 1931), public domain in the US
-- <!-- record:01783 --> **LITTLE BLUE DOOK NO, A \*1H ^**. [Source](<https://archive.org/details/whyiamnotchristi1372russ>) [Refetch](<https://archive.org/download/whyiamnotchristi1372russ/whyiamnotchristi1372russ_djvu.txt>) [Read text](<../../texts/public-domain/bertrand-russell/0809ff4f997857cd.txt>).
+- <!-- record:01783 --> **LITTLE BLUE DOOK NO, A \*1H ^**. [Source](<https://archive.org/details/whyiamnotchristi1372russ>) [Refetch](<https://archive.org/download/whyiamnotchristi1372russ/whyiamnotchristi1372russ_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/0809ff4f997857cd.txt>).
     - Shelf file: whyiamnotchristi1372russ\_djvu.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Russell work published 1927 (before 1931), public domain in the US
-- <!-- record:01784 --> **Why I Am Not a Christian**. [Refetch](<https://archive.org/download/whyiamnotchristi1372russ/whyiamnotchristi1372russ_djvu.txt>) [Read text](<../../texts/public-domain/bertrand-russell/c77e5131f734ef1a.txt>).
+- <!-- record:01784 --> **Why I Am Not a Christian**. [Refetch](<https://archive.org/download/whyiamnotchristi1372russ/whyiamnotchristi1372russ_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/c77e5131f734ef1a.txt>).
     - Shelf file: why-i-am-not-a-christian.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Russell work published 1927 (before 1931), public domain in the US

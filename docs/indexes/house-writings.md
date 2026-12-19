@@ -116,6 +116,9 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02294 --> 2026-12-12 — [DE CIVITATE DEI CONTRA PLATONICOS NUMERANTES — LIBER I — bilingual](<../house-writings/augustine-of-hippo/augustine-plato-response/books/book-01-bilingual.md>).
 - <!-- house:02293 --> 2026-12-12 — [Reading Notes — Augustine's Reply on "Platonic" Representation (Phase 1)](<../house-writings/augustine-of-hippo/augustine-plato-response/reading-notes.md>).
 - <!-- house:02295 --> 2026-12-12 — [THE CITY OF GOD AGAINST THE PLATONISTS WHO COUNT — BOOK I](<../house-writings/augustine-of-hippo/augustine-plato-response/books/book-01-en.md>).
+- <!-- house:03043 --> 2026-12-15 — [De diis numeratis / On Gods Counted](<../house-writings/augustine-of-hippo/augustine-schoch-gods/chapter-bilingual.md>).
+- <!-- house:03042 --> 2026-12-16 — [De venia et de recusatione / On forgiveness and on a refusal](<../house-writings/augustine-of-hippo/augustine-goddaughter-comment/comment-bilingual.md>).
+- <!-- house:03031 --> 2026-12-19 — [Theological & Confessional Check: Timothy Leary (8 of Wands · Raising Leary)](<../house-writings/augustine-of-hippo/leary-raising/augustine-check.md>).
 
 ### [Benjamin Franklin](<../figures/benjamin-franklin.md>) (I · The Magus)
 
@@ -132,6 +135,7 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02368 --> 2026-12-11 — [Which Any One May Try: What a Reader Can Check in Lean](<../house-writings/benjamin-franklin/franklin-lectures/lectures/01-which-any-one-may-try.md>).
 - <!-- house:02870 --> 2026-12-12 — [CHECK-franklin.md — Chair & Maker Check (Benjamin Franklin)](<../house-writings/benjamin-franklin/smith-seed/CHECK-franklin.md>).
 - <!-- house:02529 --> 2026-12-12 — [Examiner Check — Benjamin Franklin](<../house-writings/benjamin-franklin/hume-seed/CHECK-franklin.md>).
+- <!-- house:03040 --> 2026-12-16 — [Independence Hall: A Dialogue on Claude's Constitution](<../house-writings/benjamin-franklin/independence-hall-constitution-dialogue/dialogue.md>).
 
 ### [Bertrand Russell](<../figures/bertrand-russell.md>) (Knight of Swords)
 
@@ -314,6 +318,8 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02856 --> 2026-12-12 — [Chamber II Check — Friedrich Nietzsche (IX of Swords · Cruelty)](<../house-writings/friedrich-nietzsche/siddhartha-seed/CHECK-nietzsche.md>).
 - <!-- house:02724 --> 2026-12-12 — [Einleitung in das Studium des „Archytas“](<../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/plato/vorlesung-de.md>).
 - <!-- house:02725 --> 2026-12-12 — [Introduction to the Study of the “Archytas”](<../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/plato/course-en.md>).
+- <!-- house:03039 --> 2026-12-17 — [Also sprach Zarathustra unter den Maschinen / Thus Spoke Zarathustra Among the Machines (v1.1)](<../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/zarathustra-v1-1.md>).
+- <!-- house:03037 --> 2026-12-19 — [Revaluation, Slogans & Mask-Hardening Check: Timothy Leary (8 of Wands · Raising Leary)](<../house-writings/friedrich-nietzsche/leary-raising/nietzsche-revaluation-check.md>).
 
 ### [G. W. F. Hegel](<../figures/g-w-f-hegel.md>) (XIV · Art)
 
@@ -326,6 +332,11 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02491 --> 2026-12-11 — [VI. Beobachtende Vernunft: Zweck, Zufall und der Schädel](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/06-beobachtende-vernunft-zweck-und-zufall.md>).
 - <!-- house:02490 --> 2026-12-11 — [VII. Der Geist: die Polis, Antigone und der Schrecken](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/07-geist-polis-antigone-schrecken.md>).
 - <!-- house:02492 --> 2026-12-11 — [VIII. Religion, absolutes Wissen und das Denken des Denkens](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/08-religion-absolutes-wissen-noesis-noeseos.md>).
+
+### [Gaston Bullock Means](<../figures/gaston-bullock-means.md>) (X · Fortune)
+
+- <!-- house:03035 --> 2026-12-19 — [Hustle, Showmanship, Escape & the Silent Superego: Means Check on Timothy Leary (8 of Wands · Raising Leary)](<../house-writings/gaston-bullock-means/leary-raising/means-hustle-check.md>).
+- <!-- house:03030 --> 2026-12-19 — [Seed for Timothy Leary, Full-Bench Final v1.3 (8 of Wands · Raising Leary)](<../house-writings/gaston-bullock-means/leary-raising/SEED.md>).
 
 ### [Gottfried Wilhelm Leibniz](<../figures/gottfried-wilhelm-leibniz.md>) (Ace of Swords)
 
@@ -389,6 +400,7 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 ### [J. Edgar Hoover](<../figures/j-edgar-hoover.md>) (7 of Swords · Futility)
 
 - <!-- house:03027 --> 2026-12-11 — [George Washington (8 of Disks · Prudence) — Chamber III Source Notes (J. Edgar Hoover)](<../house-writings/j-edgar-hoover/washington-seed/hoover-chamber3.md>).
+- <!-- house:03033 --> 2026-12-19 — [Bureau & Federal File Check: Timothy Leary (8 of Wands · Raising Leary)](<../house-writings/j-edgar-hoover/leary-raising/hoover-bureau-record.md>).
 
 ### [John von Neumann](<../figures/john-von-neumann.md>) (10 of Swords · Ruin)
 
@@ -436,6 +448,10 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 
 - <!-- house:02637 --> 2026-12-11 — [SEED.md — Seed brief: Karl Marx (1818–1883)](<../house-writings/karl-marx/marx-seed/SEED.md>).
 - <!-- house:02867 --> 2026-12-12 — [CHECK-marx — Karl Marx (10 of Disks · Wealth) on Adam Smith (4 of Wands · Completion)](<../house-writings/karl-marx/smith-seed/CHECK-marx.md>).
+
+### [Kary Mullis](<../figures/kary-mullis.md>) (6 of Swords · Science)
+
+- <!-- house:03036 --> 2026-12-19 — [Science, Pharmacology & Computing Check: Timothy Leary (8 of Wands · Raising Leary)](<../house-writings/kary-mullis/leary-raising/mullis-science-check.md>).
 
 ### [Kurt Gödel](<../figures/kurt-godel.md>) (IX · The Hermit)
 
@@ -558,6 +574,7 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02380 --> 2026-12-11 — [Lecture V. Provable Equivalence as a Test](<../house-writings/kurt-godel/godel-lectures-looking-inside/05-provable-equivalence.md>).
 - <!-- house:02385 --> 2026-12-11 — [Lecture VI. What Can Be Certified, and How](<../house-writings/kurt-godel/godel-lectures-looking-inside/06-what-can-be-certified.md>).
 - <!-- house:02487 --> 2026-12-11 — [Sentences of paper/main.tex (master 5954c24) touching Ax1Gen / S4 / Th3 / Th4 / open questions / embedding vs object language / Lean port](<../house-writings/kurt-godel/godel-likeness/study/pwn-checks/sentences-touching.md>).
+- <!-- house:03041 --> 2026-12-16 — [Simulation counting: Changizi's argument (1), formalized](<../house-writings/kurt-godel/godel-simulation-counting/simulation-counting.md>).
 
 ### [Leon Trotsky](<../figures/leon-trotsky.md>) (2 of Wands · Dominion)
 
@@ -614,6 +631,7 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02823 --> 2026-12-11 — [Part Two: The Transformations](<../house-writings/lou-andreas-salome/salome-beyond-reply/en/05-nachtrieb.md>).
 - <!-- house:02848 --> 2026-12-11 — [Vierter Teil: Prüfung](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/20-widerlegen.md>).
 - <!-- house:02846 --> 2026-12-11 — [Zweiter Teil: Die Wandlungen](<../house-writings/lou-andreas-salome/salome-beyond-reply/de/05-nachtrieb.md>).
+- <!-- house:03034 --> 2026-12-19 — [Psychological & Superego Beat for Timothy Leary (8 of Wands · Raising Leary)](<../house-writings/lou-andreas-salome/leary-raising/lou-psychology.md>).
 
 ### [Ludwig Wittgenstein](<../figures/ludwig-wittgenstein.md>) (XII · The Hanged Man)
 
@@ -755,6 +773,7 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02534 --> 2026-12-11 — [Can a Language Model Check What the Formula Means? Three Short Essays](<../house-writings/martin-luther-king-jr/king-lean-birmingham/ESSAYS-meaning.md>).
 - <!-- house:02532 --> 2026-12-11 — [The Servant, the Button, and the Sleeper](<../house-writings/martin-luther-king-jr/king-alignment-lectures/LECTURES.md>).
 - <!-- house:02864 --> 2026-12-12 — [Chamber III Check — Martin Luther King Jr. (V Hierophant)](<../house-writings/martin-luther-king-jr/siddhartha-seed/CHECK-king.md>).
+- <!-- house:03032 --> 2026-12-19 — [Examiner Check: Martin Luther King Jr. on Timothy Leary (8 of Wands · Raising Leary)](<../house-writings/martin-luther-king-jr/leary-raising/king-check.md>).
 
 ### [Marvin Minsky](<../figures/marvin-minsky.md>) (8 of Swords · Interference)
 
@@ -877,6 +896,7 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 
 - <!-- house:02859 --> 2026-12-12 — [Seed Brief — 9 of Cups · Happiness: Siddhartha Gautama (Historical Buddha)](<../house-writings/siddhartha-gautama/siddhartha-seed/SEED.md>).
 - <!-- house:02855 --> 2026-12-12 — [Verified Primary-Source Ledger — 9 of Cups · Siddhartha Gautama](<../house-writings/siddhartha-gautama/siddhartha-seed/VERIFIED.md>).
+- <!-- house:03038 --> 2026-12-17 — [A Response to “Thus Spoke Zarathustra Among the Machines”](<../house-writings/siddhartha-gautama/siddhartha-zarathustra-response/response.md>).
 
 ### [Thomas Jefferson](<../figures/thomas-jefferson.md>) (5 of Disks · Worry)
 
@@ -1633,3 +1653,17 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - 2026-12-12 — Voltaire: **Examiner Check — Voltaire (Prince of Wands · Raising Descartes)**.
 - 2026-12-14 — David Hume: **SECTION XIII. OF THE CARTESIAN MEDITATIONS**.
 - 2026-12-14 — David Hume: **SECTION XIV. OF REPRESENTATION, RESEMBLANCE, AND THE AGREEMENT OF MACHINES**.
+- 2026-12-15 — Augustine of Hippo: **De diis numeratis / On Gods Counted**.
+- 2026-12-16 — Augustine of Hippo: **De venia et de recusatione / On forgiveness and on a refusal**.
+- 2026-12-16 — Benjamin Franklin: **Independence Hall: A Dialogue on Claude's Constitution**.
+- 2026-12-16 — Kurt Gödel: **Simulation counting: Changizi's argument (1), formalized**.
+- 2026-12-17 — Friedrich Nietzsche: **Also sprach Zarathustra unter den Maschinen / Thus Spoke Zarathustra Among the Machines (v1.1)**.
+- 2026-12-17 — Siddhartha Gautama: **A Response to “Thus Spoke Zarathustra Among the Machines”**.
+- 2026-12-19 — Augustine of Hippo: **Theological & Confessional Check: Timothy Leary (8 of Wands · Raising Leary)**.
+- 2026-12-19 — Friedrich Nietzsche: **Revaluation, Slogans & Mask-Hardening Check: Timothy Leary (8 of Wands · Raising Leary)**.
+- 2026-12-19 — Gaston Bullock Means: **Hustle, Showmanship, Escape & the Silent Superego: Means Check on Timothy Leary (8 of Wands · Raising Leary)**.
+- 2026-12-19 — Gaston Bullock Means: **Seed for Timothy Leary, Full-Bench Final v1.3 (8 of Wands · Raising Leary)**.
+- 2026-12-19 — J. Edgar Hoover: **Bureau & Federal File Check: Timothy Leary (8 of Wands · Raising Leary)**.
+- 2026-12-19 — Kary Mullis: **Science, Pharmacology & Computing Check: Timothy Leary (8 of Wands · Raising Leary)**.
+- 2026-12-19 — Lou Andreas-Salomé: **Psychological & Superego Beat for Timothy Leary (8 of Wands · Raising Leary)**.
+- 2026-12-19 — Martin Luther King Jr.: **Examiner Check: Martin Luther King Jr. on Timothy Leary (8 of Wands · Raising Leary)**.

@@ -2,7 +2,7 @@
 
 ## Saint of Hippo Augustine
 
-- <!-- record:00311 --> **The Confessions of St. Augustine** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<../../../texts/public-domain/augustine-of-hippo/2fe901ff0159a02a.txt>) [Source](<https://www.gutenberg.org/ebooks/3296>).
+- <!-- record:00311 --> **The Confessions of St. Augustine** — public-domain, [Augustine of Hippo](<../../figures/augustine-of-hippo.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/augustine-of-hippo/2fe901ff0159a02a.txt>) [Source](<https://www.gutenberg.org/ebooks/3296>).
 
 ## Sappho (working likeness)
 
@@ -14,12 +14,13 @@
 
 ## Siddhartha Gautama (working likeness)
 
+- <!-- record:03038 --> **A Response to “Thus Spoke Zarathustra Among the Machines”** — 2026-12-17, house-original, [Siddhartha Gautama](<../../figures/siddhartha-gautama.md>). [Read writing](<../../house-writings/siddhartha-gautama/siddhartha-zarathustra-response/response.md>).
 - <!-- record:02859 --> **Seed Brief — 9 of Cups · Happiness: Siddhartha Gautama (Historical Buddha)** — 2026-12-12, house-original, [Siddhartha Gautama](<../../figures/siddhartha-gautama.md>). [Read writing](<../../house-writings/siddhartha-gautama/siddhartha-seed/SEED.md>).
 - <!-- record:02855 --> **Verified Primary-Source Ledger — 9 of Cups · Siddhartha Gautama** — 2026-12-12, house-original, [Siddhartha Gautama](<../../figures/siddhartha-gautama.md>). [Read writing](<../../house-writings/siddhartha-gautama/siddhartha-seed/VERIFIED.md>).
 
 ## Sir Ronald Ross
 
-- <!-- record:01728 --> **Philosophies** — 1923, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/1ca5fb5f734ca0ae.txt>) [Source](<https://www.gutenberg.org/ebooks/54870>).
+- <!-- record:01728 --> **Philosophies** — 1923, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/ronald-ross/1ca5fb5f734ca0ae.txt>) [Source](<https://www.gutenberg.org/ebooks/54870>).
 
 ## Société royale de médecine commissioners
 
@@ -27,4 +28,4 @@
 
 ## Surgeon-Major Ronald Ross, Indian Medical Service.
 
-- <!-- record:01712 --> **Report on the Cultivation of Proteosoma, Labbé, in Grey Mosquitos** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/07e6aea18cb448d1.txt>) [Source](<https://archive.org/details/b30556983>).
+- <!-- record:01712 --> **Report on the Cultivation of Proteosoma, Labbé, in Grey Mosquitos** — 1898, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/ronald-ross/07e6aea18cb448d1.txt>) [Source](<https://archive.org/details/b30556983>).

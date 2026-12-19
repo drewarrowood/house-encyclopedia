@@ -8,7 +8,7 @@ Franz Anton Mesmer (1734–1815), physician and theorist of animal magnetism, wh
 
 ### Public domain
 
-- <!-- record:02933 --> **Mémoire sur la découverte du magnétisme animal (1779)** — Franz Mesmer, 1779. [Source](<https://fr.wikisource.org/wiki/M%C3%A9moire_sur_la_d%C3%A9couverte_du_magn%C3%A9tisme_animal>) [Read text](<../../texts/public-domain/franz-mesmer/2e8fb1306a84d773.txt>).
+- <!-- record:02933 --> **Mémoire sur la découverte du magnétisme animal (1779)** — Franz Mesmer, 1779. [Source](<https://fr.wikisource.org/wiki/M%C3%A9moire_sur_la_d%C3%A9couverte_du_magn%C3%A9tisme_animal>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/franz-mesmer/2e8fb1306a84d773.txt>).
     - Shelf file: memoire-text.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: published 1779 (before 1931): public domain in the US

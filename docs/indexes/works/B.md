@@ -2,17 +2,18 @@
 
 ## B. Grassi.
 
-- <!-- record:01716 --> **Le recenti scoperte sulla malaria esposte in forma popolare** — 1899, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<../../../texts/public-domain/ronald-ross/6d2103e462aeec27.txt>) [Source](<https://archive.org/details/b24399905>).
+- <!-- record:01716 --> **Le recenti scoperte sulla malaria esposte in forma popolare** — 1899, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/ronald-ross/6d2103e462aeec27.txt>) [Source](<https://archive.org/details/b24399905>).
 
 ## Benjamin Franklin
 
-- <!-- record:00573 --> **Autobiography of Benjamin Franklin** — public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read text](<../../../texts/public-domain/benjamin-franklin/c5be0e49f68f0876.txt>) [Source](<https://www.gutenberg.org/ebooks/20203>).
-- <!-- record:00624 --> **Experiments and Observations on Electricity Made at Philadelphia in America** — public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read text](<../../../texts/public-domain/benjamin-franklin/d03e8e83583d0c43.txt>) [Source](<https://www.gutenberg.org/ebooks/45515>).
+- <!-- record:00573 --> **Autobiography of Benjamin Franklin** — public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/benjamin-franklin/c5be0e49f68f0876.txt>) [Source](<https://www.gutenberg.org/ebooks/20203>).
+- <!-- record:00624 --> **Experiments and Observations on Electricity Made at Philadelphia in America** — public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/benjamin-franklin/d03e8e83583d0c43.txt>) [Source](<https://www.gutenberg.org/ebooks/45515>).
 
 ## Benjamin Franklin (working likeness)
 
 - <!-- record:02870 --> **CHECK-franklin.md — Chair & Maker Check (Benjamin Franklin)** — 2026-12-12, house-original, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read writing](<../../house-writings/benjamin-franklin/smith-seed/CHECK-franklin.md>).
 - <!-- record:02529 --> **Examiner Check — Benjamin Franklin** — 2026-12-12, house-original, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read writing](<../../house-writings/benjamin-franklin/hume-seed/CHECK-franklin.md>).
+- <!-- record:03040 --> **Independence Hall: A Dialogue on Claude's Constitution** — 2026-12-16, house-original, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read writing](<../../house-writings/benjamin-franklin/independence-hall-constitution-dialogue/dialogue.md>).
 - <!-- record:02366 --> **Moral Algebra and \`decide\`: Decidability, Computation, and the Compiler** — 2026-12-11, house-original, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read writing](<../../house-writings/benjamin-franklin/franklin-lectures/lectures/08-moral-algebra-and-decide.md>).
 - <!-- record:02361 --> **Prop Is Not a Category: Proof Irrelevance, Impredicativity, and Universes** — 2026-12-11, house-original, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read writing](<../../house-writings/benjamin-franklin/franklin-lectures/lectures/05-prop-is-not-a-category.md>).
 - <!-- record:02369 --> **Ten Lectures on What Lean Takes for Granted** — 2026-12-11, house-original, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read writing](<../../house-writings/benjamin-franklin/franklin-lectures-read/franklin-lectures.md>).
@@ -33,14 +34,14 @@
 ## Bertrand Russell
 
 - <!-- record:01754 --> **Introduction to Mathematical Philosophy** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://www.gutenberg.org/ebooks/41654>).
-- <!-- record:01766 --> **Mysticism and Logic and Other Essays** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/3b335408b3e55511.txt>) [Source](<https://www.gutenberg.org/ebooks/25447>).
-- <!-- record:01747 --> **Our Knowledge of the External World as a Field for Scientific Method in Philosophy** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/896291f6e7bd4486.txt>) [Source](<https://www.gutenberg.org/ebooks/37090>).
-- <!-- record:01769 --> **Political Ideals** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/1d7ab3ee5dd87b02.txt>) [Source](<https://www.gutenberg.org/ebooks/4776>).
-- <!-- record:01775 --> **Proposed Roads to Freedom** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/706a55d9f79e7756.txt>) [Source](<https://www.gutenberg.org/ebooks/690>).
+- <!-- record:01766 --> **Mysticism and Logic and Other Essays** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/3b335408b3e55511.txt>) [Source](<https://www.gutenberg.org/ebooks/25447>).
+- <!-- record:01747 --> **Our Knowledge of the External World as a Field for Scientific Method in Philosophy** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/896291f6e7bd4486.txt>) [Source](<https://www.gutenberg.org/ebooks/37090>).
+- <!-- record:01769 --> **Political Ideals** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/1d7ab3ee5dd87b02.txt>) [Source](<https://www.gutenberg.org/ebooks/4776>).
+- <!-- record:01775 --> **Proposed Roads to Freedom** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/706a55d9f79e7756.txt>) [Source](<https://www.gutenberg.org/ebooks/690>).
 - <!-- record:01751 --> **The analysis of matter** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Source](<https://www.gutenberg.org/ebooks/77427>).
-- <!-- record:01759 --> **The Analysis of Mind** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/ce11b32f0dd2085c.txt>) [Source](<https://www.gutenberg.org/ebooks/2529>).
-- <!-- record:01760 --> **The Practice and Theory of Bolshevism** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/e02005f62b842ad7.txt>) [Source](<https://www.gutenberg.org/ebooks/17350>).
-- <!-- record:01768 --> **The Problems of Philosophy** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<../../../texts/public-domain/bertrand-russell/b34242ab29673ac5.txt>) [Source](<https://www.gutenberg.org/ebooks/5827>).
+- <!-- record:01759 --> **The Analysis of Mind** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/ce11b32f0dd2085c.txt>) [Source](<https://www.gutenberg.org/ebooks/2529>).
+- <!-- record:01760 --> **The Practice and Theory of Bolshevism** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/e02005f62b842ad7.txt>) [Source](<https://www.gutenberg.org/ebooks/17350>).
+- <!-- record:01768 --> **The Problems of Philosophy** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/b34242ab29673ac5.txt>) [Source](<https://www.gutenberg.org/ebooks/5827>).
 
 ## Bertrand Russell (working likeness)
 

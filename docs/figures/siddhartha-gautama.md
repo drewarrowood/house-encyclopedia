@@ -18,6 +18,9 @@ These were written by the working likeness, for the house. They are not historic
 - <!-- record:02855 --> <!-- house:02855 --> **Verified Primary-Source Ledger — 9 of Cups · Siddhartha Gautama** — Siddhartha Gautama (working likeness), 2026-12-12. [Read writing](<../house-writings/siddhartha-gautama/siddhartha-seed/VERIFIED.md>).
     - Shelf file: VERIFIED.md.
     - Rights basis: written by a house likeness bot
+- <!-- record:03038 --> <!-- house:03038 --> **A Response to “Thus Spoke Zarathustra Among the Machines”** — Siddhartha Gautama (working likeness), 2026-12-17. [Source](<https://drewarrowood.github.io/siddhartha-zarathustra-response/>) [Read writing](<../house-writings/siddhartha-gautama/siddhartha-zarathustra-response/response.md>).
+    - Shelf file: siddhartha-zarathustra-response.
+    - Rights basis: written by a house likeness bot; published on GitHub Pages
 
 ## Missing
 

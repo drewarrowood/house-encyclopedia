@@ -8,11 +8,11 @@ Napoleon Bonaparte (1769–1821), general, First Consul, and Emperor of the Fren
 
 ### Public domain
 
-- <!-- record:03001 --> **Napoleon's Letters to Josephine, 1796-1812** — Napoleon I, Emperor of the French, edition Project Gutenberg eBook #37499. [Source](<https://www.gutenberg.org/ebooks/37499>) [Refetch](<https://www.gutenberg.org/cache/epub/37499/pg37499.txt>) [Read text](<../../texts/public-domain/napoleon-bonaparte/8dec93dbfc0312e4.txt>).
+- <!-- record:03001 --> **Napoleon's Letters to Josephine, 1796-1812** — Napoleon I, Emperor of the French, edition Project Gutenberg eBook #37499. [Source](<https://www.gutenberg.org/ebooks/37499>) [Refetch](<https://www.gutenberg.org/cache/epub/37499/pg37499.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/napoleon-bonaparte/8dec93dbfc0312e4.txt>).
     - Shelf file: pg37499.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #37499); Gutenberg distributes public-domain texts in the US
-- <!-- record:03002 --> **The Officer's Manual: Napoleon's Maxims of War (translated by Sir G. C. D'Aguilar)** — Napoleon I, Emperor of the French, edition Project Gutenberg eBook #50750. [Source](<https://www.gutenberg.org/ebooks/50750>) [Refetch](<https://www.gutenberg.org/cache/epub/50750/pg50750.txt>) [Read text](<../../texts/public-domain/napoleon-bonaparte/b9c8182acb817c25.txt>).
+- <!-- record:03002 --> **The Officer's Manual: Napoleon's Maxims of War (translated by Sir G. C. D'Aguilar)** — Napoleon I, Emperor of the French, edition Project Gutenberg eBook #50750. [Source](<https://www.gutenberg.org/ebooks/50750>) [Refetch](<https://www.gutenberg.org/cache/epub/50750/pg50750.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/napoleon-bonaparte/b9c8182acb817c25.txt>).
     - Shelf file: pg50750.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #50750); Gutenberg distributes public-domain texts in the US

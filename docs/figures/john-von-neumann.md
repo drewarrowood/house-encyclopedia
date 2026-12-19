@@ -8,18 +8,18 @@ John von Neumann (1903–1957), Hungarian-born mathematician known for work in s
 
 ### Public domain
 
-- <!-- record:01913 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1928. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN235181684_0100>) [Read text](<../../texts/public-domain/john-von-neumann/364af10527c3200d.txt>).
+- <!-- record:01913 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1928. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN235181684_0100>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/john-von-neumann/364af10527c3200d.txt>).
     - Shelf file: vN\_1928\_gesellschaftsspiele\_math\_ann100\_gdz.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
 - <!-- record:01932 --> **peri\_herm.html**. [Source](<https://el.wikisource.org/wiki/Περὶ_ἑρμηνείας>).
     - Refetch URL returned HTTP 404.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:01953 --> **vN 1928 zur theorie der gesellschaftsspiele MathAnn100 GDZ** — 1928. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN235181684_0100>) [Read text](<../../texts/public-domain/john-von-neumann/9fe32cf91a68bf40.txt>).
+- <!-- record:01953 --> **vN 1928 zur theorie der gesellschaftsspiele MathAnn100 GDZ** — 1928. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN235181684_0100>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/john-von-neumann/9fe32cf91a68bf40.txt>).
     - Shelf file: vN\_1928\_zur\_theorie\_der\_gesellschaftsspiele\_MathAnn100\_GDZ.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1928 in file name (before 1931): public domain in the US
-- <!-- record:01974 --> **syUB** — 1925. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN243919689_0154>) [Read text](<../../texts/public-domain/john-von-neumann/e3c706d83aa9875f.txt>).
+- <!-- record:01974 --> **syUB** — 1925. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN243919689_0154>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/john-von-neumann/e3c706d83aa9875f.txt>).
     - Shelf file: vN\_1925\_eine\_axiomatisierung\_der\_mengenlehre\_crelle154\_gdz.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1925 in file name (before 1931): public domain in the US
@@ -27,19 +27,19 @@ John von Neumann (1903–1957), Hungarian-born mathematician known for work in s
     - Shelf file: vN\_1923\_zur\_einfuehrung\_transfiniten\_zahlen\_acta\_szeged\_1.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: publication year 1923 in file name (before 1931): public domain in the US
-- <!-- record:01976 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927>) [Read text](<../../texts/public-domain/john-von-neumann/d1f4c4cc5a4e078c.txt>).
+- <!-- record:01976 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/john-von-neumann/d1f4c4cc5a4e078c.txt>).
     - Shelf file: vN\_1927\_thermodynamik\_quantenmechanischer\_gesamtheiten\_gott\_nachr\_pp273-291\_gdz.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
-- <!-- record:01977 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927>) [Read text](<../../texts/public-domain/john-von-neumann/540d6e842f20b992.txt>).
+- <!-- record:01977 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/john-von-neumann/540d6e842f20b992.txt>).
     - Shelf file: vN\_1927\_mathematische\_begruendung\_der\_quantenmechanik\_gott\_nachr\_pp1-57\_gdz.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
-- <!-- record:01979 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927>) [Read text](<../../texts/public-domain/john-von-neumann/749f3e69f3da5c16.txt>).
+- <!-- record:01979 --> **S U) 2 NIEDERSÄCHSISCHE STAATS- UND** — 1927. [Refetch](<http://resolver.sub.uni-goettingen.de/purl?PPN252457811_1927>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/john-von-neumann/749f3e69f3da5c16.txt>).
     - Shelf file: vN\_1927\_wahrscheinlichkeitstheoretischer\_aufbau\_der\_qm\_gott\_nachr\_pp245-272\_gdz.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1927 in file name (before 1931): public domain in the US
-- <!-- record:01981 --> **336 John von Neumann** — 1930. [Source](<https://www.leocorry.com/_files/ugd/e6fef7_aaa629a4a38a4164a6ec4f326a206d28.pdf>) [Read text](<../../texts/public-domain/john-von-neumann/5631530c8b11949f.txt>).
+- <!-- record:01981 --> **336 John von Neumann** — 1930. [Source](<https://www.leocorry.com/_files/ugd/e6fef7_aaa629a4a38a4164a6ec4f326a206d28.pdf>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/john-von-neumann/5631530c8b11949f.txt>).
     - Shelf file: vN\_1930-31\_letters\_to\_godel\_CW-V\_pp336-345\_local-ocr-extract.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: publication year 1930 in file name (before 1931): public domain in the US

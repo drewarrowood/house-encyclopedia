@@ -599,6 +599,69 @@ def house_index_line(record, index, path, blocked) -> list[str]:
     return [f"- <!-- house:{index:05d} --> {when} — {md_href(display_title(record), href)}."]
 
 
+def write_papers_index(catalog, figures, blocked, slugs) -> None:
+    """One page that links every house paper and writing, newest first."""
+    path = DOCS / "indexes" / "papers.md"
+    house = [(i, r) for i, r in enumerate(catalog) if r.get("rights") == "house-original"]
+    new = [(i, r) for i, r in house if r.get("paper")]
+    lines = [
+        "# All papers",
+        "",
+        "Every paper and house writing in this library, with a link to each one. "
+        "The first lists are the documents added since the library was last published on 15 December 2026, "
+        "grouped by the set they came from. Where a document is published on its own site, the entry links there too. "
+        "The full list of house writings follows, newest first, and then by likeness.",
+        "",
+    ]
+    sets = []
+    for i, r in new:
+        name = r.get("paper_set") or "New papers"
+        if name not in sets:
+            sets.append(name)
+    for name in sets:
+        lines.append(f"## {md_escape(name)}")
+        lines.append("")
+        rows = [(i, r) for i, r in new if (r.get("paper_set") or "New papers") == name]
+        for i, r in sorted(rows, key=lambda pair: (sort_key(pair[1]["figure"]), sort_key(display_title(pair[1])))):
+            lines.extend(paper_line(r, i, path, blocked, slugs))
+        lines.append("")
+    lines.append("## All house writings, newest first")
+    lines.append("")
+    ordered = sorted(house, key=lambda pair: (sort_key(pair[1]["figure"]), sort_key(display_title(pair[1]))))
+    ordered = sorted(ordered, key=lambda pair: pair[1].get("date") or "", reverse=True)
+    for i, r in ordered:
+        lines.extend(paper_line(r, i, path, blocked, slugs))
+    lines.append("")
+    lines.append("## By likeness")
+    lines.append("")
+    lines.append(f"The same writings grouped by likeness are on the {md_href('House writings', 'house-writings.md')} page.")
+    lines.append("")
+    write_text(path, "\n".join(lines))
+
+
+def paper_line(record, index, path, blocked, slugs) -> list[str]:
+    when = md_escape(record.get("date") or "undated")
+    fig = record["figure"]
+    fig_link = md_href(fig, rel_href(path, DOCS / "figures" / f"{slugs[fig]}.md"))
+    title = display_title(record)
+    marker = f"<!-- paper:{index:05d} -->"
+    if record["sha256"] in blocked:
+        return [f"- {marker} {when} — {fig_link}: **{md_escape(title)}**. Text not included: the same file is also cataloged as unclear or copyrighted."]
+    src_rel = house_rel(record)
+    links = []
+    if src_rel and (ROOT / src_rel).is_file():
+        links.append(md_href(title, rel_href(path, DOCS / house_page_for(src_rel))))
+        label = links.pop()
+    else:
+        label = f"**{md_escape(title)}**"
+    if record.get("published_url"):
+        links.append(external_link("published page", record["published_url"]))
+    for item in record.get("published_links") or []:
+        links.append(external_link(item["label"], item["url"]))
+    tail = (" " + ", ".join(x for x in links if x)) if links else ""
+    return [f"- {marker} {when} — {fig_link}: {label}.{tail}"]
+
+
 def write_missing(missing, slugs) -> None:
     path = DOCS / "indexes" / "missing.md"
     lines = [
@@ -781,6 +844,7 @@ def write_home(catalog, figures, missing, report, slugs) -> None:
         '<a href="indexes/works/index.html">Author index</a>',
         '<a href="indexes/rights/index.html">Rights index</a>',
         '<a href="indexes/house-writings.html">House writings</a>',
+        '<a href="indexes/papers.html">All papers</a>',
         '<a href="indexes/missing.html">Missing notes</a>',
         '<a href="indexes/by-card.html">Full card index</a>',
         '<a href="about.html">About this shelf</a>',
@@ -959,6 +1023,7 @@ def write_mkdocs(figures, slugs) -> None:
             "      - Unclear: indexes/rights/unclear.md",
             "      - House original: indexes/rights/house-original.md",
             "  - House writings: indexes/house-writings.md",
+            "  - All papers: indexes/papers.md",
             "  - Missing: indexes/missing.md",
             "  - Fetch status: indexes/fetch-status.md",
             "  - About: about.md",
@@ -1120,6 +1185,7 @@ def build(pages_only: bool, github_pages: bool = False) -> None:
     write_by_work_with_links(catalog, slugs, report, blocked)
     write_by_rights(catalog, slugs, report, blocked)
     write_house_index(catalog, figures, blocked, slugs)
+    write_papers_index(catalog, figures, blocked, slugs)
     write_missing(missing, slugs)
     write_fetch_status(catalog, report)
     write_home(catalog, figures, missing, report, slugs)

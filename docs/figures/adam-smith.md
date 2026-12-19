@@ -8,15 +8,15 @@ Adam Smith (1723–1790), Scottish moral philosopher and political economist, pr
 
 ### Public domain
 
-- <!-- record:01881 --> **The Essays of Adam Smith** — Adam Smith, 1795. [Source](<https://www.gutenberg.org/cache/epub/58559/pg58559.txt>) [Read text](<../../texts/public-domain/adam-smith/4bc8a12726d18c53.txt>).
+- <!-- record:01881 --> **The Essays of Adam Smith** — Adam Smith, 1795. [Source](<https://www.gutenberg.org/cache/epub/58559/pg58559.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/adam-smith/4bc8a12726d18c53.txt>).
     - Shelf file: essays-on-philosophical-subjects-1795-pg58559.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #58559); Gutenberg distributes public-domain texts in the US
-- <!-- record:01882 --> **An Inquiry into the Nature and Causes of the Wealth of Nations** — Adam Smith. [Source](<https://www.gutenberg.org/cache/epub/3300/pg3300.txt>) [Read text](<../../texts/public-domain/adam-smith/e91d52dca43fd0fd.txt>).
+- <!-- record:01882 --> **An Inquiry into the Nature and Causes of the Wealth of Nations** — Adam Smith. [Source](<https://www.gutenberg.org/cache/epub/3300/pg3300.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/adam-smith/e91d52dca43fd0fd.txt>).
     - Shelf file: wealth-of-nations-pg3300.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #3300); Gutenberg distributes public-domain texts in the US
-- <!-- record:01883 --> **The Theory of Moral Sentiments** — Adam Smith, 1777. [Source](<https://www.gutenberg.org/cache/epub/67363/pg67363.txt>) [Read text](<../../texts/public-domain/adam-smith/c0b06b68ec94dbf4.txt>).
+- <!-- record:01883 --> **The Theory of Moral Sentiments** — Adam Smith, 1777. [Source](<https://www.gutenberg.org/cache/epub/67363/pg67363.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/adam-smith/c0b06b68ec94dbf4.txt>).
     - Shelf file: theory-of-moral-sentiments-1777-dublin-pg67363.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: Project Gutenberg text (eBook #67363); Gutenberg distributes public-domain texts in the US
@@ -24,11 +24,11 @@ Adam Smith (1723–1790), Scottish moral philosopher and political economist, pr
     - Shelf file: smith-to-strahan-1776-11-09-wikisource.txt.
     - Refetch URL returned HTTP 404.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:01885 --> **The Theory of Moral Sentiments — Adam Smith**. [Source](<https://en.wikisource.org/wiki/The_Theory_of_Moral_Sentiments>) [Read text](<../../texts/public-domain/adam-smith/3cee88ab80f19ee0.txt>).
+- <!-- record:01885 --> **The Theory of Moral Sentiments — Adam Smith**. [Source](<https://en.wikisource.org/wiki/The_Theory_of_Moral_Sentiments>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/adam-smith/3cee88ab80f19ee0.txt>).
     - Shelf file: theory-of-moral-sentiments-6th-ed-wikisource.txt.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
-- <!-- record:01886 --> **HANDBOUND** — 1896. [Source](<https://archive.org/details/lecturesonjustic00smituoft>) [Refetch](<https://archive.org/download/lecturesonjustic00smituoft/lecturesonjustic00smituoft_djvu.txt>) [Read text](<../../texts/public-domain/adam-smith/4823e1b41cd88a2c.txt>).
+- <!-- record:01886 --> **HANDBOUND** — 1896. [Source](<https://archive.org/details/lecturesonjustic00smituoft>) [Refetch](<https://archive.org/download/lecturesonjustic00smituoft/lecturesonjustic00smituoft_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/adam-smith/4823e1b41cd88a2c.txt>).
     - Shelf file: lectures-on-justice-police-revenue-arms-cannan-1896-ia-ocr.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
@@ -36,7 +36,7 @@ Adam Smith (1723–1790), Scottish moral philosopher and political economist, pr
     - Shelf file: tms-1790-sixth-edition-vol2-ia-ocr.txt.
     - No refetch URL. Catalog citation only.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
-- <!-- record:01888 --> **tms 1790 sixth edition vol1 ia ocr** — 1790. [Source](<https://archive.org/details/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1790_1>) [Refetch](<https://archive.org/download/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1790_1/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1790_1_djvu.txt>) [Read text](<../../texts/public-domain/adam-smith/572e02c02210bf07.txt>).
+- <!-- record:01888 --> **tms 1790 sixth edition vol1 ia ocr** — 1790. [Source](<https://archive.org/details/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1790_1>) [Refetch](<https://archive.org/download/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1790_1/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1790_1_djvu.txt>) [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/adam-smith/572e02c02210bf07.txt>).
     - Shelf file: tms-1790-sixth-edition-vol1-ia-ocr.txt.
     - Fetched SHA-256 matches the cataloged file.
     - Rights basis: shelf marks this copy as fetched from a public-domain source (fetched-pd folder)
