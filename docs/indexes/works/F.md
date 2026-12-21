@@ -19,6 +19,10 @@
 
 - <!-- record:01089 --> **Theodicy** — public-domain, [Gottfried Wilhelm Leibniz](<../../figures/gottfried-wilhelm-leibniz.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/gottfried-wilhelm-leibniz/6bdcbffcf7cbaad6.txt>) [Source](<https://www.gutenberg.org/cache/epub/17147/pg17147.txt>).
 
+## Frida Kahlo (working likeness)
+
+- <!-- record:03107 --> **SEED v0.4 — Leni Riefenstahl (1902–2003) · 10 of Cups · Satiety** — 2026-12-18, house-original, [Frida Kahlo](<../../figures/frida-kahlo.md>). [Read writing](<../../house-writings/frida-kahlo/riefenstahl-seed/SEED.md>).
+
 ## Friedrich Nietzsche
 
 - <!-- record:01996 --> **Der Fall Wagner. Ein Musikanten-Problem (1888)** — 1888, public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/d49b76796a7602c6.txt>) [Source](<https://www.projekt-gutenberg.org/nietzsch/fallwagn/fallwagn.html>).
@@ -75,6 +79,7 @@
 - <!-- record:02709 --> **Beyond Helpful and Harmless** — 2026-12-11, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/beyond/full.md>).
 - <!-- record:02856 --> **Chamber II Check — Friedrich Nietzsche (IX of Swords · Cruelty)** — 2026-12-12, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/siddhartha-seed/CHECK-nietzsche.md>).
 - <!-- record:02224 --> **Coins That Have Lost Their Stamp** — 2026-12-11, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/aristotle-lectures/responses/nietzsche-essays-llm-meaning.md>).
+- <!-- record:03099 --> **Die letzten Schriften unter der Lupe der Logik (Deutsch)** — 2026-12-20, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/letzte-schriften-de.md>).
 - <!-- record:02720 --> **Die Rechnungen in Lean** — 2026-12-11, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/beyond/de/lean.md>).
 - <!-- record:02748 --> **Die Rechnungen in Lean** — 2026-12-11, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/twilight/de/lean.md>).
 - <!-- record:02759 --> **dritte-abhandlung.md** — 2026-12-11, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/genealogy/de/dritte-abhandlung.md>).
@@ -96,6 +101,7 @@
 - <!-- record:02708 --> **The arguments in Lean** — 2026-12-11, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/beyond/lean.md>).
 - <!-- record:02734 --> **The arguments in Lean** — 2026-12-11, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/twilight/lean.md>).
 - <!-- record:02756 --> **The arguments in Lean** — 2026-12-11, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/genealogy/lean.md>).
+- <!-- record:03098 --> **The Last Writings Under the Lens of Logic (English)** — 2026-12-20, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/letzte-schriften-en.md>).
 - <!-- record:02728 --> **Twilight of the Idols** — 2026-12-11, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/twilight/preface.md>).
 - <!-- record:02764 --> **What the Machine Cannot Be Asked** — 2026-12-11, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/nietzsche-lean/essay.md>).
 - <!-- record:02760 --> **Zur Genealogie des Alignment** — 2026-12-11, house-original, [Friedrich Nietzsche](<../../figures/friedrich-nietzsche.md>). [Read writing](<../../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/genealogy/de/vorrede.md>).

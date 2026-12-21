@@ -6,6 +6,10 @@
 - <!-- record:02898 --> **II. The Rudiment Read from the Genes** — 2026-12-11, house-original, [E. O. Wilson](<../../figures/e-o-wilson.md>). [Read writing](<../../house-writings/e-o-wilson/wilson-lectures/lectures/02-the-rudiment-read-from-the-genes.md>).
 - <!-- record:02897 --> **III. One Common Work: What Aristotle Saw in the Ant** — 2026-12-11, house-original, [E. O. Wilson](<../../figures/e-o-wilson.md>). [Read writing](<../../house-writings/e-o-wilson/wilson-lectures/lectures/03-one-common-work.md>).
 
+## Edward James Foote
+
+- <!-- record:03086 --> **Vindication of his Conduct ... in the Bay of Naples, in the Summer of 1799** — public-domain, [Horatio Nelson](<../../figures/horatio-nelson.md>). [Source](<https://archive.org/details/captainfootesvi00footgoog>).
+
 ## Elisabeth of Bohemia (working likeness)
 
 - <!-- record:02289 --> **Examiner Brief — Elisabeth of Bohemia · Princess of Swords** — 2026-12-11, house-original, [Elisabeth of Bohemia](<../../figures/elisabeth-of-bohemia.md>). [Read writing](<../../house-writings/elisabeth-of-bohemia/artemisia-seed/CHECK-ELISABETH.md>).

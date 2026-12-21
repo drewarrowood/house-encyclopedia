@@ -24,6 +24,9 @@ These were written by the working likeness, for the house. They are not historic
 - <!-- record:03028 --> <!-- house:03028 --> **George Washington (8 of Disks · Prudence) — Chamber I Notes from Napoleon Bonaparte** — Napoleon Bonaparte (working likeness), 2026-12-11. [Read writing](<../house-writings/napoleon-bonaparte/washington-seed/napoleon-notes.md>).
     - Shelf file: napoleon-notes.md.
     - Rights basis: written by a house likeness bot
+- <!-- record:03105 --> <!-- house:03105 --> **Examiner's Note: Napoleon Bonaparte (5 of Swords · Defeat) (7 of Wands · Raising Nelson)** — Napoleon Bonaparte (working likeness), 2026-12-17. [Read writing](<../house-writings/napoleon-bonaparte/nelson-seed/napoleon-notes.md>).
+    - Shelf file: napoleon-notes.md.
+    - Rights basis: written by a house likeness bot
 
 ## Missing
 

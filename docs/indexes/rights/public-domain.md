@@ -4234,3 +4234,203 @@ These records are marked public-domain in the catalog. Where a text file is in t
     - Shelf file: a066a31660939f19.html.
     - Fetched SHA-256 does not match the cataloged file. The stored text is the copy that the refetch URL returned, and the file header records both hashes.
     - Rights basis: Wikisource transcription of a public-domain work
+- <!-- record:03044 --> **Kritik der reinen Vernunft, 1. Auflage (A), 1781** — Immanuel Kant, edition Projekt Gutenberg-DE, Project Gutenberg eBook #6342. [Source](<https://www.gutenberg.org/ebooks/6342>) [Refetch](<https://www.gutenberg.org/cache/epub/6342/pg6342.txt>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-krv-1781-A-pg6342.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #6342); Gutenberg distributes public-domain texts in the US
+- <!-- record:03045 --> **Kritik der reinen Vernunft, 2. Auflage (B), 1787** — Immanuel Kant, edition Projekt Gutenberg-DE, Project Gutenberg eBook #6343. [Source](<https://www.gutenberg.org/ebooks/6343>) [Refetch](<https://www.gutenberg.org/cache/epub/6343/pg6343.txt>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-krv-1787-B-pg6343.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #6343); Gutenberg distributes public-domain texts in the US
+- <!-- record:03046 --> **Kritik der reinen Vernunft (B, 1787), Akademie-Ausgabe Band III** — Immanuel Kant, edition Bonner Kant-Korpus, AA III. [Source](<https://www.korpora.org/Kant/aa03/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-krv-1787-B-aa03.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03047 --> **Kritik der reinen Vernunft (A, 1781), Akademie-Ausgabe Band IV (partial)** — Immanuel Kant, edition Bonner Kant-Korpus, AA IV. [Source](<https://www.korpora.org/Kant/aa04/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-krv-1781-A-aa04.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03048 --> **Prolegomena zu einer jeden künftigen Metaphysik (1783), AA IV** — Immanuel Kant, edition Bonner Kant-Korpus, AA IV. [Source](<https://www.korpora.org/Kant/aa04/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-prolegomena-1783-aa04.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03049 --> **Grundlegung zur Metaphysik der Sitten (1785), AA IV** — Immanuel Kant, edition Bonner Kant-Korpus, AA IV. [Source](<https://www.korpora.org/Kant/aa04/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-grundlegung-1785-aa04.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03050 --> **Metaphysische Anfangsgründe der Naturwissenschaft (1786), AA IV** — Immanuel Kant, edition Bonner Kant-Korpus, AA IV. [Source](<https://www.korpora.org/Kant/aa04/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-metaphysische-anfangsgruende-1786-aa04.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03051 --> **Kritik der praktischen Vernunft (1788), AA V** — Immanuel Kant, edition Project Gutenberg eBook #49543. [Source](<https://www.gutenberg.org/ebooks/49543>) [Refetch](<https://www.gutenberg.org/cache/epub/49543/pg49543.txt>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-kpv-1788-aa05-pg49543.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #49543); Gutenberg distributes public-domain texts in the US
+- <!-- record:03052 --> **Kritik der Urtheilskraft (1790), AA V** — Immanuel Kant, edition Project Gutenberg eBook #55925. [Source](<https://www.gutenberg.org/ebooks/55925>) [Refetch](<https://www.gutenberg.org/cache/epub/55925/pg55925.txt>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-kdu-1790-aa05-pg55925.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #55925); Gutenberg distributes public-domain texts in the US
+- <!-- record:03053 --> **Beantwortung der Frage: Was ist Aufklärung? (1784), AA VIII** — Immanuel Kant, edition Bonner Kant-Korpus, AA VIII. [Source](<https://www.korpora.org/Kant/aa08/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-aufklaerung-1784-aa08.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03054 --> **Beantwortung der Frage: Was ist Aufklärung? (1784)** — Immanuel Kant, edition Project Gutenberg eBook #30821. [Source](<https://www.gutenberg.org/ebooks/30821>) [Refetch](<https://www.gutenberg.org/cache/epub/30821/pg30821.txt>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-aufklaerung-1784-pg30821.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #30821); Gutenberg distributes public-domain texts in the US
+- <!-- record:03055 --> **Über ein vermeintes Recht aus Menschenliebe zu lügen (1797), AA VIII** — Immanuel Kant, edition Bonner Kant-Korpus, AA VIII. [Source](<https://www.korpora.org/Kant/aa08/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-luegen-1797-aa08.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03056 --> **Über den Gebrauch teleologischer Principien in der Philosophie (1788), AA VIII** — Immanuel Kant, edition Bonner Kant-Korpus, AA VIII. [Source](<https://www.korpora.org/Kant/aa08/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-teleologische-principien-1788-aa08.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03057 --> **Der Streit der Fakultäten (1798), AA VII** — Immanuel Kant, edition Bonner Kant-Korpus, AA VII. [Source](<https://www.korpora.org/Kant/aa07/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-streit-der-fakultaeten-1798-aa07.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03058 --> **Allgemeine Naturgeschichte und Theorie des Himmels (1755), AA I** — Immanuel Kant, edition Bonner Kant-Korpus, AA I. [Source](<https://www.korpora.org/Kant/aa01/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-naturgeschichte-himmel-1755-aa01.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03059 --> **Von dem ersten Grunde des Unterschiedes der Gegenden im Raume (1768), AA II** — Immanuel Kant, edition Bonner Kant-Korpus, AA II. [Source](<https://www.korpora.org/Kant/aa02/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-gegenden-im-raume-1768-aa02.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03060 --> **Beobachtungen über das Gefühl des Schönen und Erhabenen (1764), AA II** — Immanuel Kant, edition Bonner Kant-Korpus, AA II. [Source](<https://www.korpora.org/Kant/aa02/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-beobachtungen-1764-aa02.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03061 --> **Beobachtungen über das Gefühl des Schönen und Erhabenen (1764)** — Immanuel Kant, edition Project Gutenberg eBook #41197. [Source](<https://www.gutenberg.org/ebooks/41197>) [Refetch](<https://www.gutenberg.org/cache/epub/41197/pg41197.txt>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-beobachtungen-1764-pg41197.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #41197); Gutenberg distributes public-domain texts in the US
+- <!-- record:03062 --> **Von den verschiedenen Racen der Menschen (1775), AA II** — Immanuel Kant, edition Bonner Kant-Korpus, AA II. [Source](<https://www.korpora.org/Kant/aa02/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-racen-1775-aa02.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03063 --> **Die Metaphysik der Sitten (1797), AA VI** — Immanuel Kant, edition Bonner Kant-Korpus, AA VI. [Source](<https://www.korpora.org/Kant/aa06/>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: de-metaphysik-der-sitten-1797-aa06.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Bonner Kant-Korpus transcription of the Akademie-Ausgabe text, published 1755–1798; public domain by age
+- <!-- record:03064 --> **The Critique of Pure Reason, translated by J. M. D. Meiklejohn** — Immanuel Kant, edition Project Gutenberg eBook #4280. [Source](<https://www.gutenberg.org/ebooks/4280>) [Refetch](<https://www.gutenberg.org/cache/epub/4280/pg4280.txt>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: en-krv-meiklejohn-pg4280.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #4280); Gutenberg distributes public-domain texts in the US
+- <!-- record:03065 --> **Kant's Prolegomena to Any Future Metaphysics, edited by Paul Carus** — Immanuel Kant, edition Project Gutenberg eBook #52821. [Source](<https://www.gutenberg.org/ebooks/52821>) [Refetch](<https://www.gutenberg.org/cache/epub/52821/pg52821.txt>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: en-prolegomena-carus-pg52821.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #52821); Gutenberg distributes public-domain texts in the US
+- <!-- record:03066 --> **Kant's Prolegomena, and Metaphysical Foundations of Natural Science, translated by E. B. Bax (1883)** — Immanuel Kant, edition Internet Archive OCR. [Source](<https://archive.org/details/kantsprolegomen00kantuoft>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: en-prolegomena-and-metaphysical-foundations-bax-1883-ia.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age
+- <!-- record:03067 --> **Fundamental Principles of the Metaphysic of Morals, translated by T. K. Abbott** — Immanuel Kant, edition Project Gutenberg eBook #5682. [Source](<https://www.gutenberg.org/ebooks/5682>) [Refetch](<https://www.gutenberg.org/cache/epub/5682/pg5682.txt>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: en-grundlegung-abbott-pg5682.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #5682); Gutenberg distributes public-domain texts in the US
+- <!-- record:03068 --> **The Critique of Practical Reason, translated by T. K. Abbott** — Immanuel Kant, edition Project Gutenberg eBook #5683. [Source](<https://www.gutenberg.org/ebooks/5683>) [Refetch](<https://www.gutenberg.org/cache/epub/5683/pg5683.txt>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: en-kpv-abbott-pg5683.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #5683); Gutenberg distributes public-domain texts in the US
+- <!-- record:03069 --> **Kant's Critique of Judgement, translated by J. H. Bernard** — Immanuel Kant, edition Project Gutenberg eBook #48433. [Source](<https://www.gutenberg.org/ebooks/48433>) [Refetch](<https://www.gutenberg.org/cache/epub/48433/pg48433.txt>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: en-kdu-bernard-pg48433.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #48433); Gutenberg distributes public-domain texts in the US
+- <!-- record:03070 --> **Critique of Practical Reason and Other Works on the Theory of Ethics, translated by T. K. Abbott (1889)** — Immanuel Kant, edition Internet Archive OCR. [Source](<https://archive.org/details/critiquepractic00kantuoft>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: en-kpv-and-other-ethical-works-abbott-1889-ia.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age
+- <!-- record:03071 --> **Answer to the Question, What is Enlightening? Essays and Treatises, Vol. I (London, 1798)** — Immanuel Kant, edition Internet Archive OCR. [Source](<https://archive.org/details/bim_eighteenth-century_essays-and-treatises-on-_kant-immanuel_1798_1>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: en-aufklaerung-1798-ia-ocr.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age
+- <!-- record:03072 --> **Essays and Treatises on Moral, Political, and Various Philosophical Subjects, Vol. II (London, 1799)** — Immanuel Kant, edition Internet Archive OCR. [Source](<https://archive.org/details/essaysandtreati00kantgoog>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: en-essays-and-treatises-1799-vol2-ia.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age
+- <!-- record:03073 --> **Kant's Cosmogony, edited and translated by W. Hastie (1900)** — Immanuel Kant, edition Internet Archive OCR. [Source](<https://archive.org/details/kantscosmogonyas00kantuoft>). Shelf: [Immanuel Kant](<../../figures/immanuel-kant.md>).
+    - Shelf file: en-cosmogony-hastie-1900-ia.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age
+- <!-- record:03074 --> **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. I (1777–1794)** — Nicholas Harris Nicolas (ed.), edition London: Henry Colburn, 1845. [Source](<https://archive.org/details/dispatchesletter01nelsuoft>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: nicolas-vol1-1777-1794.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03075 --> **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. II (1795–1797)** — Nicholas Harris Nicolas (ed.), edition London: Henry Colburn, 1845. [Source](<https://archive.org/details/dispatchesletter02nelsuoft>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: nicolas-vol2-1795-1797.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03076 --> **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. III (1798–1799)** — Nicholas Harris Nicolas (ed.), edition London: Henry Colburn, 1845. [Source](<https://archive.org/details/dispatchesletter03nelsuoft>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: nicolas-vol3-1798-1799.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03077 --> **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. IV (1799–1801)** — Nicholas Harris Nicolas (ed.), edition London: Henry Colburn, 1845. [Source](<https://archive.org/details/dispatchesletter04nels>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: nicolas-vol4-1799-1801.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03078 --> **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. V (1802–1804)** — Nicholas Harris Nicolas (ed.), edition London: Henry Colburn, 1845. [Source](<https://archive.org/details/dispatchesletter05nelsuoft>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: nicolas-vol5-1802-1804.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03079 --> **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. VI (1804–1805)** — Nicholas Harris Nicolas (ed.), edition London: Henry Colburn, 1846. [Source](<https://archive.org/details/dispatchesletter06nelsuoft>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: nicolas-vol6-1804-1805.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03080 --> **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. VII (1805, Trafalgar)** — Nicholas Harris Nicolas (ed.), edition London: Henry Colburn, 1846. [Source](<https://archive.org/details/dispatchesletter07nelsuoft>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: nicolas-vol7-1805-trafalgar.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03081 --> **Authentic Narrative of the Death of Lord Nelson** — William Beatty, edition London, 1807; Project Gutenberg eBook #15233. [Source](<https://www.gutenberg.org/ebooks/15233>) [Refetch](<https://www.gutenberg.org/cache/epub/15233/pg15233.txt>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: beatty-1807-death-of-nelson.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #15233); Gutenberg distributes public-domain texts in the US
+- <!-- record:03082 --> **The Life of Nelson** — Robert Southey, edition 1813; Project Gutenberg eBook #947. [Source](<https://www.gutenberg.org/ebooks/947>) [Refetch](<https://www.gutenberg.org/cache/epub/947/pg947.txt>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: southey-1813-life-of-nelson.txt.
+    - This public-domain text has not been fetched yet.
+    - Rights basis: Project Gutenberg text (eBook #947); Gutenberg distributes public-domain texts in the US
+- <!-- record:03083 --> **History of the Kingdom of Naples, 1734–1825, Vol. I (translated by Susan Horner)** — Pietro Colletta, edition Edinburgh: Constable, 1858. [Source](<https://archive.org/details/historyofkingdom01colluoft>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: colletta-1858-naples-vol1.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03084 --> **History of the Kingdom of Naples, 1734–1825, Vol. II (translated by Susan Horner)** — Pietro Colletta, edition Edinburgh: Constable, 1858. [Source](<https://archive.org/details/historyofkingdom02colluoft>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: colletta-1858-naples-vol2.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03085 --> **Saggio storico sulla rivoluzione di Napoli (seconda edizione, 1806)** — Vincenzo Cuoco, edition Milano: Sonzogno, 1806. [Source](<https://archive.org/details/saggiostoricosul00cuoc>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: cuoco-1806-saggio-storico-2nd-ed.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03086 --> **Vindication of his Conduct ... in the Bay of Naples, in the Summer of 1799** — Edward James Foote, edition London, 1807. [Source](<https://archive.org/details/captainfootesvi00footgoog>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: foote-1807-vindication.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03087 --> **Logs of the Great Sea Fights, 1794–1805, Vol. II** — T. Sturges Jackson (ed.), edition Navy Records Society, 1899. [Source](<https://archive.org/details/logsofgreatseafi02jack>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: jackson-logs-great-sea-fights-vol2.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03088 --> **Cobbett's Weekly Political Register, Vol. XI (1807), with Nelson's letter to Simon Taylor** — William Cobbett (ed.), edition London, 1807. [Source](<https://archive.org/details/cobbettspolitica11cobb>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: cobbett-political-register-vol11-1807.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03089 --> **The Life of Admiral Lord Nelson, K.B., from His Lordship's Manuscripts, Vol. II** — James Stanier Clarke and John M'Arthur, edition London, 1809. [Source](<https://archive.org/details/in.ernet.dli.2015.181499>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: clarke-macarthur-1809-life-vol2.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03090 --> **Correspondance de Napoléon Ier, Tome IV** — Napoléon Ier, edition Paris: Plon, 1860. [Source](<https://archive.org/details/correspondancede04napouoft>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: napoleon-correspondance-vol4-1858.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03091 --> **Correspondance de Napoléon Ier, Tome XI** — Napoléon Ier, edition Paris: Plon, 1862. [Source](<https://archive.org/details/correspondancede11napouoft>). Shelf: [Horatio Nelson](<../../figures/horatio-nelson.md>).
+    - Shelf file: napoleon-correspondance-vol11-1862.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: Internet Archive scan/OCR of an edition published before 1931; public domain by age (shelf note nelson-seed/SOURCES.md)
+- <!-- record:03092 --> **Entscheidung im politischen Säuberungsverfahren gegen Leni Riefenstahl, Spruchkammer Freiburg, 16 December 1949 (certified copy 10 January 1950)** — Badisches Staatskommissariat für politische Säuberung, Spruchkammer Freiburg, edition Staatsbibliothek zu Berlin, Nachl. 590, 493, Mp. 32, Bl. 1–3; OCR transcript. [Source](<https://resolver.staatsbibliothek-berlin.de/SBB000387FD00000000>). Shelf: [Leni Riefenstahl](<../../figures/leni-riefenstahl.md>).
+    - Shelf file: ocr-transcript.txt.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: CC0 1.0 as marked by the Staatsbibliothek zu Berlin; official decision (amtliches Werk)
+- <!-- record:03093 --> **Signal Corps shot card 111-ADC-8542: The Nazi Plan (Triumph of the Will, excerpt)** — U.S. Army Signal Corps, edition National Archives RG 111; shot card PDF. Shelf: [Leni Riefenstahl](<../../figures/leni-riefenstahl.md>).
+    - Shelf file: 111-ADC-8542-shot-card.pdf.
+    - No refetch URL. This entry is a catalog citation.
+    - Rights basis: U.S. federal government record; public domain

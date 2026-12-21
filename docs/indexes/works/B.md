@@ -4,6 +4,10 @@
 
 - <!-- record:01716 --> **Le recenti scoperte sulla malaria esposte in forma popolare** — 1899, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/ronald-ross/6d2103e462aeec27.txt>) [Source](<https://archive.org/details/b24399905>).
 
+## Badisches Staatskommissariat für politische Säuberung, Spruchkammer Freiburg
+
+- <!-- record:03092 --> **Entscheidung im politischen Säuberungsverfahren gegen Leni Riefenstahl, Spruchkammer Freiburg, 16 December 1949 (certified copy 10 January 1950)** — public-domain, [Leni Riefenstahl](<../../figures/leni-riefenstahl.md>). [Source](<https://resolver.staatsbibliothek-berlin.de/SBB000387FD00000000>).
+
 ## Benjamin Franklin
 
 - <!-- record:00573 --> **Autobiography of Benjamin Franklin** — public-domain, [Benjamin Franklin](<../../figures/benjamin-franklin.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/benjamin-franklin/c5be0e49f68f0876.txt>) [Source](<https://www.gutenberg.org/ebooks/20203>).
@@ -45,6 +49,7 @@
 
 ## Bertrand Russell (working likeness)
 
+- <!-- record:03097 --> **Among the Machines: Six Lectures in Reply to Nietzsche's Zarathustra Among the Machines** — 2026-12-21, house-original, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read writing](<../../house-writings/bertrand-russell/russell-essays/zarathustra-reactions.md>).
 - <!-- record:02346 --> **Barbara in the Machine** — 2026-12-03, house-original, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read writing](<../../house-writings/bertrand-russell/feynman-looking-inside-work/russell-essays/2026-12-03-barbara-in-the-machine.md>).
 - <!-- record:02528 --> **Chair & Maker Check — Bertrand Russell (Prince of Cups · Raising David Hume)** — 2026-12-12, house-original, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read writing](<../../house-writings/bertrand-russell/hume-seed/CHECK-russell.md>).
 - <!-- record:02791 --> **Cross-reading report (errata style), 5 December 2026** — 2026-12-05, house-original, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read writing](<../../house-writings/bertrand-russell/russell-essays/cross-reading-2026-12-05.md>).

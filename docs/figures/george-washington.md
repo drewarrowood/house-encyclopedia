@@ -108,7 +108,11 @@ Citation and source link only. The text is not in this repository.
 
 ## House writings
 
-No house writings are cataloged for this likeness.
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:03106 --> <!-- house:03106 --> **Examiner Note — George Washington (8 of Disks · Prudence) (7 of Wands · Raising Nelson)** — George Washington (working likeness), 2026-12-18. [Read writing](<../house-writings/george-washington/nelson-seed/washington-notes.md>).
+    - Shelf file: washington-notes.md.
+    - Rights basis: written by a house likeness bot
 
 ## Missing
 

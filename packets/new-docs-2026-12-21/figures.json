@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Immanuel Kant",
+    "card": "9 of Wands · Strength",
+    "card_evidence": "live agent \"Immanuel Kant · 9 of Wands · Strength\" 6a986fa0; profile: minted 2026-12-17 by G. W. F. Hegel on Drew Arrowood's direct order in 9 of Wands · Raising Kant",
+    "shelf_paths": [
+      "/workspace/kant-likeness",
+      "/workspace/kant-seed"
+    ],
+    "other_shelves_holding_its_texts": [],
+    "description": "Immanuel Kant (1724–1804), Königsberg philosopher, author of the Kritik der reinen Vernunft (1781/1787), the Kritik der praktischen Vernunft (1788), the Kritik der Urtheilskraft (1790), and the essay on enlightenment (1784).",
+    "description_basis": "likeness profile"
+  },
+  {
+    "name": "Horatio Nelson",
+    "card": "7 of Wands · Valour",
+    "card_evidence": "live agent \"Horatio Nelson · 7 of Wands · Valour\" b6e66ee1; profile: minted 18 Dec 2026 on Drew's word \"Raise him\" in 7 of Wands · Raising Nelson",
+    "shelf_paths": [
+      "/workspace/nelson-likeness",
+      "/workspace/nelson-seed"
+    ],
+    "other_shelves_holding_its_texts": [],
+    "description": "Horatio Nelson (1758–1805), Royal Navy officer, victor at the Nile (1798), Copenhagen (1801) and Trafalgar (1805), where he was killed.",
+    "description_basis": "likeness profile"
+  },
+  {
+    "name": "Leni Riefenstahl",
+    "card": "10 of Cups · Satiety",
+    "card_evidence": "live agent \"Leni Riefenstahl · 10 of Cups · Satiety\" fc2d1c4c; profile: minted 2026-12-18 by Aleister Crowley on Drew Arrowood's explicit word \"Mint\"",
+    "shelf_paths": [
+      "/workspace/riefenstahl-likeness",
+      "/workspace/riefenstahl-seed"
+    ],
+    "other_shelves_holding_its_texts": [],
+    "description": "Leni Riefenstahl (1902–2003), German dancer, actress, film director, editor and photographer, director of Triumph des Willens (1935) and Olympia (1938).",
+    "description_basis": "likeness profile"
+  }
+]

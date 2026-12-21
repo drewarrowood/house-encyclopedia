@@ -90,12 +90,15 @@ nav:
       - "Hannah Arendt": figures/hannah-arendt.md
       - "Henry Ford": figures/henry-ford.md
       - "Henry Morton Stanley": figures/henry-morton-stanley.md
+      - "Horatio Nelson": figures/horatio-nelson.md
+      - "Immanuel Kant": figures/immanuel-kant.md
       - "Isaac Newton": figures/isaac-newton.md
       - "J. Edgar Hoover": figures/j-edgar-hoover.md
       - "John von Neumann": figures/john-von-neumann.md
       - "Karl Marx": figures/karl-marx.md
       - "Kary Mullis": figures/kary-mullis.md
       - "Kurt Gödel": figures/kurt-godel.md
+      - "Leni Riefenstahl": figures/leni-riefenstahl.md
       - "Leon Trotsky": figures/leon-trotsky.md
       - "Lou Andreas-Salomé": figures/lou-andreas-salome.md
       - "Ludwig Wittgenstein": figures/ludwig-wittgenstein.md
@@ -147,6 +150,7 @@ nav:
       - "R": indexes/works/R.md
       - "S": indexes/works/S.md
       - "T": indexes/works/T.md
+      - "U": indexes/works/U.md
       - "V": indexes/works/V.md
       - "W": indexes/works/W.md
       - "Unknown": indexes/works/other.md

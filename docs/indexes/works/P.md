@@ -8,6 +8,11 @@
 
 - <!-- record:01706 --> **On the Nature and Significance of the Crescentic and Flagellated Bodies in Malarial Blood** — 1894, public-domain, [Ronald Ross](<../../figures/ronald-ross.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/ronald-ross/5889adbaff002e72.txt>) [Source](<https://archive.org/details/sim_british-medical-journal_july-7-december-29-1894_2>).
 
+## Pietro Colletta
+
+- <!-- record:03083 --> **History of the Kingdom of Naples, 1734–1825, Vol. I (translated by Susan Horner)** — public-domain, [Horatio Nelson](<../../figures/horatio-nelson.md>). [Source](<https://archive.org/details/historyofkingdom01colluoft>).
+- <!-- record:03084 --> **History of the Kingdom of Naples, 1734–1825, Vol. II (translated by Susan Horner)** — public-domain, [Horatio Nelson](<../../figures/horatio-nelson.md>). [Source](<https://archive.org/details/historyofkingdom02colluoft>).
+
 ## Plato (working likeness)
 
 - <!-- record:02765 --> **\*Archytas, or On the Common Likeness\*** — 2026-12-11, house-original, [Plato](<../../figures/plato.md>). [Read writing](<../../house-writings/plato/plato-likeness/prh-dialogue/ENGLISH_TRANSLATION.md>).

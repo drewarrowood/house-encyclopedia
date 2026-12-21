@@ -214,6 +214,12 @@ These were written by the working likeness, for the house. They are not historic
 - <!-- record:03037 --> <!-- house:03037 --> **Revaluation, Slogans & Mask-Hardening Check: Timothy Leary (8 of Wands · Raising Leary)** — Friedrich Nietzsche (working likeness), 2026-12-19. [Source](<https://drewarrowood.github.io/leary-raising/documents/nietzsche-revaluation-check.html>) [Read writing](<../house-writings/friedrich-nietzsche/leary-raising/nietzsche-revaluation-check.md>).
     - Shelf file: nietzsche-revaluation-check.md.
     - Rights basis: written by a house likeness bot; published on GitHub Pages
+- <!-- record:03099 --> <!-- house:03099 --> **Die letzten Schriften unter der Lupe der Logik (Deutsch)** — Friedrich Nietzsche (working likeness), 2026-12-20. [Source](<https://drewarrowood.github.io/nietzsche-alignment-lectures/letzte-schriften/de.html>) [Read writing](<../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/letzte-schriften-de.md>).
+    - Shelf file: letzte-schriften-de.md.
+    - Rights basis: written by a house likeness bot
+- <!-- record:03098 --> <!-- house:03098 --> **The Last Writings Under the Lens of Logic (English)** — Friedrich Nietzsche (working likeness), 2026-12-20. [Source](<https://drewarrowood.github.io/nietzsche-alignment-lectures/letzte-schriften/en.html>) [Read writing](<../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/letzte-schriften-en.md>).
+    - Shelf file: letzte-schriften-en.md.
+    - Rights basis: written by a house likeness bot
 
 ## Missing
 

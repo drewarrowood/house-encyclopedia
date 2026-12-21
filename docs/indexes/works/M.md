@@ -88,6 +88,7 @@
 ## Marcus Tullius Cicero (working likeness)
 
 - <!-- record:02297 --> **Academica Basileensia** — 2026-12-12, house-original, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read writing](<../../house-writings/marcus-tullius-cicero/cicero-plato-response/essay-en.md>).
+- <!-- record:03100 --> **Consultation: Marcus Tullius Cicero on the Republican century and its communications** — 2026-12-20, house-original, [Marcus Tullius Cicero](<../../figures/marcus-tullius-cicero.md>). [Read writing](<../../house-writings/marcus-tullius-cicero/roman-century-comms/cicero-doctrine.md>).
 
 ## Marie Curie
 

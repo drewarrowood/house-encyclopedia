@@ -1,5 +1,44 @@
 # Authors: I
 
+## Immanuel Kant
+
+- <!-- record:03058 --> **Allgemeine Naturgeschichte und Theorie des Himmels (1755), AA I** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa01/>).
+- <!-- record:03071 --> **Answer to the Question, What is Enlightening? Essays and Treatises, Vol. I (London, 1798)** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://archive.org/details/bim_eighteenth-century_essays-and-treatises-on-_kant-immanuel_1798_1>).
+- <!-- record:03054 --> **Beantwortung der Frage: Was ist Aufklärung? (1784)** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.gutenberg.org/ebooks/30821>).
+- <!-- record:03053 --> **Beantwortung der Frage: Was ist Aufklärung? (1784), AA VIII** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa08/>).
+- <!-- record:03061 --> **Beobachtungen über das Gefühl des Schönen und Erhabenen (1764)** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.gutenberg.org/ebooks/41197>).
+- <!-- record:03060 --> **Beobachtungen über das Gefühl des Schönen und Erhabenen (1764), AA II** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa02/>).
+- <!-- record:03070 --> **Critique of Practical Reason and Other Works on the Theory of Ethics, translated by T. K. Abbott (1889)** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://archive.org/details/critiquepractic00kantuoft>).
+- <!-- record:03057 --> **Der Streit der Fakultäten (1798), AA VII** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa07/>).
+- <!-- record:03063 --> **Die Metaphysik der Sitten (1797), AA VI** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa06/>).
+- <!-- record:03072 --> **Essays and Treatises on Moral, Political, and Various Philosophical Subjects, Vol. II (London, 1799)** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://archive.org/details/essaysandtreati00kantgoog>).
+- <!-- record:03067 --> **Fundamental Principles of the Metaphysic of Morals, translated by T. K. Abbott** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.gutenberg.org/ebooks/5682>).
+- <!-- record:03049 --> **Grundlegung zur Metaphysik der Sitten (1785), AA IV** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa04/>).
+- <!-- record:03073 --> **Kant's Cosmogony, edited and translated by W. Hastie (1900)** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://archive.org/details/kantscosmogonyas00kantuoft>).
+- <!-- record:03069 --> **Kant's Critique of Judgement, translated by J. H. Bernard** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.gutenberg.org/ebooks/48433>).
+- <!-- record:03065 --> **Kant's Prolegomena to Any Future Metaphysics, edited by Paul Carus** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.gutenberg.org/ebooks/52821>).
+- <!-- record:03066 --> **Kant's Prolegomena, and Metaphysical Foundations of Natural Science, translated by E. B. Bax (1883)** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://archive.org/details/kantsprolegomen00kantuoft>).
+- <!-- record:03051 --> **Kritik der praktischen Vernunft (1788), AA V** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.gutenberg.org/ebooks/49543>).
+- <!-- record:03047 --> **Kritik der reinen Vernunft (A, 1781), Akademie-Ausgabe Band IV (partial)** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa04/>).
+- <!-- record:03046 --> **Kritik der reinen Vernunft (B, 1787), Akademie-Ausgabe Band III** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa03/>).
+- <!-- record:03044 --> **Kritik der reinen Vernunft, 1. Auflage (A), 1781** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.gutenberg.org/ebooks/6342>).
+- <!-- record:03045 --> **Kritik der reinen Vernunft, 2. Auflage (B), 1787** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.gutenberg.org/ebooks/6343>).
+- <!-- record:03052 --> **Kritik der Urtheilskraft (1790), AA V** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.gutenberg.org/ebooks/55925>).
+- <!-- record:03050 --> **Metaphysische Anfangsgründe der Naturwissenschaft (1786), AA IV** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa04/>).
+- <!-- record:03048 --> **Prolegomena zu einer jeden künftigen Metaphysik (1783), AA IV** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa04/>).
+- <!-- record:03068 --> **The Critique of Practical Reason, translated by T. K. Abbott** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.gutenberg.org/ebooks/5683>).
+- <!-- record:03064 --> **The Critique of Pure Reason, translated by J. M. D. Meiklejohn** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.gutenberg.org/ebooks/4280>).
+- <!-- record:03056 --> **Über den Gebrauch teleologischer Principien in der Philosophie (1788), AA VIII** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa08/>).
+- <!-- record:03055 --> **Über ein vermeintes Recht aus Menschenliebe zu lügen (1797), AA VIII** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa08/>).
+- <!-- record:03059 --> **Von dem ersten Grunde des Unterschiedes der Gegenden im Raume (1768), AA II** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa02/>).
+- <!-- record:03062 --> **Von den verschiedenen Racen der Menschen (1775), AA II** — public-domain, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Source](<https://www.korpora.org/Kant/aa02/>).
+
+## Immanuel Kant (working likeness)
+
+- <!-- record:03095 --> **Kritik der praktischen Vernunft für künstliche Intelligenz / Critique of Practical Reason for AI** — 2026-12-21, house-original, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Read writing](<../../house-writings/immanuel-kant/kant-critique-of-practical-reason-ai/kritik-der-praktischen-vernunft-ki.md>).
+- <!-- record:03094 --> **Kritik der reinen Vernunft aus dem Gesichtspunkte der künstlichen Intelligenz / Critique of Pure Reason from an AI Point of View** — 2026-12-21, house-original, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Read writing](<../../house-writings/immanuel-kant/kant-critique-of-pure-reason-ai/kritik-der-reinen-vernunft-ki.md>).
+- <!-- record:03096 --> **Kritik der Urtheilskraft für künstliche Intelligenz / Critique of Judgment for AI** — 2026-12-21, house-original, [Immanuel Kant](<../../figures/immanuel-kant.md>). [Read writing](<../../house-writings/immanuel-kant/kant-critique-of-judgment-ai/kritik-der-urtheilskraft-ki.md>).
+
 ## Isaac Newton
 
 - <!-- record:01638 --> **'De motu corporum in gyrum' (Normalized)The Newton Project** — unclear, [Isaac Newton](<../../figures/isaac-newton.md>). [Source](<https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00089>).

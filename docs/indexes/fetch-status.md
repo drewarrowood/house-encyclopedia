@@ -2,7 +2,7 @@
 
 Public-domain records only. Copyrighted and unclear texts are never fetched.
 
-Public-domain records: 1072.
+Public-domain records: 1122.
 
 Stored in the repository: 856.
 
@@ -18,6 +18,7 @@ The file header on each stored text records the catalog hash, the fetched hash, 
 - skipped_no_url: 113
 - skipped_oversize: 6
 - stored: 856
+- unreported: 50
 
 ## Not stored
 
@@ -239,3 +240,53 @@ These public-domain records remain citations. The note is the fetcher's reason.
 - **Rapport des commissaires chargés par le roi de l'examen du magnétisme animal (1784)** (Franz Mesmer). No refetch URL. Catalog citation only.
 - **Rapport des commissaires chargés par le roi de l'examen du magnétisme animal (1784), BIU Santé copy** (Franz Mesmer). No refetch URL. Catalog citation only.
 - **Rapport des commissaires de la Société royale de médecine nommés par le roi pour faire l'examen du magnétisme animal (1784)** (Franz Mesmer). No refetch URL. Catalog citation only.
+- **Kritik der reinen Vernunft, 1. Auflage (A), 1781** (Immanuel Kant). unreported
+- **Kritik der reinen Vernunft, 2. Auflage (B), 1787** (Immanuel Kant). unreported
+- **Kritik der reinen Vernunft (B, 1787), Akademie-Ausgabe Band III** (Immanuel Kant). unreported
+- **Kritik der reinen Vernunft (A, 1781), Akademie-Ausgabe Band IV (partial)** (Immanuel Kant). unreported
+- **Prolegomena zu einer jeden künftigen Metaphysik (1783), AA IV** (Immanuel Kant). unreported
+- **Grundlegung zur Metaphysik der Sitten (1785), AA IV** (Immanuel Kant). unreported
+- **Metaphysische Anfangsgründe der Naturwissenschaft (1786), AA IV** (Immanuel Kant). unreported
+- **Kritik der praktischen Vernunft (1788), AA V** (Immanuel Kant). unreported
+- **Kritik der Urtheilskraft (1790), AA V** (Immanuel Kant). unreported
+- **Beantwortung der Frage: Was ist Aufklärung? (1784), AA VIII** (Immanuel Kant). unreported
+- **Beantwortung der Frage: Was ist Aufklärung? (1784)** (Immanuel Kant). unreported
+- **Über ein vermeintes Recht aus Menschenliebe zu lügen (1797), AA VIII** (Immanuel Kant). unreported
+- **Über den Gebrauch teleologischer Principien in der Philosophie (1788), AA VIII** (Immanuel Kant). unreported
+- **Der Streit der Fakultäten (1798), AA VII** (Immanuel Kant). unreported
+- **Allgemeine Naturgeschichte und Theorie des Himmels (1755), AA I** (Immanuel Kant). unreported
+- **Von dem ersten Grunde des Unterschiedes der Gegenden im Raume (1768), AA II** (Immanuel Kant). unreported
+- **Beobachtungen über das Gefühl des Schönen und Erhabenen (1764), AA II** (Immanuel Kant). unreported
+- **Beobachtungen über das Gefühl des Schönen und Erhabenen (1764)** (Immanuel Kant). unreported
+- **Von den verschiedenen Racen der Menschen (1775), AA II** (Immanuel Kant). unreported
+- **Die Metaphysik der Sitten (1797), AA VI** (Immanuel Kant). unreported
+- **The Critique of Pure Reason, translated by J. M. D. Meiklejohn** (Immanuel Kant). unreported
+- **Kant's Prolegomena to Any Future Metaphysics, edited by Paul Carus** (Immanuel Kant). unreported
+- **Kant's Prolegomena, and Metaphysical Foundations of Natural Science, translated by E. B. Bax (1883)** (Immanuel Kant). unreported
+- **Fundamental Principles of the Metaphysic of Morals, translated by T. K. Abbott** (Immanuel Kant). unreported
+- **The Critique of Practical Reason, translated by T. K. Abbott** (Immanuel Kant). unreported
+- **Kant's Critique of Judgement, translated by J. H. Bernard** (Immanuel Kant). unreported
+- **Critique of Practical Reason and Other Works on the Theory of Ethics, translated by T. K. Abbott (1889)** (Immanuel Kant). unreported
+- **Answer to the Question, What is Enlightening? Essays and Treatises, Vol. I (London, 1798)** (Immanuel Kant). unreported
+- **Essays and Treatises on Moral, Political, and Various Philosophical Subjects, Vol. II (London, 1799)** (Immanuel Kant). unreported
+- **Kant's Cosmogony, edited and translated by W. Hastie (1900)** (Immanuel Kant). unreported
+- **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. I (1777–1794)** (Horatio Nelson). unreported
+- **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. II (1795–1797)** (Horatio Nelson). unreported
+- **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. III (1798–1799)** (Horatio Nelson). unreported
+- **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. IV (1799–1801)** (Horatio Nelson). unreported
+- **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. V (1802–1804)** (Horatio Nelson). unreported
+- **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. VI (1804–1805)** (Horatio Nelson). unreported
+- **The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, Vol. VII (1805, Trafalgar)** (Horatio Nelson). unreported
+- **Authentic Narrative of the Death of Lord Nelson** (Horatio Nelson). unreported
+- **The Life of Nelson** (Horatio Nelson). unreported
+- **History of the Kingdom of Naples, 1734–1825, Vol. I (translated by Susan Horner)** (Horatio Nelson). unreported
+- **History of the Kingdom of Naples, 1734–1825, Vol. II (translated by Susan Horner)** (Horatio Nelson). unreported
+- **Saggio storico sulla rivoluzione di Napoli (seconda edizione, 1806)** (Horatio Nelson). unreported
+- **Vindication of his Conduct ... in the Bay of Naples, in the Summer of 1799** (Horatio Nelson). unreported
+- **Logs of the Great Sea Fights, 1794–1805, Vol. II** (Horatio Nelson). unreported
+- **Cobbett's Weekly Political Register, Vol. XI (1807), with Nelson's letter to Simon Taylor** (Horatio Nelson). unreported
+- **The Life of Admiral Lord Nelson, K.B., from His Lordship's Manuscripts, Vol. II** (Horatio Nelson). unreported
+- **Correspondance de Napoléon Ier, Tome IV** (Horatio Nelson). unreported
+- **Correspondance de Napoléon Ier, Tome XI** (Horatio Nelson). unreported
+- **Entscheidung im politischen Säuberungsverfahren gegen Leni Riefenstahl, Spruchkammer Freiburg, 16 December 1949 (certified copy 10 January 1950)** (Leni Riefenstahl). unreported
+- **Signal Corps shot card 111-ADC-8542: The Nazi Plan (Triumph of the Will, excerpt)** (Leni Riefenstahl). unreported

@@ -100,6 +100,10 @@
 - <!-- record:02008 --> **Correspondence of Wagner and Liszt, vol. 1** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/76e100c0ddca3ceb.txt>) [Source](<https://www.gutenberg.org/ebooks/3835>).
 - <!-- record:01988 --> **Correspondence of Wagner and Liszt, vol. 2** — public-domain, [Richard Wagner](<../../figures/richard-wagner.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/richard-wagner/2ac678969c26862d.txt>) [Source](<https://www.gutenberg.org/ebooks/4234>).
 
+## Robert Southey
+
+- <!-- record:03082 --> **The Life of Nelson** — public-domain, [Horatio Nelson](<../../figures/horatio-nelson.md>). [Source](<https://www.gutenberg.org/ebooks/947>).
+
 ## Ronald Ross (working likeness)
 
 - <!-- record:02778 --> **A contribution to the mathematical theory of epidemics** — 2026-12-07, house-original, [Ronald Ross](<../../figures/ronald-ross.md>). [Read writing](<../../house-writings/ronald-ross/ross-seed/reading/math-epi/kermack-mckendrick-1927.md>).

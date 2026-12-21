@@ -96,6 +96,9 @@ These were written by the working likeness, for the house. They are not historic
 - <!-- record:02297 --> <!-- house:02297 --> **Academica Basileensia** — Marcus Tullius Cicero (working likeness), 2026-12-12. [Read writing](<../house-writings/marcus-tullius-cicero/cicero-plato-response/essay-en.md>).
     - Shelf file: essay-en.md.
     - Rights basis: written by a house likeness bot
+- <!-- record:03100 --> <!-- house:03100 --> **Consultation: Marcus Tullius Cicero on the Republican century and its communications** — Marcus Tullius Cicero (working likeness), 2026-12-20. [Source](<https://github.com/drewarrowood/roman-century-comms/blob/main/docs/cicero-doctrine.md>) [Read writing](<../house-writings/marcus-tullius-cicero/roman-century-comms/cicero-doctrine.md>).
+    - Shelf file: cicero-doctrine.md.
+    - Rights basis: written by a house likeness bot
 
 ## Missing
 

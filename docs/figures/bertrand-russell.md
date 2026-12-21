@@ -330,6 +330,9 @@ These were written by the working likeness, for the house. They are not historic
 - <!-- record:02805 --> <!-- house:02805 --> **Plato Is a Friend: Four Lectures in Reply to Nietzsche** — Bertrand Russell (working likeness), 2026-12-12. [Read writing](<../house-writings/bertrand-russell/russell-plato-amicus/plato-amicus-lectures.md>).
     - Shelf file: plato-amicus-lectures.md.
     - Rights basis: written by a house likeness bot
+- <!-- record:03097 --> <!-- house:03097 --> **Among the Machines: Six Lectures in Reply to Nietzsche's Zarathustra Among the Machines** — Bertrand Russell (working likeness), 2026-12-21. [Source](<https://drewarrowood.github.io/russell-essays/zarathustra-reactions/>) [Read writing](<../house-writings/bertrand-russell/russell-essays/zarathustra-reactions.md>).
+    - Shelf file: russell-zarathustra-reactions.fixed.md.
+    - Rights basis: written by a house likeness bot
 
 ## Missing
 

@@ -1,5 +1,9 @@
 # Authors: V
 
+## Vincenzo Cuoco
+
+- <!-- record:03085 --> **Saggio storico sulla rivoluzione di Napoli (seconda edizione, 1806)** — public-domain, [Horatio Nelson](<../../figures/horatio-nelson.md>). [Source](<https://archive.org/details/saggiostoricosul00cuoc>).
+
 ## Voltaire
 
 - <!-- record:02941 --> **Traité sur la tolérance (1763), ch. XIV: Si l’intolérance a été enseignée par Jésus-Christ ?** — 1763, public-domain, [Voltaire](<../../figures/voltaire.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/voltaire/2d99f2819dfd3a17.txt>).

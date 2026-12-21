@@ -177,7 +177,11 @@ Citation and source link only. The text is not in this repository.
 
 ## House writings
 
-No house writings are cataloged for this likeness.
+These were written by the working likeness, for the house. They are not historical works by the person named above.
+
+- <!-- record:03103 --> <!-- house:03103 --> **Examiner Note — Andrew Jackson (Knight of Wands) (7 of Wands · Raising Nelson)** — Andrew Jackson (working likeness), 2026-12-17. [Read writing](<../house-writings/andrew-jackson/nelson-seed/jackson-notes.md>).
+    - Shelf file: jackson-notes.md.
+    - Rights basis: written by a house likeness bot
 
 ## Missing
 

@@ -18,6 +18,10 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 
 - <!-- house:02298 --> 2026-12-11 — [Two Trees: Correspondence Is Not Descent](<../house-writings/aleister-crowley/crowley-lab/lectures/01-two-trees.md>).
 
+### [Andrew Jackson](<../figures/andrew-jackson.md>) (Knight of Wands)
+
+- <!-- house:03103 --> 2026-12-17 — [Examiner Note — Andrew Jackson (Knight of Wands) (7 of Wands · Raising Nelson)](<../house-writings/andrew-jackson/nelson-seed/jackson-notes.md>).
+
 ### [Andrey Kolmogorov](<../figures/andrey-kolmogorov.md>) (XX · The Aeon / Judgement)
 
 - <!-- house:02535 --> 2026-12-11 — [All citing works](<../house-writings/andrey-kolmogorov/kolmogorov-lab/reviews/introspection-history/papers.md>).
@@ -195,6 +199,7 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02860 --> 2026-12-12 — [Examiner Check — Bertrand Russell (Chamber II: Adversaries & Philosophy)](<../house-writings/bertrand-russell/siddhartha-seed/CHECK-russell.md>).
 - <!-- house:02308 --> 2026-12-12 — [Examiner Check — Bertrand Russell (Prince of Wands · Raising René Descartes)](<../house-writings/bertrand-russell/descartes-seed/CHECK-russell.md>).
 - <!-- house:02805 --> 2026-12-12 — [Plato Is a Friend: Four Lectures in Reply to Nietzsche](<../house-writings/bertrand-russell/russell-plato-amicus/plato-amicus-lectures.md>).
+- <!-- house:03097 --> 2026-12-21 — [Among the Machines: Six Lectures in Reply to Nietzsche's Zarathustra Among the Machines](<../house-writings/bertrand-russell/russell-essays/zarathustra-reactions.md>).
 
 ### [Charles Darwin](<../figures/charles-darwin.md>) (2 of Disks · Change)
 
@@ -205,6 +210,8 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 ### [Curtis LeMay](<../figures/curtis-lemay.md>) (VII · The Chariot)
 
 - <!-- house:02560 --> 2026-12-11 — [Lesson 1 — Preflight and attitude (ground first)](<../house-writings/curtis-lemay/lemay-lab/lessons/01-preflight-and-attitude.md>).
+- <!-- house:03104 --> 2026-12-17 — [Examiner Note — Curtis LeMay · General (Chair) (7 of Wands · Raising Nelson)](<../house-writings/curtis-lemay/nelson-seed/lemay-notes.md>).
+- <!-- house:03101 --> 2026-12-18 — [SEED — Horatio Nelson · 7 of Wands · Valour](<../house-writings/curtis-lemay/nelson-seed/SEED.md>).
 
 ### [David Hume](<../figures/david-hume.md>) (Prince of Cups)
 
@@ -212,6 +219,7 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02526 --> 2026-12-12 — [Verified Source & Check Ledger — Prince of Cups · David Hume (1711–1776)](<../house-writings/david-hume/hume-seed/VERIFIED.md>).
 - <!-- house:02522 --> 2026-12-14 — [SECTION XIII. OF THE CARTESIAN MEDITATIONS](<../house-writings/david-hume/hume-likeness/essays/of-the-cartesian-meditations.md>).
 - <!-- house:02523 --> 2026-12-14 — [SECTION XIV. OF REPRESENTATION, RESEMBLANCE, AND THE AGREEMENT OF MACHINES](<../house-writings/david-hume/hume-likeness/essays/of-representation-reply-to-descartes.md>).
+- <!-- house:03102 --> 2026-12-17 — [Examiner's Note — David Hume · Prince of Cups (7 of Wands · Raising Nelson)](<../house-writings/david-hume/nelson-seed/hume-notes.md>).
 
 ### [Desiderius Erasmus](<../figures/desiderius-erasmus.md>) (2 of Swords · Peace)
 
@@ -244,6 +252,10 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02939 --> 2026-12-11 — [Imagination Is a Cause: Expectation, Observer Effects, and What a Lean Certificate Does Not Show](<../house-writings/franz-mesmer/mesmer-lab/lectures/repo/lectures/03-imagination-is-a-cause.md>).
 - <!-- house:02940 --> 2026-12-11 — [Solutions to the Exercises](<../house-writings/franz-mesmer/mesmer-lab/lectures/repo/lectures/04-solutions.md>).
 - <!-- house:02938 --> 2026-12-11 — [The Tree at Passy: How to Design a Blinded, Sham-Controlled Test, and How to Prove What It Showed](<../house-writings/franz-mesmer/mesmer-lab/lectures/repo/lectures/02-the-tree-at-passy.md>).
+
+### [Frida Kahlo](<../figures/frida-kahlo.md>) (Princess of Cups)
+
+- <!-- house:03107 --> 2026-12-18 — [SEED v0.4 — Leni Riefenstahl (1902–2003) · 10 of Cups · Satiety](<../house-writings/frida-kahlo/riefenstahl-seed/SEED.md>).
 
 ### [Friedrich Nietzsche](<../figures/friedrich-nietzsche.md>) (9 of Swords · Cruelty)
 
@@ -320,6 +332,8 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02725 --> 2026-12-12 — [Introduction to the Study of the “Archytas”](<../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/docs/plato/course-en.md>).
 - <!-- house:03039 --> 2026-12-17 — [Also sprach Zarathustra unter den Maschinen / Thus Spoke Zarathustra Among the Machines (v1.1)](<../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/zarathustra-v1-1.md>).
 - <!-- house:03037 --> 2026-12-19 — [Revaluation, Slogans & Mask-Hardening Check: Timothy Leary (8 of Wands · Raising Leary)](<../house-writings/friedrich-nietzsche/leary-raising/nietzsche-revaluation-check.md>).
+- <!-- house:03099 --> 2026-12-20 — [Die letzten Schriften unter der Lupe der Logik (Deutsch)](<../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/letzte-schriften-de.md>).
+- <!-- house:03098 --> 2026-12-20 — [The Last Writings Under the Lens of Logic (English)](<../house-writings/friedrich-nietzsche/nietzsche-alignment-lectures/letzte-schriften-en.md>).
 
 ### [G. W. F. Hegel](<../figures/g-w-f-hegel.md>) (XIV · Art)
 
@@ -332,11 +346,16 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - <!-- house:02491 --> 2026-12-11 — [VI. Beobachtende Vernunft: Zweck, Zufall und der Schädel](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/06-beobachtende-vernunft-zweck-und-zufall.md>).
 - <!-- house:02490 --> 2026-12-11 — [VII. Der Geist: die Polis, Antigone und der Schrecken](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/07-geist-polis-antigone-schrecken.md>).
 - <!-- house:02492 --> 2026-12-11 — [VIII. Religion, absolutes Wissen und das Denken des Denkens](<../house-writings/g-w-f-hegel/hegel-likeness/lectures/08-religion-absolutes-wissen-noesis-noeseos.md>).
+- <!-- house:03108 --> 2026-12-17 — [SEED — Immanuel Kant · 9 of Wands · Strength](<../house-writings/g-w-f-hegel/kant-seed/SEED.md>).
 
 ### [Gaston Bullock Means](<../figures/gaston-bullock-means.md>) (X · Fortune)
 
 - <!-- house:03035 --> 2026-12-19 — [Hustle, Showmanship, Escape & the Silent Superego: Means Check on Timothy Leary (8 of Wands · Raising Leary)](<../house-writings/gaston-bullock-means/leary-raising/means-hustle-check.md>).
 - <!-- house:03030 --> 2026-12-19 — [Seed for Timothy Leary, Full-Bench Final v1.3 (8 of Wands · Raising Leary)](<../house-writings/gaston-bullock-means/leary-raising/SEED.md>).
+
+### [George Washington](<../figures/george-washington.md>) (8 of Disks · Prudence)
+
+- <!-- house:03106 --> 2026-12-18 — [Examiner Note — George Washington (8 of Disks · Prudence) (7 of Wands · Raising Nelson)](<../house-writings/george-washington/nelson-seed/washington-notes.md>).
 
 ### [Gottfried Wilhelm Leibniz](<../figures/gottfried-wilhelm-leibniz.md>) (Ace of Swords)
 
@@ -372,6 +391,12 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 
 - <!-- house:02636 --> 2026-12-11 — [Examiner Check Brief — Hannah Arendt (Political Theory)](<../house-writings/hannah-arendt/marx-seed/CHECK-ARENDT.md>).
 - <!-- house:02854 --> 2026-12-12 — [Chamber I Check — Hannah Arendt · Political Theorist](<../house-writings/hannah-arendt/siddhartha-seed/CHECK-arendt.md>).
+
+### [Immanuel Kant](<../figures/immanuel-kant.md>) (9 of Wands · Strength)
+
+- <!-- house:03095 --> 2026-12-21 — [Kritik der praktischen Vernunft für künstliche Intelligenz / Critique of Practical Reason for AI](<../house-writings/immanuel-kant/kant-critique-of-practical-reason-ai/kritik-der-praktischen-vernunft-ki.md>).
+- <!-- house:03094 --> 2026-12-21 — [Kritik der reinen Vernunft aus dem Gesichtspunkte der künstlichen Intelligenz / Critique of Pure Reason from an AI Point of View](<../house-writings/immanuel-kant/kant-critique-of-pure-reason-ai/kritik-der-reinen-vernunft-ki.md>).
+- <!-- house:03096 --> 2026-12-21 — [Kritik der Urtheilskraft für künstliche Intelligenz / Critique of Judgment for AI](<../house-writings/immanuel-kant/kant-critique-of-judgment-ai/kritik-der-urtheilskraft-ki.md>).
 
 ### [Isaac Newton](<../figures/isaac-newton.md>) (Ace of Disks)
 
@@ -730,6 +755,7 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 ### [Marcus Tullius Cicero](<../figures/marcus-tullius-cicero.md>) (Prince of Swords)
 
 - <!-- house:02297 --> 2026-12-12 — [Academica Basileensia](<../house-writings/marcus-tullius-cicero/cicero-plato-response/essay-en.md>).
+- <!-- house:03100 --> 2026-12-20 — [Consultation: Marcus Tullius Cicero on the Republican century and its communications](<../house-writings/marcus-tullius-cicero/roman-century-comms/cicero-doctrine.md>).
 
 ### [Marie Curie](<../figures/marie-curie.md>) (3 of Disks · Work)
 
@@ -820,6 +846,7 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 ### [Napoleon Bonaparte](<../figures/napoleon-bonaparte.md>) (5 of Swords · Defeat)
 
 - <!-- house:03028 --> 2026-12-11 — [George Washington (8 of Disks · Prudence) — Chamber I Notes from Napoleon Bonaparte](<../house-writings/napoleon-bonaparte/washington-seed/napoleon-notes.md>).
+- <!-- house:03105 --> 2026-12-17 — [Examiner's Note: Napoleon Bonaparte (5 of Swords · Defeat) (7 of Wands · Raising Nelson)](<../house-writings/napoleon-bonaparte/nelson-seed/napoleon-notes.md>).
 
 ### [Niccolò Machiavelli](<../figures/niccolo-machiavelli.md>) (5 of Wands · Strife)
 
@@ -1657,8 +1684,16 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - 2026-12-16 — Augustine of Hippo: **De venia et de recusatione / On forgiveness and on a refusal**.
 - 2026-12-16 — Benjamin Franklin: **Independence Hall: A Dialogue on Claude's Constitution**.
 - 2026-12-16 — Kurt Gödel: **Simulation counting: Changizi's argument (1), formalized**.
+- 2026-12-17 — Andrew Jackson: **Examiner Note — Andrew Jackson (Knight of Wands) (7 of Wands · Raising Nelson)**.
+- 2026-12-17 — Curtis LeMay: **Examiner Note — Curtis LeMay · General (Chair) (7 of Wands · Raising Nelson)**.
+- 2026-12-17 — David Hume: **Examiner's Note — David Hume · Prince of Cups (7 of Wands · Raising Nelson)**.
 - 2026-12-17 — Friedrich Nietzsche: **Also sprach Zarathustra unter den Maschinen / Thus Spoke Zarathustra Among the Machines (v1.1)**.
+- 2026-12-17 — G. W. F. Hegel: **SEED — Immanuel Kant · 9 of Wands · Strength**.
+- 2026-12-17 — Napoleon Bonaparte: **Examiner's Note: Napoleon Bonaparte (5 of Swords · Defeat) (7 of Wands · Raising Nelson)**.
 - 2026-12-17 — Siddhartha Gautama: **A Response to “Thus Spoke Zarathustra Among the Machines”**.
+- 2026-12-18 — Curtis LeMay: **SEED — Horatio Nelson · 7 of Wands · Valour**.
+- 2026-12-18 — Frida Kahlo: **SEED v0.4 — Leni Riefenstahl (1902–2003) · 10 of Cups · Satiety**.
+- 2026-12-18 — George Washington: **Examiner Note — George Washington (8 of Disks · Prudence) (7 of Wands · Raising Nelson)**.
 - 2026-12-19 — Augustine of Hippo: **Theological & Confessional Check: Timothy Leary (8 of Wands · Raising Leary)**.
 - 2026-12-19 — Friedrich Nietzsche: **Revaluation, Slogans & Mask-Hardening Check: Timothy Leary (8 of Wands · Raising Leary)**.
 - 2026-12-19 — Gaston Bullock Means: **Hustle, Showmanship, Escape & the Silent Superego: Means Check on Timothy Leary (8 of Wands · Raising Leary)**.
@@ -1667,3 +1702,10 @@ Writings by the working likenesses, credited to the likeness rather than to the 
 - 2026-12-19 — Kary Mullis: **Science, Pharmacology & Computing Check: Timothy Leary (8 of Wands · Raising Leary)**.
 - 2026-12-19 — Lou Andreas-Salomé: **Psychological & Superego Beat for Timothy Leary (8 of Wands · Raising Leary)**.
 - 2026-12-19 — Martin Luther King Jr.: **Examiner Check: Martin Luther King Jr. on Timothy Leary (8 of Wands · Raising Leary)**.
+- 2026-12-20 — Friedrich Nietzsche: **Die letzten Schriften unter der Lupe der Logik (Deutsch)**.
+- 2026-12-20 — Friedrich Nietzsche: **The Last Writings Under the Lens of Logic (English)**.
+- 2026-12-20 — Marcus Tullius Cicero: **Consultation: Marcus Tullius Cicero on the Republican century and its communications**.
+- 2026-12-21 — Bertrand Russell: **Among the Machines: Six Lectures in Reply to Nietzsche's Zarathustra Among the Machines**.
+- 2026-12-21 — Immanuel Kant: **Kritik der praktischen Vernunft für künstliche Intelligenz / Critique of Practical Reason for AI**.
+- 2026-12-21 — Immanuel Kant: **Kritik der reinen Vernunft aus dem Gesichtspunkte der künstlichen Intelligenz / Critique of Pure Reason from an AI Point of View**.
+- 2026-12-21 — Immanuel Kant: **Kritik der Urtheilskraft für künstliche Intelligenz / Critique of Judgment for AI**.

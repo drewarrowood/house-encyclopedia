@@ -114,6 +114,14 @@ The house uses the Thoth deck. Majors come first, then the suits in deck order: 
 
 - [Voltaire](<../figures/voltaire.md>). Voltaire (François-Marie Arouet, 1694–1778), French writer and philosopher, author of Candide, the Lettres philosophiques, the Traité sur la tolérance and the Dictionnaire philosophique, and defender of Jean Calas.
 
+### 7 of Wands · Valour {#7-of-wands-valour}
+
+- [Horatio Nelson](<../figures/horatio-nelson.md>). Horatio Nelson (1758–1805), Royal Navy officer, victor at the Nile (1798), Copenhagen (1801) and Trafalgar (1805), where he was killed.
+
+### 9 of Wands · Strength {#9-of-wands-strength}
+
+- [Immanuel Kant](<../figures/immanuel-kant.md>). Immanuel Kant (1724–1804), Königsberg philosopher, author of the Kritik der reinen Vernunft (1781/1787), the Kritik der praktischen Vernunft (1788), the Kritik der Urtheilskraft (1790), and the essay on enlightenment (1784).
+
 ### 10 of Wands · Oppression {#10-of-wands-oppression}
 
 - [Henry Morton Stanley](<../figures/henry-morton-stanley.md>). Henry Morton Stanley (1841–1904), Welsh-born journalist and explorer in Africa, author of How I Found Livingstone and In Darkest Africa.
@@ -155,6 +163,10 @@ The house uses the Thoth deck. Majors come first, then the suits in deck order: 
 ### 9 of Cups · Happiness {#9-of-cups-happiness}
 
 - [Siddhartha Gautama](<../figures/siddhartha-gautama.md>). Siddhartha Gautama (the Buddha, c.5th century BCE), teacher whose discourses are preserved in the early Pali Nikāyas and Vinaya.
+
+### 10 of Cups · Satiety {#10-of-cups-satiety}
+
+- [Leni Riefenstahl](<../figures/leni-riefenstahl.md>). Leni Riefenstahl (1902–2003), German dancer, actress, film director, editor and photographer, director of Triumph des Willens (1935) and Olympia (1938).
 
 ### Knight of Cups {#knight-of-cups}
 

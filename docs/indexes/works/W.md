@@ -4,6 +4,14 @@
 
 - <!-- record:00416 --> **Remarks of the President in Presenting to Madam Curie a Gift of Radium from the American People** — 1921, public-domain, [Marie Curie](<../../figures/marie-curie.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/marie-curie/2da5d1c2ff4f22e6.txt>) [Source](<https://www.gutenberg.org/ebooks/60980>).
 
+## William Beatty
+
+- <!-- record:03081 --> **Authentic Narrative of the Death of Lord Nelson** — public-domain, [Horatio Nelson](<../../figures/horatio-nelson.md>). [Source](<https://www.gutenberg.org/ebooks/15233>).
+
+## William Cobbett (ed.)
+
+- <!-- record:03088 --> **Cobbett's Weekly Political Register, Vol. XI (1807), with Nelson's letter to Simon Taylor** — public-domain, [Horatio Nelson](<../../figures/horatio-nelson.md>). [Source](<https://archive.org/details/cobbettspolitica11cobb>).
+
 ## Wolfgang Amadeus Mozart
 
 - <!-- record:02949 --> **Mozart: The Man and the Artist, as Revealed in His Own Words (compiled by Friedrich Kerst, translated by Henry Edward Krehbiel)** — public-domain, [Wolfgang Amadeus Mozart](<../../figures/wolfgang-amadeus-mozart.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/wolfgang-amadeus-mozart/e5c8ac3914320c99.txt>) [Source](<https://www.gutenberg.org/ebooks/4042>).

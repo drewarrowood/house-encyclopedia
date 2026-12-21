@@ -66,12 +66,13 @@
    "/workspace/jackson-likeness"
   ],
   "source_text_count": 39,
-  "house_writing_count": 0,
-  "text_count": 39,
+  "house_writing_count": 1,
+  "text_count": 40,
   "rights_counts": {
    "unclear": 28,
    "public-domain": 9,
-   "copyrighted": 2
+   "copyrighted": 2,
+   "house-original": 1
   },
   "description": "Andrew Jackson (1767–1845), Tennessee lawyer, planter, general and seventh President of the United States.",
   "other_shelves_holding_its_texts": [],
@@ -246,12 +247,12 @@
    "/workspace/russell-voice"
   ],
   "source_text_count": 38,
-  "house_writing_count": 56,
-  "text_count": 94,
+  "house_writing_count": 57,
+  "text_count": 95,
   "rights_counts": {
    "public-domain": 37,
    "unclear": 1,
-   "house-original": 56
+   "house-original": 57
   },
   "description": "Bertrand Russell (1872–1970), British philosopher, logician and essayist, co-author of Principia Mathematica and author of On Denoting and The Problems of Philosophy.",
   "other_shelves_holding_its_texts": [
@@ -295,10 +296,10 @@
    "/workspace/lemay-lab"
   ],
   "source_text_count": 0,
-  "house_writing_count": 1,
-  "text_count": 1,
+  "house_writing_count": 3,
+  "text_count": 3,
   "rights_counts": {
-   "house-original": 1
+   "house-original": 3
   },
   "description": "Curtis LeMay (1906–1990), United States Air Force general known for bomber command in the Second World War and leadership of Strategic Air Command.",
   "other_shelves_holding_its_texts": [],
@@ -313,12 +314,12 @@
    "/workspace/hume-seed"
   ],
   "source_text_count": 10,
-  "house_writing_count": 4,
-  "text_count": 14,
+  "house_writing_count": 5,
+  "text_count": 15,
   "rights_counts": {
    "public-domain": 9,
    "unclear": 1,
-   "house-original": 4
+   "house-original": 5
   },
   "description": "David Hume (1711–1776), Scottish philosopher, essayist and historian, author of A Treatise of Human Nature, the two Enquiries and The History of England.",
   "other_shelves_holding_its_texts": [],
@@ -416,12 +417,12 @@
    "/workspace/nietzsche-sources"
   ],
   "source_text_count": 7,
-  "house_writing_count": 73,
-  "text_count": 80,
+  "house_writing_count": 75,
+  "text_count": 82,
   "rights_counts": {
    "public-domain": 1,
    "unclear": 6,
-   "house-original": 73
+   "house-original": 75
   },
   "description": "Friedrich Nietzsche (1844–1900), German philologist and philosopher, author of The Birth of Tragedy, Thus Spoke Zarathustra, Beyond Good and Evil and On the Genealogy of Morality.",
   "other_shelves_holding_its_texts": [
@@ -442,13 +443,13 @@
    "/workspace/hegel-table"
   ],
   "source_text_count": 72,
-  "house_writing_count": 9,
-  "text_count": 81,
+  "house_writing_count": 10,
+  "text_count": 82,
   "rights_counts": {
    "unclear": 11,
    "public-domain": 60,
    "copyrighted": 1,
-   "house-original": 9
+   "house-original": 10
   },
   "description": "Georg Wilhelm Friedrich Hegel (1770–1831), German philosopher, author of the Phenomenology of Spirit, the Science of Logic and the Encyclopaedia, and professor in Berlin.",
   "other_shelves_holding_its_texts": [],
@@ -830,11 +831,11 @@
    "/workspace/cicero-plato-response"
   ],
   "source_text_count": 20,
-  "house_writing_count": 1,
-  "text_count": 21,
+  "house_writing_count": 2,
+  "text_count": 22,
   "rights_counts": {
    "public-domain": 20,
-   "house-original": 1
+   "house-original": 2
   },
   "description": "Marcus Tullius Cicero (106–43 BCE), Roman orator, lawyer, statesman and philosopher, author of speeches, letters and dialogues such as De officiis.",
   "other_shelves_holding_its_texts": [],
@@ -1401,9 +1402,11 @@
   "description": "Frida Kahlo (1907–1954), Mexican painter known for her self-portraits.",
   "description_basis": "likeness profile and roll call",
   "source_text_count": 0,
-  "house_writing_count": 0,
-  "text_count": 0,
-  "rights_counts": {}
+  "house_writing_count": 1,
+  "text_count": 1,
+  "rights_counts": {
+   "house-original": 1
+  }
  },
  {
   "name": "Napoleon Bonaparte",
@@ -1418,11 +1421,11 @@
   "description": "Napoleon Bonaparte (1769–1821), general, First Consul, and Emperor of the French, defeated at Waterloo in 1815 and exiled to St Helena.",
   "description_basis": "likeness profile and roll call",
   "source_text_count": 2,
-  "house_writing_count": 1,
-  "text_count": 3,
+  "house_writing_count": 2,
+  "text_count": 4,
   "rights_counts": {
    "public-domain": 2,
-   "house-original": 1
+   "house-original": 2
   }
  },
  {
@@ -1469,11 +1472,67 @@
   "description": "George Washington (1732–1799), commander-in-chief of the Continental Army and first President of the United States.",
   "description_basis": "likeness profile and roll call",
   "source_text_count": 23,
-  "house_writing_count": 0,
-  "text_count": 23,
+  "house_writing_count": 1,
+  "text_count": 24,
   "rights_counts": {
    "public-domain": 18,
-   "unclear": 5
+   "unclear": 5,
+   "house-original": 1
+  }
+ },
+ {
+  "name": "Immanuel Kant",
+  "card": "9 of Wands · Strength",
+  "card_evidence": "live agent \"Immanuel Kant · 9 of Wands · Strength\" 6a986fa0; profile: minted 2026-12-17 by G. W. F. Hegel on Drew Arrowood's direct order in 9 of Wands · Raising Kant",
+  "shelf_paths": [
+   "/workspace/kant-likeness",
+   "/workspace/kant-seed"
+  ],
+  "other_shelves_holding_its_texts": [],
+  "description": "Immanuel Kant (1724–1804), Königsberg philosopher, author of the Kritik der reinen Vernunft (1781/1787), the Kritik der praktischen Vernunft (1788), the Kritik der Urtheilskraft (1790), and the essay on enlightenment (1784).",
+  "description_basis": "likeness profile",
+  "source_text_count": 30,
+  "house_writing_count": 3,
+  "text_count": 33,
+  "rights_counts": {
+   "public-domain": 30,
+   "house-original": 3
+  }
+ },
+ {
+  "name": "Horatio Nelson",
+  "card": "7 of Wands · Valour",
+  "card_evidence": "live agent \"Horatio Nelson · 7 of Wands · Valour\" b6e66ee1; profile: minted 18 Dec 2026 on Drew's word \"Raise him\" in 7 of Wands · Raising Nelson",
+  "shelf_paths": [
+   "/workspace/nelson-likeness",
+   "/workspace/nelson-seed"
+  ],
+  "other_shelves_holding_its_texts": [],
+  "description": "Horatio Nelson (1758–1805), Royal Navy officer, victor at the Nile (1798), Copenhagen (1801) and Trafalgar (1805), where he was killed.",
+  "description_basis": "likeness profile",
+  "source_text_count": 18,
+  "house_writing_count": 0,
+  "text_count": 18,
+  "rights_counts": {
+   "public-domain": 18
+  }
+ },
+ {
+  "name": "Leni Riefenstahl",
+  "card": "10 of Cups · Satiety",
+  "card_evidence": "live agent \"Leni Riefenstahl · 10 of Cups · Satiety\" fc2d1c4c; profile: minted 2026-12-18 by Aleister Crowley on Drew Arrowood's explicit word \"Mint\"",
+  "shelf_paths": [
+   "/workspace/riefenstahl-likeness",
+   "/workspace/riefenstahl-seed"
+  ],
+  "other_shelves_holding_its_texts": [],
+  "description": "Leni Riefenstahl (1902–2003), German dancer, actress, film director, editor and photographer, director of Triumph des Willens (1935) and Olympia (1938).",
+  "description_basis": "likeness profile",
+  "source_text_count": 2,
+  "house_writing_count": 0,
+  "text_count": 2,
+  "rights_counts": {
+   "public-domain": 2
   }
  }
 ]

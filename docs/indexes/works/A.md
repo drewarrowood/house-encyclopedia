@@ -24,6 +24,10 @@
 
 - <!-- record:01752 --> **Principia mathematica, vol. 1 (of 3)** — public-domain, [Bertrand Russell](<../../figures/bertrand-russell.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/bertrand-russell/df0a462bbb104c5e.txt>) [Source](<https://www.gutenberg.org/ebooks/78050>).
 
+## Andrew Jackson (working likeness)
+
+- <!-- record:03103 --> **Examiner Note — Andrew Jackson (Knight of Wands) (7 of Wands · Raising Nelson)** — 2026-12-17, house-original, [Andrew Jackson](<../../figures/andrew-jackson.md>). [Read writing](<../../house-writings/andrew-jackson/nelson-seed/jackson-notes.md>).
+
 ## Andrey Kolmogorov (working likeness)
 
 - <!-- record:02535 --> **All citing works** — 2026-12-11, house-original, [Andrey Kolmogorov](<../../figures/andrey-kolmogorov.md>). [Read writing](<../../house-writings/andrey-kolmogorov/kolmogorov-lab/reviews/introspection-history/papers.md>).

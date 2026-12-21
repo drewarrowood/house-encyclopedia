@@ -11,6 +11,7 @@
 
 ## David Hume (working likeness)
 
+- <!-- record:03102 --> **Examiner's Note — David Hume · Prince of Cups (7 of Wands · Raising Nelson)** — 2026-12-17, house-original, [David Hume](<../../figures/david-hume.md>). [Read writing](<../../house-writings/david-hume/nelson-seed/hume-notes.md>).
 - <!-- record:02522 --> **SECTION XIII. OF THE CARTESIAN MEDITATIONS** — 2026-12-14, house-original, [David Hume](<../../figures/david-hume.md>). [Read writing](<../../house-writings/david-hume/hume-likeness/essays/of-the-cartesian-meditations.md>).
 - <!-- record:02523 --> **SECTION XIV. OF REPRESENTATION, RESEMBLANCE, AND THE AGREEMENT OF MACHINES** — 2026-12-14, house-original, [David Hume](<../../figures/david-hume.md>). [Read writing](<../../house-writings/david-hume/hume-likeness/essays/of-representation-reply-to-descartes.md>).
 - <!-- record:02527 --> **Seed — David Hume · Prince of Cups (Air of Water)** — 2026-12-12, house-original, [David Hume](<../../figures/david-hume.md>). [Read writing](<../../house-writings/david-hume/hume-seed/SEED.md>).

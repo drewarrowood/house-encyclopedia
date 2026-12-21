@@ -7,6 +7,7 @@
 - <!-- record:02496 --> **II. Das Diese, das Ding und der Widerspruch** — 2026-12-11, house-original, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read writing](<../../house-writings/g-w-f-hegel/hegel-likeness/lectures/02-das-diese-das-ding-und-der-widerspruch.md>).
 - <!-- record:02489 --> **III. Das schlechte und das wahre Unendliche; Kraft und Verstand** — 2026-12-11, house-original, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read writing](<../../house-writings/g-w-f-hegel/hegel-likeness/lectures/03-das-unendliche-kraft-und-verstand.md>).
 - <!-- record:02493 --> **IV. Kategorien, Begriff und Selbstbewußtsein** — 2026-12-11, house-original, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read writing](<../../house-writings/g-w-f-hegel/hegel-likeness/lectures/04-kategorien-begriff-selbstbewusstsein.md>).
+- <!-- record:03108 --> **SEED — Immanuel Kant · 9 of Wands · Strength** — 2026-12-17, house-original, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read writing](<../../house-writings/g-w-f-hegel/kant-seed/SEED.md>).
 - <!-- record:02494 --> **V. Herrschaft und Knechtschaft. Gegen die Sklaverei von Natur** — 2026-12-11, house-original, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read writing](<../../house-writings/g-w-f-hegel/hegel-likeness/lectures/05-herrschaft-und-knechtschaft.md>).
 - <!-- record:02491 --> **VI. Beobachtende Vernunft: Zweck, Zufall und der Schädel** — 2026-12-11, house-original, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read writing](<../../house-writings/g-w-f-hegel/hegel-likeness/lectures/06-beobachtende-vernunft-zweck-und-zufall.md>).
 - <!-- record:02490 --> **VII. Der Geist: die Polis, Antigone und der Schrecken** — 2026-12-11, house-original, [G. W. F. Hegel](<../../figures/g-w-f-hegel.md>). [Read writing](<../../house-writings/g-w-f-hegel/hegel-likeness/lectures/07-geist-polis-antigone-schrecken.md>).
@@ -62,6 +63,10 @@
 - <!-- record:03012 --> **Resignation as Commander-in-Chief, 23 December 1783** — 1783, public-domain, [George Washington](<../../figures/george-washington.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/george-washington/d2fb3380a3a4fdb0.txt>) [Source](<https://en.wikisource.org/wiki/Resignation_as_commander-in-chief_of_the_Continental_Army>).
 - <!-- record:03007 --> **State of the Union Addresses** — public-domain, [George Washington](<../../figures/george-washington.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/george-washington/caa9f1fb74f71e5e.txt>) [Source](<https://www.gutenberg.org/ebooks/5010>).
 - <!-- record:03005 --> **Washington's Masonic Correspondence** — public-domain, [George Washington](<../../figures/george-washington.md>). [Read text](<https://github.com/drewarrowood/house-encyclopedia/blob/main/texts/public-domain/george-washington/86e03d83b08621fa.txt>) [Source](<https://www.gutenberg.org/ebooks/29949>).
+
+## George Washington (working likeness)
+
+- <!-- record:03106 --> **Examiner Note — George Washington (8 of Disks · Prudence) (7 of Wands · Raising Nelson)** — 2026-12-18, house-original, [George Washington](<../../figures/george-washington.md>). [Read writing](<../../house-writings/george-washington/nelson-seed/washington-notes.md>).
 
 ## Gottfried Wilhelm Leibniz (working likeness)
 

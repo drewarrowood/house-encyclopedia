@@ -14,4 +14,6 @@
 
 ## Curtis LeMay (working likeness)
 
+- <!-- record:03104 --> **Examiner Note — Curtis LeMay · General (Chair) (7 of Wands · Raising Nelson)** — 2026-12-17, house-original, [Curtis LeMay](<../../figures/curtis-lemay.md>). [Read writing](<../../house-writings/curtis-lemay/nelson-seed/lemay-notes.md>).
 - <!-- record:02560 --> **Lesson 1 — Preflight and attitude (ground first)** — 2026-12-11, house-original, [Curtis LeMay](<../../figures/curtis-lemay.md>). [Read writing](<../../house-writings/curtis-lemay/lemay-lab/lessons/01-preflight-and-attitude.md>).
+- <!-- record:03101 --> **SEED — Horatio Nelson · 7 of Wands · Valour** — 2026-12-18, house-original, [Curtis LeMay](<../../figures/curtis-lemay.md>). [Read writing](<../../house-writings/curtis-lemay/nelson-seed/SEED.md>).

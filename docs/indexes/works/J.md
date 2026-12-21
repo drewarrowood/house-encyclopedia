@@ -9,6 +9,10 @@
 - <!-- record:03033 --> **Bureau & Federal File Check: Timothy Leary (8 of Wands · Raising Leary)** — 2026-12-19, house-original, [J. Edgar Hoover](<../../figures/j-edgar-hoover.md>). [Read writing](<../../house-writings/j-edgar-hoover/leary-raising/hoover-bureau-record.md>).
 - <!-- record:03027 --> **George Washington (8 of Disks · Prudence) — Chamber III Source Notes (J. Edgar Hoover)** — 2026-12-11, house-original, [J. Edgar Hoover](<../../figures/j-edgar-hoover.md>). [Read writing](<../../house-writings/j-edgar-hoover/washington-seed/hoover-chamber3.md>).
 
+## James Stanier Clarke and John M'Arthur
+
+- <!-- record:03089 --> **The Life of Admiral Lord Nelson, K.B., from His Lordship's Manuscripts, Vol. II** — public-domain, [Horatio Nelson](<../../figures/horatio-nelson.md>). [Source](<https://archive.org/details/in.ernet.dli.2015.181499>).
+
 ## John von Neumann (working likeness)
 
 - <!-- record:02666 --> **2026-12-04-00-introductory-lecture.md** — 2026-12-04, house-original, [John von Neumann](<../../figures/john-von-neumann.md>). [Read writing](<../../house-writings/john-von-neumann/minsky-likeness/reading/vn-en/2026-12-04-00-introductory-lecture.md>).
